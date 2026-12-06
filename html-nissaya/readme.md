@@ -1,6 +1,6 @@
 # pāḷi myanmarpiṭaka
 
-this  website have same html-format nissaya.
+this  website have some html-format nissaya.
 
 
 https://palimyanmarpitaka.blogspot.com/2021/05/blog-post_36.html
