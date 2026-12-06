@@ -28,6 +28,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 MARK = re.compile(r"\((?:နှာ|စာမျက်နှာ)\s*-\s*[၀-၉0-9]+\)|\[စာမျက်နှာ-[၀-၉0-9]+\]|\[[^\]]*\]\([^)]*\)"
                   r"|\+ဝ၅|_ဝ၅|ဝဝ၁\+|[၀-၉0-9]+\+\+|By \[.*?\n")
 DROP = re.compile(r"[^က-႟]")  # 只留缅文区块（含缅文数字）
+ZERO_AS_WA = re.compile(r"(?<![\u1040-\u1049])\u1040(?![\u1040-\u1049])")
 DIGIT = re.compile(r"[၀-၉၊။]")
 
 
@@ -47,7 +48,9 @@ def text_pmp(pid):
 
 
 def key(s):
-    s = unicodedata.normalize("NFC", MARK.sub(" ", s)).replace("\u1040", "\u101D")  # ၀(数字零)常被当作 ဝ
+    s = unicodedata.normalize("NFC", MARK.sub(" ", s))
+    # ၀（数字零）常被误用作字母 ဝ：只在前后都不是数字时才视为 ဝ；“၁၀”“၂၀၀”等真数字整体删除
+    s = ZERO_AS_WA.sub("\u101D", s)
     return DIGIT.sub("", DROP.sub("", s))
 
 

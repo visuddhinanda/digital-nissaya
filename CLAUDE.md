@@ -18,6 +18,9 @@
 
 | `palimyanmarpitaka/` | palimyanmarpitaka 全量下载（2026-12-05）：`raw/<id>.html` 396 个原始文件 + `nissaya_downloads.json`（书目）+ `nissaya_editions.json`（版本标签、巴利页范围） | 来源 `https://sayadawtejinda.github.io/tipitaka/data/<id>.html`（博客页的下载按钮指向此处）。无版本后缀的 id 为基础本（标签 `မူလနိဿယ`），`_sheetNNN`/`_bhurakyi` 等为带版本名的本子 |
 
+| `msy-pdf/` | Masoyin e-library 扫描 PDF（334 个，MediaFire），**不提交**（.gitignore） | `analysis/msy_download.py` 下载；本服务器 IP 被 MediaFire 的 Cloudflare 拦截，需在普通网络的电脑上下载 |
+| `msy-ocr/` | 上述 PDF 前 3 页的缅文 OCR（`analysis/msy_ocr.sh`），**提交** | 书目与版本名见 `reports/msy_catalog.tsv`（`analysis/msy_catalog.py` 从三个书目页抓取） |
+
 ## 数据来源要点
 
 - palimyanmarpitaka 的带版本本子里有两种页码：`[စာမျက်နှာ-N]` = 巴利原文页，`(နိဿယစာအုပ် စာမျက်နှာ N)` = nissaya 纸本页。
@@ -26,6 +29,8 @@
 - WikiPali 正文只抽样提取（`wikipali get --channel`），不要全量拉取。
 - 版本比对结论见 `reports/版本比对报告.md`（由 `analysis/report_template.md` + `analysis/build_report_tables.py` 生成）。要点：palimyanmarpitaka 带版本本子的标签与 nissaya-app 截图一致（112/114），可当版本证据；判同一版本用 **20 字片段**包含度（同版本 0.4–0.7，异版本 ≤0.1），8 字片段会被共用的巴利原文干扰。
 - 判定两个 nissaya 是否同一版本，证据优先级：段落释文对照（`analysis/passage_check.py`，≥0.70 同版本，0.55–0.70 相近，<0.55 不同）> 截图 > 20 字片段。最终结论在 `reports/text_edition_final.tsv`。归并版本名时忽略册次和“မူ”，ဘာဋီ = ဘာသာဋီကာ。
+- 用 msy PDF 补版本：`msy_download.py` → `msy_ocr.sh` → `analysis/msy_match.py`（输出 `reports/msy_edition_suggest.tsv`）。待定版本的基础本（律藏 / 中部 / 相应部 / 增支 / 双论根本等）在 msy 书目中多有 palimyanmarpitaka 没有的 မိုးထိ 本，是首要候选。
+- bio 与 palimyanmarpitaka 重复的书：默认以 palimyanmarpitaka 为底本，131、138、141、019 例外，取 bio（依据：同版本第三份录入作见证本投票，见报告 5.6 节和 `reports/bio_vs_pmp_choice.tsv`）。无论取哪一版，都用另一版补大段漏文。
 - WikiPali 部分 channel 名与文本不符（如增支根本 `sāsanāre` 实为 ဦးပညိဿရမူ），引用 channel 名前先查报告第 4.2 节。
 
 ## 文本格式差异（比对时必须先归一化）

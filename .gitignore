@@ -9,3 +9,4 @@ work/report_tables/
 work/*.log
 work/wikipali/chapter-channels/
 __pycache__/
+msy-pdf/

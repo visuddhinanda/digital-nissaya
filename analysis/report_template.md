@@ -5,7 +5,15 @@
 ## 1. 结论摘要
 
 1. **bio 与 palimyanmarpitaka 基础本是同一份文本的两个分支。** bio 的 123 个文件中，77 个与 palimyanmarpitaka 的“基础本”（标签为 `မူလနိဿယ`、无版本名的那 99 个文件）双向包含度都在 0.8 以上。逐字比对 83 对文件（约 8100 万字），差异率中位数 1.3%，绝大多数是 1–2 个字的差别。两边页码标记相同，都用巴利原文页；连一些错误也一样，例如双论第三册中误混入了一段藏释（Peṭakopadesa）。
-2. **两者质量各有长短，palimyanmarpitaka 略好。** bio 的问题集中在 Zawgyi→Unicode 转换残留和漏字。palimyanmarpitaka 做过拼写规范化（ါ→ာ），并补上了不少漏字；但 palimyanmarpitaka 也有自己的漏段，bio 也有 palimyanmarpitaka 没有的段落。详见第 5 节。
+2. **两者质量：大多数书 palimyanmarpitaka 更好，少数书 bio 更好。** 用 palimyanmarpitaka 中同一版本的第三份独立录入作见证本，对两边的每一处差异投票，共比对 57 对书（第 5.6 节）。
+   - bio 错约 11.8 万处，其中 Zawgyi 转换残留 6,328 处；palimyanmarpitaka 错约 5.0 万处，编码类只有 185 处。
+   - 大段漏文：bio 漏 93 段，palimyanmarpitaka 漏 26 段。
+   - **结论：重复的 83 对书中，建议 78 对取 palimyanmarpitaka，4 对取 bio，1 对两者相当。** 取 bio 的 4 对是：
+     - 131 Netti 义注：palimyanmarpitaka 被改写，系统性加了说明性词；
+     - 138 论事根本：palimyanmarpitaka 把 ဟ 批量错成 တ，共 4,608 处；
+     - 141 双论第三册：palimyanmarpitaka 把 ဝိဿဇ္ဇနာ 批量错成 ပိဿဇ္ဇနာ，共 2,658 处；
+     - 019 Vimativinodanī 第二册：palimyanmarpitaka 零散错误较多。
+   - 无论取哪一版，都应该用另一版补齐对方独有的大段文字。
 3. **palimyanmarpitaka 另有 297 个带版本名的本子，标签可信。**palimyanmarpitaka 的“版本本子”（`_sheetNNN`、`_bhurakyi` 等）与 nissaya-app PDF 截图（正文前两页）逐张对照，版本名一致的有 112/114。所以这些标签可以直接当作版本证据用。
 4. **bio 的版本归属。** 综合 20 字片段、截图和段落释文对照三种证据（第 3、5.5 节）：123 个 bio 文件中，版本已定 87 个，与某版本相近、未能确认 11 个，版本未知 25 个。99 个 palimyanmarpitaka 基础本中，已定 75 个，相近 11 个，未知 13 个。
    - 段落释文对照新确认了几组，例如：长部戒蕴品根本（နေရင်းမူ）、增支根本四、六、七集（ဗားကရာမူ）、法句经根本（သင်္ဂဇာမူ）、所行藏和本生根本第 2 册（မိုးထိမူ）、中部中五十经（သာသနာရေးမူ）。
@@ -116,12 +124,16 @@ palimyanmarpitaka 的下载页是 `https://sayadawtejinda.github.io/tipitaka/nis
 
 | 指标 | bio 一侧 | palimyanmarpitaka 一侧 |
 |---|---|---|
-| 差异字数占比 | 0.97% | 2.13% |
-| 1–2 字差异块 | 537,068 | （同左，块是双方共有） |
-| 3–10 字 / 11–200 字 / >200 字 | 90,850 / 35,390 / 537 | |
-| 仅一方有的 >200 字大段 | 9.0 万字 | 22.7 万字 |
+| 差异字数占比 | 0.98% | 2.10% |
+| 1–2 字差异块 | 528,728 | （同左，块是双方共有） |
+| 3–10 字 / 11–200 字 / >200 字 | 87,167 / 35,242 / 550 | |
+| 仅一方有的 >200 字大段 | 9.0 万字 | 23.2 万字 |
 
 逐书差异率见第 7 节 bio 总表的最后一列。
+
+palimyanmarpitaka 一侧的差异字数更多，主要是因为它有 bio 漏掉的文字，并不等于它错得多。哪一方错得多，要靠第 5.6 节的见证本来判断。
+
+注：本节统计在比较前会删去页码、编号等数字。早先版本误把数字里的“၀”当成字母 ဝ 保留了下来，凭空多出一批差异；已修正，本节为修正后的数字。
 
 ### 5.2 差异类型与错在哪一方
 
@@ -172,6 +184,51 @@ WikiPali 上不少 channel 的样本与 palimyanmarpitaka 版本本子高度相�
 波罗夷根本基础本（= bio 001 = WikiPali `bhurākrī`）与 app 里的三种波罗夷版本（ဘုရားကြီးမူ、ပခုက္ကူမူ、ဘာသာဋီကာ）相对得分都只有 0.11–0.14，应是 app 没有收录的第四种本子。msy-elibrary 书目里列有波罗夷的 miuthi 本，可作为候选。
 
 另外，`attha_ku_02_01/02`（法句义注）和 `annya_bi_03/04`（清净道论大复注）这几个基础本，palimyanmarpitaka 自己标了 ဘာဋီ、မဟာစည်，表里直接沿用。
+
+### 5.6 重复的书取哪一版：见证本投票
+
+**方法**（`analysis/third_witness.py`）：bio 与 palimyanmarpitaka 基础本重复的书中，有 57 对在 palimyanmarpitaka 里还有一份**同一版本的独立录入**（sheet 本），可作见证本。对两边逐字比对得到的每一处差异：
+
+1. 取前后各 10 个字作上下文，得到“bio 写法”和“palimyanmarpitaka 写法”两个字串；
+2. 到见证本里查这两个字串：只查到 bio 写法，算 palimyanmarpitaka 错；只查到 palimyanmarpitaka 写法，算 bio 错；两个都查到或都查不到，不计；
+3. 一方独有的大段（> 200 字），取其中间 40 字到见证本里查：查到了，算缺的一方漏段。
+
+差异分三类统计：
+
+| 类别 | 含义 | 是否算错 |
+|---|---|---|
+| 编码 | 同字异序，或含 Zawgyi 转换残留（စျ/ဈ、ဎ္ဍ/ဍ္ဎ 等） | 算 |
+| 正字法 | 只差 ါ/ာ，属于新旧写法 | 不算错，只记录哪一方与见证本一致 |
+| 其他 | 漏字、错字、多字 | 算 |
+
+**合计（57 对）**
+
+| | bio 错 | palimyanmarpitaka 错 |
+|---|---|---|
+| 其他（漏字、错字等） | 112,113 | 50,190 |
+| 编码 | 6,328 | 185 |
+| 大段漏文 | 93 段 | 26 段 |
+| 正字法与见证本一致的次数 | 5,451 | 9,799 |
+
+另有约 23 万处“不计”：见证本与两边都不同，或上下文里还有别的差异。
+
+**系统性问题（人工核对上下文后确认）**
+
+- **131 Netti 义注：** palimyanmarpitaka 加了大量说明性词，如 ဖြစ်（528 处）、ထို့（469）、ဤ（357）、ဆိုအပ်（250）、သို့မဟုတ်（181）、အနက်（174）。见证本和 bio 都没有这些词，所以这本 palimyanmarpitaka 是被改写过的文本，偏离了印本。
+- **138 论事根本：** palimyanmarpitaka 把 ဟ 批量错成 တ（4,608 处，如 `န ဟိ ဝတ္တဗ္ဗေ` → `နတိ`），另有 တ→ဘ 837 处。
+- **141 双论第三册**（没有见证本，人工核对）：palimyanmarpitaka 把问答套语 `ဣတိ ဝိဿဇ္ဇနာ` 批量写成 `ပိဿဇ္ဇနာ`，共 2,658 处。
+- **bio 一侧的批量替换**，有见证本的书已经计入投票，例如 042 `ဗုဒ္ဓေါ ပိ` 写成 `ဝိ`、117 `ပဗ္ဗတ` 写成 `ပပ္ပတ`、051 `အဖန်` 写成 `အဘန်`。它们和 Zawgyi 残留一样，都需要校改。
+
+**建议**
+
+1. **默认以 palimyanmarpitaka 为底本。** 有见证本的 57 对里，53 对它更好；它也没有 Zawgyi 转换残留，正字法与现代写法一致。
+2. **以下 4 本以 bio 为底本：** 131、138、141、019。018 两者相当。第 3 条说的系统性错误，如果用定向替换修正，palimyanmarpitaka 也可以用，但要逐条核对，因为 တ、ပ 在别处是正常用字。
+3. **无论取哪一版，都用另一版补大段漏文。** 下表“大段漏文”一栏列出了缺哪一方。例如法集论根本，bio 缺约 4.3 万字；双论第三册，bio 缺约 2.2 万字。
+4. **没有见证本的 26 对书，按总体结论取 palimyanmarpitaka。** 其中只有 141 发现系统性问题。
+
+逐书明细见 `reports/bio_vs_pmp_choice.tsv` 和 `reports/bio_vs_pmp_witness.tsv`。
+
+{{TABLE_CHOICE}}
 
 ## 6. WikiPali 补全候选
 
@@ -247,6 +304,7 @@ WikiPali 上不少 channel 的样本与 palimyanmarpitaka 版本本子高度相�
 | 版本推断汇总 | `analysis/edition_infer.py` | `reports/edition_map.tsv`、`reports/wikipali_edition_map.tsv` |
 | 截图判定基础本版本 | `analysis/base_vs_screenshots.py` | `reports/base_vs_app_screenshots.tsv`、`reports/base_edition_final.tsv` |
 | 段落释文对照 | `analysis/passage_check.py --all` | `reports/passage_check.tsv` |
+| 见证本投票（取哪一版） | `analysis/third_witness.py`、`analysis/choose_version.py` | `reports/bio_vs_pmp_witness.tsv`、`reports/bio_vs_pmp_choice.tsv` |
 | WikiPali 缺样本 channel 补抽 | `analysis/wikipali_extra_samples.py` | `work/wikipali/extra_samples.json` |
 | 版本清单（6.3）与最终版本结论 | `analysis/edition_inventory.py` | `reports/edition_inventory.tsv`、`reports/text_edition_final.tsv` |
 | 补全候选 | `analysis/completion_candidates.py` | `reports/completion_candidates.tsv` |
