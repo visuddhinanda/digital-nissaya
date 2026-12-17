@@ -26,6 +26,7 @@
 - palimyanmarpitaka 的带版本本子里有两种页码：`[စာမျက်နှာ-N]` = 巴利原文页，`(နိဿယစာအုပ် စာမျက်နှာ N)` = nissaya 纸本页。
 - bio 绝大多数文件 ≈ palimyanmarpitaka 基础本（同一底本，包含度 0.85–0.98），见 `reports/bio_vs_pmp.tsv`。
 - WikiPali 一级章节完成度：`GET https://next.wikipali.cc/api/v3/tipitaka-chapter-channels/{book}/{para}?per_page=200`，(book, para) 取自 `wikipali books`；筛 `channel.type=nissaya`、`lang=my`。不要用子章节进度拼接。`wikipali versions` 不含进度。
+- **Bhāsāṭīkā（ဘာသာဋီကာ，马哈甘达勇本）的根本 nissaya 不逐句全注**：纸质原版只覆盖约 20–30% 的巴利句子；**义注的 Bhāsāṭīkā（ဘာဋီ）则是全注**，覆盖完整（均为用户提供的知识）。所以 Bhāsāṭīkā 根本在 WikiPali 上完成度 0.2–0.3 左右可能已是全本，不能据此判定“录入不全”；与其他版本比包含度、覆盖率时也要考虑这一点。
 - WikiPali 正文只抽样提取（`wikipali get --channel`），不要全量拉取。
 - 版本比对结论见 `reports/版本比对报告.md`（由 `analysis/report_template.md` + `analysis/build_report_tables.py` 生成）。要点：palimyanmarpitaka 带版本本子的标签与 nissaya-app 截图一致（112/114），可当版本证据；判同一版本用 **20 字片段**包含度（同版本 0.4–0.7，异版本 ≤0.1），8 字片段会被共用的巴利原文干扰。
 - 判定两个 nissaya 是否同一版本，证据优先级：段落释文对照（`analysis/passage_check.py`，≥0.70 同版本，0.55–0.70 相近，<0.55 不同）> 截图 > 20 字片段。最终结论在 `reports/text_edition_final.tsv`。归并版本名时忽略册次和“မူ”，ဘာဋီ = ဘာသာဋီကာ。

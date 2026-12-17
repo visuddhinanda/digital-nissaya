@@ -4,6 +4,8 @@
 WikiPali 覆盖度：该章节缅文 nissaya channel 的最高完成度（reports/wikipali_nissaya_progress.tsv，一级章节）。
 某版本组“WikiPali 已有同版本”：该章节有 channel 被判为同一版本（edition_inventory 的推断，不含“X?”），
      或该 channel 样本与组内某文件 8 字片段包含度 ≥ COVER；取这些 channel 的最高完成度为“同版本完成度”。
+Bhāsāṭīkā 根本（ဘာသာဋီကာ，只注约 20–30% 的巴利句子）：channel 完成度 ≥ BHASA_MULA_FULL 视为全本（按 1.0 计）；
+     义注的 Bhāsāṭīkā 是全注，不做此调整。
 分批：
   跳过   同版本完成度 ≥ HALF（WikiPali 已有该版本且基本完整）
   第一批 章节覆盖度 < HALF（含 WikiPali 完全没有）：每章节选一个版本（主版本）
@@ -29,6 +31,7 @@ from edition_inventory import COVER, NOT_IN_WIKIPALI, gkey, key  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 HALF = 0.5
+BHASA_MULA_FULL = 0.2   # Bhāsāṭīkā 根本只注约 20–30% 的巴利句子：完成度达到此值即视为全本
 SAME_TEXT = 0.75
 
 
@@ -74,7 +77,10 @@ def main():
     plan = []          # [批次, 章节, 组名, 版本显示, 依据, 底本, 参考, 同版本完成度, 备注]
     skipped = []
     for ent in sorted(st["cand"], key=lambda e: tuple(map(int, e.split(":")))):
-        chs = chap.get(ent, [])
+        is_mula = any(fid_of(f).startswith("mula_") for f in st["cand"][ent])
+        raw = {c: p for c, _, p in chap.get(ent, [])}
+        chs = [(c, n, 1.0 if is_mula and p >= BHASA_MULA_FULL and key(label.get((c, ent), "")) == "ဘာသာဋီကာ" else p)
+               for c, n, p in chap.get(ent, [])]
         cov = max((p for _, _, p in chs), default=0.0)
         groups = collections.defaultdict(list)
         for f, (v, why) in st["cand"][ent].items():
@@ -136,7 +142,9 @@ def main():
         for i, r in enumerate(cands):
             r["batch"] = first if i == 0 else 3
             r["cov"] = cov
-            r["chs"] = "; ".join(f"{n or '（无名）'} {p:.2f}→{label.get((c, ent), '版本未定')}"
+            rawmax = max(raw.values(), default=0.0)
+            r["cov_show"] = f"{rawmax:.2f}" + ("（Bhāsāṭīkā 根本，视为全本）" if cov != rawmax else "")
+            r["chs"] = "; ".join(f"{n or '（无名）'} {raw[c]:.2f}{'（Bhāsāṭīkā 根本，视为全本）' if p != raw[c] else ''}→{label.get((c, ent), '版本未定')}"
                                  for c, n, p in sorted(chs, key=lambda z: -z[2]) if p > 0) or "无"
             plan.append(r)
 
@@ -163,9 +171,9 @@ def main():
             out = ["| " + " | ".join(head) + " |", "|" + "|".join("-" for _ in head) + "|"]
             for i, r in enumerate(rows, 1):
                 pl, my = title(r["ent"], r)
-                f.write("\t".join(map(str, [b, i, r["ent"], pl, my, f"{r['cov']:.2f}", r["chs"], r["ver"], r["why"],
+                f.write("\t".join(map(str, [b, i, r["ent"], pl, my, r["cov_show"], r["chs"], r["ver"], r["why"],
                                             r["origin"], r["src"], r["refs"], r["note"]])) + "\n")
-                cells = [i, r["ent"], pl, my, "无" if r["cov"] == 0 else f"{r['cov']:.2f}", f"**{r['ver']}**" if r["ver"] == "未知" else r["ver"],
+                cells = [i, r["ent"], pl, my, "无" if r["cov"] == 0 else r["cov_show"], f"**{r['ver']}**" if r["ver"] == "未知" else r["ver"],
                          r["origin"], r["src"], r["refs"], r["note"]]
                 if b == 2:
                     cells.insert(5, "<br>".join(r["chs"].split("; ")))
@@ -181,6 +189,7 @@ def main():
           f"- **第二批**：WikiPali 已有（完成度 ≥ {HALF:.0%}），但版本与 bio / palimyanmarpitaka 的不同。每个章节先上一个版本。",
           "- **第三批**：其余 WikiPali 未收录的版本，即第一、二批章节中主版本以外的版本。",
           f"- 不上传：WikiPali 已有同一版本且完成度 ≥ {HALF:.0%}。",
+          f"- Bhāsāṭīkā 根本只注约 20–30% 的巴利句子，WikiPali 上其 channel 完成度 ≥ {BHASA_MULA_FULL} 即视为全本（章节按已有处理，表中标“视为全本”）；义注的 Bhāsāṭīkā 是全注，不做调整。",
           "- 每章节的主版本按以下顺序选：能补全 WikiPali 已有的同版本 channel > 版本已知 > bio 和 palimyanmarpitaka 都有（可互校）> 文件多。",
           "- 底本：有 palimyanmarpitaka 基础本的，默认用基础本；报告 5.6 判 bio 更好的（131、138、141、019）用 bio。另一方和同版本的带标签本子作校对参考，大段漏文用另一方补。",
           "- 来源：palimyanmarpitaka / bio / 两者（该版本两个来源都有文本，底本之外的一方列在校对参考）。",
