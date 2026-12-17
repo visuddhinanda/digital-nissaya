@@ -31,6 +31,7 @@
 - 判定两个 nissaya 是否同一版本，证据优先级：段落释文对照（`analysis/passage_check.py`，≥0.70 同版本，0.55–0.70 相近，<0.55 不同）> 截图 > 20 字片段。最终结论在 `reports/text_edition_final.tsv`。归并版本名时忽略册次和“မူ”，ဘာဋီ = ဘာသာဋီကာ。
 - 用 msy PDF 补版本：`msy_download.py` → `msy_ocr.sh` → `analysis/msy_match.py`（输出 `reports/msy_edition_suggest.tsv`）。待定版本的基础本（律藏 / 中部 / 相应部 / 增支 / 双论根本等）在 msy 书目中多有 palimyanmarpitaka 没有的 မိုးထိ 本，是首要候选。
 - bio 与 palimyanmarpitaka 重复的书：默认以 palimyanmarpitaka 为底本，131、138、141、019 例外，取 bio（依据：同版本第三份录入作见证本投票，见报告 5.6 节和 `reports/bio_vs_pmp_choice.tsv`）。无论取哪一版，都用另一版补大段漏文。
+- 上传计划（三批：WikiPali 没有或完成度 <50% / 已有但版本不同 / 其他版本）：`analysis/edition_inventory.py` → `analysis/upload_plan.py` → `reports/上传计划.md`、`reports/upload_plan.tsv`。版本结论变了要重跑这两个脚本。
 - WikiPali 部分 channel 名与文本不符（如增支根本 `sāsanāre` 实为 ဦးပညိဿရမူ），引用 channel 名前先查报告第 4.2 节。
 
 ## 文本格式差异（比对时必须先归一化）

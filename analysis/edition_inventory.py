@@ -16,7 +16,7 @@ WikiPali 已收录某版本 ⇔ 该章节某 channel 的样本与该版本任一
      “X?”即相近者不算）；channel 名为 Bhāsāṭīkā / miuthi 时，若样本与该版本文件包含度 ≥ 0.45，取 channel 名为版本。
      最高包含度在 0.55–0.70 的标注“与 WikiPali 现有文本相近”。
 输出：reports/edition_inventory.tsv（每章节 × 每版本一行）、reports/text_edition_final.tsv（每个基础本 / bio 文件的最终版本结论）、
-     work/report_tables/inventory.md
+     work/report_tables/inventory.md、work/edition_state.json（中间状态）
 用法：python3 -I analysis/edition_inventory.py
 """
 import collections
@@ -212,10 +212,12 @@ def main():
         if x["channel"] and float(x["progress"] or 0) >= MIN_PROGRESS:
             prog[(x["channel"], f"{x['book']}:{x['para']}")] = (x["channel名"], float(x["progress"] or 0))
     score = collections.defaultdict(float)
+    chscore = collections.defaultdict(float)  # (channel, 章节, 文件) → 包含度
     for x in tsv("work/wikipali_vs_corpus_all.tsv"):
         k = (x["channel"], f"{x['book']}:{x['para']}")
         if k in prog:
             score[(k[1], x["文件"])] = max(score[(k[1], x["文件"])], float(x["包含度"]))
+            chscore[(k[0], k[1], x["文件"])] = max(chscore[(k[0], k[1], x["文件"])], float(x["包含度"]))
     chan_label = {}
     for x in tsv("reports/wikipali_edition_map.tsv"):
         k = (x["channel"], f"{x['book']}:{x['para']}")
@@ -235,6 +237,7 @@ def main():
                           re.sub(r"<[^>]+>", " ", (ROOT / f).read_text(encoding="utf-8")))
             sc = len(sh & fs) / max(len(sh), 1)
             score[(ent, f)] = max(score[(ent, f)], sc)
+            chscore[(ch, ent, f)] = max(chscore[(ch, ent, f)], sc)
             if sc > best[0]:
                 best = (sc, f)
         if best[0] >= NEAR:
@@ -247,6 +250,14 @@ def main():
         sc = max([score.get((ent, f), 0) for f, (v, _) in cand.get(ent, {}).items() if key(v) == key(lab)] or [0])
         if sc >= NAME_CORROBORATE:
             chan_label[(c, ent)] = lab + "（据 channel 名）"
+
+    # 供 analysis/upload_plan.py 使用的中间状态
+    (ROOT / "work/edition_state.json").write_text(json.dumps({
+        "cand": {e: {f: list(v) for f, v in fs.items()} for e, fs in cand.items()},
+        "prog": [[c, e, n, p] for (c, e), (n, p) in prog.items()],
+        "chan_label": [[c, e, v] for (c, e), v in chan_label.items()],
+        "chscore": [[c, e, f, round(v, 3)] for (c, e, f), v in chscore.items() if v >= 0.2],
+    }, ensure_ascii=False, indent=0), encoding="utf-8")
 
     rows, table = [], []
     for ent in sorted(cand, key=lambda e: tuple(map(int, e.split(":")))):
