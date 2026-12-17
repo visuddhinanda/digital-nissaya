@@ -118,9 +118,11 @@ def main():
             else:
                 src, refs = "、".join(fid_of(f) for f in sheets), []
             both = bool(bases and bios)
+            has_pmp = any(f.startswith("palimyanmarpitaka/") for f in files)
+            origin = "两者" if has_pmp and bios else ("bio" if bios else "palimyanmarpitaka")
             if 0 < same_p < HALF:
                 note.insert(0, f"补全 WikiPali 同版本 channel（{max(same, key=lambda z: z[2])[1]}，{same_p:.2f}）")
-            rec = dict(ent=ent, g=g, ver=ver, why=why, src=src, refs="、".join(refs), same_p=same_p,
+            rec = dict(ent=ent, g=g, ver=ver, origin=origin, why=why, src=src, refs="、".join(refs), same_p=same_p,
                        note="；".join(note), nfiles=len(files),
                        prio=(0 < same_p < HALF, ver != "未知" and not ver.startswith("未知（"), both, len(files)))
             if same_p >= HALF:
@@ -150,21 +152,21 @@ def main():
         return w.get("toc", ""), my
 
     with open(ROOT / "reports/upload_plan.tsv", "w", encoding="utf-8") as f:
-        f.write("批次\t序号\tbook:para\t书名\t缅文名\tWikiPali覆盖度\tWikiPali现有channel→版本\t版本\t版本依据\t底本\t校对参考\t备注\n")
+        f.write("批次\t序号\tbook:para\t书名\t缅文名\tWikiPali覆盖度\tWikiPali现有channel→版本\t版本\t版本依据\t来源\t底本\t校对参考\t备注\n")
         tables, stats = {}, {}
         for b in (1, 2, 3):
             rows = [r for r in plan if r["batch"] == b]
             stats[b] = (len(rows), len({r["ent"] for r in rows}), sum(r["ver"] == "未知" or r["ver"].startswith("未知（") for r in rows))
-            head = ["序号", "book:para", "书名", "缅文名", "WikiPali 覆盖度", "版本", "底本", "校对参考", "备注"]
+            head = ["序号", "book:para", "书名", "缅文名", "WikiPali 覆盖度", "版本", "来源", "底本", "校对参考", "备注"]
             if b == 2:
                 head.insert(5, "WikiPali 现有版本")
             out = ["| " + " | ".join(head) + " |", "|" + "|".join("-" for _ in head) + "|"]
             for i, r in enumerate(rows, 1):
                 pl, my = title(r["ent"], r)
                 f.write("\t".join(map(str, [b, i, r["ent"], pl, my, f"{r['cov']:.2f}", r["chs"], r["ver"], r["why"],
-                                            r["src"], r["refs"], r["note"]])) + "\n")
+                                            r["origin"], r["src"], r["refs"], r["note"]])) + "\n")
                 cells = [i, r["ent"], pl, my, "无" if r["cov"] == 0 else f"{r['cov']:.2f}", f"**{r['ver']}**" if r["ver"] == "未知" else r["ver"],
-                         r["src"], r["refs"], r["note"]]
+                         r["origin"], r["src"], r["refs"], r["note"]]
                 if b == 2:
                     cells.insert(5, "<br>".join(r["chs"].split("; ")))
                 out.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
@@ -181,6 +183,7 @@ def main():
           f"- 不上传：WikiPali 已有同一版本且完成度 ≥ {HALF:.0%}。",
           "- 每章节的主版本按以下顺序选：能补全 WikiPali 已有的同版本 channel > 版本已知 > bio 和 palimyanmarpitaka 都有（可互校）> 文件多。",
           "- 底本：有 palimyanmarpitaka 基础本的，默认用基础本；报告 5.6 判 bio 更好的（131、138、141、019）用 bio。另一方和同版本的带标签本子作校对参考，大段漏文用另一方补。",
+          "- 来源：palimyanmarpitaka / bio / 两者（该版本两个来源都有文本，底本之外的一方列在校对参考）。",
           "- 版本：不知道的标“未知”；与某版本相近但未确认的标“未知（相近：X）”。", "",
           "## 统计", "",
           "| 批次 | 版本条目 | 章节 | 其中版本未知 |", "|-|-|-|-|"]
