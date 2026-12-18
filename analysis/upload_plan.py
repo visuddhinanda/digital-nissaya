@@ -36,6 +36,13 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 HALF = 0.5
 BHASA_MULA_FULL = 0.2   # Bhāsāṭīkā 根本只注约 20–30% 的巴利句子：完成度达到此值即视为全本
 SAME_TEXT = 0.75
+# 卷号（不是版本名的一部分）：(ပ) (ဒု) (တ) (စ) (စတု) (ပဉ္စ) (ဆ) (သတ္တ) … (ပထမတွဲ)
+VOL = re.compile(r"\s*\((?:ပ|ဒု|တ|စ|စတု|ပဉ္စ|ပဉ္စမ|ဆ|ဆဋ္ဌ|သတ္တ|အဋ္ဌ|နဝ|ဒသ|ပထမ|ဒုတိယ|တတိယ|စတုတ္ထ)?(?:တွဲ)?\)")
+
+
+def no_vol(v):
+    """版本名去卷号：ဦးဗုဓ် (ဒု) → ဦးဗုဓ်；မိုးထိမူ (ပ)? → မိုးထိမူ?"""
+    return VOL.sub("", v).strip()
 
 
 def tsv(p):
@@ -97,7 +104,7 @@ def main():
                         and not g.endswith("?") and key(label[(c, ent)]) == g)
                     or max((chscore[(c, ent)].get(f, 0) for f in files), default=0) >= COVER]
             same_p = max((p for _, _, p in same), default=0.0)
-            names = sorted({v for _, v, _ in items})
+            names = sorted({no_vol(v) for _, v, _ in items})
             if g.startswith("版本未知"):
                 ver = "未知"
             elif g.endswith("?"):
@@ -205,7 +212,7 @@ def main():
           "- 每章节的主版本按以下顺序选：能补全 WikiPali 已有的同版本 channel > 版本已知 > bio 和 palimyanmarpitaka 都有（可互校）> 文件多。",
           "- 底本：有 palimyanmarpitaka 基础本的，默认用基础本；报告 5.6 判 bio 更好的（131、138、141、019）用 bio。另一方和同版本的带标签本子作校对参考，大段漏文用另一方补。",
           "- 来源：palimyanmarpitaka / bio / 两者（该版本两个来源都有文本，底本之外的一方列在校对参考）。",
-          "- 版本：不知道的标“未知”；与某版本相近但未确认的标“未知（相近：X）”。", "",
+          "- 版本：不含卷号（(ပ)、(ဒု) 等）；不知道的标“未知”；与某版本相近但未确认的标“未知（相近：X）”。", "",
           "## 统计", "",
           "| 批次 | 版本条目 | 章节 | 其中版本未知 |", "|-|-|-|-|"]
     for b in (1, 2, 3):
