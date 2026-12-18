@@ -11,15 +11,16 @@
 | `bio/NsyData/*.sh` | 编码检查/转换脚本（`iconv`，并非 Zawgyi→Unicode 转换器） | |
 | `html-nissaya/` | 从 palimyanmarpitaka.blogspot.com 下载的 HTML 转成的 markdown | 律藏根本 5 本 + 义注 + 律复注（Vajirabuddhi、Vimativinodanī）+ 清净道论大复注 2 册；`ocr-toc.md` 是该站完整目录 |
 | `nissaya-app/` | nissaya App 内 289 个扫描 PDF 的前两页截图（封面+版权页）与 `manifest.tsv` | `manifest.tsv` 给出 id、版本名（寺院/作者本）、所注典籍、总页数；详见 `nissaya-app/README.md` |
-| `mula.md` `attha.md` `tika.md` `book_info.md` | 项目书目：按根本/义注/复注列出的 nissaya 书，含 pali-10101 式 ID、版本名、页数、WikiPali 链接/channel | |
+| `nissaya-app/mula.md` `attha.md` `tika.md` | nissaya-app 扫描本的书目表：按根本/义注/复注列出，含 pali-10101 式 ID、版本名（罗马转写）、页数、WikiPali 链接/channel | 原在根目录 |
+| `book_info.md` | 项目书目 | |
 | `masoyin/` | Masoyin 电子图书馆书目：`msy-elibrary-*.txt`（编号 + 转写书名 + 版本名）、`msy_editions.tsv`（序号、PDF 文件名、版本名称，取自 `reports/msy_catalog.tsv`） | |
 | `paper-book.md` `leaved.md` | 已有纸质书 / 缺纸质书清单 | |
 | `*.xlsx` `统计表.xlsx` `版本名词分类汇总.txt` | 早期统计表、版本名频次 | |
 
 | `palimyanmarpitaka/` | palimyanmarpitaka 全量下载（2026-12-05）：`raw/<id>.html` 396 个原始文件 + `nissaya_downloads.json`（书目）+ `nissaya_editions.json`（版本标签、巴利页范围） | 来源 `https://sayadawtejinda.github.io/tipitaka/data/<id>.html`（博客页的下载按钮指向此处）。无版本后缀的 id 为基础本（标签 `မူလနိဿယ`），`_sheetNNN`/`_bhurakyi` 等为带版本名的本子 |
 
-| `msy-pdf/` | Masoyin e-library 扫描 PDF（334 个，MediaFire），**不提交**（.gitignore） | `masoyin/msy_download.py` 下载；本服务器 IP 被 MediaFire 的 Cloudflare 拦截，需在普通网络的电脑上下载 |
-| `msy-ocr/` | 上述 PDF 前 3 页的缅文 OCR（`masoyin/msy_ocr.sh`），**提交** | 书目与版本名见 `reports/msy_catalog.tsv`（`masoyin/msy_catalog.py` 从三个书目页抓取） |
+| `masoyin/msy-pdf/` | Masoyin e-library 扫描 PDF（334 个，MediaFire），**不提交**（.gitignore） | `masoyin/msy_download.py` 下载；本服务器 IP 被 MediaFire 的 Cloudflare 拦截，需在普通网络的电脑上下载 |
+| `masoyin/msy-ocr/` | 上述 PDF 前 3 页的缅文 OCR（`masoyin/msy_ocr.sh`），**提交** | 书目与版本名见 `reports/msy_catalog.tsv`（`masoyin/msy_catalog.py` 从三个书目页抓取） |
 
 ## 数据来源要点
 

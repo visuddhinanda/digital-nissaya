@@ -1,9 +1,9 @@
 """批量下载 Masoyin e-library 的 nissaya 扫描 PDF（MediaFire）。
 
 清单：reports/msy_catalog.tsv（masoyin/msy_catalog.py 生成）
-保存：msy-pdf/<类别>/<序号>-<链接文字>.pdf    （msy-pdf/ 已加入 .gitignore，不提交）
+保存：masoyin/msy-pdf/<类别>/<序号>-<链接文字>.pdf    （masoyin/msy-pdf/ 已加入 .gitignore，不提交）
 做法：打开 MediaFire 文件页 → 取下载按钮直链（href 或 data-scrambled-url）→ 下载；
-     已存在且完整的文件跳过；中断的 .part 文件按 Range 续传；失败的记入 msy-pdf/_failed.tsv。
+     已存在且完整的文件跳过；中断的 .part 文件按 Range 续传；失败的记入 masoyin/msy-pdf/_failed.tsv。
 注意：MediaFire 有 Cloudflare 防护，服务器 / 机房 IP 常被拦（返回 403 或空页面）。
      请在普通家用网络的电脑上运行；被拦时脚本会提示并跳过，不会反复重试。
 
@@ -25,7 +25,7 @@ import urllib.error
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-OUT = ROOT / "msy-pdf"
+OUT = ROOT / "masoyin/msy-pdf"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 HEADERS = {"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,*/*;q=0.8", "Accept-Language": "en-US,en;q=0.9"}
 
@@ -119,7 +119,7 @@ def main():
             f.write("文件名\tmediafire\t原因\n")
             for x in failed:
                 f.write("\t".join(x) + "\n")
-        print(f"失败 {len(failed)} 个，见 msy-pdf/_failed.tsv；重新运行会续传 / 重试。")
+        print(f"失败 {len(failed)} 个，见 masoyin/msy-pdf/_failed.tsv；重新运行会续传 / 重试。")
 
 
 if __name__ == "__main__":

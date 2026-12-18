@@ -9,5 +9,6 @@ work/report_tables/
 work/*.log
 work/wikipali/chapter-channels/
 __pycache__/
+masoyin/msy-pdf/
 msy-pdf/
 work/pmp-nissaya/

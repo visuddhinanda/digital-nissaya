@@ -21,10 +21,12 @@
 | `msy_ocr.sh` | 每本 PDF 前 3 页导出图片并做缅文 OCR → `msy-ocr/<类别>/<序号>-<书名>_p1..3.txt` |
 | `msy_match.py` | OCR 文本与电子文本比对，给版本未定的文本提建议 → `reports/msy_match.tsv`、`reports/msy_edition_suggest.tsv` |
 
-数据目录在仓库根目录：
+数据目录也在本目录下：
 
 - `msy-pdf/`：下载的 PDF，**不提交**（已在 `.gitignore`）。
 - `msy-ocr/`：OCR 文本，**提交**。
+
+这两个目录原来在仓库根目录。已经在根目录下载过 PDF 的机器，`git pull` 后执行一次 `mv msy-pdf msy-ocr masoyin/`（没有的目录忽略报错）即可，已下载的文件不会重下。根目录的 `msy-pdf/` 仍留在 `.gitignore` 里，防止迁移前误提交。
 
 ## 流程
 
@@ -34,7 +36,7 @@
 python3 -I masoyin/msy_catalog.py     # 1. 抓书目（已抓过，书目页没变就不用重跑）
 python3 masoyin/msy_download.py       # 2. 下载 PDF
 masoyin/msy_ocr.sh 4                  # 3. PDF 前 3 页 → 图片 → OCR（参数为并行数，默认 2）
-git add msy-ocr && git commit         #    提交 OCR 结果
+git add masoyin/msy-ocr && git commit        #    提交 OCR 结果
 python3 -I masoyin/msy_match.py       # 4. 比对，生成补版本建议
 ```
 

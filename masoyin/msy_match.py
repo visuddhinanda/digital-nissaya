@@ -1,6 +1,6 @@
 """用 Masoyin（msy）扫描 PDF 前 3 页的 OCR 文本，给版本未定的 bio / palimyanmarpitaka 文本补版本名。
 
-输入：msy-ocr/<类别>/<名>_p1..3.txt（masoyin/msy_ocr.sh）、reports/msy_catalog.tsv（版本名）、
+输入：masoyin/msy-ocr/<类别>/<名>_p1..3.txt（masoyin/msy_ocr.sh）、reports/msy_catalog.tsv（版本名）、
      reports/text_edition_final.tsv（当前版本结论）
 方法：与 match_screenshots.py 相同——OCR 文本取 6 字片段，在每个语料文件里按约 2 页的局部窗口计分
      （命中片段数 / OCR 片段数）。对每个 PDF：
@@ -41,8 +41,8 @@ def main():
     final = {x["文本"]: x["版本"] for x in csv.DictReader(open(ROOT / "reports/text_edition_final.tsv", encoding="utf-8"), delimiter="\t")}
     owner, total = collections.defaultdict(set), {}
     for k in cat:
-        txt = "".join((ROOT / "msy-ocr" / f"{k}_p{i}.txt").read_text(encoding="utf-8")
-                      for i in (1, 2, 3) if (ROOT / "msy-ocr" / f"{k}_p{i}.txt").exists())
+        txt = "".join((ROOT / "masoyin/msy-ocr" / f"{k}_p{i}.txt").read_text(encoding="utf-8")
+                      for i in (1, 2, 3) if (ROOT / "masoyin/msy-ocr" / f"{k}_p{i}.txt").exists())
         if not txt:
             continue
         s = norm_chars(txt)
@@ -51,7 +51,7 @@ def main():
         for g in sh:
             owner[g].add(k)
     if not total:
-        print("msy-ocr/ 下没有 OCR 结果：先运行 masoyin/msy_download.py 和 masoyin/msy_ocr.sh")
+        print("masoyin/msy-ocr/ 下没有 OCR 结果：先运行 masoyin/msy_download.py 和 masoyin/msy_ocr.sh")
         return
     common = {g for g, o in owner.items() if len(o) > 15}
     for g in common:

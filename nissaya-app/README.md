@@ -16,6 +16,7 @@ nissaya-app/
 ├── manifest.tsv          ← 书名对照表（主要产物，见下）
 ├── _extract.log          ← 提取日志，空 = 无失败、无缺页
 ├── _longname_map.tsv     ← 被截断的超长文件名 → 原 PDF 名
+├── mula.md attha.md tika.md  ← 根本 / 义注 / 复注 nissaya 书目表（pali-10101 式 ID、版本名、页数、WikiPali 链接；原在仓库根目录）
 ├── attha_Nissaya/        162 本 ×2 = 324 张，67M
 ├── pali_nissaya/          85 本 ×2 = 170 张，45M
 └── tika_nissaya/          42 本 ×2 =  84 张，54M
