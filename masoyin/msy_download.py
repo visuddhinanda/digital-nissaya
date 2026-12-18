@@ -1,16 +1,16 @@
 """批量下载 Masoyin e-library 的 nissaya 扫描 PDF（MediaFire）。
 
-清单：reports/msy_catalog.tsv（analysis/msy_catalog.py 生成）
+清单：reports/msy_catalog.tsv（masoyin/msy_catalog.py 生成）
 保存：msy-pdf/<类别>/<序号>-<链接文字>.pdf    （msy-pdf/ 已加入 .gitignore，不提交）
 做法：打开 MediaFire 文件页 → 取下载按钮直链（href 或 data-scrambled-url）→ 下载；
      已存在且完整的文件跳过；中断的 .part 文件按 Range 续传；失败的记入 msy-pdf/_failed.tsv。
 注意：MediaFire 有 Cloudflare 防护，服务器 / 机房 IP 常被拦（返回 403 或空页面）。
      请在普通家用网络的电脑上运行；被拦时脚本会提示并跳过，不会反复重试。
 
-用法：python3 analysis/msy_download.py                 全部
-     python3 analysis/msy_download.py --only tika     只下某一类（mula / attha / tika）
-     python3 analysis/msy_download.py --limit 5       试下前 5 个
-     python3 analysis/msy_download.py --list          只列出将要下载的文件
+用法：python3 masoyin/msy_download.py                 全部
+     python3 masoyin/msy_download.py --only tika     只下某一类（mula / attha / tika）
+     python3 masoyin/msy_download.py --limit 5       试下前 5 个
+     python3 masoyin/msy_download.py --list          只列出将要下载的文件
 """
 import argparse
 import base64

@@ -1,0 +1,124 @@
+序号	文件名	书名（罗马）	版本名称（罗马）	版本依据	依据说明
+1	NsyUni/001.txt	pārājikapāḷi	bhurākrīmū?	文本比对推测（相近，未确认）	同基础本 mula_vi_01：释文对照 0.562（相近）
+2	NsyUni/002.txt	pācittiyapāḷi	bhurākrīmū	截图确认	同基础本 mula_vi_02：截图确认
+3	NsyUni/003.txt	mahāvaggapāḷi	veyaṃbhuṃsāmū	截图确认	同基础本 mula_vi_03：截图确认
+4	NsyUni/004.txt	cūḷavaggapāḷi	caṃkyoṅmū	截图确认	同基础本 mula_vi_04：截图确认
+5	NsyUni/005.txt	parivārapāḷi	未知	未知	同基础本 mula_vi_05：释文对照 0.464（不同）
+6	NsyUni/006.txt	pārājikakaṇḍaaṭṭhakathā (pa)	bhāṭī	截图确认	同基础本 attha_vi_01_01：截图确认
+7	NsyUni/007.txt	3- tatiyapārājika（文件首行）	bhāṭīmū	文本比对推测	20字片段 0.488
+8	NsyUni/008.txt	5- pācittiyakaṇḍa（文件首行）	bhāṭīmū	文本比对推测	20字片段 0.452
+9	NsyUni/009.txt	mahāvaggaaṭṭhakathā	bhāṭīmū	文本比对推测	同基础本 attha_vi_03：释文对照 0.948
+10	NsyUni/010.txt	cūḷavāaṭṭhakathā（文件题记）	bhāṭī	文本比对推测	20字片段 0.698
+11	NsyUni/011.txt	parivāraaṭṭhakathānissaya（文件题记）	bhāṭī	文本比对推测	20字片段 0.648
+12	NsyUni/012.txt	sāratthadīpanīṭīkānissaya (pathamatvai)（文件题记）	未知	未知	释文对照 0.442（不同）
+13	NsyUni/013.txt	sāratthadīpanīṭīkānissaya (dutiyatvai)（文件题记）	未知	未知	释文对照 0.354（不同）
+14	NsyUni/014.txt	namo tassa bhagavato arahato sammāsambuddhassa,（文件首行）	未知	未知	未匹配
+15	NsyUni/015.txt	kaṅkhāvitaraṇīaṭṭhakathā（最相近 annya_vi_01_02_sheet430，包含度 0.52）	bhāṭīmū	文本比对推测	释文对照 0.945
+16	NsyUni/016.txt	vinayasaṅgahaaṭṭhakathānissayasac（文件题记）	malhiuṅcharātomū?	文本比对推测（相近，未确认）	释文对照 0.69（相近）
+17	NsyUni/017.txt	vajirabuddhiṭīkānissaya（文件题记）	chaṅtaimū	文本比对推测	20字片段 0.557
+18	NsyUni/018.txt	vimativinodanīṭīkā (pa)	arhaṅindāsabhamū	文本比对推测	同基础本 tika_vi_05：全文比对
+19	NsyUni/019.txt	vimativinodanīṭīkā (du)	arhaṅindāsabha	截图确认	同基础本 tika_vi_06：截图确认
+20	NsyUni/028.txt	sīlakkhandhavaggapāḷi	neraṅmū	文本比对推测	同基础本 mula_di_01：释文对照 0.782
+21	NsyUni/029.txt	mahāvaggapāḷi(sut)	neraṅmū	截图确认	同基础本 mula_di_02：截图确认
+22	NsyUni/030.txt	pāthikavaggapāḷi	未知	未知	同基础本 mula_di_03：释文对照 0.448（不同）
+23	NsyUni/031.txt	sīlakkhandhavaggaṭṭhakathā	bhāṭīmū	文本比对推测	同基础本 attha_di_01：全文比对；截图0.44（可能缺开头）
+24	NsyUni/032.txt	mahāvaggaṭṭhakathā（最相近 attha_di_02，包含度 0.68）	bhāṭīmū	文本比对推测	20字片段 0.438
+25	NsyUni/033.txt	pāthikavaggaṭṭhakathā	bhāṭī?	文本比对推测（相近，未确认）	同基础本 attha_di_03：截图存疑
+26	NsyUni/037.txt	sīlakkhandhavaggaabhinavaṭīkā (pa)	ñoṅram	截图确认	同基础本 tika_di_01_02：截图确认
+27	NsyUni/038.txt	sīlakkhandhavaggaabhinavaṭīkā (du)	ñoṅram	截图确认	同基础本 tika_di_01_03：截图确认
+28	NsyUni/039.txt	mūlapaṇṇāsapāḷi	未知	未知	同基础本 mula_ma_01：释文对照 0.43（不同）
+29	NsyUni/040.txt	majjhimapaṇṇāsapāḷi	sāsanāremū	文本比对推测	同基础本 mula_ma_02：释文对照 0.709
+30	NsyUni/041.txt	uparipaṇṇāsapāḷi	未知	未知	同基础本 mula_ma_03：释文对照 0.515（不同）
+31	NsyUni/042.txt	mūlapaṇṇāsaaṭṭhakathā (pa)	miuthimū	文本比对推测	同基础本 attha_ma_01_01：全文比对
+32	NsyUni/043.txt	mūlapaṇṇāsaaṭṭhakathā (du)	miuthimū	文本比对推测	同基础本 attha_ma_01_02：全文比对
+33	NsyUni/044.txt	majjhimapaṇṇāsaaṭṭhakathā（最相近 attha_ma_02，包含度 0.49）	miuthimū	文本比对推测	20字片段 0.442
+34	NsyUni/045.txt	uparipaṇṇāsaaṭṭhakathā	miuthimū	文本比对推测	同基础本 attha_ma_03：全文比对
+35	NsyUni/049.txt	sagāthāvaggasaṃyuttapāḷi	sāsanāremū?	文本比对推测（相近，未确认）	同基础本 mula_sa_01：释文对照 0.593（相近）
+36	NsyUni/050.txt	nidānavaggasaṃyuttapāḷi	未知	未知	同基础本 mula_sa_02：释文对照 0.415（不同）
+37	NsyUni/051.txt	khandhavaggasaṃyuttapāḷi	未知	未知	同基础本 mula_sa_03：释文对照 0.472（不同）
+38	NsyUni/052.txt	saḷāyatanavaggasaṃyuttapāḷi	sāsanāremū?	文本比对推测（相近，未确认）	同基础本 mula_sa_04：释文对照 0.566（相近）
+39	NsyUni/053.txt	mahāvaggasaṃyuttapāḷi	sāsanāremū?	文本比对推测（相近，未确认）	同基础本 mula_sa_05：释文对照 0.646（相近）
+40	NsyUni/054.txt	sagāthāvaggaaṭṭhakathā（最相近 attha_sa_01，包含度 0.53）	miuthimū	文本比对推测	20字片段 0.419
+41	NsyUni/055.txt	nidānavaggaaṭṭhakathā	miuthimū	文本比对推测	同基础本 attha_sa_02：全文比对
+42	NsyUni/056.txt	khandhavaggaaṭṭhakathā	miuthi	文本比对推测	同基础本 attha_sa_03：全文比对
+43	NsyUni/057.txt	saḷāyatanavaggaaṭṭhakathā	miuthi	文本比对推测	同基础本 attha_sa_04：全文比对
+44	NsyUni/058.txt	mahāvaggaaṭṭhakathā	miuthi	文本比对推测	同基础本 attha_sa_05：全文比对
+45	NsyUni/064.txt	ekakanipātapāḷi	未知	未知	同基础本 mula_an_01：释文对照 0.47（不同）
+46	NsyUni/065.txt	dukanipātapāḷi	bākarāmū	文本比对推测	同基础本 mula_an_02：全文比对
+47	NsyUni/066.txt	tikanipātapāḷi	bākarāmū?	文本比对推测（相近，未确认）	同基础本 mula_an_03：释文对照 0.603（相近）
+48	NsyUni/067.txt	catukkanipātapāḷi	bākarāmū	文本比对推测	同基础本 mula_an_04：释文对照 0.749
+49	NsyUni/068.txt	pañcakanipātapāḷi	bākarāmū?	文本比对推测（相近，未确认）	同基础本 mula_an_05：释文对照 0.597（相近）
+50	NsyUni/069.txt	chakkanipātapāḷi	bākarāmū	文本比对推测	同基础本 mula_an_06：释文对照 0.75
+51	NsyUni/070.txt	sattakanipātapāḷi	bākarāmū	文本比对推测	同基础本 mula_an_07：释文对照 0.781
+52	NsyUni/071.txt	aṭṭhakanipātapāḷi	bākarāmū	文本比对推测	同基础本 mula_an_08：全文比对
+53	NsyUni/072.txt	navakanipātapāḷi	bākarāmū?	文本比对推测（相近，未确认）	同基础本 mula_an_09：释文对照 0.634（相近）
+54	NsyUni/073.txt	dasakanipātapāḷi	bākarāmū	文本比对推测	同基础本 mula_an_10：全文比对
+55	NsyUni/074.txt	ekādasakanipātapāḷi	bākarāmū	文本比对推测	同基础本 mula_an_11：全文比对
+56	NsyUni/075.txt	ekakanipātaaṭṭhakathā	miuthi	截图确认	同基础本 attha_an_01：截图确认
+57	NsyUni/076.txt	dukādinipātaaṭṭhakathā	miuthi	截图确认	同基础本 attha_an_02：截图确认
+58	NsyUni/077.txt	pañcakādinipātaaṭṭhakathā	miuthimū	文本比对推测	同基础本 attha_an_03：全文比对
+59	NsyUni/078.txt	aṭṭhakādinipātaaṭṭhakathā	miuthimū	文本比对推测	同基础本 attha_an_04：全文比对
+60	NsyUni/083.txt	khuddakapāṭhapāḷi	miuthimū	文本比对推测	同基础本 mula_ku_01：全文比对
+61	NsyUni/084.txt	dhammapadapāḷi	saṅgajāmū	文本比对推测	同基础本 mula_ku_02：释文对照 0.878
+62	NsyUni/085.txt	udānapāḷi	miuthimū	截图确认	同基础本 mula_ku_03：截图确认
+63	NsyUni/086.txt	itivuttakapāḷi（最相近 mula_ku_04_sheet039，包含度 0.64）	miuthimū	文本比对推测	20字片段 0.443
+64	NsyUni/087.txt	suttanipātapāḷi	miuthimū	文本比对推测	同基础本 mula_ku_05：全文比对
+65	NsyUni/088.txt	vimānavatthupāḷi	miuthimū	文本比对推测	同基础本 mula_ku_06：全文比对
+66	NsyUni/089.txt	petavatthupāḷi	miuthimū	文本比对推测	同基础本 mula_ku_07：全文比对
+67	NsyUni/090.txt	theragāthāpāḷi	miuthimū	文本比对推测	同基础本 mula_ku_08：全文比对
+68	NsyUni/091.txt	therīgāthāpāḷi	miuthimū	截图确认	同基础本 mula_ku_09：截图确认
+69	NsyUni/092.txt	apadānapāḷi (pa)	miuthimū	文本比对推测	同基础本 mula_ku_10：全文比对
+70	NsyUni/093.txt	apadānapāḷi (du)	miuthimū	文本比对推测	同基础本 mula_ku_11：全文比对
+71	NsyUni/094.txt	buddhavaṃsapāḷi	miuthimū	文本比对推测	同基础本 mula_ku_12：全文比对
+72	NsyUni/095.txt	cariyāpiṭakapāḷi	miuthimū	文本比对推测	同基础本 mula_ku_13：释文对照 0.823
+73	NsyUni/096.txt	jātakapāḷi (pa)	miuthimū	截图确认	同基础本 mula_ku_14：截图确认
+74	NsyUni/097.txt	jātakapāḷi (du)	miuthimū	文本比对推测	同基础本 mula_ku_15：释文对照 0.838
+75	NsyUni/098.txt	mahāniddesapāḷi	miuthimū	文本比对推测	同基础本 mula_ku_16：全文比对
+76	NsyUni/099.txt	cūḷaniddesapāḷi	miuthimū	文本比对推测	同基础本 mula_ku_17：全文比对
+77	NsyUni/100.txt	paṭisambhidāmaggapāḷi	sāsanāremū?	文本比对推测（相近，未确认）	同基础本 mula_ku_18：释文对照 0.678（相近）
+78	NsyUni/101.txt	milindapañhapāḷi	未知	未知	同基础本 mula_ku_19：释文对照 0.397（不同）
+79	NsyUni/102.txt	nettippakaraṇapāḷi	miuthimū	文本比对推测	同基础本 mula_ku_20：全文比对
+80	NsyUni/103.txt	peṭakopadesapāḷi	miuthimū	文本比对推测	同基础本 mula_ku_21：全文比对
+81	NsyUni/104.txt	khuddakapāṭhaaṭṭhakathā	miuthi	文本比对推测	同基础本 attha_ku_01：全文比对
+82	NsyUni/105.txt	dhammapadaaṭṭhakathā (pa)（最相近 attha_ku_02_01_sheet134，包含度 0.52）	prāsādmū	文本比对推测	20字片段 0.634
+83	NsyUni/106.txt	dhammapadaaṭṭhakathā (du)（最相近 attha_ku_02_02_sheet135，包含度 0.45）	prāsādmū	文本比对推测	20字片段 0.516
+84	NsyUni/107.txt	udānaaṭṭhakathā（最相近 attha_ku_03，包含度 0.61）	miuthimū	文本比对推测	20字片段 0.452
+85	NsyUni/109.txt	suttanipātaaṭṭhakathā (pa)（最相近 attha_ku_05_01，包含度 0.68）	miuthimū	文本比对推测	20字片段 0.395
+86	NsyUni/110.txt	suttanipātaaṭṭhakathā (du)（最相近 attha_ku_05_02，包含度 0.51）	miuthimū	文本比对推测	20字片段 0.397
+87	NsyUni/111.txt	vimānavatthuaṭṭhakathā（最相近 attha_ku_06，包含度 0.78）	miuthimū	文本比对推测	20字片段 0.404
+88	NsyUni/113.txt	theragāthāaṭṭhakathānissaya（文件题记）	未知	未知	未匹配
+89	NsyUni/114.txt	theragāthāaṭṭhakathānissaya（文件题记）	未知	未知	未匹配
+90	NsyUni/116.txt	apadānaaṭṭhakathā (pa)	未知	未知	同基础本 attha_ku_10：截图与全文均未确认
+91	NsyUni/117.txt	apadānaaṭṭhakathā (du)	未知	未知	同基础本 attha_ku_11：截图与全文均未确认
+92	NsyUni/118.txt	buddhavaṃsaaṭṭhakathā（最相近 attha_ku_12，包含度 0.55）	未知	未知	未匹配
+93	NsyUni/119.txt	cariyāpiṭakaaṭṭhakathā（最相近 attha_ku_13_sheet150，包含度 0.42）	rhecharāto	文本比对推测	20字片段 0.644
+94	NsyUni/120.txt	ekanipātjāt（文件题记）	未知	未知	未匹配
+95	NsyUni/121.txt	dukanipāṭhaṭṭhakathānissaya（文件题记）	未知	未知	未匹配
+96	NsyUni/122.txt	catukkanipāt jātnisya（文件题记）	未知	未知	未匹配
+97	NsyUni/125.txt	temiyajātakaaṭṭhakathānissaya（文件题记）	dantiuṅ	文本比对推测	20字片段 0.468
+98	NsyUni/126.txt	bhūridattajātakaaṭṭhakathānissaya（文件题记）	dantiuṅ	文本比对推测	20字片段 0.389
+99	NsyUni/127.txt	mahāniddesa aṭṭhakathā(pathamatvai)（文件题记）	未知	未知	未匹配
+100	NsyUni/128.txt	cūḷaniddesaaṭṭhakathānissaya（文件题记）	未知	未知	未匹配
+101	NsyUni/129.txt	paṭisambhidāmaggaaṭṭhakathā (pa)	sāsanāre	截图确认	同基础本 attha_ku_18_01：截图确认
+102	NsyUni/130.txt	paṭisambhidāmaggaaṭṭhakathā (du)	sāsanāre	截图确认	同基础本 attha_ku_18_02：截图确认
+103	NsyUni/131.txt	nettippakaraṇaaṭṭhakathā	khyoṅkok	截图确认	同基础本 attha_ku_20：截图确认
+104	NsyUni/134.txt	dhammasaṅgaṇīpāḷi	thanoṅvanmū	文本比对推测	同基础本 mula_bi_01：释文对照 0.816
+105	NsyUni/135.txt	vibhaṅgapāḷi	rājagurumū	截图确认	同基础本 mula_bi_02：截图确认
+106	NsyUni/136.txt	dhātukathāpāḷi（最相近 mula_bi_03，包含度 0.67）	bhuṃkyomū?	文本比对推测（相近，未确认）	释文对照 0.63（相近）
+107	NsyUni/137.txt	puggalapaññattipāḷi	bhuṃkyomū	文本比对推测	同基础本 mula_bi_04：全文比对
+108	NsyUni/138.txt	kathāvatthupāḷi	rājagurumū	截图确认	同基础本 mula_bi_05：截图确认
+109	NsyUni/139.txt	yamakapāḷi (pa)（最相近 mula_bi_06_01，包含度 0.78）	未知	未知	释文对照 0.321（不同）
+110	NsyUni/140.txt	yamakapāḷi (du)（最相近 mula_bi_06_02，包含度 0.79）	未知	未知	未匹配
+111	NsyUni/141.txt	yamakapāḷi (ta)	miuthimū	文本比对推测	同基础本 mula_bi_06_03：全文比对
+112	NsyUni/142.txt	paṭṭhān, pāḷitonisya（文件题记）	未知	未知	释文对照 0.42（不同）
+113	NsyUni/144.txt	paṭṭhān-pāḷitonisya（文件题记）	未知	未知	释文对照 0.485（不同）
+114	NsyUni/147.txt	aṭṭhasālinībhāsāṭīkā（文件题记）	bhāṭīmū	文本比对推测	20字片段 0.433
+115	NsyUni/148.txt	vibhaṅgaaṭṭhakathā（最相近 attha_bi_02_sheet182，包含度 0.50）	bhāṭīmū	文本比对推测	20字片段 0.416
+116	NsyUni/149.txt	pa ñcapakriuṇ aṭṭhakathā bhāsāṭīkā（文件题记）	bhāṭī	文本比对推测	20字片段 0.536
+117	NsyUni/150.txt	dhammasaṅgaṇīmūlaṭīkā（最相近 tika_bi_01，包含度 0.67）	bhāṭīmū	文本比对推测	20字片段 0.548
+118	NsyUni/152.txt	vibhaṅ mūlaṭīkā（文件题记）	bhāṭīmū	文本比对推测	20字片段 0.645
+119	NsyUni/154.txt	pañcapakaraṇamūlaṭīkā（最相近 tika_bi_03_sheet215，包含度 0.45）	bhāṭī	文本比对推测	20字片段 0.344
+120	NsyUni/156.txt	visuddhimaggo (pa)（最相近 annya_bi_01_sheet169，包含度 0.53）	prañmū	文本比对推测	20字片段 0.456
+121	NsyUni/157.txt	visuddhimaggo (du)（最相近 annya_bi_02_sheet170，包含度 0.59）	prañmū	文本比对推测	20字片段 0.466
+122	NsyUni/158.txt	visuddhimaggamahāṭīkā（文件题记）	mahācañ	文本比对推测	20字片段 0.825
+123	NsyUni/159.txt	visuddhimaggamahāṭīkā nissaya（文件题记）	mahācañ	文本比对推测	20字片段 0.849

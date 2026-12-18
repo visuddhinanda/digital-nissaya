@@ -1,10 +1,10 @@
 #!/bin/bash
 # 对 msy-pdf/ 下每个 PDF 取前 3 页做缅文 OCR。
-#   输入：msy-pdf/<类别>/<名>.pdf          （analysis/msy_download.py 下载，不提交）
+#   输入：msy-pdf/<类别>/<名>.pdf          （masoyin/msy_download.py 下载，不提交）
 #   输出：msy-ocr/<类别>/<名>_p1.txt … _p3.txt（提交）
 # 需要：poppler-utils（pdftoppm）、tesseract-ocr + tesseract-ocr-mya
 # 已有输出的页跳过；页图只放临时目录，不保留。
-# 用法：analysis/msy_ocr.sh [并行数，默认 2]
+# 用法：masoyin/msy_ocr.sh [并行数，默认 2]
 set -u
 cd "$(dirname "$0")/.."
 JOBS="${1:-2}"

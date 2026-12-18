@@ -1,0 +1,397 @@
+序号	文件名	书名（罗马）	版本名称（罗马）	版本依据	依据说明
+1	raw/mula_vi_01.html	pārājikapāḷi	bhurākrīmū?	文本比对推测（相近，未确认）	基础本（网站未标版本）；释文对照 0.562（相近）
+2	raw/mula_vi_01_pakhokku.html	pārājikapāḷi	pakhukkūmū	网站标签	ပခုက္ကူမူ
+3	raw/mula_vi_01_bhurakyi.html	pārājikapāḷi	bhurākrīmū	网站标签	ဘုရားကြီးမူ
+4	raw/mula_vi_01_bhasatika.html	pārājikapāḷi	bhāsāṭīkā	网站标签	ဘာသာဋီကာ
+5	raw/mula_vi_02.html	pācittiyapāḷi	bhurākrīmū	截图确认	基础本（网站未标版本）；截图确认
+6	raw/mula_vi_02_bhurakyi.html	pācittiyapāḷi	bhurākrīmū	网站标签	ဘုရားကြီးမူ
+7	raw/mula_vi_02_bhasatika.html	pācittiyapāḷi	bhāsāṭīkā	网站标签	ဘာသာဋီကာ
+8	raw/mula_vi_03.html	mahāvaggapāḷi	veyaṃbhuṃsāmū	截图确认	基础本（网站未标版本）；截图确认
+9	raw/mula_vi_03_sheet006.html	mahāvaggapāḷi	veyaṃbhuṃsāmū	网站标签	ဝေယံဘုံသာမူ (ပ)
+10	raw/mula_vi_03_bhasatika.html	mahāvaggapāḷi	bhāsāṭīkā	网站标签	ဘာသာဋီကာ
+11	raw/mula_vi_03_sheet007.html	mahāvaggapāḷi	veyaṃbhuṃsāmū	网站标签	ဝေယံဘုံသာမူ (ဒု)
+12	raw/mula_vi_04.html	cūḷavaggapāḷi	caṃkyoṅmū	截图确认	基础本（网站未标版本）；截图确认
+13	raw/mula_vi_04_bhasatika.html	cūḷavaggapāḷi	bhāsāṭīkā	网站标签	ဘာသာဋီကာ
+14	raw/mula_vi_04_sheet010.html	cūḷavaggapāḷi	caṃkyoṅmū	网站标签	စံကျောင်းမူ (ဒု)
+15	raw/mula_vi_04_sheet009.html	cūḷavaggapāḷi	caṃkyoṅmū	网站标签	စံကျောင်းမူ (ပ)
+16	raw/mula_vi_05.html	parivārapāḷi	未知	未知	基础本（网站未标版本）；释文对照 0.464（不同）
+17	raw/mula_vi_05_bhasatika.html	parivārapāḷi	bhāsāṭīkā	网站标签	ဘာသာဋီကာ
+18	raw/mula_vi_05_sheet012.html	parivārapāḷi	sacchimmū	网站标签	သစ်ဆိမ့်မူ
+19	raw/mula_di_01.html	sīlakkhandhavaggapāḷi	neraṅmū	文本比对推测	基础本（网站未标版本）；释文对照 0.782
+20	raw/mula_di_01_pakhokku.html	sīlakkhandhavaggapāḷi	pakhukkūmū	网站标签	ပခုက္ကူမူ
+21	raw/mula_di_01_bhasatika.html	sīlakkhandhavaggapāḷi	bhāsāṭīkā	网站标签	ဘာသာဋီကာ
+22	raw/mula_di_01_sheet014.html	sīlakkhandhavaggapāḷi	neraṅmū	网站标签	နေရင်းမူ
+23	raw/mula_di_02.html	mahāvaggapāḷi(sut)	neraṅmū	截图确认	基础本（网站未标版本）；截图确认
+24	raw/mula_di_02_pakhokku.html	mahāvaggapāḷi(sut)	pakhukkūmū	网站标签	ပခုက္ကူမူ
+25	raw/mula_di_02_bhasatika.html	mahāvaggapāḷi(sut)	bhāsāṭīkā	网站标签	ဘာသာဋီကာ
+26	raw/mula_di_02_sheet017.html	mahāvaggapāḷi(sut)	neraṅmū	网站标签	နေရင်းမူ (ပ)
+27	raw/mula_di_02_sheet018.html	mahāvaggapāḷi(sut)	neraṅmū	网站标签	နေရင်းမူ (ဒု)
+28	raw/mula_di_03.html	pāthikavaggapāḷi	未知	未知	基础本（网站未标版本）；释文对照 0.448（不同）
+29	raw/mula_di_03_pakhokku.html	pāthikavaggapāḷi	pakhukkūmū	网站标签	ပခုက္ကူမူ
+30	raw/mula_di_03_sheet022.html	pāthikavaggapāḷi	neraṅmū	网站标签	နေရင်းမူ
+31	raw/mula_ma_01.html	mūlapaṇṇāsapāḷi	未知	未知	基础本（网站未标版本）；释文对照 0.43（不同）
+32	raw/mula_ma_01_sheet023.html	mūlapaṇṇāsapāḷi	sāsanāremū	网站标签	သာသနာရေးမူ
+33	raw/mula_ma_02.html	majjhimapaṇṇāsapāḷi	sāsanāremū	文本比对推测	基础本（网站未标版本）；释文对照 0.709
+34	raw/mula_ma_02_sheet024.html	majjhimapaṇṇāsapāḷi	sāsanāremū	网站标签	သာသနာရေးမူ
+35	raw/mula_ma_03.html	uparipaṇṇāsapāḷi	未知	未知	基础本（网站未标版本）；释文对照 0.515（不同）
+36	raw/mula_ma_03_sheet025.html	uparipaṇṇāsapāḷi	sāsanāremū	网站标签	သာသနာရေးမူ
+37	raw/mula_sa_01.html	sagāthāvaggasaṃyuttapāḷi	sāsanāremū?	文本比对推测（相近，未确认）	基础本（网站未标版本）；释文对照 0.593（相近）
+38	raw/mula_sa_01_sheet026.html	sagāthāvaggasaṃyuttapāḷi	sāsanāremū	网站标签	သာသနာရေးမူ
+39	raw/mula_sa_02.html	nidānavaggasaṃyuttapāḷi	未知	未知	基础本（网站未标版本）；释文对照 0.415（不同）
+40	raw/mula_sa_02_sheet027.html	nidānavaggasaṃyuttapāḷi	sāsanāremū	网站标签	သာသနာရေးမူ
+41	raw/mula_sa_03.html	khandhavaggasaṃyuttapāḷi	未知	未知	基础本（网站未标版本）；释文对照 0.472（不同）
+42	raw/mula_sa_03_sheet028.html	khandhavaggasaṃyuttapāḷi	sāsanāremū	网站标签	သာသနာရေးမူ
+43	raw/mula_sa_04.html	saḷāyatanavaggasaṃyuttapāḷi	sāsanāremū?	文本比对推测（相近，未确认）	基础本（网站未标版本）；释文对照 0.566（相近）
+44	raw/mula_sa_04_sheet029.html	saḷāyatanavaggasaṃyuttapāḷi	sāsanāremū	网站标签	သာသနာရေးမူ
+45	raw/mula_sa_05.html	mahāvaggasaṃyuttapāḷi	sāsanāremū?	文本比对推测（相近，未确认）	基础本（网站未标版本）；释文对照 0.646（相近）
+46	raw/mula_sa_05_sheet030.html	mahāvaggasaṃyuttapāḷi	sāsanāremū	网站标签	သာသနာရေးမူ
+47	raw/mula_an_01.html	ekakanipātapāḷi	未知	未知	基础本（网站未标版本）；释文对照 0.47（不同）
+48	raw/mula_an_01_sheet031.html	ekakanipātapāḷi	ūpaññissaramū	网站标签	ဦးပညိဿရမူ (ပ)
+49	raw/mula_an_01_sheet516.html	ekakanipātapāḷi	bākarāmū	网站标签	ဗားကရာမူ
+50	raw/mula_an_02.html	dukanipātapāḷi	bākarāmū	文本比对推测	基础本（网站未标版本）；全文比对
+51	raw/mula_an_02_sheet031.html	dukanipātapāḷi	ūpaññissaramū	网站标签	ဦးပညိဿရမူ (ပ)
+52	raw/mula_an_02_sheet516.html	dukanipātapāḷi	bākarāmū	网站标签	ဗားကရာမူ
+53	raw/mula_an_03.html	tikanipātapāḷi	bākarāmū?	文本比对推测（相近，未确认）	基础本（网站未标版本）；释文对照 0.603（相近）
+54	raw/mula_an_03_sheet031.html	tikanipātapāḷi	ūpaññissaramū	网站标签	ဦးပညိဿရမူ (ပ)
+55	raw/mula_an_03_sheet516.html	tikanipātapāḷi	bākarāmū	网站标签	ဗားကရာမူ
+56	raw/mula_an_04.html	catukkanipātapāḷi	bākarāmū	文本比对推测	基础本（网站未标版本）；释文对照 0.749
+57	raw/mula_an_04_sheet032.html	catukkanipātapāḷi	ūpaññissaramū	网站标签	ဦးပညိဿရမူ (ဒု)
+58	raw/mula_an_04_sheet516.html	catukkanipātapāḷi	bākarāmū	网站标签	ဗားကရာမူ
+59	raw/mula_an_05.html	pañcakanipātapāḷi	bākarāmū?	文本比对推测（相近，未确认）	基础本（网站未标版本）；释文对照 0.597（相近）
+60	raw/mula_an_05_sheet033.html	pañcakanipātapāḷi	ūpaññissaramū	网站标签	ဦးပညိဿရမူ (တ)
+61	raw/mula_an_05_sheet517.html	pañcakanipātapāḷi	bākarāmū	网站标签	ဗားကရာမူ
+62	raw/mula_an_06.html	chakkanipātapāḷi	bākarāmū	文本比对推测	基础本（网站未标版本）；释文对照 0.75
+63	raw/mula_an_06_sheet033.html	chakkanipātapāḷi	ūpaññissaramū	网站标签	ဦးပညိဿရမူ (တ)
+64	raw/mula_an_06_sheet517.html	chakkanipātapāḷi	bākarāmū	网站标签	ဗားကရာမူ
+65	raw/mula_an_07.html	sattakanipātapāḷi	bākarāmū	文本比对推测	基础本（网站未标版本）；释文对照 0.781
+66	raw/mula_an_07_sheet034.html	sattakanipātapāḷi	ūpaññissaramū	网站标签	ဦးပညိဿရမူ (စ)
+67	raw/mula_an_07_sheet517.html	sattakanipātapāḷi	bākarāmū	网站标签	ဗားကရာမူ
+68	raw/mula_an_08.html	aṭṭhakanipātapāḷi	bākarāmū	文本比对推测	基础本（网站未标版本）；全文比对
+69	raw/mula_an_08_sheet034.html	aṭṭhakanipātapāḷi	ūpaññissaramū	网站标签	ဦးပညိဿရမူ (စ)
+70	raw/mula_an_08_sheet518.html	aṭṭhakanipātapāḷi	bākarāmū	网站标签	ဗားကရာမူ
+71	raw/mula_an_09.html	navakanipātapāḷi	bākarāmū?	文本比对推测（相近，未确认）	基础本（网站未标版本）；释文对照 0.634（相近）
+72	raw/mula_an_09_sheet035.html	navakanipātapāḷi	ūpaññissaramū	网站标签	ဦးပညိဿရမူ (ပဉ္စ)
+73	raw/mula_an_09_sheet518.html	navakanipātapāḷi	bākarāmū	网站标签	ဗားကရာမူ
+74	raw/mula_an_10.html	dasakanipātapāḷi	bākarāmū	文本比对推测	基础本（网站未标版本）；全文比对
+75	raw/mula_an_10_sheet035.html	dasakanipātapāḷi	ūpaññissaramū	网站标签	ဦးပညိဿရမူ (ပဉ္စ)
+76	raw/mula_an_10_sheet518.html	dasakanipātapāḷi	bākarāmū	网站标签	ဗားကရာမူ
+77	raw/mula_an_11.html	ekādasakanipātapāḷi	bākarāmū	文本比对推测	基础本（网站未标版本）；全文比对
+78	raw/mula_an_11_sheet035.html	ekādasakanipātapāḷi	ūpaññissaramū	网站标签	ဦးပညိဿရမူ (ပဉ္စ)
+79	raw/mula_an_11_sheet518.html	ekādasakanipātapāḷi	bākarāmū	网站标签	ဗားကရာမူ
+80	raw/mula_ku_01.html	khuddakapāṭhapāḷi	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+81	raw/mula_ku_01_sheet036.html	khuddakapāṭhapāḷi	miuthimū	网站标签	မိုးထိမူ
+82	raw/mula_ku_02.html	dhammapadapāḷi	saṅgajāmū	文本比对推测	基础本（网站未标版本）；释文对照 0.878
+83	raw/mula_ku_02_sheet037.html	dhammapadapāḷi	saṅgajāmū	网站标签	သင်္ဂဇာမူ
+84	raw/mula_ku_02_sheet523.html	dhammapadapāḷi	pankuṃ	网站标签	ပန်းကုံး
+85	raw/mula_ku_03.html	udānapāḷi	miuthimū	截图确认	基础本（网站未标版本）；截图确认
+86	raw/mula_ku_03_sheet038.html	udānapāḷi	miuthimū	网站标签	မိုးထိမူ
+87	raw/mula_ku_03_sheet519.html	udānapāḷi	sajjanodaya	网站标签	သဇ္ဇနောဒယ
+88	raw/mula_ku_04.html	itivuttakapāḷi	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+89	raw/mula_ku_04_sheet039.html	itivuttakapāḷi	miuthimū	网站标签	မိုးထိမူ
+90	raw/mula_ku_04_sheet520.html	itivuttakapāḷi	sajjanodaya	网站标签	သဇ္ဇနောဒယ
+91	raw/mula_ku_05.html	suttanipātapāḷi	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+92	raw/mula_ku_05_sheet040.html	suttanipātapāḷi	miuthimū	网站标签	မိုးထိမူ
+93	raw/mula_ku_05_sheet521.html	suttanipātapāḷi	sajjanodaya	网站标签	သဇ္ဇနောဒယ
+94	raw/mula_ku_06.html	vimānavatthupāḷi	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+95	raw/mula_ku_06_sheet041.html	vimānavatthupāḷi	miuthimū	网站标签	မိုးထိမူ
+96	raw/mula_ku_07.html	petavatthupāḷi	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+97	raw/mula_ku_07_sheet042.html	petavatthupāḷi	miuthimū	网站标签	မိုးထိမူ
+98	raw/mula_ku_08.html	theragāthāpāḷi	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+99	raw/mula_ku_08_sheet043.html	theragāthāpāḷi	miuthimū	网站标签	မိုးထိမူ
+100	raw/mula_ku_09.html	therīgāthāpāḷi	miuthimū	截图确认	基础本（网站未标版本）；截图确认
+101	raw/mula_ku_09_sheet044.html	therīgāthāpāḷi	miuthimū	网站标签	မိုးထိမူ
+102	raw/mula_ku_10.html	apadānapāḷi (pa)	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+103	raw/mula_ku_10_sheet046.html	apadānapāḷi (pa)	miuthimū	网站标签	မိုးထိမူ (ဒု)
+104	raw/mula_ku_10_sheet045.html	apadānapāḷi (pa)	miuthimū	网站标签	မိုးထိမူ (ပ)
+105	raw/mula_ku_11.html	apadānapāḷi (du)	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+106	raw/mula_ku_11_sheet046.html	apadānapāḷi (du)	miuthimū	网站标签	မိုးထိမူ (ဒု)
+107	raw/mula_ku_11_sheet047.html	apadānapāḷi (du)	miuthimū	网站标签	မိုးထိမူ
+108	raw/mula_ku_12.html	buddhavaṃsapāḷi	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+109	raw/mula_ku_12_sheet048.html	buddhavaṃsapāḷi	miuthimū	网站标签	မိုးထိမူ
+110	raw/mula_ku_13.html	cariyāpiṭakapāḷi	miuthimū	文本比对推测	基础本（网站未标版本）；释文对照 0.823
+111	raw/mula_ku_13_sheet049.html	cariyāpiṭakapāḷi	miuthimū	网站标签	မိုးထိမူ
+112	raw/mula_ku_14.html	jātakapāḷi (pa)	miuthimū	截图确认	基础本（网站未标版本）；截图确认
+113	raw/mula_ku_14_sheet050.html	jātakapāḷi (pa)	ñoṅkanmū	网站标签	ညောင်ကန်မူ (ပ)
+114	raw/mula_ku_14_sheet051.html	jātakapāḷi (pa)	ñoṅkanmū	网站标签	ညောင်ကန်မူ (ဒု)
+115	raw/mula_ku_14_sheet052.html	jātakapāḷi (pa)	miuthimū	网站标签	မိုးထိမူ
+116	raw/mula_ku_15.html	jātakapāḷi (du)	miuthimū	文本比对推测	基础本（网站未标版本）；释文对照 0.838
+117	raw/mula_ku_15_sheet053.html	jātakapāḷi (du)	miuthimū	网站标签	မိုးထိမူ
+118	raw/mula_ku_16.html	mahāniddesapāḷi	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+119	raw/mula_ku_16_sheet054.html	mahāniddesapāḷi	miuthimū	网站标签	မိုးထိမူ (ပ)
+120	raw/mula_ku_16_sheet055.html	mahāniddesapāḷi	miuthimū	网站标签	မိုးထိမူ (ဒု)
+121	raw/mula_ku_17.html	cūḷaniddesapāḷi	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+122	raw/mula_ku_17_sheet056.html	cūḷaniddesapāḷi	miuthimū	网站标签	မိုးထိမူ
+123	raw/mula_ku_18.html	paṭisambhidāmaggapāḷi	sāsanāremū?	文本比对推测（相近，未确认）	基础本（网站未标版本）；释文对照 0.678（相近）
+124	raw/mula_ku_18_sheet057.html	paṭisambhidāmaggapāḷi	sāsanāremū	网站标签	သာသနာရေးမူ
+125	raw/mula_ku_19.html	milindapañhapāḷi	未知	未知	基础本（网站未标版本）；释文对照 0.397（不同）
+126	raw/mula_ku_19_sheet058.html	milindapañhapāḷi	miuthimū	网站标签	မိုးထိမူ (ပ)
+127	raw/mula_ku_19_sheet059.html	milindapañhapāḷi	miuthimū	网站标签	မိုးထိမူ (ဒု)
+128	raw/mula_ku_19_sheet522.html	milindapañhapāḷi	ādiccavaṃsamū	网站标签	အာဒိစ္စဝံသမူ
+129	raw/mula_ku_20.html	nettippakaraṇapāḷi	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+130	raw/mula_ku_20_sheet060.html	nettippakaraṇapāḷi	miuthimū	网站标签	မိုးထိမူ
+131	raw/mula_ku_21.html	peṭakopadesapāḷi	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+132	raw/mula_ku_21_sheet061.html	peṭakopadesapāḷi	miuthimū	网站标签	မိုးထိမူ
+133	raw/mula_bi_01.html	dhammasaṅgaṇīpāḷi	thanoṅvanmū	文本比对推测	基础本（网站未标版本）；释文对照 0.816
+134	raw/mula_bi_01_sheet062.html	dhammasaṅgaṇīpāḷi	thanoṅvanmū	网站标签	ထနောင်းဝန်းမူ
+135	raw/mula_bi_01_bhasatika.html	dhammasaṅgaṇīpāḷi	bhāsāṭīkā	网站标签	ဘာသာဋီကာ
+136	raw/mula_bi_02.html	vibhaṅgapāḷi	rājagurumū	截图确认	基础本（网站未标版本）；截图确认
+137	raw/mula_bi_02_bhasatika.html	vibhaṅgapāḷi	bhāsāṭīkā	网站标签	ဘာသာဋီကာ
+138	raw/mula_bi_02_sheet064.html	vibhaṅgapāḷi	rājagurumū	网站标签	ရာဇဂုရုမူ
+139	raw/mula_bi_03.html	dhātukathāpāḷi	bhuṃkyomū?	文本比对推测（相近，未确认）	基础本（网站未标版本）；释文对照 0.658（相近）
+140	raw/mula_bi_03_bhasatika.html	dhātukathāpāḷi	bhāsāṭīkā	网站标签	ဘာသာဋီကာ
+141	raw/mula_bi_03_sheet066.html	dhātukathāpāḷi	bhuṃkyomū	网站标签	ဘုံကျော်မူ
+142	raw/mula_bi_04.html	puggalapaññattipāḷi	bhuṃkyomū	文本比对推测	基础本（网站未标版本）；全文比对
+143	raw/mula_bi_04_bhasatika.html	puggalapaññattipāḷi	bhāsāṭīkā	网站标签	ဘာသာဋီကာ
+144	raw/mula_bi_04_sheet066.html	puggalapaññattipāḷi	bhuṃkyomū	网站标签	ဘုံကျော်မူ
+145	raw/mula_bi_05.html	kathāvatthupāḷi	rājagurumū	截图确认	基础本（网站未标版本）；截图确认
+146	raw/mula_bi_05_bhasatika.html	kathāvatthupāḷi	bhāsāṭīkā	网站标签	ဘာသာဋီကာ
+147	raw/mula_bi_05_sheet068.html	kathāvatthupāḷi	rājagurumū	网站标签	ရာဇဂုရုမူ
+148	raw/mula_bi_06_01.html	yamakapāḷi (pa)	未知	未知	基础本（网站未标版本）；释文对照 0.392（不同）
+149	raw/mula_bi_06_01_sheet070.html	yamakapāḷi (pa)	arhaṅnandamedhāmū	网站标签	အရှင်နန္ဒမေဓာမူ (ပ)
+150	raw/mula_bi_06_02.html	yamakapāḷi (du)	未知	未知	基础本（网站未标版本）；释文对照 0.413（不同）
+151	raw/mula_bi_06_02_sheet071.html	yamakapāḷi (du)	arhaṅnandamedhāmū	网站标签	အရှင်နန္ဒမေဓာမူ (ဒု)
+152	raw/mula_bi_06_03.html	yamakapāḷi (ta)	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+153	raw/mula_bi_06_03_sheet071.html	yamakapāḷi (ta)	arhaṅnandamedhāmū	网站标签	အရှင်နန္ဒမေဓာမူ (ဒု)
+154	raw/mula_bi_07_01_sheet072.html	paṭṭhānapāḷi (pa)	arhaṅnandamedhāmū	网站标签	အရှင်နန္ဒမေဓာမူ (ပ)
+155	raw/mula_bi_07_01_sheet073.html	paṭṭhānapāḷi (pa)	arhaṅnandamedhāmū	网站标签	အရှင်နန္ဒမေဓာမူ (ဒု)
+156	raw/mula_bi_07_01_sheet074.html	paṭṭhānapāḷi (pa)	arhaṅnandamedhāmū	网站标签	အရှင်နန္ဒမေဓာမူ (တ)
+157	raw/mula_bi_07_02_sheet074.html	paṭṭhānapāḷi (du)	arhaṅnandamedhāmū	网站标签	အရှင်နန္ဒမေဓာမူ (တ)
+158	raw/mula_bi_07_03_sheet075.html	paṭṭhānapāḷi (ta)	arhaṅnandamedhāmū	网站标签	အရှင်နန္ဒမေဓာမူ (စတု)
+159	raw/mula_bi_07_04_sheet075.html	paṭṭhānapāḷi (ca)	arhaṅnandamedhāmū	网站标签	အရှင်နန္ဒမေဓာမူ (စတု)
+160	raw/mula_bi_07_05_sheet075.html	paṭṭhānapāḷi (pañca)	arhaṅnandamedhāmū	网站标签	အရှင်နန္ဒမေဓာမူ (စတု)
+161	raw/attha_vi_01_01.html	pārājikakaṇḍaaṭṭhakathā (pa)	bhāṭī	截图确认	基础本（网站未标版本）；截图确认
+162	raw/attha_vi_01_01_sheet077.html	pārājikakaṇḍaaṭṭhakathā (pa)	maūmū	网站标签	မအူမူ (ဒု)
+163	raw/attha_vi_01_01_sheet079.html	pārājikakaṇḍaaṭṭhakathā (pa)	bhāṭīmū	网站标签	ဘာဋီမူ (ဒု)
+164	raw/attha_vi_01_01_sheet080.html	pārājikakaṇḍaaṭṭhakathā (pa)	maūmū	网站标签	မအူမူ (တ)
+165	raw/attha_vi_01_01_sheet082.html	pārājikakaṇḍaaṭṭhakathā (pa)	bhāṭīmū	网站标签	ဘာဋီမူ (တ)
+166	raw/attha_vi_01_01_sheet076.html	pārājikakaṇḍaaṭṭhakathā (pa)	maūmū	网站标签	မအူမူ (ပ)
+167	raw/attha_vi_01_01_sheet078.html	pārājikakaṇḍaaṭṭhakathā (pa)	bhāṭīmū	网站标签	ဘာဋီမူ (ပ)
+168	raw/attha_vi_01_02.html	pārājikakaṇḍaaṭṭhakathā (du)	bhāṭī	截图确认	基础本（网站未标版本）；截图确认
+169	raw/attha_vi_01_02_sheet081.html	pārājikakaṇḍaaṭṭhakathā (du)	maūmū	网站标签	မအူမူ (စ)
+170	raw/attha_vi_01_02_sheet082.html	pārājikakaṇḍaaṭṭhakathā (du)	bhāṭīmū	网站标签	ဘာဋီမူ (တ)
+171	raw/attha_vi_01_02_sheet083.html	pārājikakaṇḍaaṭṭhakathā (du)	bhāṭīmū	网站标签	ဘာဋီမူ (စ)
+172	raw/attha_vi_02.html	pācittiyaaṭṭhakathā	bhāṭīmū	文本比对推测	基础本（网站未标版本）；释文对照 0.944
+173	raw/attha_vi_02_sheet084.html	pācittiyaaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (ပ)
+174	raw/attha_vi_02_sheet085.html	pācittiyaaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (ဒု)
+175	raw/attha_vi_03.html	mahāvaggaaṭṭhakathā	bhāṭīmū	文本比对推测	基础本（网站未标版本）；释文对照 0.948
+176	raw/attha_vi_03_sheet086.html	mahāvaggaaṭṭhakathā	maū	网站标签	မအူ
+177	raw/attha_vi_03_sheet087.html	mahāvaggaaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (ပ)
+178	raw/attha_vi_03_sheet088.html	mahāvaggaaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (ဒု)
+179	raw/attha_vi_04.html	cūḷavaggaaṭṭhakathā	bhāṭī	文本比对推测	基础本（网站未标版本）；释文对照 0.933
+180	raw/attha_vi_04_sheet089.html	cūḷavaggaaṭṭhakathā	bhāṭī	网站标签	ဘာဋီ
+181	raw/attha_vi_05.html	parivāraaṭṭhakathā	bhāṭī	文本比对推测	基础本（网站未标版本）；释文对照 0.955
+182	raw/attha_vi_05_sheet090.html	parivāraaṭṭhakathā	bhāṭī	网站标签	ဘာဋီ
+183	raw/attha_di_01.html	sīlakkhandhavaggaṭṭhakathā	bhāṭīmū	文本比对推测	基础本（网站未标版本）；全文比对；截图0.44（可能缺开头）
+184	raw/attha_di_01_sheet098.html	sīlakkhandhavaggaṭṭhakathā	pakhukkūmū	网站标签	ပခုက္ကူမူ (ဒု)
+185	raw/attha_di_01_sheet100.html	sīlakkhandhavaggaṭṭhakathā	neraṅmū	网站标签	နေရင်းမူ (ဒု)
+186	raw/attha_di_01_sheet101.html	sīlakkhandhavaggaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (ပ)
+187	raw/attha_di_01_sheet102.html	sīlakkhandhavaggaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (ဒု)
+188	raw/attha_di_01_sheet103.html	sīlakkhandhavaggaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (တ)
+189	raw/attha_di_01_sheet104.html	sīlakkhandhavaggaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (စ)
+190	raw/attha_di_01_sheet097.html	sīlakkhandhavaggaṭṭhakathā	pakhukkūmū	网站标签	ပခုက္ကူမူ (ပ)
+191	raw/attha_di_01_sheet099.html	sīlakkhandhavaggaṭṭhakathā	neraṅmū	网站标签	နေရင်းမူ (ပ)
+192	raw/attha_di_02.html	mahāvaggaṭṭhakathā	bhāṭī	截图确认	基础本（网站未标版本）；截图确认
+193	raw/attha_di_02_sheet108.html	mahāvaggaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (ဒု)
+194	raw/attha_di_02_sheet105.html	mahāvaggaṭṭhakathā	pakhukkūmū	网站标签	ပခုက္ကူမူ (ပ)
+195	raw/attha_di_02_sheet106.html	mahāvaggaṭṭhakathā	pakhukkūmū	网站标签	ပခုက္ကူမူ (ဒု)
+196	raw/attha_di_02_sheet107.html	mahāvaggaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (ပ)
+197	raw/attha_di_02_sheet109.html	mahāvaggaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (တ)
+198	raw/attha_di_03.html	pāthikavaggaṭṭhakathā	bhāṭī?	文本比对推测（相近，未确认）	基础本（网站未标版本）；截图存疑
+199	raw/attha_di_03_sheet110.html	pāthikavaggaṭṭhakathā	pakhukkū	网站标签	ပခုက္ကူ
+200	raw/attha_di_03_sheet111.html	pāthikavaggaṭṭhakathā	bhāṭī	网站标签	ဘာဋီ
+201	raw/attha_ma_01_01.html	mūlapaṇṇāsaaṭṭhakathā (pa)	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+202	raw/attha_ma_01_01_sheet112.html	mūlapaṇṇāsaaṭṭhakathā (pa)	miuthimū	网站标签	မိုးထိမူ (ပ)
+203	raw/attha_ma_01_01_sheet113.html	mūlapaṇṇāsaaṭṭhakathā (pa)	miuthimū	网站标签	မိုးထိမူ (ဒု)
+204	raw/attha_ma_01_02.html	mūlapaṇṇāsaaṭṭhakathā (du)	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+205	raw/attha_ma_01_02_sheet114.html	mūlapaṇṇāsaaṭṭhakathā (du)	miuthimū	网站标签	မိုးထိမူ (တ)
+206	raw/attha_ma_01_02_sheet113.html	mūlapaṇṇāsaaṭṭhakathā (du)	miuthimū	网站标签	မိုးထိမူ (ဒု)
+207	raw/attha_ma_02.html	majjhimapaṇṇāsaaṭṭhakathā	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+208	raw/attha_ma_02_sheet116.html	majjhimapaṇṇāsaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ဒု)
+209	raw/attha_ma_02_sheet115.html	majjhimapaṇṇāsaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ပ)
+210	raw/attha_ma_03.html	uparipaṇṇāsaaṭṭhakathā	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+211	raw/attha_ma_03_sheet117.html	uparipaṇṇāsaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ပ)
+212	raw/attha_ma_03_sheet118.html	uparipaṇṇāsaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ဒု)
+213	raw/attha_sa_01.html	sagāthāvaggaaṭṭhakathā	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+214	raw/attha_sa_01_sheet119.html	sagāthāvaggaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ပ)
+215	raw/attha_sa_01_sheet120.html	sagāthāvaggaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ဒု)
+216	raw/attha_sa_02.html	nidānavaggaaṭṭhakathā	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+217	raw/attha_sa_02_sheet121.html	nidānavaggaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ပ)
+218	raw/attha_sa_02_sheet122.html	nidānavaggaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ဒု)
+219	raw/attha_sa_03.html	khandhavaggaaṭṭhakathā	miuthi	文本比对推测	基础本（网站未标版本）；全文比对
+220	raw/attha_sa_03_sheet123.html	khandhavaggaaṭṭhakathā	miuthi	网站标签	မိုးထိ
+221	raw/attha_sa_04.html	saḷāyatanavaggaaṭṭhakathā	miuthi	文本比对推测	基础本（网站未标版本）；全文比对
+222	raw/attha_sa_04_sheet124.html	saḷāyatanavaggaaṭṭhakathā	miuthi	网站标签	မိုးထိ
+223	raw/attha_sa_05.html	mahāvaggaaṭṭhakathā	miuthi	文本比对推测	基础本（网站未标版本）；全文比对
+224	raw/attha_sa_05_sheet125.html	mahāvaggaaṭṭhakathā	miuthi	网站标签	မိုးထိ
+225	raw/attha_an_01.html	ekakanipātaaṭṭhakathā	miuthi	截图确认	基础本（网站未标版本）；截图确认
+226	raw/attha_an_01_sheet127.html	ekakanipātaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ဒု)
+227	raw/attha_an_01_sheet126.html	ekakanipātaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ပ)
+228	raw/attha_an_02.html	dukādinipātaaṭṭhakathā	miuthi	截图确认	基础本（网站未标版本）；截图确认
+229	raw/attha_an_02_sheet127.html	dukādinipātaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ဒု)
+230	raw/attha_an_02_sheet129.html	dukādinipātaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (စ)
+231	raw/attha_an_02_sheet128.html	dukādinipātaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ဒု-ဒု)
+232	raw/attha_an_03.html	pañcakādinipātaaṭṭhakathā	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+233	raw/attha_an_03_sheet130.html	pañcakādinipātaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (မ)
+234	raw/attha_an_04.html	aṭṭhakādinipātaaṭṭhakathā	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+235	raw/attha_an_04_sheet131.html	aṭṭhakādinipātaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ဆ)
+236	raw/attha_ku_01.html	khuddakapāṭhaaṭṭhakathā	miuthi	文本比对推测	基础本（网站未标版本）；全文比对
+237	raw/attha_ku_01_sheet132.html	khuddakapāṭhaaṭṭhakathā	miuthi	网站标签	မိုးထိ
+238	raw/attha_ku_02_01.html	dhammapadaaṭṭhakathā (pa)	bhāṭī	网站标签	ဘာဋီ
+239	raw/attha_ku_02_01_sheet133.html	dhammapadaaṭṭhakathā (pa)	prāsādmū	网站标签	ပြာသာဒ်မူ (ပ)
+240	raw/attha_ku_02_01_sheet134.html	dhammapadaaṭṭhakathā (pa)	prāsādmū	网站标签	ပြာသာဒ်မူ (ဒု)
+241	raw/attha_ku_02_02.html	dhammapadaaṭṭhakathā (du)	bhāṭī	网站标签	ဘာဋီ
+242	raw/attha_ku_02_02_sheet136.html	dhammapadaaṭṭhakathā (du)	prāsādmū	网站标签	ပြာသာဒ်မူ (စ)
+243	raw/attha_ku_02_02_sheet135.html	dhammapadaaṭṭhakathā (du)	prāsādmū	网站标签	ပြာသာဒ်မူ (တ)
+244	raw/attha_ku_03.html	udānaaṭṭhakathā	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+245	raw/attha_ku_03_sheet137.html	udānaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ပ)
+246	raw/attha_ku_03_sheet138.html	udānaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ဒု)
+247	raw/attha_ku_04_sheet139.html	itivuttakaaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ပ)
+248	raw/attha_ku_05_01.html	suttanipātaaṭṭhakathā (pa)	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+249	raw/attha_ku_05_01_sheet140.html	suttanipātaaṭṭhakathā (pa)	miuthimū	网站标签	မိုးထိမူ (ပ)
+250	raw/attha_ku_05_01_sheet141.html	suttanipātaaṭṭhakathā (pa)	miuthimū	网站标签	မိုးထိမူ (ဒု)
+251	raw/attha_ku_05_02.html	suttanipātaaṭṭhakathā (du)	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+252	raw/attha_ku_05_02_sheet141.html	suttanipātaaṭṭhakathā (du)	miuthimū	网站标签	မိုးထိမူ (ဒု)
+253	raw/attha_ku_05_02_sheet142.html	suttanipātaaṭṭhakathā (du)	miuthimū	网站标签	မိုးထိမူ (တ)
+254	raw/attha_ku_06.html	vimānavatthuaṭṭhakathā	miuthimū	文本比对推测	基础本（网站未标版本）；全文比对
+255	raw/attha_ku_06_sheet144.html	vimānavatthuaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ဒု)
+256	raw/attha_ku_06_sheet143.html	vimānavatthuaṭṭhakathā	miuthimū	网站标签	မိုးထိမူ (ပ)
+257	raw/attha_ku_07_sheet145.html	petavatthuaṭṭhakathā	miuthi	网站标签	မိုးထိ
+258	raw/attha_ku_08_01_sheet146.html	theragāthāaṭṭhakathā (pa)	miuthimū	网站标签	မိုးထိမူ (ပ)
+259	raw/attha_ku_08_01_sheet147.html	theragāthāaṭṭhakathā (pa)	miuthimū	网站标签	မိုးထိမူ (ဒု)
+260	raw/attha_ku_08_02_sheet148.html	theragāthāaṭṭhakathā (du)	miuthimū	网站标签	မိုးထိမူ (တ)
+261	raw/attha_ku_08_02_sheet149.html	theragāthāaṭṭhakathā (du)	miuthimū	网站标签	မိုးထိမူ (စ)
+262	raw/attha_ku_09_sheet334.html	therīgāthāaṭṭhakathā	sakyadhītā	网站标签	သကျဓီတာ
+263	raw/attha_ku_10.html	apadānaaṭṭhakathā (pa)	未知	未知	基础本（网站未标版本）；截图与全文均未确认
+264	raw/attha_ku_11.html	apadānaaṭṭhakathā (du)	未知	未知	基础本（网站未标版本）；截图与全文均未确认
+265	raw/attha_ku_11_sheet515.html	apadānaaṭṭhakathā (du)	napasa(rankun)mū	网站标签	နပသ(ရန်ကုန်)မူ (ဒု)
+266	raw/attha_ku_11_sheet514.html	apadānaaṭṭhakathā (du)	napasa(rankun)mū	网站标签	နပသ(ရန်ကုန်)မူ (ပ)
+267	raw/attha_ku_12.html	buddhavaṃsaaṭṭhakathā	mahājeyyamaṅkyoṅ?	文本比对推测（相近，未确认）	基础本（网站未标版本）；释文对照 0.653（相近）
+268	raw/attha_ku_12_sheet336.html	buddhavaṃsaaṭṭhakathā	mahājeyyamaṅkyoṅ	网站标签	မဟာဇေယျမင်းကျောင်း
+269	raw/attha_ku_12_sheet335.html	buddhavaṃsaaṭṭhakathā	buddhavasaaṭṭhakathā nissayamū	网站标签	ဗုဒ္ဓဝသအဋ္ဌကထာ နိဿယမူ (ပထမတွဲ)
+270	raw/attha_ku_13_sheet150.html	cariyāpiṭakaaṭṭhakathā	rhecharāto	网站标签	ရှေးဆရာတော်
+271	raw/attha_ku_18_01.html	paṭisambhidāmaggaaṭṭhakathā (pa)	sāsanāre	截图确认	基础本（网站未标版本）；截图确认
+272	raw/attha_ku_18_01_sheet164.html	paṭisambhidāmaggaaṭṭhakathā (pa)	sāsanāremū	网站标签	သာသနာရေးမူ (ပ)
+273	raw/attha_ku_18_02.html	paṭisambhidāmaggaaṭṭhakathā (du)	sāsanāre	截图确认	基础本（网站未标版本）；截图确认
+274	raw/attha_ku_18_02_sheet165.html	paṭisambhidāmaggaaṭṭhakathā (du)	sāsanāremū	网站标签	သာသနာရေးမူ (ဒု)
+275	raw/attha_ku_20.html	nettippakaraṇaaṭṭhakathā	khyoṅkok	截图确认	基础本（网站未标版本）；截图确认
+276	raw/attha_ku_20_sheet167.html	nettippakaraṇaaṭṭhakathā	khyoṅkokmū	网站标签	ချောင်းကောက်မူ (ဒု)
+277	raw/attha_ku_20_sheet166.html	nettippakaraṇaaṭṭhakathā	khyoṅkokmū	网站标签	ချောင်းကောက်မူ (ပ)
+278	raw/attha_ku_zat_01_sheet337.html	jātakaaṭṭhakathā (pa)	jayavatīmū	网站标签	ဇယဝတီမူ (ပ)
+279	raw/attha_ku_zat_02_sheet510.html	jātakaaṭṭhakathā (du)	mahājeyyamaṅkyoṅ	网站标签	မဟာဇေယျမင်းကျောင်း
+280	raw/attha_ku_zat_04_sheet512.html	jātakaaṭṭhakathā (ca)	mahājeyyamaṅkyoṅ	网站标签	မဟာဇေယျမင်းကျောင်း
+281	raw/attha_ku_zat_04_sheet511.html	jātakaaṭṭhakathā (ca)	mahājeyyamaṅkyoṅ	网站标签	မဟာဇေယျမင်းကျောင်း
+282	raw/attha_ku_zat_05_sheet513.html	jātakaaṭṭhakathā (pañca)	napasa	网站标签	နပသ
+283	raw/attha_ku_zat_06_sheet151.html	jātakaaṭṭhakathā (cha)	dantiuṅ	网站标签	ဒန့်တိုင်
+284	raw/attha_ku_zat_06_sheet157.html	jātakaaṭṭhakathā (cha)	dantiuṅ	网站标签	ဒန့်တိုင်
+285	raw/attha_ku_zat_06_sheet156.html	jātakaaṭṭhakathā (cha)	dantiuṅ	网站标签	ဒန့်တိုင်
+286	raw/attha_ku_zat_06_sheet155.html	jātakaaṭṭhakathā (cha)	dantiuṅ	网站标签	ဒန့်တိုင်
+287	raw/attha_ku_zat_06_sheet154.html	jātakaaṭṭhakathā (cha)	dantiuṅ	网站标签	ဒန့်တိုင်
+288	raw/attha_ku_zat_06_sheet153.html	jātakaaṭṭhakathā (cha)	dantiuṅ	网站标签	ဒန့်တိုင်
+289	raw/attha_ku_zat_06_sheet152.html	jātakaaṭṭhakathā (cha)	dantiuṅ	网站标签	ဒန့်တိုင်
+290	raw/attha_ku_zat_07_sheet162.html	jātakaaṭṭhakathā (satta)	dantiuṅ	网站标签	ဒန့်တိုင်
+291	raw/attha_ku_zat_07_sheet161.html	jātakaaṭṭhakathā (satta)	dantiuṅ	网站标签	ဒန့်တိုင်
+292	raw/attha_ku_zat_07_sheet163.html	jātakaaṭṭhakathā (satta)	dantiuṅ	网站标签	ဒန့်တိုင်
+293	raw/attha_ku_zat_07_sheet160.html	jātakaaṭṭhakathā (satta)	dantiuṅ	网站标签	ဒန့်တိုင်
+294	raw/attha_ku_zat_07_sheet159.html	jātakaaṭṭhakathā (satta)	dantiuṅ	网站标签	ဒန့်တိုင်
+295	raw/attha_ku_zat_07_sheet158.html	jātakaaṭṭhakathā (satta)	dantiuṅ	网站标签	ဒန့်တိုင်
+296	raw/attha_bi_01_sheet173.html	dhammasaṅgaṇīaṭṭhakathā	prañmū	网站标签	ပြည်မူ (ပ)
+297	raw/attha_bi_01_sheet175.html	dhammasaṅgaṇīaṭṭhakathā	prañmū	网站标签	ပြည်မူ (တ)
+298	raw/attha_bi_01_sheet176.html	dhammasaṅgaṇīaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (ပ)
+299	raw/attha_bi_01_sheet177.html	dhammasaṅgaṇīaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (ဒု)
+300	raw/attha_bi_01_sheet178.html	dhammasaṅgaṇīaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (တ)
+301	raw/attha_bi_01_sheet179.html	dhammasaṅgaṇīaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (စ)
+302	raw/attha_bi_01_sheet174.html	dhammasaṅgaṇīaṭṭhakathā	prañmū	网站标签	ပြည်မူ (ဒု)
+303	raw/attha_bi_02_sheet180.html	vibhaṅgaaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (ပ)
+304	raw/attha_bi_02_sheet181.html	vibhaṅgaaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (ဒု)
+305	raw/attha_bi_02_sheet182.html	vibhaṅgaaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (တ)
+306	raw/attha_bi_03_sheet184.html	pañcapakaraṇaaṭṭhakathā	bhāṭī	网站标签	ဘာဋီ
+307	raw/attha_bi_03_sheet183.html	pañcapakaraṇaaṭṭhakathā	bhāṭī	网站标签	ဘာဋီ
+308	raw/attha_bi_03_sheet185.html	pañcapakaraṇaaṭṭhakathā	bhāṭī	网站标签	ဘာဋီ
+309	raw/attha_bi_03_sheet186.html	pañcapakaraṇaaṭṭhakathā	bhāṭī	网站标签	ဘာဋီ
+310	raw/attha_bi_03_sheet187.html	pañcapakaraṇaaṭṭhakathā	bhāṭī	网站标签	ဘာဋီ
+311	raw/tika_vi_01.html	sāratthadīpanīṭīkā (pa)	未知	未知	基础本（网站未标版本）；截图与全文均未确认
+312	raw/tika_vi_01_sheet528.html	sāratthadīpanīṭīkā (pa)	rhemū	网站标签	ရှေးမူ
+313	raw/tika_vi_01_sheet527.html	sāratthadīpanīṭīkā (pa)	rhemū	网站标签	ရှေးမူ
+314	raw/tika_vi_01_sheet534.html	sāratthadīpanīṭīkā (pa)	rhemū	网站标签	ရှေးမူ
+315	raw/tika_vi_02_sheet529.html	sāratthadīpanīṭīkā (du)	rhemū	网站标签	ရှေးမူ
+316	raw/tika_vi_02_sheet530.html	sāratthadīpanīṭīkā (du)	rhemū	网站标签	ရှေးမူ
+317	raw/tika_vi_02_sheet531.html	sāratthadīpanīṭīkā (du)	rhemū	网站标签	ရှေးမူ
+318	raw/tika_vi_03_sheet533.html	sāratthadīpanīṭīkā (ta)	rhemū	网站标签	ရှေးမူ
+319	raw/tika_vi_03_sheet532.html	sāratthadīpanīṭīkā (ta)	rhemū	网站标签	ရှေးမူ
+320	raw/tika_vi_04_sheet191.html	vajirabuddhiṭīkā	chaṅtaimū	网站标签	ဆင်တဲမူ (ဒု)
+321	raw/tika_vi_04_sheet190.html	vajirabuddhiṭīkā	chaṅtaimū	网站标签	ဆင်တဲမူ (ပ)
+322	raw/tika_vi_05.html	vimativinodanīṭīkā (pa)	arhaṅindāsabhamū	文本比对推测	基础本（网站未标版本）；全文比对
+323	raw/tika_vi_05_sheet188.html	vimativinodanīṭīkā (pa)	arhaṅindāsabhamū	网站标签	အရှင်ဣန္ဒာသဘမူ (ပ)
+324	raw/tika_vi_06.html	vimativinodanīṭīkā (du)	arhaṅindāsabha	截图确认	基础本（网站未标版本）；截图确认
+325	raw/tika_vi_06_sheet189.html	vimativinodanīṭīkā (du)	arhaṅindāsabhamū	网站标签	အရှင်ဣန္ဒာသဘမူ (ဒု)
+326	raw/tika_di_01_02.html	sīlakkhandhavaggaabhinavaṭīkā (pa)	ñoṅram	截图确认	基础本（网站未标版本）；截图确认
+327	raw/tika_di_01_02_sheet195.html	sīlakkhandhavaggaabhinavaṭīkā (pa)	ñoṅrammū	网站标签	ညောင်ရမ်းမူ (ဒု)
+328	raw/tika_di_01_02_sheet194.html	sīlakkhandhavaggaabhinavaṭīkā (pa)	ñoṅrammū	网站标签	ညောင်ရမ်းမူ (ပ)
+329	raw/tika_di_01_03.html	sīlakkhandhavaggaabhinavaṭīkā (du)	ñoṅram	截图确认	基础本（网站未标版本）；截图确认
+330	raw/tika_di_01_03_sheet196.html	sīlakkhandhavaggaabhinavaṭīkā (du)	ñoṅrammū	网站标签	ညောင်ရမ်းမူ (တ)
+331	raw/tika_di_01_03_sheet197.html	sīlakkhandhavaggaabhinavaṭīkā (du)	ñoṅrammū	网站标签	ညောင်ရမ်းမူ (စ)
+332	raw/tika_di_02_sheet198.html	mahāvaggaṭīkā	ūpaññissaramū	网站标签	ဦးပညိဿရမူ (ပ)
+333	raw/tika_di_02_sheet199.html	mahāvaggaṭīkā	ūpaññissaramū	网站标签	ဦးပညိဿရမူ (ဒု)
+334	raw/tika_di_03_sheet526.html	pāthikavaggaṭīkā	mahājeyyamaṅkyoṅ	网站标签	မဟာဇေယျမင်းကျောင်း
+335	raw/tika_bi_01.html	dhammasaṅgaṇīmūlaṭīkā	bhāṭī	截图确认	基础本（网站未标版本）；截图确认
+336	raw/tika_bi_01_sheet205.html	dhammasaṅgaṇīmūlaṭīkā	bhāṭīmū	网站标签	ဘာဋီမူ (ဒု)
+337	raw/tika_bi_01_sheet204.html	dhammasaṅgaṇīmūlaṭīkā	bhāṭīmū	网站标签	ဘာဋီမူ (ပ)
+338	raw/tika_bi_01_sheet206.html	dhammasaṅgaṇīmūlaṭīkā	bhāṭīmū	网站标签	ဘာဋီမူ (တ)
+339	raw/tika_bi_01_sheet207.html	dhammasaṅgaṇīmūlaṭīkā	bhāṭīmū	网站标签	ဘာဋီမူ (စ)
+340	raw/tika_bi_01_sheet328.html	dhammasaṅgaṇīmūlaṭīkā	gūkrī	网站标签	ဂူကြီး
+341	raw/tika_bi_01_sheet329.html	dhammasaṅgaṇīmūlaṭīkā	gūkrī	网站标签	ဂူကြီး
+342	raw/tika_bi_01_sheet525.html	dhammasaṅgaṇīmūlaṭīkā	bhāṭīmū	网站标签	ဘာဋီမူ (ဒု)
+343	raw/tika_bi_01_sheet524.html	dhammasaṅgaṇīmūlaṭīkā	bhāṭīmū	网站标签	ဘာဋီမူ (ပ)
+344	raw/tika_bi_01_sheet535.html	dhammasaṅgaṇīmūlaṭīkā	krākhaṃ	网站标签	ကြာခံ
+345	raw/tika_bi_02_01_sheet209.html	vibhaṅgamūlaṭīkā (pa)	bhāṭīmū	网站标签	ဘာဋီမူ (ဒု)
+346	raw/tika_bi_02_01_sheet208.html	vibhaṅgamūlaṭīkā (pa)	bhāṭīmū	网站标签	ဘာဋီမူ (ပ)
+347	raw/tika_bi_02_01_sheet210.html	vibhaṅgamūlaṭīkā (pa)	bhāṭīmū	网站标签	ဘာဋီမူ (တ)
+348	raw/tika_bi_02_01_sheet331.html	vibhaṅgamūlaṭīkā (pa)	gūkrī	网站标签	ဂူကြီး (စ)
+349	raw/tika_bi_02_01_sheet330.html	vibhaṅgamūlaṭīkā (pa)	gūkrī	网站标签	ဂူကြီး (တ)
+350	raw/tika_bi_03_sheet213.html	pañcapakaraṇamūlaṭīkā	bhāṭīmū	网站标签	ဘာဋီမူ (ဒု)
+351	raw/tika_bi_03_sheet214.html	pañcapakaraṇamūlaṭīkā	bhāṭī	网站标签	ဘာဋီ
+352	raw/tika_bi_03_sheet212.html	pañcapakaraṇamūlaṭīkā	bhāṭīmū	网站标签	ဘာဋီမူ (ပ)
+353	raw/tika_bi_03_sheet215.html	pañcapakaraṇamūlaṭīkā	bhāṭī	网站标签	ဘာဋီ
+354	raw/tika_bi_03_sheet211.html	pañcapakaraṇamūlaṭīkā	bhāṭī	网站标签	ဘာဋီ
+355	raw/tika_bi_03_sheet332.html	pañcapakaraṇamūlaṭīkā	gūkrī	网站标签	ဂူကြီး
+356	raw/tika_bi_03_sheet333.html	pañcapakaraṇamūlaṭīkā	gūkrī	网站标签	ဂူကြီး
+357	raw/tika_bi_03_sheet536.html	pañcapakaraṇamūlaṭīkā	krākhaṃ	网站标签	ကြာခံ
+358	raw/annya_vi_01_01_bhasatika.html	dvemātikā	bhāsāṭīkā	网站标签	ဘာသာဋီကာ
+359	raw/annya_vi_01_02_sheet093.html	kaṅkhāvitaraṇīaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (ပ)
+360	raw/annya_vi_01_02_sheet094.html	kaṅkhāvitaraṇīaṭṭhakathā	bhāṭīmū	网站标签	ဘာဋီမူ (ဒု)
+361	raw/annya_vi_01_02_sheet429.html	kaṅkhāvitaraṇīaṭṭhakathā	bhāsāṭīkā	网站标签	ဘာသာဋီကာ (ပ)
+362	raw/annya_vi_01_02_sheet430.html	kaṅkhāvitaraṇīaṭṭhakathā	bhāsāṭīkā	网站标签	ဘာသာဋီကာ (ဒု)
+363	raw/annya_vi_01_03_sheet437.html	kaṅkhāvitaraṇīpurāṇaṭīkā	arhaṅpaññādhika-kaṅkhāṭīho	网站标签	အရှင်ပညာဓိက-ကင်္ခါဋီဟော
+364	raw/annya_vi_01_04_sheet192.html	kaṅkhāvitaraṇīabhinavaṭīkā	pakhukkūmū	网站标签	ပခုက္ကူမူ (ပ)
+365	raw/annya_vi_01_04_sheet193.html	kaṅkhāvitaraṇīabhinavaṭīkā	pakhukkūmū	网站标签	ပခုက္ကူမူ (ဒု)
+366	raw/annya_vi_02_sheet096.html	vinayasaṅgahaaṭṭhakathā	malhiuṅcharātomū	网站标签	မလှိုင်ဆရာတော်မူ (ဒု)
+367	raw/annya_vi_02_sheet095.html	vinayasaṅgahaaṭṭhakathā	malhiuṅcharātomū	网站标签	မလှိုင်ဆရာတော်မူ (ပ)
+368	raw/annya_vi_05_01_bhasatika.html	khuddasikkhā	bhāsāṭīkā	网站标签	ဘာသာဋီကာ
+369	raw/annya_bi_01_sheet168.html	visuddhimaggo (pa)	prañmū	网站标签	ပြည်မူ (ပ)
+370	raw/annya_bi_01_sheet169.html	visuddhimaggo (pa)	prañmū	网站标签	ပြည်မူ (ဒု)
+371	raw/annya_bi_02_sheet170.html	visuddhimaggo (du)	prañmū	网站标签	ပြည်မူ (တ)
+372	raw/annya_bi_02_sheet171.html	visuddhimaggo (du)	prañmū	网站标签	ပြည်မူ (စ)
+373	raw/annya_bi_02_sheet172.html	visuddhimaggo (du)	prañmū	网站标签	ပြည်မူ (မ)
+374	raw/annya_bi_03.html	visuddhimaggamahāṭīkā (pa)	mahācañ	网站标签	မဟာစည်
+375	raw/annya_bi_04.html	visuddhimaggamahāṭīkā (du)	mahācañ	网站标签	မဟာစည်
+376	raw/annya_bi_05_sheet352.html	abhidhammatthasaṅgaho	bākarā	网站标签	ဗားကရာ
+377	raw/annya_bi_05_sheet353.html	abhidhammatthasaṅgaho	akhrepru	网站标签	အခြေပြု
+378	raw/annya_bi_05_bhasatika.html	abhidhammatthasaṅgaho	bhāsāṭīkā	网站标签	ဘာသာဋီကာ
+379	raw/annya_bi_06_sheet539.html	abhidhammatthavibhāvinīṭīkā	medinī	网站标签	မေဒိနီ
+380	raw/annya_bi_06_sheet538.html	abhidhammatthavibhāvinīṭīkā	medinī	网站标签	မေဒိနီ
+381	raw/annya_sadda_01_sheet355.html	kaccāyanabyākaraṇaṃ	bhāsāṭīkāmū	网站标签	ဘာသာဋီကာမူ (ပ)
+382	raw/annya_sadda_01_sheet356.html	kaccāyanabyākaraṇaṃ	bhāsāṭīkāmū	网站标签	ဘာသာဋီကာမူ (ဒု)
+383	raw/annya_sadda_01_sheet540.html	kaccāyanabyākaraṇaṃ	akhrepru	网站标签	အခြေပြု
+384	raw/annya_sadda_02_sheet506.html	padarūpasiddhi	cañrhaṅ	网站标签	စည်ရှင်
+385	raw/annya_sadda_02_sheet362.html	padarūpasiddhi	bhāsāṭīkāmū	网站标签	ဘာသာဋီကာမူ (ပ)
+386	raw/annya_sadda_02_sheet363.html	padarūpasiddhi	bhāsāṭīkāmū	网站标签	ဘာသာဋီကာမူ (ဒု)
+387	raw/annya_sadda_03_sheet507.html	moggallānasuttapāṭho	abhayārāmamū	网站标签	အဘယာရာမမူ (ပ)
+388	raw/annya_sadda_07_sheet404.html	saddanītippakaraṇaṃ (padamālā)	ūbudh	网站标签	ဦးဗုဓ် (ပ)
+389	raw/annya_sadda_07_sheet405.html	saddanītippakaraṇaṃ (padamālā)	ūbudh	网站标签	ဦးဗုဓ် (ဒု)
+390	raw/annya_sadda_08_sheet406.html	saddanītippakaraṇaṃ (dhātumālā)	ūbudh	网站标签	ဦးဗုဓ် (ပ)
+391	raw/annya_sadda_08_sheet407.html	saddanītippakaraṇaṃ (dhātumālā)	ūbudh	网站标签	ဦးဗုဓ် (ဒု)
+392	raw/annya_sadda_09_sheet408.html	saddanītippakaraṇaṃ (suttamālā)	ūbudh	网站标签	ဦးဗုဓ် (ပ)
+393	raw/annya_sadda_09_sheet409.html	saddanītippakaraṇaṃ (suttamālā)	ūbudh	网站标签	ဦးဗုဓ် (ဒု)
+394	raw/annya_sadda_14_sheet418.html	subodhālaṅkāro	bhāsāṭīkā-alaṅkā	网站标签	ဘာသာဋီကာ-အလင်္ကာ
+395	raw/annya_sadda_16_sheet424.html	kaccāyanasāra	bhāsāṭīkā-kaccāyanasāra	网站标签	ဘာသာဋီကာ-ကစ္စာယနသာရ
+396	raw/annya_sadda_17_sheet421.html	saddatthabhedacintā	bhāsāṭīkā-bhedacintā	网站标签	ဘာသာဋီကာ-ဘေဒစိန္တာ

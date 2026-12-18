@@ -1,8 +1,9 @@
 """抓取 Masoyin e-library（msy-elibrary.blogspot.com）三个 nissaya 书目页，整理成清单。
 
 每页的正文是一串 MediaFire 链接，链接文字为“书名 (版本名)”或“书名 版本名”（版本名在书名之后）。
-输出 reports/msy_catalog.tsv：类别、序号、链接文字、书名、版本名、MediaFire 链接、quick_key、建议文件名
-用法：python3 -I analysis/msy_catalog.py
+输出 reports/msy_catalog.tsv：类别、序号、链接文字、书名、版本名、MediaFire 链接、quick_key、建议文件名；
+     masoyin/msy_editions.tsv：序号、文件名、版本名称（简表）
+用法：python3 -I masoyin/msy_catalog.py
 """
 import html
 import pathlib
@@ -84,6 +85,10 @@ def main():
         f.write("类别\t序号\t链接文字\t书名\t版本名\tmediafire\tquick_key\t文件名\n")
         for r in rows:
             f.write("\t".join(r) + "\n")
+    with open(ROOT / "masoyin/msy_editions.tsv", "w", encoding="utf-8") as f:   # 简表：序号、PDF 文件名、版本名称
+        f.write("序号\t文件名\t版本名称\n")
+        for i, r in enumerate(rows, 1):
+            f.write(f"{i}\t{r[7]}\t{r[4]}\n")
     from collections import Counter
     print(Counter(r[0] for r in rows), "无版本名:", sum(1 for r in rows if not r[4]))
 
