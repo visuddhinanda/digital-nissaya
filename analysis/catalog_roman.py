@@ -2,11 +2,12 @@
 
 罗马化按巴利的缅文→拉丁转写惯例逐字转换（与 WikiPali channel 名同类：ဘုရားကြီး → bhurākrī，မိုးထိ → miuthi），
 缅语词也照此机械转写，不按缅语读音：声调符号 ့ း 不写，် ္ 去掉固有元音 a，ံ → ṃ，
-介音 ျ ြ ွ ှ → y r v h，ော/ေါ → o，ဲ → ai，ဿ → ss，ည → ññ，缅文数字 → 阿拉伯数字。
+介音 ျ ြ ွ ှ → y r v h，ော/ေါ → o，ဲ → ai，ဿ → ss，ည → ññ（词首 ည、词末 ည် → ñ），缅文数字 → 阿拉伯数字。
 可重复运行：已有的罗马化列会先去掉再重算。
 用法：python3 -I analysis/catalog_roman.py
 """
 import csv
+import re
 import pathlib
 import unicodedata
 
@@ -28,7 +29,8 @@ DIGIT = {chr(0x1040 + i): str(i) for i in range(10)}
 
 
 def roman(s):
-    s = unicodedata.normalize("NFC", s).replace("ော", "o").replace("ေါ", "o").replace("ဦ", "ū")
+    s = unicodedata.normalize("NFC", s).replace("ော", "o").replace("ေါ", "o").replace("ဦ", "ū").replace("ည်", "ဉ်")   # 缅语词末 ည် 只写一个 ñ（巴利不会有 ည်）
+    s = re.sub(r"(?<![\u1000-\u109F])ည", "ဉ", s)   # 词首 ည（缅语词，如 ညောင်）也只写一个 ñ
     out, pend = [], False          # pend：前一个辅音的固有元音 a 还没写出
 
     def flush():

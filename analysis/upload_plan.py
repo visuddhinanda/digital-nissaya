@@ -11,6 +11,8 @@ Bhāsāṭīkā 根本（ဘာသာဋီကာ，只注约 20–30% 的巴利
   第一批 章节覆盖度 < HALF（含 WikiPali 完全没有）：每章节选一个版本（主版本）
   第二批 章节覆盖度 ≥ HALF，但 WikiPali 现有版本与之不同：每章节选一个版本（主版本）
   第三批 其余未收录的版本（第一、二批章节里主版本以外的版本）
+  例外：WikiPali 有 Bhāsāṭīkā 根本 channel 的章节（Bhāsāṭīkā 只注 20–30%，需要一个全注本），
+       不论覆盖度，选一个 palimyanmarpitaka 有的、非 Bhāsāṭīkā 版本作主版本，放第一批。
 主版本优先级：WikiPali 已有同版本但不全（补全）> 版本已知 > bio 与 palimyanmarpitaka 基础本都有（可互校）> 文件多。
 底本：组内有 palimyanmarpitaka 基础本时用基础本或对应 bio（按 reports/bio_vs_pmp_choice.tsv 的“建议取”），
      同组的带标签本子列为校对参考；否则用 bio 或带标签本子本身。
@@ -27,6 +29,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from catalog_roman import roman  # noqa: E402
 from edition_inventory import COVER, NOT_IN_WIKIPALI, gkey, key  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -82,6 +85,7 @@ def main():
         chs = [(c, n, 1.0 if is_mula and p >= BHASA_MULA_FULL and key(label.get((c, ent), "")) == "ဘာသာဋီကာ" else p)
                for c, n, p in chap.get(ent, [])]
         cov = max((p for _, _, p in chs), default=0.0)
+        bhasa = is_mula and any(p > 0 and key(label.get((c, ent), "")) == "ဘာသာဋီကာ" for c, _, p in chap.get(ent, []))
         groups = collections.defaultdict(list)
         for f, (v, why) in st["cand"][ent].items():
             groups[gkey(v) if not v.startswith("版本未知") else unknown_key(v)].append((f, v, why))
@@ -128,7 +132,7 @@ def main():
             origin = "两者" if has_pmp and bios else ("bio" if bios else "palimyanmarpitaka")
             if 0 < same_p < HALF:
                 note.insert(0, f"补全 WikiPali 同版本 channel（{max(same, key=lambda z: z[2])[1]}，{same_p:.2f}）")
-            rec = dict(ent=ent, g=g, ver=ver, origin=origin, why=why, src=src, refs="、".join(refs), same_p=same_p,
+            rec = dict(ent=ent, g=g, ver=ver, origin=origin, has_pmp=has_pmp, why=why, src=src, refs="、".join(refs), same_p=same_p,
                        note="；".join(note), nfiles=len(files),
                        prio=(0 < same_p < HALF, ver != "未知" and not ver.startswith("未知（"), both, len(files)))
             if same_p >= HALF:
@@ -139,6 +143,13 @@ def main():
             continue
         cands.sort(key=lambda r: r["prio"], reverse=True)
         first = 1 if cov < HALF else 2
+        if bhasa:
+            pick = [r for r in cands if r["has_pmp"] and r["g"] != "ဘာသာဋီကာ"]
+            if pick:
+                cands.remove(pick[0])
+                cands.insert(0, pick[0])
+                pick[0]["note"] = "；".join(x for x in ["WikiPali 只有 Bhāsāṭīkā 根本（只注 20–30%），补一个全注本", pick[0]["note"]] if x)
+                first = 1
         for i, r in enumerate(cands):
             r["batch"] = first if i == 0 else 3
             r["cov"] = cov
@@ -160,23 +171,23 @@ def main():
         return w.get("toc", ""), my
 
     with open(ROOT / "reports/upload_plan.tsv", "w", encoding="utf-8") as f:
-        f.write("批次\t序号\tbook:para\t书名\t缅文名\tWikiPali覆盖度\tWikiPali现有channel→版本\t版本\t版本依据\t来源\t底本\t校对参考\t备注\n")
+        f.write("批次\t序号\tbook:para\t书名\t版本罗马化\t缅文名\tWikiPali覆盖度\tWikiPali现有channel→版本\t版本\t版本依据\t来源\t底本\t校对参考\t备注\n")
         tables, stats = {}, {}
         for b in (1, 2, 3):
             rows = [r for r in plan if r["batch"] == b]
             stats[b] = (len(rows), len({r["ent"] for r in rows}), sum(r["ver"] == "未知" or r["ver"].startswith("未知（") for r in rows))
-            head = ["序号", "book:para", "书名", "缅文名", "WikiPali 覆盖度", "版本", "来源", "底本", "校对参考", "备注"]
+            head = ["序号", "book:para", "书名", "版本罗马化", "缅文名", "WikiPali 覆盖度", "版本", "来源", "底本", "校对参考", "备注"]
             if b == 2:
-                head.insert(5, "WikiPali 现有版本")
+                head.insert(6, "WikiPali 现有版本")
             out = ["| " + " | ".join(head) + " |", "|" + "|".join("-" for _ in head) + "|"]
             for i, r in enumerate(rows, 1):
                 pl, my = title(r["ent"], r)
-                f.write("\t".join(map(str, [b, i, r["ent"], pl, my, r["cov_show"], r["chs"], r["ver"], r["why"],
+                f.write("\t".join(map(str, [b, i, r["ent"], pl, roman(r["ver"]), my, r["cov_show"], r["chs"], r["ver"], r["why"],
                                             r["origin"], r["src"], r["refs"], r["note"]])) + "\n")
-                cells = [i, r["ent"], pl, my, "无" if r["cov"] == 0 else r["cov_show"], f"**{r['ver']}**" if r["ver"] == "未知" else r["ver"],
+                cells = [i, r["ent"], pl, roman(r["ver"]), my, "无" if r["cov"] == 0 else r["cov_show"], f"**{r['ver']}**" if r["ver"] == "未知" else r["ver"],
                          r["origin"], r["src"], r["refs"], r["note"]]
                 if b == 2:
-                    cells.insert(5, "<br>".join(r["chs"].split("; ")))
+                    cells.insert(6, "<br>".join(r["chs"].split("; ")))
                 out.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
             tables[b] = "\n".join(out)
 
@@ -190,6 +201,7 @@ def main():
           "- **第三批**：其余 WikiPali 未收录的版本，即第一、二批章节中主版本以外的版本。",
           f"- 不上传：WikiPali 已有同一版本且完成度 ≥ {HALF:.0%}。",
           f"- Bhāsāṭīkā 根本只注约 20–30% 的巴利句子，WikiPali 上其 channel 完成度 ≥ {BHASA_MULA_FULL} 即视为全本（章节按已有处理，表中标“视为全本”）；义注的 Bhāsāṭīkā 是全注，不做调整。",
+          "- 例外：WikiPali 有 Bhāsāṭīkā 根本 channel 的章节，不论覆盖度，都选一个 palimyanmarpitaka 有的非 Bhāsāṭīkā 版本放第一批（Bhāsāṭīkā 只注 20–30%，需要一个全注本；备注中注明）。",
           "- 每章节的主版本按以下顺序选：能补全 WikiPali 已有的同版本 channel > 版本已知 > bio 和 palimyanmarpitaka 都有（可互校）> 文件多。",
           "- 底本：有 palimyanmarpitaka 基础本的，默认用基础本；报告 5.6 判 bio 更好的（131、138、141、019）用 bio。另一方和同版本的带标签本子作校对参考，大段漏文用另一方补。",
           "- 来源：palimyanmarpitaka / bio / 两者（该版本两个来源都有文本，底本之外的一方列在校对参考）。",
