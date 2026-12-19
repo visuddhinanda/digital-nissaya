@@ -21,7 +21,7 @@ WikiPali nissaya 格式（取自 WikiPali 现有 channel，如 213:20 bhurākrī
     否则（如未加粗的 သော、引号）作为下一个巴利词条的前缀；
   - 原文自带的星号（脚注记号）写成 \\*；
   - 编者按语 <p class="tp-nsy-note">（မှာထားချက်）保留为普通文字段，其中粗体写成 **…**；按语被页码切开、后半在普通段里的，接成一段按普通段处理。
-输出：work/pmp-nissaya/<id>.md（不提交）
+输出：palimyanmarpitaka/NsyMd/<id>.md（提交）
 用法：python3 -I analysis/pmp_to_nissaya.py [id ...] [--no-pages] [--out 目录] [-j 并行数]
      不给 id 时转换 palimyanmarpitaka/raw/ 下全部文件。
 """
@@ -326,7 +326,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("ids", nargs="*")
     ap.add_argument("--no-pages", dest="pages", action="store_false", help="去掉页码（默认保留）")
-    ap.add_argument("--out", default=str(ROOT / "work/pmp-nissaya"))
+    ap.add_argument("--out", default=str(ROOT / "palimyanmarpitaka/NsyMd"))
     ap.add_argument("-j", type=int, default=4)
     a = ap.parse_args()
     out = pathlib.Path(a.out)

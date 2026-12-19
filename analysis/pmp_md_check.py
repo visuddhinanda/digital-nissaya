@@ -1,4 +1,4 @@
-"""核对 work/pmp-nissaya/<id>.md 与 palimyanmarpitaka/raw/<id>.html 内容是否一致。
+"""核对 palimyanmarpitaka/NsyMd/<id>.md 与 palimyanmarpitaka/raw/<id>.html 内容是否一致。
 
 比较两边的缅文字符序列（U+1000–U+109F，含缅文数字，不含 ၊；页码标记单独比）：
 HTML 取 <body> 内全部文字（去标签，unescape，NFC；粗体后的词条分隔符 ၊ / = / – 去掉，md 里换成了“= ”），md 取全文。页码标记单独比（个数、顺序）；去掉页码后两边序列完全相同 = 无丢字、无增字、顺序不变。
@@ -55,7 +55,7 @@ def split_pages(t, lines=False):
 
 def check(fid):
     pa, oa, a, _ = html_seq(ROOT / f"palimyanmarpitaka/raw/{fid}.html")
-    pb, ob, b, sl = md_seq(ROOT / f"work/pmp-nissaya/{fid}.md")
+    pb, ob, b, sl = md_seq(ROOT / f"palimyanmarpitaka/NsyMd/{fid}.md")
     msg = []
     if pa != pb:
         msg.append(f"页码不一致：html {len(pa)} 个 / md {len(pb)} 个")
