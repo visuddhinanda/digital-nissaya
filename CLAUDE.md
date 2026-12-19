@@ -8,6 +8,7 @@
 |---|---|---|
 | `bio/NsyData/*.txt` | 手工录入的 nissaya，**Zawgyi 编码**（字节是 UTF-8，但字形是 Zawgyi），未完成校对 | 125 个文件，编号 001–159 有缺号。**不要改动**，只作原始件 |
 | `bio/NsyUni/*.txt` | 同上转成 Unicode 的版本，123 个（与 NsyData 一一对应，少两个 .sh） | 比对一律用这里 |
+| `bio/NsyMd/*.md` | bio 转成 WikiPali nissaya 格式的 markdown（`analysis/bio_to_nissaya.py` 生成，**提交**），格式同 pmp 的 md | 转码修正：参照 NsyData 逐行修 NsyUni 的转换残留（ဉ 前多插的空格、ေ 写在 ဿ ဩ ဥ ဣ ဧ 之前、႖ ႍ ႋ 漏转、RLM 等），录入错字不改；`(နှာ-N)`、`ဝ၃၅+ဝ၃၆+` 类数字标记作页码保留；`+ဝN … _ဝN` 排版代码去掉（ဝ၄/ဝ၅ 标题行作 `##`）；`%` 行去掉 |
 | `bio/NsyData/*.sh` | 编码检查/转换脚本（`iconv`，并非 Zawgyi→Unicode 转换器） | |
 | `html-nissaya/` | 从 palimyanmarpitaka.blogspot.com 下载的 HTML 转成的 markdown | 律藏根本 5 本 + 义注 + 律复注（Vajirabuddhi、Vimativinodanī）+ 清净道论大复注 2 册；`ocr-toc.md` 是该站完整目录 |
 | `nissaya-app/` | nissaya App 内 289 个扫描 PDF 的前两页截图（封面+版权页）与 `manifest.tsv` | `manifest.tsv` 给出 id、版本名（寺院/作者本）、所注典籍、总页数；详见 `nissaya-app/README.md` |
@@ -58,7 +59,7 @@
 
 ## 工作约定
 
-- 原始资料（`bio/`、`html-nissaya/`、`nissaya-app/`、`palimyanmarpitaka/`）只读；脚本放 `analysis/`，中间结果放 `work/`（OCR、API 缓存），产出清单和报告放 `reports/`。
+- 原始资料（`bio/`、`html-nissaya/`、`nissaya-app/`、`palimyanmarpitaka/`）只读（例外：`bio/NsyMd/`、两个 `edition_table.tsv` 等生成文件）；脚本放 `analysis/`，中间结果放 `work/`（OCR、API 缓存），产出清单和报告放 `reports/`。
 - 判断版本时把 WikiPali 完成度也作为指标：WikiPali 某书完成度过低可能是录入不全，若 bio / palimyanmarpitaka 有同版本的 nissaya，可考虑用来补全。
 - Python 处理缅文时始终 `encoding="utf-8"`，并做 `unicodedata.normalize("NFC", …)`。
 - 查询 WikiPali 现有资源用本机 `wikipali` CLI（`books`、`versions`、`toc`、`channels` 等子命令），只读，不写入。
