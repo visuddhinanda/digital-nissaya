@@ -9,7 +9,7 @@
   4 其余（WikiPali 已有同版本，完成度 ≥ HALF）
 同版本 channel：channel 的推断版本与该文件版本组同名（不含“X?”），或 channel 样本与组内某文件 8 字片段包含度 ≥ COVER。
 Bhāsāṭīkā 根本（只注约 20–30% 的巴利句子）：channel 完成度 ≥ BHASA_MULA_FULL 按 1.0 计；义注的 Bhāsāṭīkā 是全注，不调整。
-bio 不上传：
+bio 不上传（报告 5.6 判定质量优于 palimyanmarpitaka 的 bio 例外，一律上传）：
   与 palimyanmarpitaka 几乎相同：bio 被同章节全部 palimyanmarpitaka 文件合起来包含 ≥ NEAR_SAME
       （reports/bio_vs_pmp_union.tsv，analysis/bio_pmp_union.py 生成）；
   与 WikiPali 几乎相同：某个完成度 ≥ HALF 的 channel 样本被该 bio 文件包含 ≥ NEAR_SAME。
@@ -60,8 +60,10 @@ def main():
     pmp = {b["id"]: b for b in json.loads((ROOT / "palimyanmarpitaka/nissaya_downloads.json").read_text(encoding="utf-8"))["books"]}
     wbooks = {f"{b['book']}:{b['paragraph']}": b for b in json.loads((ROOT / "work/wikipali/books.json").read_text(encoding="utf-8"))}
     union = {x["bio"]: float(x["bio⊂pmp并集"]) for x in tsv("reports/bio_vs_pmp_union.tsv")}
-    choice = {}
+    choice, better = {}, set()
     for x in tsv("reports/bio_vs_pmp_choice.tsv"):
+        if x["建议取"] == "bio":
+            better.add(f"bio {x['bio']}")
         n = []
         if x["建议取"] == "bio":
             n.append(f"报告 5.6：bio {x['bio']} 质量优于 {x['palimyanmarpitaka']}")
@@ -139,7 +141,9 @@ def main():
                     r["union"] = u
                     near_w = [(n, chscore[(c, ent)].get(f, 0)) for c, n, p in chs
                               if raw[c] >= HALF and chscore[(c, ent)].get(f, 0) >= NEAR_SAME]
-                    if u >= NEAR_SAME:
+                    if fid in better:
+                        note.append(f"质量优于 palimyanmarpitaka，照传（被同章节 palimyanmarpitaka 包含 {u:.2f}）")
+                    elif u >= NEAR_SAME:
                         r["skip"] = f"与 palimyanmarpitaka 几乎相同（包含度 {u:.2f}）"
                     elif near_w:
                         n, sc = max(near_w, key=lambda z: z[1])
@@ -177,7 +181,8 @@ def main():
           "## 原则（2026-12-19）", "",
           "- **palimyanmarpitaka 全部对齐后上传**，顺序：",
           *[f"  {k}. {v}" for k, v in TIERS.items()],
-          f"- **bio 不全部上传**：与 palimyanmarpitaka 或 WikiPali 现有文本几乎相同的不传，其余上传，顺序同上。",
+          f"- **bio 不全部上传**：与 palimyanmarpitaka 或 WikiPali 现有文本几乎相同的不传，其余上传，顺序同上。"
+          "报告 5.6 判定质量优于 palimyanmarpitaka 的 bio（`reports/bio_vs_pmp_choice.tsv` 建议取 bio）一律上传。",
           f"  - 与 palimyanmarpitaka 几乎相同：bio 被同章节全部 palimyanmarpitaka 文件合起来包含 ≥ {NEAR_SAME}（8 字片段，`reports/bio_vs_pmp_union.tsv`）。",
           f"  - 与 WikiPali 几乎相同：某个完成度 ≥ {HALF:.0%} 的 channel 样本被该 bio 文件包含 ≥ {NEAR_SAME}。",
           "- 单位：文件 × WikiPali 一级章节；一个文件对应几个章节就有几行。同一顺序内按 book:para 排。",
@@ -242,7 +247,8 @@ def bio_readme(rs, union):
           "| `NsyMd/*.md` | WikiPali nissaya 格式（`analysis/bio_to_nissaya.py`；参照 NsyData 修正了转码残留） |",
           "| `edition_table.tsv` | 文件版本表（`analysis/file_edition_tables.py`） |", "",
           "## 上传原则", "",
-          "palimyanmarpitaka 全部上传；bio 中与 palimyanmarpitaka 或 WikiPali 现有文本几乎相同的不上传，其余按以下顺序上传：", "",
+          "palimyanmarpitaka 全部上传；bio 中与 palimyanmarpitaka 或 WikiPali 现有文本几乎相同的不上传，其余按以下顺序上传。"
+          "报告 5.6 判定质量优于 palimyanmarpitaka 的 bio（`reports/bio_vs_pmp_choice.tsv` 建议取 bio）一律上传。", "",
           *[f"{k}. {v}" for k, v in TIERS.items()], "",
           f"- 与 pmp 几乎相同：bio 被同一 WikiPali 章节的全部 palimyanmarpitaka 文件合起来包含 ≥ {NEAR_SAME}（8 字片段抽样，`reports/bio_vs_pmp_union.tsv`）。",
           f"- 与 WikiPali 几乎相同：某个完成度 ≥ {HALF:.0%} 的 channel 样本被该 bio 文件包含 ≥ {NEAR_SAME}。",

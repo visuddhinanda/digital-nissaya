@@ -13,7 +13,7 @@
 
 ## 上传原则
 
-palimyanmarpitaka 全部上传；bio 中与 palimyanmarpitaka 或 WikiPali 现有文本几乎相同的不上传，其余按以下顺序上传：
+palimyanmarpitaka 全部上传；bio 中与 palimyanmarpitaka 或 WikiPali 现有文本几乎相同的不上传，其余按以下顺序上传。报告 5.6 判定质量优于 palimyanmarpitaka 的 bio（`reports/bio_vs_pmp_choice.tsv` 建议取 bio）一律上传。
 
 1. WikiPali 没有这本书
 2. WikiPali 有这本书，但没有这个版本
@@ -32,8 +32,8 @@ palimyanmarpitaka 全部上传；bio 中与 palimyanmarpitaka 或 WikiPali 现�
 | 1. WikiPali 没有这本书 | 10 |
 | 2. WikiPali 有这本书，但没有这个版本 | 18 |
 | 3. WikiPali 有这个版本，但完成度低（< 50%） | 3 |
-| 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 27 |
-| 不上传 | 91 |
+| 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 32 |
+| 不上传 | 86 |
 
 ## 文件
 
@@ -64,10 +64,10 @@ palimyanmarpitaka 全部上传；bio 中与 palimyanmarpitaka 或 WikiPali 现�
 | 017 | vajirabuddhiṭīkānissaya（文件题记） | chaṅtaimū | 文本比对推测 | 209:2217 | 0.98 | 0.98 | arhaငaindāsabha（0.93，0.98） | 0.76 | old/vinaya/tika/vajirabuddhiṭīkānissaya.md（0.627 / 0.885） | 不上传：与 WikiPali channel arhaငaindāsabha 几乎相同（包含度 0.93） |
 | 017 | vajirabuddhiṭīkānissaya（文件题记） | chaṅtaimū | 文本比对推测 | 209:2428 | 0.99 | 0.99 | arhaငaindāsabha（0.94，0.99） | 0.76 | old/vinaya/tika/vajirabuddhiṭīkānissaya.md（0.627 / 0.885） | 不上传：与 WikiPali channel arhaငaindāsabha 几乎相同（包含度 0.94） |
 | 018 | vimativinodanīṭīkā (pa) | arhaṅindāsabhamū | 文本比对推测 | 210:3 | 1.00 | 1.00 | arhaငaindāsabha（0.57，1.00） | 0.94 | tika_vi_05（0.919 / 0.900） | 不上传：与 palimyanmarpitaka 几乎相同（包含度 0.94） |
-| 019 | vimativinodanīṭīkā (du) | arhaṅindāsabha | 截图确认 | 210:1658 | 0.99 | 0.99 | arhaငaindāsabha（0.88，0.99） | 0.96 | tika_vi_06（0.938 / 0.931） | 不上传：与 palimyanmarpitaka 几乎相同（包含度 0.96） |
-| 019 | vimativinodanīṭīkā (du) | arhaṅindāsabha | 截图确认 | 210:1779 | 0.99 | 0.99 | arhaငaindāsabha（0.88，0.99） | 0.96 | tika_vi_06（0.938 / 0.931） | 不上传：与 palimyanmarpitaka 几乎相同（包含度 0.96） |
-| 019 | vimativinodanīṭīkā (du) | arhaṅindāsabha | 截图确认 | 210:2431 | 1.00 | 1.00 | arhaငaindāsabha（0.90，1.00） | 0.96 | tika_vi_06（0.938 / 0.931） | 不上传：与 palimyanmarpitaka 几乎相同（包含度 0.96） |
-| 019 | vimativinodanīṭīkā (du) | arhaṅindāsabha | 截图确认 | 210:2792 | 0.99 | 0.99 | arhaငaindāsabha（0.86，0.99） | 0.96 | tika_vi_06（0.938 / 0.931） | 不上传：与 palimyanmarpitaka 几乎相同（包含度 0.96） |
+| 019 | vimativinodanīṭīkā (du) | arhaṅindāsabha | 截图确认 | 210:1658 | 0.99 | 0.99 | arhaငaindāsabha（0.88，0.99） | 0.96 | tika_vi_06（0.938 / 0.931） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） |
+| 019 | vimativinodanīṭīkā (du) | arhaṅindāsabha | 截图确认 | 210:1779 | 0.99 | 0.99 | arhaငaindāsabha（0.88，0.99） | 0.96 | tika_vi_06（0.938 / 0.931） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） |
+| 019 | vimativinodanīṭīkā (du) | arhaṅindāsabha | 截图确认 | 210:2431 | 1.00 | 1.00 | arhaငaindāsabha（0.90，1.00） | 0.96 | tika_vi_06（0.938 / 0.931） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） |
+| 019 | vimativinodanīṭīkā (du) | arhaṅindāsabha | 截图确认 | 210:2792 | 0.99 | 0.99 | arhaငaindāsabha（0.86，0.99） | 0.96 | tika_vi_06（0.938 / 0.931） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） |
 | 028 | sīlakkhandhavaggapāḷi | neraṅmū | 文本比对推测 | 93:3 | 0.58 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.40，0.58） | 0.93 | mula_di_01（0.921 / 0.958） | 不上传：与 palimyanmarpitaka 几乎相同（包含度 0.93） |
 | 029 | mahāvaggapāḷi(sut) | neraṅmū | 截图确认 | 94:3 | 0.28 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.36，0.28） | 0.94 | mula_di_02（0.927 / 0.953） | 不上传：与 palimyanmarpitaka 几乎相同（包含度 0.94） |
 | 030 | pāthikavaggapāḷi | 未知 | 未知 | 95:3 | 0.26 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.40，0.26） | 0.93 | mula_di_03（0.923 / 0.953） | 不上传：与 palimyanmarpitaka 几乎相同（包含度 0.93） |
@@ -159,7 +159,7 @@ palimyanmarpitaka 全部上传；bio 中与 palimyanmarpitaka 或 WikiPali 现�
 | 128 | cūḷaniddesaaṭṭhakathānissaya（文件题记） | 未知 | 未知 | 119:3 | 无 | 无同版本 | — | 0.00 | attha_ku_18_01_sheet164（0.211 / 0.150） | 1. WikiPali 没有这本书 |
 | 129 | paṭisambhidāmaggaaṭṭhakathā (pa) | sāsanāre | 截图确认 | 120:3 | 0.99 | 0.99 | sāsanāre-သာသနာရေး（0.66，0.99） | 0.96 | attha_ku_18_01（0.943 / 0.944） | 不上传：与 palimyanmarpitaka 几乎相同（包含度 0.96） |
 | 130 | paṭisambhidāmaggaaṭṭhakathā (du) | sāsanāre | 截图确认 | 120:3 | 0.99 | 0.99 | sāsanāre-သာသနာရေး（0.78，0.99） | 0.96 | attha_ku_18_02（0.944 / 0.946） | 不上传：与 palimyanmarpitaka 几乎相同（包含度 0.96） |
-| 131 | nettippakaraṇaaṭṭhakathā | khyoṅkok | 截图确认 | 121:3 | 0.66 | 0.66 | arhaငasaddhammanandī-အရှင်သဒ္ဓမ္（0.94，0.66） | 0.97 | attha_ku_20（0.884 / 0.819） | 不上传：与 palimyanmarpitaka 几乎相同（包含度 0.97） |
+| 131 | nettippakaraṇaaṭṭhakathā | khyoṅkok | 截图确认 | 121:3 | 0.66 | 0.66 | arhaငasaddhammanandī-အရှင်သဒ္ဓမ္（0.94，0.66） | 0.97 | attha_ku_20（0.884 / 0.819） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） |
 | 134 | dhammasaṅgaṇīpāḷi | thanoṅvanmū | 文本比对推测 | 73:3 | 0.15 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.37，0.15） | 0.92 | mula_bi_01（0.896 / 0.885） | 不上传：与 palimyanmarpitaka 几乎相同（包含度 0.92） |
 | 135 | vibhaṅgapāḷi | rājagurumū | 截图确认 | 74:3 | 0.05 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.54，0.05） | 0.88 | mula_bi_02（0.865 / 0.901） | 2. WikiPali 有这本书，但没有这个版本 |
 | 136 | dhātukathāpāḷi（最相近 mula_bi_03，包含度 0.67） | bhuṃkyomū? | 文本比对推测（相近，未确认） | 75:3 | 0.04 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.52，0.04） | 0.70 | mula_bi_03（0.673 / 0.830） | 2. WikiPali 有这本书，但没有这个版本 |
