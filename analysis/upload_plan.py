@@ -290,6 +290,33 @@ def pmp_readme(rs):
                          f"{wp[1] or '（无名）'}（{wp[0]:.2f}，{wp[2]:.2f}）" if wp and wp[0] else "—",
                          "、".join(bio_of.get(n, [])), f"{r['tier']}. {TIERS[r['tier']]}", r["note"]]
             out.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
+    # 版本：每个文件归入它最靠前的一批；版本名归并：去掉“မူ”和册次括注，ဘာဋီ = ဘာသာဋီကာ，“未知（相近：X）”算未知
+    def norm(v):
+        v = re.sub(r"မူ$", "", v.replace("?", "").strip())
+        v = re.sub(r"\s*\([^)]*\)$", "", v).strip()          # 册次 (ဒု-ဒု)、(မ)，出版地 (ရန်ကုန်)
+        if v.startswith("未知"):
+            return "未知"
+        v = re.sub(r"မူ$", "", v).strip()
+        return re.sub(r"^ဘာဋီ(?=$|-)", "ဘာသာဋီကာ", v)
+    vcnt = collections.defaultdict(collections.Counter)
+    my_of = {roman(norm(r["ver"])): norm(r["ver"]) for r in rs if r["src"] == "palimyanmarpitaka"}
+    for n, e in ed.items():
+        rr = by.get(n)
+        if rr:
+            vcnt[norm(rr[0]["ver"])][min(r["tier"] for r in rr)] += 1
+        else:
+            rv = re.sub(r"mū$", "", e["版本名称（罗马）"].replace("?", ""))
+            vcnt[my_of.get(rv, rv)]["无"] += 1
+    cols = list(TIERS) + ["无"]
+    vtab = ["| 版本 | 罗马化 | 文件数 | " + " | ".join(f"第 {k} 批" for k in TIERS) + " | 暂不能上传 |",
+            "|" + "|".join("-" for _ in range(len(cols) + 3)) + "|"]
+    for v, c in sorted(vcnt.items(), key=lambda x: (x[0] == "未知", -sum(x[1].values()), roman(x[0]))):
+        vtab.append(f"| {v} | {'—' if v == '未知' else roman(v)} | {sum(c.values())} | " + " | ".join(str(c[k] or "") for k in cols) + " |")
+    batches = []
+    for k, t in TIERS.items():
+        vs = sorted(((v, c[k]) for v, c in vcnt.items() if c[k]), key=lambda x: (x[0] == "未知", -x[1], roman(x[0])))
+        batches += [f"### 第 {k} 批：{t}（{len(vs)} 个版本，{sum(c for _, c in vs)} 个文件）", "",
+                    "、".join(f"{v}（{'未知' if v == '未知' else roman(v)}，{c}）" for v, c in vs), ""]
     md = ["# palimyanmarpitaka：palimyanmarpitaka.blogspot.com 的缅文 nissaya", "",
           "本文件由 `analysis/upload_plan.py` 生成，版本结论或比对结果变了要重跑（见 `reports/上传计划.md`）。", "",
           "## 目录", "",
@@ -312,6 +339,10 @@ def pmp_readme(rs):
           "- 一个文件对应几个 WikiPali 章节就有几行。", "",
           "## 统计", "", "| 上传顺序 | 行数 |", "|-|-|",
           *[f"| {k}. {v} | {cnt[k]} |" for k, v in TIERS.items()], f"| 暂不能上传（WikiPali 无对应章节） | {cnt['无']} |", "",
+          "## 版本", "",
+          f"共 {len(vcnt)} 个版本（含“未知”）。归并版本名时去掉“မူ”和括注的册次、出版地，ဘာဋီ = ဘာသာဋီကာ，推测的版本（“X?”）算作 X，"
+          "“未知（相近：X）”算作未知。每个文件只算一次，归入它最靠前的一批（一个文件对应几个章节时，各章节的批次可能不同）。", "",
+          *vtab, "", *batches,
           "## 文件", "", *out, ""]
     (ROOT / "palimyanmarpitaka/README.md").write_text("\n".join(md), encoding="utf-8")
 
