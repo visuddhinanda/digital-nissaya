@@ -52,7 +52,7 @@ def clean(s):
     s = re.sub(r"<span[^>]*>🔖</span>|🔖", "", s)
     s = re.sub(r"<br\s*/?>", " ", s)
     s = html.unescape(re.sub(r"<[^>]+>|<[A-Za-z/][^>]*$", "", s))   # 调用前已按 <b> 切分；剩下的是不成对的 <b>、残缺标签
-    s = s.replace("*", "\\*")    # 原文的星号（脚注记号）转义，免得与 **粗体** 混淆
+    s = s.replace("*", "\\*").replace("`", "\\`")    # 原文的星号（脚注记号）、反引号（``左引号）转义，免得与 **粗体**、`页码` 混淆
     return re.sub(r"\s+", " ", unicodedata.normalize("NFC", s.replace("\xa0", " ")))
 
 
@@ -186,9 +186,16 @@ def place_pages(lines, text, pages, seps):
             inside.append((j, pages[k]))
             k += 1
         tail = [pg for j, pg in inside if not ln[j:].strip()]
-        for j, pg in reversed([(j, pg) for j, pg in inside if ln[j:].strip()]):
-            ln = ln[:j].rstrip() + " " + pg + " " + ln[j:].lstrip()
-        out.append(ln)
+        groups = {}                                  # 同一位置的多个页码一起插入
+        for j, pg in inside:
+            if ln[j:].strip():
+                groups.setdefault(j, []).append(pg)
+        segs, last = [], 0
+        for j in sorted(groups):
+            segs += [ln[last:j].rstrip(), " ".join(groups[j])]
+            last = j
+        segs.append(ln[last:].lstrip())
+        out.append(" ".join(x for x in segs if x) if groups else ln)
         out.extend(tail)
         cum += n
         while k < len(pages) and offs[k] <= cum:
