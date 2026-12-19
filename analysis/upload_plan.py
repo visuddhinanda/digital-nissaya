@@ -13,10 +13,15 @@ bio 不上传（报告 5.6 判定质量优于 palimyanmarpitaka 的 bio 例外�
   与 palimyanmarpitaka 几乎相同：bio 被同章节全部 palimyanmarpitaka 文件合起来包含 ≥ NEAR_SAME
       （reports/bio_vs_pmp_union.tsv，analysis/bio_pmp_union.py 生成）；
   与 WikiPali 几乎相同：某个完成度 ≥ HALF 的 channel 样本被该 bio 文件包含 ≥ NEAR_SAME。
-输入：work/edition_state.json、reports/wikipali_nissaya_progress.tsv、reports/bio_vs_pmp_union.tsv、
+palimyanmarpitaka 同章节同版本的重复录入（用户定，2026-12-19）：同一章节、同一版本组（版本确定，不含未知和“X?”）有几个文件时，
+  按 md 文件大小从大到小，与已选文件重复的暂不上传，其余上传（分册互不重复，都上传）。
+  重复：两文件 8 字片段包含度（任一方向）≥ DUP；两个都是带版本后缀的本子（多为分册）时要 ≥ DUP_SHEETS（网站重复上传）。
+  （reports/pmp_pair_overlap.tsv，analysis/pmp_pair_overlap.py 生成）
+输入：work/edition_state.json、reports/wikipali_nissaya_progress.tsv、reports/bio_vs_pmp_union.tsv、reports/pmp_pair_overlap.tsv、
      reports/bio_vs_pmp_choice.tsv（质量结论，写入备注）、work/wikipali/books.json
 输出：reports/upload_plan.tsv、reports/上传计划.md、bio/README.md、palimyanmarpitaka/README.md
-用法：python3 -I analysis/edition_inventory.py && python3 -I analysis/bio_pmp_union.py && python3 -I analysis/upload_plan.py
+用法：python3 -I analysis/edition_inventory.py && python3 -I analysis/bio_pmp_union.py && python3 -I analysis/pmp_pair_overlap.py
+     && python3 -I analysis/upload_plan.py
 """
 import collections
 import csv
@@ -34,6 +39,8 @@ HALF = 0.5
 BHASA_MULA_FULL = 0.2   # Bhāsāṭīkā 根本只注约 20–30% 的巴利句子：完成度达到此值即视为全本
 NEAR_SAME = 0.90        # bio “几乎相同”的包含度
 SAME_TEXT = 0.75
+DUP = 0.35              # 同章节同版本：两文件包含度（任一方向）达到此值算重复录入
+DUP_SHEETS = 0.8        # 两个都是带版本后缀的本子（多为分册，共用套语）时的重复门槛
 TIERS = {1: "WikiPali 没有这本书", 2: "WikiPali 有这本书，但没有这个版本", 3: "WikiPali 有这个版本，但完成度低（< 50%）",
          4: "其余（WikiPali 已有同版本，完成度 ≥ 50%）"}
 # 卷号（不是版本名的一部分）：(ပ) (ဒု) (တ) (စ) (စတု) (ပဉ္စ) (ဆ) (သတ္တ) … (ပထမတွဲ)
@@ -132,7 +139,7 @@ def main():
                 if same:
                     c, n, p = max(same, key=lambda z: z[2])
                     note.insert(0, f"WikiPali 同版本 channel：{n or '（无名）'} {raw[c]:.2f}")
-                r = dict(ent=ent, pl=pl, my=my, fid=fid, ver=ver, why=why.split("：")[-1], tier=tier, same_p=same_p,
+                r = dict(ent=ent, g=g, pl=pl, my=my, fid=fid, ver=ver, why=why.split("：")[-1], tier=tier, same_p=same_p,
                          cov=max(raw.values(), default=0.0), chs=chs_show, src="bio" if f.startswith("bio/") else "palimyanmarpitaka")
                 wp = [(chscore[(c, ent)].get(f, 0), n, raw[c]) for c, n, p in chs]
                 r["wp"] = max(wp) if wp else None
@@ -153,6 +160,41 @@ def main():
                 r["note"] = "；".join(note)
                 (skipped if r.get("skip") else rows).append(r)
 
+    # palimyanmarpitaka 同章节同版本的重复录入：按 md 大小从大到小，与已选文件重复的暂不上传
+    ov = {}
+    for x in tsv("reports/pmp_pair_overlap.tsv"):
+        ov[(x["文件A"], x["文件B"])] = (float(x["A⊂B"]), float(x["B⊂A"]))
+        ov[(x["文件B"], x["文件A"])] = (float(x["B⊂A"]), float(x["A⊂B"]))
+
+    def size(f):
+        return (ROOT / "palimyanmarpitaka/NsyMd" / f"{f}.md").stat().st_size
+
+    def dup(a, b):
+        x = max(ov.get((a, b), (0, 0)))
+        both_sheets = "edition_of" in pmp.get(a, {}) and "edition_of" in pmp.get(b, {})
+        return x >= (DUP_SHEETS if both_sheets else DUP)
+
+    grp = collections.defaultdict(list)
+    for r in rows:
+        if r["src"] == "palimyanmarpitaka" and not r["g"].startswith("版本未知") and not r["g"].endswith("?"):
+            grp[(r["ent"], r["g"])].append(r)
+    for rs in grp.values():
+        kept = []
+        for r in sorted(rs, key=lambda r: -size(r["fid"])):
+            hit = next((k for k in kept if dup(r["fid"], k["fid"])), None)
+            if hit:
+                a, b = ov[(r["fid"], hit["fid"])]
+                r["skip"] = (f"同章节同版本重复：上传较大的 {hit['fid']}（{size(hit['fid']) / 2 ** 20:.1f} MB，本文件 {size(r['fid']) / 2 ** 20:.1f} MB；"
+                             f"本文件⊂它 {a:.2f}，它⊂本文件 {b:.2f}）")
+                hit.setdefault("dups", []).append(r["fid"])
+            else:
+                kept.append(r)
+        for k in kept:
+            if k.get("dups"):
+                k["note"] = "；".join(x for x in [k["note"], "同章节同版本的 " + "、".join(k["dups"]) + " 暂不上传（重复）"] if x)
+    pskip = [r for r in rows if r.get("skip")]
+    rows = [r for r in rows if not r.get("skip")]
+    pskip.sort(key=lambda r: (r["tier"], tuple(map(int, r["ent"].split(":"))), r["fid"]))
     rows.sort(key=lambda r: (r["src"] != "palimyanmarpitaka", r["tier"], tuple(map(int, r["ent"].split(":"))), r["fid"]))
     with open(ROOT / "reports/upload_plan.tsv", "w", encoding="utf-8") as f:
         f.write("来源\t顺序\t序号\t文件\tbook:para\t书名\t版本罗马化\t版本\t版本依据\t缅文名\tWikiPali最高完成度\t同版本完成度\tWikiPali现有channel→版本\t备注\n")
@@ -160,6 +202,10 @@ def main():
             for i, r in enumerate((r for r in rows if r["src"] == src), 1):
                 f.write("\t".join(map(str, [src, r["tier"], i, r["fid"], r["ent"], r["pl"], roman(r["ver"]), r["ver"], r["why"], r["my"],
                                             f"{r['cov']:.2f}", f"{r['same_p']:.2f}", r["chs"], r["note"]])) + "\n")
+            if src == "palimyanmarpitaka":
+                for r in pskip:
+                    f.write("\t".join(map(str, ["palimyanmarpitaka（暂不上传）", r["tier"], "", r["fid"], r["ent"], r["pl"], roman(r["ver"]), r["ver"],
+                                                r["why"], r["my"], f"{r['cov']:.2f}", f"{r['same_p']:.2f}", r["chs"], r["skip"]])) + "\n")
         for r in skipped:
             f.write("\t".join(map(str, ["bio（不上传）", r["tier"], "", r["fid"], r["ent"], r["pl"], roman(r["ver"]), r["ver"], r["why"], r["my"],
                                         f"{r['cov']:.2f}", f"{r['same_p']:.2f}", r["chs"], r["skip"]])) + "\n")
@@ -185,6 +231,9 @@ def main():
           "报告 5.6 判定质量优于 palimyanmarpitaka 的 bio（`reports/bio_vs_pmp_choice.tsv` 建议取 bio）一律上传。",
           f"  - 与 palimyanmarpitaka 几乎相同：bio 被同章节全部 palimyanmarpitaka 文件合起来包含 ≥ {NEAR_SAME}（8 字片段，`reports/bio_vs_pmp_union.tsv`）。",
           f"  - 与 WikiPali 几乎相同：某个完成度 ≥ {HALF:.0%} 的 channel 样本被该 bio 文件包含 ≥ {NEAR_SAME}。",
+          f"- **palimyanmarpitaka 同章节同版本有几个文件时**，每一批里只传文件较大的：按 md 大小从大到小，与已选文件重复的暂不上传"
+          f"（8 字片段包含度任一方向 ≥ {DUP}；两个都是带版本后缀的本子时 ≥ {DUP_SHEETS}，`reports/pmp_pair_overlap.tsv`），"
+          "分册之间不重复，都上传。版本未知或未确认的不合并。",
           "- 单位：文件 × WikiPali 一级章节；一个文件对应几个章节就有几行。同一顺序内按 book:para 排。",
           f"- “WikiPali 没有这本书”：该章节没有完成度 ≥ {MIN_PROGRESS} 的缅文 nissaya channel。"
           f"“同版本”：channel 的推断版本与该文件同名（不含“X?”），或 channel 样本与同版本某文件 8 字片段包含度 ≥ {COVER}。",
@@ -194,6 +243,7 @@ def main():
     for t in TIERS:
         md.append(f"| {t}. {TIERS[t]} | {stat[('palimyanmarpitaka', t)]} | {stat[('bio', t)]} |")
     md += [f"| 合计 | {sum(v for (s, _), v in stat.items() if s == 'palimyanmarpitaka')} | {sum(v for (s, _), v in stat.items() if s == 'bio')} |", "",
+           f"palimyanmarpitaka 暂不上传（同章节同版本重复）：{len(pskip)} 行（{len({r['fid'] for r in pskip})} 个文件），见文末。",
            f"bio 不上传：{len(skipped)} 行（{len({r['fid'] for r in skipped})} 个文件），见文末。",
            "WikiPali books 中没有对应章节、暂不能上传的 palimyanmarpitaka 文件：" + "、".join(f"{k}（{v}）" for k, v in NOT_IN_WIKIPALI.items()) + "。", ""]
     for src in ("palimyanmarpitaka", "bio"):
@@ -202,13 +252,14 @@ def main():
             rs = [r for r in rows if r["src"] == src and r["tier"] == t]
             if rs:
                 md += [f"### {t}. {TIERS[t]}（{len(rs)}）", "", table(rs, extra=t > 1), ""]
+    md += ["## palimyanmarpitaka 暂不上传（同章节同版本重复）", "", table(pskip), ""]
     md += ["## bio 不上传", "", table(sorted(skipped, key=lambda r: (r["fid"], r["ent"]))), ""]
     (ROOT / "reports/上传计划.md").write_text("\n".join(md), encoding="utf-8")
     bio_readme(rows + skipped, union)
-    pmp_readme(rows)
+    pmp_readme(rows, pskip)
     for (s, t), v in sorted(stat.items()):
         print(s, t, v)
-    print("bio 不上传", len(skipped))
+    print("palimyanmarpitaka 暂不上传", len(pskip), "bio 不上传", len(skipped))
 
 
 def bio_readme(rs, union):
@@ -261,7 +312,7 @@ def bio_readme(rs, union):
     (ROOT / "bio/README.md").write_text("\n".join(md), encoding="utf-8")
 
 
-def pmp_readme(rs):
+def pmp_readme(rs, pskip):
     """palimyanmarpitaka/README.md：每个文件的版本、与 WikiPali / bio 的比对结果、上传顺序"""
     ed = {x["文件名"][4:-5]: x for x in tsv("palimyanmarpitaka/edition_table.tsv")}
     bio_of = collections.defaultdict(list)
@@ -269,7 +320,7 @@ def pmp_readme(rs):
         if x["名次"] == "1" and x["目标"].startswith("pmp/"):
             bio_of[x["目标"][4:]].append(f"{x['bio']}（{x['bio⊂目标']} / {x['目标⊂bio']}）")
     by = collections.defaultdict(list)
-    for r in rs:
+    for r in rs + pskip:
         if r["src"] == "palimyanmarpitaka":
             by[r["fid"]].append(r)
     head = ["文件", "书名", "版本", "版本依据", "WikiPali 章节", "WikiPali 最高完成度", "WikiPali 同版本完成度",
@@ -283,12 +334,13 @@ def pmp_readme(rs):
                 cells = [n, e["书名（罗马）"], e["版本名称（罗马）"], e["版本依据"], "—", "", "", "", "、".join(bio_of.get(n, [])),
                          "暂不能上传（WikiPali 无对应章节）", ""]
             else:
-                cnt[r["tier"]] += 1
+                cnt["暂不上传" if r.get("skip") else r["tier"]] += 1
                 wp = r.get("wp")
                 cells = [n, e["书名（罗马）"], e["版本名称（罗马）"], e["版本依据"], r["ent"],
                          "无" if r["cov"] < MIN_PROGRESS else f"{r['cov']:.2f}", f"{r['same_p']:.2f}" if r["same_p"] else "无同版本",
                          f"{wp[1] or '（无名）'}（{wp[0]:.2f}，{wp[2]:.2f}）" if wp and wp[0] else "—",
-                         "、".join(bio_of.get(n, [])), f"{r['tier']}. {TIERS[r['tier']]}", r["note"]]
+                         "、".join(bio_of.get(n, [])), f"暂不上传（原属第 {r['tier']} 批）" if r.get("skip") else f"{r['tier']}. {TIERS[r['tier']]}",
+                         r.get("skip") or r["note"]]
             out.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
     # 版本：每个文件归入它最靠前的一批；版本名归并：去掉“မူ”和册次括注，ဘာဋီ = ဘာသာဋီကာ，“未知（相近：X）”算未知
     def norm(v):
@@ -302,13 +354,16 @@ def pmp_readme(rs):
     my_of = {roman(norm(r["ver"])): norm(r["ver"]) for r in rs if r["src"] == "palimyanmarpitaka"}
     for n, e in ed.items():
         rr = by.get(n)
-        if rr:
-            vcnt[norm(rr[0]["ver"])][min(r["tier"] for r in rr)] += 1
+        up = [r for r in rr or [] if not r.get("skip")]
+        if up:
+            vcnt[norm(rr[0]["ver"])][min(r["tier"] for r in up)] += 1
+        elif rr:
+            vcnt[norm(rr[0]["ver"])]["skip"] += 1
         else:
             rv = re.sub(r"mū$", "", e["版本名称（罗马）"].replace("?", ""))
             vcnt[my_of.get(rv, rv)]["无"] += 1
-    cols = list(TIERS) + ["无"]
-    vtab = ["| 版本 | 罗马化 | 文件数 | " + " | ".join(f"第 {k} 批" for k in TIERS) + " | 暂不能上传 |",
+    cols = list(TIERS) + ["skip", "无"]
+    vtab = ["| 版本 | 罗马化 | 文件数 | " + " | ".join(f"第 {k} 批" for k in TIERS) + " | 暂不上传（重复） | 暂不能上传（无章节） |",
             "|" + "|".join("-" for _ in range(len(cols) + 3)) + "|"]
     for v, c in sorted(vcnt.items(), key=lambda x: (x[0] == "未知", -sum(x[1].values()), roman(x[0]))):
         vtab.append(f"| {v} | {'—' if v == '未知' else roman(v)} | {sum(c.values())} | " + " | ".join(str(c[k] or "") for k in cols) + " |")
@@ -331,6 +386,9 @@ def pmp_readme(rs):
           "## 上传原则", "",
           "palimyanmarpitaka 全部对齐后上传，按以下顺序：", "",
           *[f"{k}. {v}" for k, v in TIERS.items()], "",
+          "同一章节、同一版本有几个文件时（如 214:2162 的 `mula_vi_02` 与 `mula_vi_02_bhurakyi`），每一批里只传文件较大的；"
+          f"按 md 大小从大到小，与已选文件重复的标“暂不上传”并注明原因（8 字片段包含度任一方向 ≥ {DUP}，两个都是带版本后缀的本子时 ≥ {DUP_SHEETS}）。"
+          "分册之间不重复，都上传。版本未知或未确认的不合并。", "",
           f"- “WikiPali 没有这本书”：该章节没有完成度 ≥ {MIN_PROGRESS} 的缅文 nissaya channel。",
           f"- 同版本：channel 推断版本与该文件同名（不含“X?”），或 channel 样本与同版本文件 8 字片段包含度 ≥ {COVER}。"
           "WikiPali 完成度为一级章节缅文 nissaya channel 的完成度。",
@@ -338,10 +396,12 @@ def pmp_readme(rs):
           "- “对应 bio”：以该文件为最相近目标的 bio 文件及双向包含度（`reports/bio_vs_pmp.tsv`）。bio 的上传判断见 `bio/README.md`。",
           "- 一个文件对应几个 WikiPali 章节就有几行。", "",
           "## 统计", "", "| 上传顺序 | 行数 |", "|-|-|",
-          *[f"| {k}. {v} | {cnt[k]} |" for k, v in TIERS.items()], f"| 暂不能上传（WikiPali 无对应章节） | {cnt['无']} |", "",
+          *[f"| {k}. {v} | {cnt[k]} |" for k, v in TIERS.items()], f"| 暂不上传（同章节同版本重复） | {cnt['暂不上传']} |",
+          f"| 暂不能上传（WikiPali 无对应章节） | {cnt['无']} |", "",
           "## 版本", "",
           f"共 {len(vcnt)} 个版本（含“未知”）。归并版本名时去掉“မူ”和括注的册次、出版地，ဘာဋီ = ဘာသာဋီကာ，推测的版本（“X?”）算作 X，"
-          "“未知（相近：X）”算作未知。每个文件只算一次，归入它最靠前的一批（一个文件对应几个章节时，各章节的批次可能不同）。", "",
+          "“未知（相近：X）”算作未知。每个文件只算一次，归入它要上传的章节中最靠前的一批（一个文件对应几个章节时，各章节的批次可能不同）；"
+          "所有章节都因重复暂不上传的，计入“暂不上传（重复）”。", "",
           *vtab, "", *batches,
           "## 文件", "", *out, ""]
     (ROOT / "palimyanmarpitaka/README.md").write_text("\n".join(md), encoding="utf-8")
