@@ -42,6 +42,7 @@
   - bio **不全部**上传：与 WikiPali 现有文本或 palimyanmarpitaka 几乎相同的不传，其余上传，顺序与 palimyanmarpitaka 相同。质量优于 palimyanmarpitaka 的 bio（报告 5.6，`reports/bio_vs_pmp_choice.tsv` 建议取 bio：131、138、141、019）一律上传。
   - “几乎相同”：bio 被同章节全部 pmp 文件合起来包含 ≥ 0.90，或某个完成度 ≥ 50% 的 WikiPali channel 样本被该 bio 包含 ≥ 0.90（`upload_plan.py` 的 `NEAR_SAME`）。
 - palimyanmarpitaka → WikiPali nissaya 格式：`analysis/pmp_to_nissaya.py` 输出 `palimyanmarpitaka/NsyMd/<id>.md`（**提交**，约 1.2 GB）。格式与 WikiPali 现有 channel 相同：一行一个词条 `巴利= 释义။`，段号单独一行，段落间空一行；解说中的强调粗体写成 `**…**`，原文星号、反引号转义为 `\*`、`\``。页码（`[စာမျက်နှာ-N]`、`(နိဿယစာအုပ် စာမျက်နှာ N)`）默认原样保留，写成行内代码 `` `[စာမျက်နှာ-N]` ``：落在行内的（巴利词、释义、解说文字，包括词中间）一律原位嵌入，两边加空格；落在两行之间的单独一行；不插空行（原文被页码切开的满页正文段落直接相连，不补空格）（`--no-pages` 去掉）。不在 `<p>` 里的裸文本、漏写闭合标签的 `<h3>` 也已处理。`analysis/pmp_md_check.py` 核对 md 与 HTML：去掉 ၊（分隔符）后缅文字符逐字相同、页码个数与顺序相同、页码位置与原文完全相同（254,896 个全部同位）。释义为空的行（`ဘဂဝါ= `）约 18 万行，主要来自 Bhāsāṭīkā 根本（只注部分词）和发趣论的列表式本子（`mula_bi_07_*_sheet075`），推测是原书体例，未逐条核对。
+- 对齐上传：`analysis/nissaya_align.py`（`queue` / `run -j 3` / `align <pmp:id|bio:n>` / `check` / `show --chunk N` / `upload --channel X [--yes]`）。巴利原文按章取自 WikiPali（缓存 `work/align/pali/`，不提交），每块约 5000 个巴利字符，`claude -p` 只输出每句的起始行号（Sonnet，第 3 次重试起 Opus），脚本核对单调、md 非空行恰好覆盖一次、与稀有词锚点吻合 ≥ 0.7；中间结果在 `work/align/<来源>/<文件>/`（`chunks/` 每次调用的回答与提示词，`state.json`、`result.json`、`upload.json`、`qa.tsv`）。队列先 pmp 后 bio，按上传计划四级，同级 book 倒序（律藏在前）。`upload` 默认只 `--dry-run`。测试成本约 $0.18/块（约 500 行 md）。
 - WikiPali 部分 channel 名与文本不符（如增支根本 `sāsanāre` 实为 ဦးပညိဿရမူ），引用 channel 名前先查报告第 4.2 节。
 
 ## 文本格式差异（比对时必须先归一化）
