@@ -15,7 +15,7 @@ bio 不上传（报告 5.6 判定质量优于 palimyanmarpitaka 的 bio 例外�
   与 WikiPali 几乎相同：某个完成度 ≥ HALF 的 channel 样本被该 bio 文件包含 ≥ NEAR_SAME。
 输入：work/edition_state.json、reports/wikipali_nissaya_progress.tsv、reports/bio_vs_pmp_union.tsv、
      reports/bio_vs_pmp_choice.tsv（质量结论，写入备注）、work/wikipali/books.json
-输出：reports/upload_plan.tsv、reports/上传计划.md
+输出：reports/upload_plan.tsv、reports/上传计划.md、bio/README.md、palimyanmarpitaka/README.md
 用法：python3 -I analysis/edition_inventory.py && python3 -I analysis/bio_pmp_union.py && python3 -I analysis/upload_plan.py
 """
 import collections
@@ -205,6 +205,7 @@ def main():
     md += ["## bio 不上传", "", table(sorted(skipped, key=lambda r: (r["fid"], r["ent"]))), ""]
     (ROOT / "reports/上传计划.md").write_text("\n".join(md), encoding="utf-8")
     bio_readme(rows + skipped, union)
+    pmp_readme(rows)
     for (s, t), v in sorted(stat.items()):
         print(s, t, v)
     print("bio 不上传", len(skipped))
@@ -258,6 +259,61 @@ def bio_readme(rs, union):
           *[f"| {k}. {v} | {cnt[k]} |" for k, v in TIERS.items()], f"| 不上传 | {cnt['不上传']} |", "",
           "## 文件", "", *out, ""]
     (ROOT / "bio/README.md").write_text("\n".join(md), encoding="utf-8")
+
+
+def pmp_readme(rs):
+    """palimyanmarpitaka/README.md：每个文件的版本、与 WikiPali / bio 的比对结果、上传顺序"""
+    ed = {x["文件名"][4:-5]: x for x in tsv("palimyanmarpitaka/edition_table.tsv")}
+    bio_of = collections.defaultdict(list)
+    for x in tsv("reports/bio_vs_pmp.tsv"):
+        if x["名次"] == "1" and x["目标"].startswith("pmp/"):
+            bio_of[x["目标"][4:]].append(f"{x['bio']}（{x['bio⊂目标']} / {x['目标⊂bio']}）")
+    by = collections.defaultdict(list)
+    for r in rs:
+        if r["src"] == "palimyanmarpitaka":
+            by[r["fid"]].append(r)
+    head = ["文件", "书名", "版本", "版本依据", "WikiPali 章节", "WikiPali 最高完成度", "WikiPali 同版本完成度",
+            "与 WikiPali 最接近的 channel（包含度，完成度）", "对应 bio（bio⊂pmp / pmp⊂bio）", "上传顺序", "备注"]
+    out = ["| " + " | ".join(head) + " |", "|" + "|".join("-" for _ in head) + "|"]
+    cnt = collections.Counter()
+    for n, e in ed.items():                                     # 与 edition_table.tsv 同序
+        for r in sorted(by.get(n, []), key=lambda r: tuple(map(int, r["ent"].split(":")))) or [None]:
+            if r is None:
+                cnt["无"] += 1
+                cells = [n, e["书名（罗马）"], e["版本名称（罗马）"], e["版本依据"], "—", "", "", "", "、".join(bio_of.get(n, [])),
+                         "暂不能上传（WikiPali 无对应章节）", ""]
+            else:
+                cnt[r["tier"]] += 1
+                wp = r.get("wp")
+                cells = [n, e["书名（罗马）"], e["版本名称（罗马）"], e["版本依据"], r["ent"],
+                         "无" if r["cov"] < MIN_PROGRESS else f"{r['cov']:.2f}", f"{r['same_p']:.2f}" if r["same_p"] else "无同版本",
+                         f"{wp[1] or '（无名）'}（{wp[0]:.2f}，{wp[2]:.2f}）" if wp and wp[0] else "—",
+                         "、".join(bio_of.get(n, [])), f"{r['tier']}. {TIERS[r['tier']]}", r["note"]]
+            out.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
+    md = ["# palimyanmarpitaka：palimyanmarpitaka.blogspot.com 的缅文 nissaya", "",
+          "本文件由 `analysis/upload_plan.py` 生成，版本结论或比对结果变了要重跑（见 `reports/上传计划.md`）。", "",
+          "## 目录", "",
+          "| 路径 | 内容 |", "|-|-|",
+          "| `raw/<id>.html` | 全量下载的原始 HTML（2026-12-05，来源 `https://sayadawtejinda.github.io/tipitaka/data/<id>.html`），只读 |",
+          "| `NsyMd/<id>.md` | WikiPali nissaya 格式（`analysis/pmp_to_nissaya.py`，`analysis/pmp_md_check.py` 核对） |",
+          "| `nissaya_downloads.json` `nissaya_editions.json` | 书目；版本标签、巴利页范围 |",
+          "| `edition_table.tsv` | 文件版本表（`analysis/file_edition_tables.py`） |",
+          "| `质量评估.md` | 115:3、109:3 与 bio 的质量对比 |", "",
+          "无版本后缀的 id 是基础本（网站标签 မူလနိဿယ），`_sheetNNN`、`_bhurakyi` 等是带版本名的本子。"
+          "带版本本子有两种页码：`[စာမျက်နှာ-N]` 巴利原文页，`(နိဿယစာအုပ် စာမျက်နှာ N)` nissaya 纸本页。", "",
+          "## 上传原则", "",
+          "palimyanmarpitaka 全部对齐后上传，按以下顺序：", "",
+          *[f"{k}. {v}" for k, v in TIERS.items()], "",
+          f"- “WikiPali 没有这本书”：该章节没有完成度 ≥ {MIN_PROGRESS} 的缅文 nissaya channel。",
+          f"- 同版本：channel 推断版本与该文件同名（不含“X?”），或 channel 样本与同版本文件 8 字片段包含度 ≥ {COVER}。"
+          "WikiPali 完成度为一级章节缅文 nissaya channel 的完成度。",
+          f"- Bhāsāṭīkā 根本只注约 20–30% 的巴利句子，其 channel 完成度 ≥ {BHASA_MULA_FULL} 视为全本。",
+          "- “对应 bio”：以该文件为最相近目标的 bio 文件及双向包含度（`reports/bio_vs_pmp.tsv`）。bio 的上传判断见 `bio/README.md`。",
+          "- 一个文件对应几个 WikiPali 章节就有几行。", "",
+          "## 统计", "", "| 上传顺序 | 行数 |", "|-|-|",
+          *[f"| {k}. {v} | {cnt[k]} |" for k, v in TIERS.items()], f"| 暂不能上传（WikiPali 无对应章节） | {cnt['无']} |", "",
+          "## 文件", "", *out, ""]
+    (ROOT / "palimyanmarpitaka/README.md").write_text("\n".join(md), encoding="utf-8")
 
 
 if __name__ == "__main__":

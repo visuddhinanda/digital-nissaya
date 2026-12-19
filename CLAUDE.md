@@ -36,7 +36,7 @@
 - bio 与 palimyanmarpitaka 重复的书：默认以 palimyanmarpitaka 为底本，131、138、141、019 例外，取 bio（依据：同版本第三份录入作见证本投票，见报告 5.6 节和 `reports/bio_vs_pmp_choice.tsv`）。无论取哪一版，都用另一版补大段漏文。
 - 115:3（本生义注第六册 ဒန့်တိုင်，bio 125 / pmp `attha_ku_zat_06_sheet151–157`）、109:3（所行藏义注，bio 119 / pmp sheet150）的质量评估见 `palimyanmarpitaka/质量评估.md`：pmp 照 nissaya-app 098–104 这套印本录入，但补全了原书只写词尾的简写、改了巴利读法和拼写；bio 更贴近原书，有漏录和错字。
 - 文件版本表：`palimyanmarpitaka/edition_table.tsv`、`bio/edition_table.tsv`（序号、文件名、书名罗马化、版本名罗马化（去卷号）、版本依据：网站标签 / 截图确认 / 文本比对推测 / 相近未确认 / 未知），由 `analysis/file_edition_tables.py` 生成；这两个是原始目录里仅有的生成文件，版本结论变了要重跑。
-- 上传计划：`analysis/edition_inventory.py` → `analysis/bio_pmp_union.py`（bio 被同章节 pmp 合起来的包含度，约 5 分钟）→ `analysis/upload_plan.py` → `reports/上传计划.md`、`reports/upload_plan.tsv`、`bio/README.md`（每个 bio 文件的版本、与 WikiPali / pmp 的比对、上传优先级）。版本结论变了要重跑。
+- 上传计划：`analysis/edition_inventory.py` → `analysis/bio_pmp_union.py`（bio 被同章节 pmp 合起来的包含度，约 5 分钟）→ `analysis/upload_plan.py` → `reports/上传计划.md`、`reports/upload_plan.tsv`、`bio/README.md`、`palimyanmarpitaka/README.md`（每个文件的版本、比对结果、上传顺序）。版本结论变了要重跑。
 - **上传原则（用户决定，2026-12-19）**：
   - palimyanmarpitaka **全部**对齐后上传。顺序：① WikiPali 没有这本书 → ② 有这本书但没有这个版本 → ③ 有这个版本但完成度低 → ④ 其余。
   - bio **不全部**上传：与 WikiPali 现有文本或 palimyanmarpitaka 几乎相同的不传，其余上传，顺序与 palimyanmarpitaka 相同。质量优于 palimyanmarpitaka 的 bio（报告 5.6，`reports/bio_vs_pmp_choice.tsv` 建议取 bio：131、138、141、019）一律上传。
@@ -59,7 +59,7 @@
 
 ## 工作约定
 
-- 原始资料（`bio/`、`html-nissaya/`、`nissaya-app/`、`palimyanmarpitaka/`）只读（例外：`bio/NsyMd/`、`bio/README.md`、`palimyanmarpitaka/NsyMd/`、两个 `edition_table.tsv` 等生成文件）；脚本放 `analysis/`，中间结果放 `work/`（OCR、API 缓存），产出清单和报告放 `reports/`。
+- 原始资料（`bio/`、`html-nissaya/`、`nissaya-app/`、`palimyanmarpitaka/`）只读（例外：`bio/NsyMd/`、`bio/README.md`、`palimyanmarpitaka/NsyMd/`、`palimyanmarpitaka/README.md`、两个 `edition_table.tsv` 等生成文件）；脚本放 `analysis/`，中间结果放 `work/`（OCR、API 缓存），产出清单和报告放 `reports/`。
 - 判断版本时把 WikiPali 完成度也作为指标：WikiPali 某书完成度过低可能是录入不全，若 bio / palimyanmarpitaka 有同版本的 nissaya，可考虑用来补全。
 - Python 处理缅文时始终 `encoding="utf-8"`，并做 `unicodedata.normalize("NFC", …)`。
 - 查询 WikiPali 现有资源用本机 `wikipali` CLI（`books`、`versions`、`toc`、`channels` 等子命令），只读，不写入。
