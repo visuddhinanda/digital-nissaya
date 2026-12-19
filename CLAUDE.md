@@ -36,11 +36,11 @@
 - bio 与 palimyanmarpitaka 重复的书：默认以 palimyanmarpitaka 为底本，131、138、141、019 例外，取 bio（依据：同版本第三份录入作见证本投票，见报告 5.6 节和 `reports/bio_vs_pmp_choice.tsv`）。无论取哪一版，都用另一版补大段漏文。
 - 115:3（本生义注第六册 ဒန့်တိုင်，bio 125 / pmp `attha_ku_zat_06_sheet151–157`）、109:3（所行藏义注，bio 119 / pmp sheet150）的质量评估见 `palimyanmarpitaka/质量评估.md`：pmp 照 nissaya-app 098–104 这套印本录入，但补全了原书只写词尾的简写、改了巴利读法和拼写；bio 更贴近原书，有漏录和错字。
 - 文件版本表：`palimyanmarpitaka/edition_table.tsv`、`bio/edition_table.tsv`（序号、文件名、书名罗马化、版本名罗马化（去卷号）、版本依据：网站标签 / 截图确认 / 文本比对推测 / 相近未确认 / 未知），由 `analysis/file_edition_tables.py` 生成；这两个是原始目录里仅有的生成文件，版本结论变了要重跑。
-- 上传计划（三批：WikiPali 没有或完成度 <50% / 已有但版本不同 / 其他版本）：`analysis/edition_inventory.py` → `analysis/upload_plan.py` → `reports/上传计划.md`、`reports/upload_plan.tsv`。版本结论变了要重跑这两个脚本。
+- 上传计划：`analysis/edition_inventory.py` → `analysis/bio_pmp_union.py`（bio 被同章节 pmp 合起来的包含度，约 5 分钟）→ `analysis/upload_plan.py` → `reports/上传计划.md`、`reports/upload_plan.tsv`、`bio/README.md`（每个 bio 文件的版本、与 WikiPali / pmp 的比对、上传优先级）。版本结论变了要重跑。
 - **上传原则（用户决定，2026-12-19）**：
   - palimyanmarpitaka **全部**对齐后上传。顺序：① WikiPali 没有这本书 → ② 有这本书但没有这个版本 → ③ 有这个版本但完成度低 → ④ 其余。
   - bio **不全部**上传：与 WikiPali 现有文本或 palimyanmarpitaka 几乎相同的不传，其余上传，顺序与 palimyanmarpitaka 相同。
-  - 现有 `analysis/upload_plan.py` 的三批划分、bio/pmp 二选一还是旧规则，未按此更新。
+  - “几乎相同”：bio 被同章节全部 pmp 文件合起来包含 ≥ 0.90，或某个完成度 ≥ 50% 的 WikiPali channel 样本被该 bio 包含 ≥ 0.90（`upload_plan.py` 的 `NEAR_SAME`）。
 - palimyanmarpitaka → WikiPali nissaya 格式：`analysis/pmp_to_nissaya.py` 输出 `palimyanmarpitaka/NsyMd/<id>.md`（**提交**，约 1.2 GB）。格式与 WikiPali 现有 channel 相同：一行一个词条 `巴利= 释义။`，段号单独一行，段落间空一行；解说中的强调粗体写成 `**…**`，原文星号、反引号转义为 `\*`、`\``。页码（`[စာမျက်နှာ-N]`、`(နိဿယစာအုပ် စာမျက်နှာ N)`）默认原样保留，写成行内代码 `` `[စာမျက်နှာ-N]` ``：落在行内的（巴利词、释义、解说文字，包括词中间）一律原位嵌入，两边加空格；落在两行之间的单独一行；不插空行（原文被页码切开的满页正文段落直接相连，不补空格）（`--no-pages` 去掉）。不在 `<p>` 里的裸文本、漏写闭合标签的 `<h3>` 也已处理。`analysis/pmp_md_check.py` 核对 md 与 HTML：去掉 ၊（分隔符）后缅文字符逐字相同、页码个数与顺序相同、页码位置与原文完全相同（254,896 个全部同位）。释义为空的行（`ဘဂဝါ= `）约 18 万行，主要来自 Bhāsāṭīkā 根本（只注部分词）和发趣论的列表式本子（`mula_bi_07_*_sheet075`），推测是原书体例，未逐条核对。
 - WikiPali 部分 channel 名与文本不符（如增支根本 `sāsanāre` 实为 ဦးပညိဿရမူ），引用 channel 名前先查报告第 4.2 节。
 
@@ -59,7 +59,7 @@
 
 ## 工作约定
 
-- 原始资料（`bio/`、`html-nissaya/`、`nissaya-app/`、`palimyanmarpitaka/`）只读（例外：`bio/NsyMd/`、`palimyanmarpitaka/NsyMd/`、两个 `edition_table.tsv` 等生成文件）；脚本放 `analysis/`，中间结果放 `work/`（OCR、API 缓存），产出清单和报告放 `reports/`。
+- 原始资料（`bio/`、`html-nissaya/`、`nissaya-app/`、`palimyanmarpitaka/`）只读（例外：`bio/NsyMd/`、`bio/README.md`、`palimyanmarpitaka/NsyMd/`、两个 `edition_table.tsv` 等生成文件）；脚本放 `analysis/`，中间结果放 `work/`（OCR、API 缓存），产出清单和报告放 `reports/`。
 - 判断版本时把 WikiPali 完成度也作为指标：WikiPali 某书完成度过低可能是录入不全，若 bio / palimyanmarpitaka 有同版本的 nissaya，可考虑用来补全。
 - Python 处理缅文时始终 `encoding="utf-8"`，并做 `unicodedata.normalize("NFC", …)`。
 - 查询 WikiPali 现有资源用本机 `wikipali` CLI（`books`、`versions`、`toc`、`channels` 等子命令），只读，不写入。

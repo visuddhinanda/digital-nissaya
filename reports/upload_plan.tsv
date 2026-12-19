@@ -1,142 +1,645 @@
-批次	序号	book:para	书名	版本罗马化	缅文名	WikiPali覆盖度	WikiPali现有channel→版本	版本	版本依据	来源	底本	校对参考	备注
-1	1	10:2	Subodhālaṅkāro	bhāsāṭīkā-alaṅkā	သုဗောဓာလင်္ကာရော	0.00	无	ဘာသာဋီကာ-အလင်္ကာ	palimyanmarpitaka 标签	palimyanmarpitaka	annya_sadda_14_sheet418		
-1	2	13:2	Moggallānasuttapāṭho	abhayārāmamū	မောဂ္ဂလ္လာနသုတ္တပါဌော	0.00	无	အဘယာရာမမူ	palimyanmarpitaka 标签	palimyanmarpitaka	annya_sadda_03_sheet507		
-1	3	15:2	Saddanītippakaraṇaṃ (padamālā)	ūbudh	သဒ္ဒနီတိပ္ပကရဏံ (ပဒမာလာ)	0.00	无	ဦးဗုဓ်	palimyanmarpitaka 标签	palimyanmarpitaka	annya_sadda_07_sheet404、annya_sadda_07_sheet405		
-1	4	16:2	Saddanītippakaraṇaṃ (dhātumālā)	ūbudh	သဒ္ဒနီတိပ္ပကရဏံ (ဓာတုမာလာ)	0.00	无	ဦးဗုဓ်	palimyanmarpitaka 标签	palimyanmarpitaka	annya_sadda_08_sheet406、annya_sadda_08_sheet407		
-1	5	17:2	Padarūpasiddhi	bhāsāṭīkāmū	ပဒရူပသိဒ္ဓိ	0.00	无	ဘာသာဋီကာမူ	palimyanmarpitaka 标签	palimyanmarpitaka	annya_sadda_02_sheet362、annya_sadda_02_sheet363		
-1	6	69:3	Paṭṭhānapāḷi(Dutiyo bhāgo)	arhaṅnandamedhāmū	ပဋ္ဌာနပါဠိ (ဒု)	0.00	无	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_bi_07_02_sheet074		
-1	7	70:3	Paṭṭhānapāḷi(Tatiyo bhāgo)	arhaṅnandamedhāmū	ပဋ္ဌာနပါဠိ (တ)	0.00	无	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_bi_07_03_sheet075		
-1	8	71:3	Paṭṭhānapāḷi(Catuttho bhāgo)	arhaṅnandamedhāmū	ပဋ္ဌာနပါဠိ (စ)	0.00	无	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_bi_07_04_sheet075		
-1	9	72:3	Paṭṭhānapāḷi(Pañcamo bhāgo)	arhaṅnandamedhāmū	ပဋ္ဌာနပါဠိ (ပဉ္စ)	0.00	无	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_bi_07_05_sheet075		
-1	10	73:3	Dhammasaṅgaṇīpāḷi	thanoṅvanmū	ဓမ္မသင်္ဂဏီပါဠိ	0.15	Bhāsāṭīkā-ဘာသာဋီကာ 0.15→ဘာသာဋီကာ	ထနောင်းဝန်းမူ	palimyanmarpitaka 标签；释文对照 0.816	两者	mula_bi_01	bio 134、mula_bi_01_sheet062	WikiPali 只有 Bhāsāṭīkā 根本（只注 20–30%），补一个全注本；mula_bi_01/bio 134 大段漏文互补：bio 缺 36 段
-1	11	74:3	Vibhaṅgapāḷi	rājagurumū	ဝိဘင်္ဂပါဠိ	0.05	Bhāsāṭīkā-ဘာသာဋီကာ 0.05→ဘာသာဋီကာ	ရာဇဂုရုမူ	palimyanmarpitaka 标签；截图确认	两者	mula_bi_02	bio 135、mula_bi_02_sheet064	WikiPali 只有 Bhāsāṭīkā 根本（只注 20–30%），补一个全注本；mula_bi_02/bio 135 大段漏文互补：bio 缺 2 段
-1	12	75:3	Dhātukathāpāḷi	bhuṃkyomū	ဓာတုကထာပါဠိ	0.04	Bhāsāṭīkā-ဘာသာဋီကာ 0.04→ဘာသာဋီကာ	ဘုံကျော်မူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_bi_03_sheet066		WikiPali 只有 Bhāsāṭīkā 根本（只注 20–30%），补一个全注本
-1	13	76:3	Puggalapaññattipāḷi	bhuṃkyomū	ပုဂ္ဂလပညတ္တိပါဠိ	0.38（Bhāsāṭīkā 根本，视为全本）	Bhāsāṭīkā-ဘာသာဋီကာ 0.38（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	ဘုံကျော်မူ	palimyanmarpitaka 标签；全文比对	两者	mula_bi_04	bio 137、mula_bi_04_sheet066	WikiPali 只有 Bhāsāṭīkā 根本（只注 20–30%），补一个全注本
-1	14	77:3	Kathāvatthupāḷi	rājagurumū	ကထာဝတ္ထုပါဠိ	0.32（Bhāsāṭīkā 根本，视为全本）	Bhāsāṭīkā-ဘာသာဋီကာ 0.32（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	ရာဇဂုရုမူ	palimyanmarpitaka 标签；截图确认	两者	bio 138	mula_bi_05、mula_bi_05_sheet068	WikiPali 只有 Bhāsāṭīkā 根本（只注 20–30%），补一个全注本；bio 138 质量优于 mula_bi_05；mula_bi_05/bio 138 大段漏文互补：bio 缺 1 段；pmp 缺 1 段
-1	15	78:3	Yamakapāḷi (paṭhamo bhāgo)	arhaṅnandamedhāmū	ယမကပါဠိ (ပ)	0.00	无	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_bi_06_01_sheet070		
-1	16	79:3	Yamakapāḷi (dutiyo bhāgo)	arhaṅnandamedhāmū	ယမကပါဠိ (ဒု)	0.00	无	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_bi_06_02_sheet071		
-1	17	80:3	Yamakapāḷi (tatiyo bhāgo)	miuthimū	ယမကပါဠိ (တ)	0.00	无	မိုးထိမူ	全文比对	两者	bio 141	mula_bi_06_03	bio 141 质量优于 mula_bi_06_03；mula_bi_06_03/bio 141 大段漏文互补：bio 缺约 21934 字；pmp 缺约 670 字
-1	18	81:3	Paṭṭhānapāḷi(Paṭhamo bhāgo)	arhaṅnandamedhāmū	ပဋ္ဌာနပါဠိ (ပ)	0.00	无	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_bi_07_01_sheet072、mula_bi_07_01_sheet073、mula_bi_07_01_sheet074		
-1	19	83:3	Ekādasakanipātapāḷi	ūpaññissaramū	ဧကာဒသကနိပါတပါဠိ	0.49	sāsanāre-သာသနာရေး 0.49→ဦးပညိဿရမူ (ပဉ္စ)	ဦးပညိဿရမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_an_11_sheet035		补全 WikiPali 同版本 channel（sāsanāre-သာသနာရေး，0.49）
-1	20	93:3	(DN) Sīlakkhandhavaggapāḷi	neraṅmū	သီလက္ခန္ဓဝဂ္ဂပါဠိ	0.58（Bhāsāṭīkā 根本，视为全本）	Bhāsāṭīkā-ဘာသာဋီကာ 0.58（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	နေရင်းမူ	palimyanmarpitaka 标签；释文对照 0.782	两者	mula_di_01	bio 028、mula_di_01_sheet014	WikiPali 只有 Bhāsāṭīkā 根本（只注 20–30%），补一个全注本；mula_di_01/bio 028 大段漏文互补：bio 缺 2 段
-1	21	94:3	(DN) Mahāvaggapāḷi	neraṅmū	မဟာဝဂ္ဂပါဠိ(သုတ်)	0.28（Bhāsāṭīkā 根本，视为全本）	Bhāsāṭīkā-ဘာသာဋီကာ 0.28（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ; nissaya 0.00→版本未定	နေရင်းမူ	palimyanmarpitaka 标签；截图确认	两者	mula_di_02	bio 029、mula_di_02_sheet017、mula_di_02_sheet018	WikiPali 只有 Bhāsāṭīkā 根本（只注 20–30%），补一个全注本
-1	22	95:3	(DN) Pāthikavaggapāḷi	pakhukkūmū	ပါထိကဝဂ္ဂပါဠိ	0.26	Bhāsāṭīkā-ဘာသာဋီကာ 0.26→版本未定	ပခုက္ကူမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_di_03_pakhokku		
-1	23	105:3	(DN) Pāthikavaggaṭṭhakathā	bhāṭī	ပါထိကဝဂ္ဂဋ္ဌကထာ	0.39	Bhāsāṭīkā-ဘာသာဋီကာ 0.39→ဘာဋီ; similar nissaya 0.00→版本未定	ဘာဋီ	palimyanmarpitaka 标签	palimyanmarpitaka	attha_di_03_sheet111		补全 WikiPali 同版本 channel（Bhāsāṭīkā-ဘာသာဋီကာ，0.39）
-1	24	107:3	Apadāna-aṭṭhakathā	napasa(rankun)mū	အပဒါနအဋ္ဌကထာ (ပ)	0.44	Pāmokkha-ပါမောက္ခ 0.44→နပသ(ရန်ကုန်)မူ (ဒု)	နပသ(ရန်ကုန်)မူ	palimyanmarpitaka 标签	palimyanmarpitaka	attha_ku_11_sheet514、attha_ku_11_sheet515		补全 WikiPali 同版本 channel（Pāmokkha-ပါမောက္ခ，0.44）
-1	25	109:3	Cariyāpiṭaka-aṭṭhakathā	rhecharāto	စရိယာပိဋကအဋ္ဌကထာ	0.00	无	ရှေးဆရာတော်	20字片段 0.644；palimyanmarpitaka 标签	两者	bio 119	attha_ku_13_sheet150	
-1	26	112:4	Jātaka-aṭṭhakathā(Tatiyo bhāgo)	未知		0.00	无	未知	未匹配	bio	bio 122		
-1	27	115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	dantiuṅ	ဇာတကအဋ္ဌကထာ (ဆ)	0.21	နိဿယ 0.21→版本未定; danatiuna-ဒန့်တိုင် 0.12→ဒန့်တိုင်	ဒန့်တိုင်	20字片段 0.468；palimyanmarpitaka 标签	两者	bio 125	attha_ku_zat_06_sheet151、attha_ku_zat_06_sheet152、attha_ku_zat_06_sheet153、attha_ku_zat_06_sheet154、attha_ku_zat_06_sheet155、attha_ku_zat_06_sheet156、attha_ku_zat_06_sheet157	补全 WikiPali 同版本 channel（danatiuna-ဒန့်တိုင်，0.12）
-1	28	118:3	Mahāniddesa-aṭṭhakathā	未知		0.02	nissaya 0.02→မိုးထိမူ (ပ); nissaya 0.00→版本未定; similar nissaya 0.00→版本未定	未知	未匹配	bio	bio 127		
-1	29	119:3	Cūḷaniddesa-aṭṭhakathā	未知		0.00	无	未知	未匹配	bio	bio 128		
-1	30	124:3	Itivuttaka-aṭṭhakathā	miuthimū	ဣတိဝုတ္တကအဋ္ဌကထာ	0.47	miuthi-မိုးထိ 0.47→မိုးထိမူ (ပ)	မိုးထိမူ	palimyanmarpitaka 标签	palimyanmarpitaka	attha_ku_04_sheet139		补全 WikiPali 同版本 channel（miuthi-မိုးထိ，0.47）
-1	31	147:3	Jātakapāḷi(Dutiyo bhāgo)	miuthimū	ဇာတကပါဠိ (ဒု)	0.00	无	မိုးထိမူ	palimyanmarpitaka 标签；释文对照 0.838	两者	mula_ku_15	bio 097、mula_ku_15_sheet053	
-1	32	148:3	Jātakapāḷi(Paṭhamo bhāgo)	ñoṅkanmū	ဇာတကပါဠိ (ပ)	0.13	နိဿယ-1 0.13→ညောင်ကန်မူ (ပ); similar nissaya 0.00→版本未定	ညောင်ကန်မူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_ku_14_sheet050、mula_ku_14_sheet051		补全 WikiPali 同版本 channel（နိဿယ-1，0.13）
-1	33	149:3	Mahāniddesapāḷi	miuthimū	မဟာနိဒ္ဒေသပါဠိ	0.45	နိဿယ 0.45→မိုးထိမူ (ပ); miuthi-မိုးထိ 0.06→မိုးထိမူ (ပ); similar nissaya 0.00→版本未定	မိုးထိမူ	palimyanmarpitaka 标签；全文比对	两者	mula_ku_16	bio 098、mula_ku_16_sheet054、mula_ku_16_sheet055	补全 WikiPali 同版本 channel（နိဿယ，0.45）；mula_ku_16/bio 098 大段漏文互补：pmp 缺 2 段
-1	34	156:3	Dhammapadapāḷi	saṅgajāmū	ဓမ္မပဒပါဠိ	0.01	Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.01→版本未定	သင်္ဂဇာမူ	palimyanmarpitaka 标签；释文对照 0.878	两者	mula_ku_02	bio 084、mula_ku_02_sheet037	
-1	35	163:3	Therīgāthāpāḷi	miuthimū	ထေရီဂါထာပါဠိ	0.50	နိဿယ 0.50→မိုးထိမူ	မိုးထိမူ	palimyanmarpitaka 标签；截图确认	两者	mula_ku_09	bio 091、mula_ku_09_sheet044	补全 WikiPali 同版本 channel（နိဿယ，0.50）；mula_ku_09/bio 091 大段漏文互补：bio 缺 1 段；pmp 缺 1 段
-1	36	165:3	(MN)Majjhimapaṇṇāsapāḷi	sāsanāremū	မဇ္ဈိမပဏ္ဏာသပါဠိ	0.11	နိဿယ 0.11→သာသနာရေးမူ	သာသနာရေးမူ	palimyanmarpitaka 标签；释文对照 0.709	两者	mula_ma_02	bio 040、mula_ma_02_sheet024	补全 WikiPali 同版本 channel（နိဿယ，0.11）
-1	37	169:3	(SN)Khandhavaggo	sāsanāremū	ခန္ဓဝဂ္ဂသံယုတ္တပါဠိ	0.36	sāsanāre-သာသနာရေး 0.36→သာသနာရေးမူ	သာသနာရေးမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_sa_03_sheet028		补全 WikiPali 同版本 channel（sāsanāre-သာသနာရေး，0.36）
-1	38	178:2	Abhidhammatthasaṅgaho	bākarā	အဘိဓမ္မတ္ထသင်္ဂဟော	0.00	无	ဗားကရာ	palimyanmarpitaka 标签	palimyanmarpitaka	annya_bi_05_sheet352		
-1	39	187:3	(DN)Pāthikavaggaṭīkā	mahājeyyamaṅkyoṅ	ပါထိကဝဂ္ဂဋီကာ	0.00	无	မဟာဇေယျမင်းကျောင်း	palimyanmarpitaka 标签	palimyanmarpitaka	tika_di_03_sheet526		
-1	40	205:3	(SAD) Pārājika-ṭīkā	rhemū	သာရတ္ထဒီပနီဋီကာ (ဒု)	0.37	နိဿယ 0.37→ရှေးမူ	ရှေးမူ	palimyanmarpitaka 标签	palimyanmarpitaka	tika_vi_02_sheet529、tika_vi_02_sheet530、tika_vi_02_sheet531		补全 WikiPali 同版本 channel（နိဿယ，0.37）
-1	41	206:3	(SAD) Pācittiya-ṭīkā	未知	သာရတ္ထဒီပနီဋီကာ (တ)	0.02	နိဿယ 0.02→版本未定	未知	未匹配	bio	bio 014		补全 WikiPali 同版本 channel（နိဿယ，0.02）
-1	42	206:717	(SAD) Mahāvagga-ṭīkā	rhemū	သာရတ္ထဒီပနီဋီကာ (တ)	0.00	similar nissaya 0.00→版本未定	ရှေးမူ	palimyanmarpitaka 标签	palimyanmarpitaka	tika_vi_03_sheet532、tika_vi_03_sheet533		
-1	43	206:1753	(SAD) Cūḷavagga-ṭīkā	rhemū	သာရတ္ထဒီပနီဋီကာ (တ)	0.00	无	ရှေးမူ	palimyanmarpitaka 标签	palimyanmarpitaka	tika_vi_03_sheet532、tika_vi_03_sheet533		
-1	44	206:2154	(SAD) Parivāra-ṭīkā	rhemū	သာရတ္ထဒီပနီဋီကာ (တ)	0.00	无	ရှေးမူ	palimyanmarpitaka 标签	palimyanmarpitaka	tika_vi_03_sheet532、tika_vi_03_sheet533		
-1	45	207:3	Bhikkhupātimokkhapāḷi	bhāsāṭīkā	ဒွေမာတိကာ	0.01	similar nissaya 0.01→版本未定	ဘာသာဋီကာ	palimyanmarpitaka 标签	palimyanmarpitaka	annya_vi_01_01_bhasatika		
-1	46	207:524	Bhikkhunīpātimokkhapāḷi	bhāsāṭīkā	ဒွေမာတိကာ	0.00	无	ဘာသာဋီကာ	palimyanmarpitaka 标签	palimyanmarpitaka	annya_vi_01_01_bhasatika		
-1	47	213:3	(VN)Pārājikapāḷi	pakhukkūmū	ပါရာဇိကပါဠိ	0.51（Bhāsāṭīkā 根本，视为全本）	Bhāsāṭīkā-ဘာသာဋီကာ 0.37（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ; bhurākrī 0.51→ဘုရားကြီးမူ?; similar nissaya 0.00→版本未定	ပခုက္ကူမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_vi_01_pakhokku		WikiPali 只有 Bhāsāṭīkā 根本（只注 20–30%），补一个全注本
-1	48	214:3	(VN)Pācittiyapāḷi	bhurākrīmū	ပါစိတ္တိယပါဠိ	0.34（Bhāsāṭīkā 根本，视为全本）	Bhāsāṭīkā-ဘာသာဋီကာ 0.34（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	ဘုရားကြီးမူ	palimyanmarpitaka 标签；截图确认	两者	mula_vi_02	bio 002、mula_vi_02_bhurakyi	WikiPali 只有 Bhāsāṭīkā 根本（只注 20–30%），补一个全注本
-1	49	214:2162	(VN)Bhikkhunīvibhaṅgo	bhurākrīmū	ပါစိတ္တိယပါဠိ	0.01	Bhāsāṭīkā-ဘာသာဋီကာ 0.01→版本未定	ဘုရားကြီးမူ	palimyanmarpitaka 标签；截图确认	两者	mula_vi_02	bio 002、mula_vi_02_bhurakyi	
-1	50	215:3	(VN)Mahāvaggapāḷi	veyaṃbhuṃsāmū	မဟာဝဂ္ဂပါဠိ	0.18	Bhāsāṭīkā-ဘာသာဋီကာ 0.18→ဘာသာဋီကာ; နိဿယ-2 0.16→ဘာသာဋီကာ	ဝေယံဘုံသာမူ	palimyanmarpitaka 标签；截图确认	两者	mula_vi_03	bio 003、mula_vi_03_sheet006、mula_vi_03_sheet007	WikiPali 只有 Bhāsāṭīkā 根本（只注 20–30%），补一个全注本
-1	51	216:3	(VN)Cūḷavaggapāḷi	caṃkyoṅmū	စူဠဝဂ္ဂပါဠိ	0.30（Bhāsāṭīkā 根本，视为全本）	Bhāsāṭīkā-ဘာသာဋီကာ 0.30（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	စံကျောင်းမူ	palimyanmarpitaka 标签；截图确认	两者	mula_vi_04	bio 004、mula_vi_04_sheet009、mula_vi_04_sheet010	WikiPali 只有 Bhāsāṭīkā 根本（只注 20–30%），补一个全注本
-1	52	217:3	(VN)Parivārapāḷi	sacchimmū	ပရိဝါရပါဠိ	0.21（Bhāsāṭīkā 根本，视为全本）	Bhāsāṭīkā-ဘာသာဋီကာ 0.21（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	သစ်ဆိမ့်မူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_vi_05_sheet012		WikiPali 只有 Bhāsāṭīkā 根本（只注 20–30%），补一个全注本
-2	1	14:2	Kaccāyanabyākaraṇaṃ	bhāsāṭīkāmū	ကစ္စာယနဗျာကရဏံ	0.99	Janakābhivaṃsa-ဇနကာဘိဝံသ 0.99→အခြေပြု	ဘာသာဋီကာမူ	palimyanmarpitaka 标签	palimyanmarpitaka	annya_sadda_01_sheet355、annya_sadda_01_sheet356		
-2	2	82:3	Dasakanipātapāḷi	bākarāmū	ဒသကနိပါတပါဠိ	0.57	sāsanāre-သာသနာရေး 0.57→ဦးပညိဿရမူ (ပဉ္စ)	ဗားကရာမူ	palimyanmarpitaka 标签；全文比对	两者	mula_an_10	bio 073、mula_an_10_sheet518	mula_an_10/bio 073 大段漏文互补：bio 缺 1 段
-2	3	84:3	Ekakanipātapāḷi	bākarāmū	ဧကကနိပါတပါဠိ	0.58	sāsanāre-သာသနာရေး 0.58→ဦးပညိဿရမူ (ပ)	ဗားကရာမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_an_01_sheet516		
-2	4	85:3	Dukanipātapāḷi	bākarāmū	ဒုကနိပါတပါဠိ	0.60	sāsanāre-သာသနာရေး 0.60→ဦးပညိဿရမူ (ပ)	ဗားကရာမူ	palimyanmarpitaka 标签；全文比对	两者	mula_an_02	bio 065、mula_an_02_sheet516	
-2	5	86:3	Tikanipātapāḷi	bākarāmū	တိကနိပါတပါဠိ	0.64	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (ပ)	ဗားကရာမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_an_03_sheet516		
-2	6	87:3	Catukkanipātapāḷi	bākarāmū	စတုက္ကနိပါတပါဠိ	0.53	sāsanāre-သာသနာရေး 0.53→ဦးပညိဿရမူ (ဒု)	ဗားကရာမူ	palimyanmarpitaka 标签；释文对照 0.749	两者	mula_an_04	bio 067、mula_an_04_sheet516	
-2	7	88:3	Pañcakanipātapāḷi	bākarāmū	ပဉ္စကနိပါတပါဠိ	0.64	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (တ)	ဗားကရာမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_an_05_sheet517		
-2	8	89:3	Chakkanipātapāḷi	bākarāmū	ဆက္ကနိပါတပါဠိ	0.64	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (တ)	ဗားကရာမူ	palimyanmarpitaka 标签；释文对照 0.75	两者	mula_an_06	bio 069、mula_an_06_sheet517	
-2	9	90:3	Sattakanipātapāḷi	bākarāmū	သတ္တကနိပါတပါဠိ	0.72	sāsanāre-သာသနာရေး 0.72→ဦးပညိဿရမူ (စ)	ဗားကရာမူ	palimyanmarpitaka 标签；释文对照 0.781	两者	mula_an_07	bio 070、mula_an_07_sheet517	
-2	10	91:3	Aṭṭhakanipātapāḷi	bākarāmū	အဋ္ဌကနိပါတပါဠိ	0.63	sāsanāre-သာသနာရေး 0.63→ဦးပညိဿရမူ (စ)	ဗားကရာမူ	palimyanmarpitaka 标签；全文比对	两者	mula_an_08	bio 071、mula_an_08_sheet518	
-2	11	92:3	Navakanipātapāḷi	bākarāmū	နဝကနိပါတပါဠိ	0.69	sāsanāre-သာသနာရေး 0.69→ဦးပညိဿရမူ (ပဉ္စ)	ဗားကရာမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_an_09_sheet518		
-2	12	96:4	Dhammasaṅgaṇī-aṭṭhakathā	prañmū	ဓမ္မသင်္ဂဏီအဋ္ဌကထာ	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (စ); နိဿယ 0.28→ပြည်မူ (ပ)	ပြည်မူ	palimyanmarpitaka 标签	palimyanmarpitaka	attha_bi_01_sheet173、attha_bi_01_sheet174、attha_bi_01_sheet175		补全 WikiPali 同版本 channel（နိဿယ，0.28）
-2	13	103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	pakhukkūmū	သီလက္ခန္ဓဝဂ္ဂဋ္ဌကထာ	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီမူ (ပ)	ပခုက္ကူမူ	palimyanmarpitaka 标签	palimyanmarpitaka	attha_di_01_sheet097、attha_di_01_sheet098		
-2	14	104:3	(DN) Mahāvaggaṭṭhakathā	pakhukkūmū	မဟာဝဂ္ဂဋ္ဌကထာ	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီမူ (ဒု); similar nissaya 0.00→版本未定	ပခုက္ကူမူ	palimyanmarpitaka 标签	palimyanmarpitaka	attha_di_02_sheet105、attha_di_02_sheet106		
-2	15	108:3	Buddhavaṃsa-aṭṭhakathā	buddhavasaaṭṭhakathā nissayamū	ဗုဒ္ဓဝံသအဋ္ဌကထာ	0.90	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.90→မဟာဇေယျမင်းကျောင်း	ဗုဒ္ဓဝသအဋ္ဌကထာ နိဿယမူ	palimyanmarpitaka 标签	palimyanmarpitaka	attha_ku_12_sheet335		
-2	16	110:4	Jātaka-aṭṭhakathā(Paṭhamo bhāgo)	jayavatīmū	ဇာတကအဋ္ဌကထာ (ပ)	0.99	Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.99→版本未定	ဇယဝတီမူ	palimyanmarpitaka 标签	palimyanmarpitaka	attha_ku_zat_01_sheet337		
-2	17	111:3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	mahājeyyamaṅkyoṅ	ဇာတကအဋ္ဌကထာ (ဒု)	0.60	ပါမောက္ခ(待修改) 0.60→版本未定; Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.39→မဟာဇေယျမင်းကျောင်း; similar nissaya 0.00→版本未定	မဟာဇေယျမင်းကျောင်း	palimyanmarpitaka 标签	palimyanmarpitaka	attha_ku_zat_02_sheet510		补全 WikiPali 同版本 channel（Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ，0.39）
-2	18	113:5312	Jātaka-aṭṭhakathā(Pañcamo bhāgo 16)	napasa	ဇာတကအဋ္ဌကထာ (ပဉ္စ)	0.95	Kesara-ကေသရ 0.95→版本未定	နပသ	palimyanmarpitaka 标签	palimyanmarpitaka	attha_ku_zat_05_sheet513		
-2	19	128:3	Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)	未知	ထေရဂါထာအဋ္ဌကထာ (ပ)	0.89	miuthi-မိုးထိ 0.89→မိုးထိ	未知	未匹配	bio	bio 113		
-2	20	129:3	Theragāthā-aṭṭhakathā(Dutiyo bhāgo)	未知	ထေရဂါထာအဋ္ဌကထာ (ဒု)	0.95	miuthi-မိုးထိ 0.95→မိုးထိမူ (တ)	未知	未匹配	bio	bio 114		
-2	21	138:3	Pārājikakaṇḍa-aṭṭhakathā	maūmū	ပါရာဇိကကဏ္ဍအဋ္ဌကထာ (ပ)	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီမူ (တ)	မအူမူ	palimyanmarpitaka 标签	palimyanmarpitaka	attha_vi_01_01_sheet076、attha_vi_01_01_sheet077、attha_vi_01_01_sheet080、attha_vi_01_02_sheet081		
-2	22	140:3	(SP) Mahāvagga-aṭṭhakathā	maū	မဟာဝဂ္ဂအဋ္ဌကထာ	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (ပ)	မအူ	palimyanmarpitaka 标签	palimyanmarpitaka	attha_vi_03_sheet086		
-2	23	151:3	Paṭisambhidāmaggapāḷi	未知（相近：sāsanāremū）	ပဋိသမ္ဘိဒါမဂ္ဂပါဠိ	0.64	နိဿယ 0.64→သာသနာရေးမူ; nissaya 0.00→版本未定	未知（相近：သာသနာရေးမူ）	释文对照 0.678（相近）	两者	mula_ku_18	bio 100	mula_ku_18/bio 100 大段漏文互补：bio 缺约 17142 字；pmp 缺约 864 字
-2	24	152:3	Milindapañhapāḷi	miuthimū	မိလိန္ဒပဉှပါဠိ	0.87	နိဿယ 0.87→အာဒိစ္စဝံသမူ	မိုးထိမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_ku_19_sheet058、mula_ku_19_sheet059		
-2	25	157:3	Udānapāḷi	miuthimū	ဥဒါနပါဠိ	0.85	miuthi-မိုးထိ 0.85→သဇ္ဇနောဒယ	မိုးထိမူ	palimyanmarpitaka 标签；截图确认	两者	mula_ku_03	bio 085、mula_ku_03_sheet038	mula_ku_03/bio 085 大段漏文互补：bio 缺 1 段
-2	26	158:3	Itivuttakapāḷi	miuthimū	ဣတိဝုတ္တကပါဠိ	0.69	နိဿယ 0.69→သဇ္ဇနောဒယ	မိုးထိမူ	20字片段 0.443；palimyanmarpitaka 标签；全文比对	两者	mula_ku_04	bio 086、mula_ku_04_sheet039	
-2	27	159:3	Suttanipātapāḷi	sajjanodaya	သုတ္တနိပါတပါဠိ	0.58	နိဿယ 0.58→မိုးထိမူ; similar nissaya 0.00→版本未定	သဇ္ဇနောဒယ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_ku_05_sheet521		
-2	28	164:3	(MN)Mūlapaṇṇāsapāḷi	未知	မူလပဏ္ဏာသပါဠိ	0.61	Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.61→သာသနာရေးမူ; miuthi-မိုးထိ 0.01→သာသနာရေးမူ?	未知	释文对照 0.43（不同）	两者	mula_ma_01	bio 039	mula_ma_01/bio 039 大段漏文互补：bio 缺约 3896 字；pmp 缺约 1264 字
-2	29	166:3	(MN)Uparipaṇṇāsapāḷi	未知	ဥပရိပဏ္ဏာသပါဠိ	0.58	sāsanāre-သာသနာရေး 0.58→သာသနာရေးမူ	未知	释文对照 0.515（不同）	两者	mula_ma_03	bio 041	mula_ma_03/bio 041 大段漏文互补：bio 缺约 583 字
-2	30	167:3	(SN)Sagāthāvaggo	未知（相近：sāsanāremū）	သဂါထာဝဂ္ဂသံယုတ္တပါဠိ	0.51	နိဿယ 0.51→သာသနာရေးမူ	未知（相近：သာသနာရေးမူ）	释文对照 0.593（相近）	两者	mula_sa_01	bio 049	mula_sa_01/bio 049 大段漏文互补：bio 缺约 744 字
-2	31	168:3	(SN)Nidānavaggo	未知	နိဒါနဝဂ္ဂသံယုတ္တပါဠိ	0.64	sāsanāre-သာသနာရေး 0.64→သာသနာရေးမူ	未知	释文对照 0.415（不同）	两者	mula_sa_02	bio 050	mula_sa_02/bio 050 大段漏文互补：bio 缺约 1411 字
-2	32	170:3	(SN)Saḷāyatanavaggo	未知（相近：sāsanāremū）	သဠာယတနဝဂ္ဂသံယုတ္တပါဠိ	0.55	sāsanāre-သာသနာရေး 0.55→သာသနာရေးမူ	未知（相近：သာသနာရေးမူ）	释文对照 0.566（相近）	两者	mula_sa_04	bio 052	mula_sa_04/bio 052 大段漏文互补：bio 缺约 2189 字
-2	33	171:3	(SN)Mahāvaggo	未知（相近：sāsanāremū）	မဟာဝဂ္ဂသံယုတ္တပါဠိ	0.63	sāsanāre-သာသနာရေး 0.63→သာသနာရေးမူ	未知（相近：သာသနာရေးမူ）	释文对照 0.646（相近）	两者	mula_sa_05	bio 053	mula_sa_05/bio 053 大段漏文互补：bio 缺约 5307 字；pmp 缺约 1963 字
-2	34	172:3	Dhammasaṅgaṇī-mūlaṭīkā	gūkrī	ဓမ္မသင်္ဂဏီမူလဋီကာ	0.77	Bhāsāṭīkā-ဘာသာဋီကာ 0.77→ဘာဋီမူ (ဒု); similar nissaya 0.00→版本未定	ဂူကြီး	palimyanmarpitaka 标签	palimyanmarpitaka	tika_bi_01_sheet328、tika_bi_01_sheet329		
-2	35	173:3	Vibhaṅga-mūlaṭīkā	gūkrī	ဝိဘင်္ဂမူလဋီကာ (ပ)	0.81	Bhāsāṭīkā-ဘာသာဋီကာ 0.81→ဘာဋီမူ (ဒု)	ဂူကြီး	palimyanmarpitaka 标签	palimyanmarpitaka	tika_bi_02_01_sheet330、tika_bi_02_01_sheet331		
-2	36	174:4	Dhātukathāpakaraṇa-mūlaṭīkā	gūkrī	ပဉ္စပကရဏမူလဋီကာ	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	ဂူကြီး	palimyanmarpitaka 标签	palimyanmarpitaka	tika_bi_03_sheet332、tika_bi_03_sheet333		
-2	37	174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	gūkrī	ပဉ္စပကရဏမူလဋီကာ	0.99	Bhāsāṭīkā-ဘာသာဋီကာ 0.99→ဘာဋီ	ဂူကြီး	palimyanmarpitaka 标签	palimyanmarpitaka	tika_bi_03_sheet332、tika_bi_03_sheet333		
-2	38	174:201	Kathāvatthupakaraṇa-mūlaṭīkā	gūkrī	ပဉ္စပကရဏမူလဋီကာ	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	ဂူကြီး	palimyanmarpitaka 标签	palimyanmarpitaka	tika_bi_03_sheet332、tika_bi_03_sheet333		
-2	39	174:865	Yamakapakaraṇa-mūlaṭīkā	gūkrī	ပဉ္စပကရဏမူလဋီကာ	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီ	ဂူကြီး	palimyanmarpitaka 标签	palimyanmarpitaka	tika_bi_03_sheet332、tika_bi_03_sheet333		
-2	40	174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	gūkrī	ပဉ္စပကရဏမူလဋီကာ	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ; similar nissaya 0.01→版本未定; nissaya 0.01→版本未定	ဂူကြီး	palimyanmarpitaka 标签	palimyanmarpitaka	tika_bi_03_sheet332、tika_bi_03_sheet333		
-2	41	178:875	Abhidhammatthavibhāvinīṭīkā	medinī	အဘိဓမ္မတ္ထဝိဘာဝိနီဋီကာ	0.96	နိဿယ 0.96→版本未定	မေဒိနီ	palimyanmarpitaka 标签	palimyanmarpitaka	annya_bi_06_sheet538、annya_bi_06_sheet539		
-2	42	204:3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	rhemū	သာရတ္ထဒီပနီဋီကာ (ပ)	0.63	နိဿယ 0.63→版本未定	ရှေးမူ	palimyanmarpitaka 标签	palimyanmarpitaka	tika_vi_01_sheet527、tika_vi_01_sheet528、tika_vi_01_sheet534		
-2	43	208:3	Vinayasaṅgaha-aṭṭhakathā	malhiuṅcharātomū	ဝိနယသင်္ဂဟအဋ္ဌကထာ	0.92	malhiuငacharātoa 0.92→版本未定	မလှိုင်ဆရာတော်မူ	palimyanmarpitaka 标签	palimyanmarpitaka	annya_vi_02_sheet095、annya_vi_02_sheet096		
-3	1	17:2	Padarūpasiddhi	cañrhaṅ	ပဒရူပသိဒ္ဓိ	0.00	无	စည်ရှင်	palimyanmarpitaka 标签	palimyanmarpitaka	annya_sadda_02_sheet506		
-3	2	72:3	Paṭṭhānapāḷi(Pañcamo bhāgo)	未知	ပဋ္ဌာနပါဠိ (ပဉ္စ)	0.00	无	未知	释文对照 0.485（不同）	bio	bio 144		
-3	3	73:3	Dhammasaṅgaṇīpāḷi	bhāsāṭīkā	ဓမ္မသင်္ဂဏီပါဠိ	0.15	Bhāsāṭīkā-ဘာသာဋီကာ 0.15→ဘာသာဋီကာ	ဘာသာဋီကာ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_bi_01_bhasatika		补全 WikiPali 同版本 channel（Bhāsāṭīkā-ဘာသာဋီကာ，0.15）
-3	4	74:3	Vibhaṅgapāḷi	bhāsāṭīkā	ဝိဘင်္ဂပါဠိ	0.05	Bhāsāṭīkā-ဘာသာဋီကာ 0.05→ဘာသာဋီကာ	ဘာသာဋီကာ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_bi_02_bhasatika		补全 WikiPali 同版本 channel（Bhāsāṭīkā-ဘာသာဋီကာ，0.05）
-3	5	75:3	Dhātukathāpāḷi	bhāsāṭīkā	ဓာတုကထာပါဠိ	0.04	Bhāsāṭīkā-ဘာသာဋီကာ 0.04→ဘာသာဋီကာ	ဘာသာဋီကာ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_bi_03_bhasatika		补全 WikiPali 同版本 channel（Bhāsāṭīkā-ဘာသာဋီကာ，0.04）
-3	6	75:3	Dhātukathāpāḷi	未知（相近：bhuṃkyomū）	ဓာတုကထာပါဠိ	0.04	Bhāsāṭīkā-ဘာသာဋီကာ 0.04→ဘာသာဋီကာ	未知（相近：ဘုံကျော်မူ）	释文对照 0.63（相近）；释文对照 0.658（相近）	两者	mula_bi_03	bio 136	
-3	7	78:3	Yamakapāḷi (paṭhamo bhāgo)	未知	ယမကပါဠိ (ပ)	0.00	无	未知	释文对照 0.321（不同）；释文对照 0.392（不同）	两者	mula_bi_06_01	bio 139	
-3	8	79:3	Yamakapāḷi (dutiyo bhāgo)	未知	ယမကပါဠိ (ဒု)	0.00	无	未知	未匹配；释文对照 0.413（不同）	两者	mula_bi_06_02	bio 140	
-3	9	80:3	Yamakapāḷi (tatiyo bhāgo)	arhaṅnandamedhāmū	ယမကပါဠိ (တ)	0.00	无	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_bi_06_03_sheet071		
-3	10	81:3	Paṭṭhānapāḷi(Paṭhamo bhāgo)	未知	ပဋ္ဌာနပါဠိ (ပ)	0.00	无	未知	释文对照 0.42（不同）	bio	bio 142		
-3	11	83:3	Ekādasakanipātapāḷi	bākarāmū	ဧကာဒသကနိပါတပါဠိ	0.49	sāsanāre-သာသနာရေး 0.49→ဦးပညိဿရမူ (ပဉ္စ)	ဗားကရာမူ	palimyanmarpitaka 标签；全文比对	两者	mula_an_11	bio 074、mula_an_11_sheet518	mula_an_11/bio 074 大段漏文互补：bio 缺 1 段
-3	12	84:3	Ekakanipātapāḷi	未知	ဧကကနိပါတပါဠိ	0.58	sāsanāre-သာသနာရေး 0.58→ဦးပညိဿရမူ (ပ)	未知	释文对照 0.47（不同）	两者	mula_an_01	bio 064	mula_an_01/bio 064 大段漏文互补：bio 缺约 233 字
-3	13	86:3	Tikanipātapāḷi	未知（相近：bākarāmū）	တိကနိပါတပါဠိ	0.64	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (ပ)	未知（相近：ဗားကရာမူ）	释文对照 0.603（相近）	两者	mula_an_03	bio 066	mula_an_03/bio 066 大段漏文互补：bio 缺约 13686 字；pmp 缺约 2475 字
-3	14	88:3	Pañcakanipātapāḷi	未知（相近：bākarāmū）	ပဉ္စကနိပါတပါဠိ	0.64	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (တ)	未知（相近：ဗားကရာမူ）	释文对照 0.597（相近）	两者	mula_an_05	bio 068	mula_an_05/bio 068 大段漏文互补：bio 缺约 2216 字
-3	15	92:3	Navakanipātapāḷi	未知（相近：bākarāmū）	နဝကနိပါတပါဠိ	0.69	sāsanāre-သာသနာရေး 0.69→ဦးပညိဿရမူ (ပဉ္စ)	未知（相近：ဗားကရာမူ）	释文对照 0.634（相近）	两者	mula_an_09	bio 072	mula_an_09/bio 072 大段漏文互补：bio 缺约 404 字；pmp 缺约 416 字
-3	16	93:3	(DN) Sīlakkhandhavaggapāḷi	pakhukkūmū	သီလက္ခန္ဓဝဂ္ဂပါဠိ	0.58（Bhāsāṭīkā 根本，视为全本）	Bhāsāṭīkā-ဘာသာဋီကာ 0.58（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	ပခုက္ကူမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_di_01_pakhokku		
-3	17	94:3	(DN) Mahāvaggapāḷi	pakhukkūmū	မဟာဝဂ္ဂပါဠိ(သုတ်)	0.28（Bhāsāṭīkā 根本，视为全本）	Bhāsāṭīkā-ဘာသာဋီကာ 0.28（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ; nissaya 0.00→版本未定	ပခုက္ကူမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_di_02_pakhokku		
-3	18	95:3	(DN) Pāthikavaggapāḷi	neraṅmū	ပါထိကဝဂ္ဂပါဠိ	0.26	Bhāsāṭīkā-ဘာသာဋီကာ 0.26→版本未定	နေရင်းမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_di_03_sheet022		
-3	19	95:3	(DN) Pāthikavaggapāḷi	未知	ပါထိကဝဂ္ဂပါဠိ	0.26	Bhāsāṭīkā-ဘာသာဋီကာ 0.26→版本未定	未知	释文对照 0.448（不同）	两者	mula_di_03	bio 030	mula_di_03/bio 030 大段漏文互补：bio 缺约 1001 字；pmp 缺约 1569 字
-3	20	103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	neraṅmū	သီလက္ခန္ဓဝဂ္ဂဋ္ဌကထာ	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီမူ (ပ)	နေရင်းမူ	palimyanmarpitaka 标签	palimyanmarpitaka	attha_di_01_sheet099、attha_di_01_sheet100		
-3	21	105:3	(DN) Pāthikavaggaṭṭhakathā	pakhukkū	ပါထိကဝဂ္ဂဋ္ဌကထာ	0.39	Bhāsāṭīkā-ဘာသာဋီကာ 0.39→ဘာဋီ; similar nissaya 0.00→版本未定	ပခုက္ကူ	palimyanmarpitaka 标签	palimyanmarpitaka	attha_di_03_sheet110		
-3	22	105:3	(DN) Pāthikavaggaṭṭhakathā	未知（相近：bhāṭī）	ပါထိကဝဂ္ဂဋ္ဌကထာ	0.39	Bhāsāṭīkā-ဘာသာဋီကာ 0.39→ဘာဋီ; similar nissaya 0.00→版本未定	未知（相近：ဘာဋီ）	截图存疑	两者	attha_di_03	bio 033	attha_di_03/bio 033 大段漏文互补：bio 缺约 975 字；pmp 缺约 974 字
-3	23	107:3	Apadāna-aṭṭhakathā	未知	အပဒါနအဋ္ဌကထာ (ပ)	0.44	Pāmokkha-ပါမောက္ခ 0.44→နပသ(ရန်ကုန်)မူ (ဒု)	未知	截图与全文均未确认	两者	attha_ku_10、attha_ku_11	bio 116、bio 117	attha_ku_10/bio 116 大段漏文互补：bio 缺约 5335 字；attha_ku_11/bio 117 大段漏文互补：bio 缺约 17133 字
-3	24	108:3	Buddhavaṃsa-aṭṭhakathā	未知（相近：mahājeyyamaṅkyoṅ）	ဗုဒ္ဓဝံသအဋ္ဌကထာ	0.90	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.90→မဟာဇေယျမင်းကျောင်း	未知（相近：မဟာဇေယျမင်းကျောင်း）	释文对照 0.653（相近）	palimyanmarpitaka	attha_ku_12		
-3	25	108:3	Buddhavaṃsa-aṭṭhakathā	未知	ဗုဒ္ဓဝံသအဋ္ဌကထာ	0.90	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.90→မဟာဇေယျမင်းကျောင်း	未知	未匹配	bio	bio 118		
-3	26	110:4	Jātaka-aṭṭhakathā(Paṭhamo bhāgo)	未知	ဇာတကအဋ္ဌကထာ (ပ)	0.99	Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.99→版本未定	未知	未匹配	bio	bio 120		
-3	27	111:3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	未知	ဇာတကအဋ္ဌကထာ (ဒု)	0.60	ပါမောက္ခ(待修改) 0.60→版本未定; Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.39→မဟာဇေယျမင်းကျောင်း; similar nissaya 0.00→版本未定	未知	未匹配	bio	bio 121		
-3	28	148:3	Jātakapāḷi(Paṭhamo bhāgo)	miuthimū	ဇာတကပါဠိ (ပ)	0.13	နိဿယ-1 0.13→ညောင်ကန်မူ (ပ); similar nissaya 0.00→版本未定	မိုးထိမူ	palimyanmarpitaka 标签；截图确认	两者	mula_ku_14	bio 096、mula_ku_14_sheet052	
-3	29	152:3	Milindapañhapāḷi	未知	မိလိန္ဒပဉှပါဠိ	0.87	နိဿယ 0.87→အာဒိစ္စဝံသမူ	未知	释文对照 0.397（不同）	两者	mula_ku_19	bio 101	mula_ku_19/bio 101 大段漏文互补：bio 缺约 1448 字；pmp 缺约 3212 字
-3	30	156:3	Dhammapadapāḷi	pankuṃ	ဓမ္မပဒပါဠိ	0.01	Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.01→版本未定	ပန်းကုံး	palimyanmarpitaka 标签	palimyanmarpitaka	mula_ku_02_sheet523		
-3	31	169:3	(SN)Khandhavaggo	未知	ခန္ဓဝဂ္ဂသံယုတ္တပါဠိ	0.36	sāsanāre-သာသနာရေး 0.36→သာသနာရေးမူ	未知	释文对照 0.472（不同）	两者	mula_sa_03	bio 051	mula_sa_03/bio 051 大段漏文互补：bio 缺约 3758 字
-3	32	172:3	Dhammasaṅgaṇī-mūlaṭīkā	krākhaṃ	ဓမ္မသင်္ဂဏီမူလဋီကာ	0.77	Bhāsāṭīkā-ဘာသာဋီကာ 0.77→ဘာဋီမူ (ဒု); similar nissaya 0.00→版本未定	ကြာခံ	palimyanmarpitaka 标签	palimyanmarpitaka	tika_bi_01_sheet535		
-3	33	174:4	Dhātukathāpakaraṇa-mūlaṭīkā	krākhaṃ	ပဉ္စပကရဏမူလဋီကာ	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	ကြာခံ	palimyanmarpitaka 标签	palimyanmarpitaka	tika_bi_03_sheet536		
-3	34	174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	krākhaṃ	ပဉ္စပကရဏမူလဋီကာ	0.99	Bhāsāṭīkā-ဘာသာဋီကာ 0.99→ဘာဋီ	ကြာခံ	palimyanmarpitaka 标签	palimyanmarpitaka	tika_bi_03_sheet536		
-3	35	174:201	Kathāvatthupakaraṇa-mūlaṭīkā	krākhaṃ	ပဉ္စပကရဏမူလဋီကာ	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	ကြာခံ	palimyanmarpitaka 标签	palimyanmarpitaka	tika_bi_03_sheet536		
-3	36	174:865	Yamakapakaraṇa-mūlaṭīkā	krākhaṃ	ပဉ္စပကရဏမူလဋီကာ	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီ	ကြာခံ	palimyanmarpitaka 标签	palimyanmarpitaka	tika_bi_03_sheet536		
-3	37	174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	krākhaṃ	ပဉ္စပကရဏမူလဋီကာ	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ; similar nissaya 0.01→版本未定; nissaya 0.01→版本未定	ကြာခံ	palimyanmarpitaka 标签	palimyanmarpitaka	tika_bi_03_sheet536		
-3	38	178:2	Abhidhammatthasaṅgaho	akhrepru	အဘိဓမ္မတ္ထသင်္ဂဟော	0.00	无	အခြေပြု	palimyanmarpitaka 标签	palimyanmarpitaka	annya_bi_05_sheet353		
-3	39	178:2	Abhidhammatthasaṅgaho	bhāsāṭīkā	အဘိဓမ္မတ္ထသင်္ဂဟော	0.00	无	ဘာသာဋီကာ	palimyanmarpitaka 标签	palimyanmarpitaka	annya_bi_05_bhasatika		
-3	40	204:3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	未知	သာရတ္ထဒီပနီဋီကာ (ပ)	0.63	နိဿယ 0.63→版本未定	未知	截图与全文均未确认	palimyanmarpitaka	tika_vi_01		
-3	41	205:3	(SAD) Pārājika-ṭīkā	未知	သာရတ္ထဒီပနီဋီကာ (ဒု)	0.37	နိဿယ 0.37→ရှေးမူ	未知	释文对照 0.354（不同）	bio	bio 013		
-3	42	206:3	(SAD) Pācittiya-ṭīkā	rhemū	သာရတ္ထဒီပနီဋီကာ (တ)	0.02	နိဿယ 0.02→版本未定	ရှေးမူ	palimyanmarpitaka 标签	palimyanmarpitaka	tika_vi_03_sheet532、tika_vi_03_sheet533		
-3	43	213:3	(VN)Pārājikapāḷi	bhurākrīmū	ပါရာဇိကပါဠိ	0.51（Bhāsāṭīkā 根本，视为全本）	Bhāsāṭīkā-ဘာသာဋီကာ 0.37（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ; bhurākrī 0.51→ဘုရားကြီးမူ?; similar nissaya 0.00→版本未定	ဘုရားကြီးမူ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_vi_01_bhurakyi		
-3	44	214:2162	(VN)Bhikkhunīvibhaṅgo	bhāsāṭīkā	ပါစိတ္တိယပါဠိ	0.01	Bhāsāṭīkā-ဘာသာဋီကာ 0.01→版本未定	ဘာသာဋီကာ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_vi_02_bhasatika		
-3	45	215:3	(VN)Mahāvaggapāḷi	bhāsāṭīkā	မဟာဝဂ္ဂပါဠိ	0.18	Bhāsāṭīkā-ဘာသာဋီကာ 0.18→ဘာသာဋီကာ; နိဿယ-2 0.16→ဘာသာဋီကာ	ဘာသာဋီကာ	palimyanmarpitaka 标签	palimyanmarpitaka	mula_vi_03_bhasatika		补全 WikiPali 同版本 channel（Bhāsāṭīkā-ဘာသာဋီကာ，0.18）
-3	46	217:3	(VN)Parivārapāḷi	未知	ပရိဝါရပါဠိ	0.21（Bhāsāṭīkā 根本，视为全本）	Bhāsāṭīkā-ဘာသာဋီကာ 0.21（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	未知	释文对照 0.464（不同）	两者	mula_vi_05	bio 005	
+来源	顺序	序号	文件	book:para	书名	版本罗马化	版本	版本依据	缅文名	WikiPali最高完成度	同版本完成度	WikiPali现有channel→版本	备注
+palimyanmarpitaka	1	1	annya_sadda_14_sheet418	10:2	Subodhālaṅkāro	bhāsāṭīkā-alaṅkā	ဘာသာဋီကာ-အလင်္ကာ	palimyanmarpitaka 标签	သုဗောဓာလင်္ကာရော	0.00	0.00	无	
+palimyanmarpitaka	1	2	annya_sadda_03_sheet507	13:2	Moggallānasuttapāṭho	abhayārāmamū	အဘယာရာမမူ	palimyanmarpitaka 标签	မောဂ္ဂလ္လာနသုတ္တပါဌော	0.00	0.00	无	
+palimyanmarpitaka	1	3	annya_sadda_07_sheet404	15:2	Saddanītippakaraṇaṃ (padamālā)	ūbudh	ဦးဗုဓ်	palimyanmarpitaka 标签	သဒ္ဒနီတိပ္ပကရဏံ (ပဒမာလာ)	0.00	0.00	无	
+palimyanmarpitaka	1	4	annya_sadda_07_sheet405	15:2	Saddanītippakaraṇaṃ (padamālā)	ūbudh	ဦးဗုဓ်	palimyanmarpitaka 标签	သဒ္ဒနီတိပ္ပကရဏံ (ပဒမာလာ)	0.00	0.00	无	
+palimyanmarpitaka	1	5	annya_sadda_08_sheet406	16:2	Saddanītippakaraṇaṃ (dhātumālā)	ūbudh	ဦးဗုဓ်	palimyanmarpitaka 标签	သဒ္ဒနီတိပ္ပကရဏံ (ဓာတုမာလာ)	0.00	0.00	无	
+palimyanmarpitaka	1	6	annya_sadda_08_sheet407	16:2	Saddanītippakaraṇaṃ (dhātumālā)	ūbudh	ဦးဗုဓ်	palimyanmarpitaka 标签	သဒ္ဒနီတိပ္ပကရဏံ (ဓာတုမာလာ)	0.00	0.00	无	
+palimyanmarpitaka	1	7	annya_sadda_02_sheet362	17:2	Padarūpasiddhi	bhāsāṭīkāmū	ဘာသာဋီကာမူ	palimyanmarpitaka 标签	ပဒရူပသိဒ္ဓိ	0.00	0.00	无	
+palimyanmarpitaka	1	8	annya_sadda_02_sheet363	17:2	Padarūpasiddhi	bhāsāṭīkāmū	ဘာသာဋီကာမူ	palimyanmarpitaka 标签	ပဒရူပသိဒ္ဓိ	0.00	0.00	无	
+palimyanmarpitaka	1	9	annya_sadda_02_sheet506	17:2	Padarūpasiddhi	cañrhaṅ	စည်ရှင်	palimyanmarpitaka 标签	ပဒရူပသိဒ္ဓိ	0.00	0.00	无	
+palimyanmarpitaka	1	10	mula_bi_07_02_sheet074	69:3	Paṭṭhānapāḷi(Dutiyo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ပဋ္ဌာနပါဠိ (ဒု)	0.00	0.00	无	
+palimyanmarpitaka	1	11	mula_bi_07_03_sheet075	70:3	Paṭṭhānapāḷi(Tatiyo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ပဋ္ဌာနပါဠိ (တ)	0.00	0.00	无	
+palimyanmarpitaka	1	12	mula_bi_07_04_sheet075	71:3	Paṭṭhānapāḷi(Catuttho bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ပဋ္ဌာနပါဠိ (စ)	0.00	0.00	无	
+palimyanmarpitaka	1	13	mula_bi_07_05_sheet075	72:3	Paṭṭhānapāḷi(Pañcamo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ပဋ္ဌာနပါဠိ (ပဉ္စ)	0.00	0.00	无	
+palimyanmarpitaka	1	14	mula_bi_06_01	78:3	Yamakapāḷi (paṭhamo bhāgo)	未知	未知	释文对照 0.392（不同）	ယမကပါဠိ (ပ)	0.00	0.00	无	
+palimyanmarpitaka	1	15	mula_bi_06_01_sheet070	78:3	Yamakapāḷi (paṭhamo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ယမကပါဠိ (ပ)	0.00	0.00	无	
+palimyanmarpitaka	1	16	mula_bi_06_02	79:3	Yamakapāḷi (dutiyo bhāgo)	未知	未知	释文对照 0.413（不同）	ယမကပါဠိ (ဒု)	0.00	0.00	无	
+palimyanmarpitaka	1	17	mula_bi_06_02_sheet071	79:3	Yamakapāḷi (dutiyo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ယမကပါဠိ (ဒု)	0.00	0.00	无	
+palimyanmarpitaka	1	18	mula_bi_06_03	80:3	Yamakapāḷi (tatiyo bhāgo)	miuthimū	မိုးထိမူ	全文比对	ယမကပါဠိ (တ)	0.00	0.00	无	报告 5.6：bio 141 质量优于 mula_bi_06_03；mula_bi_06_03 / bio 141 大段漏文：bio 缺约 21934 字；pmp 缺约 670 字
+palimyanmarpitaka	1	19	mula_bi_06_03_sheet071	80:3	Yamakapāḷi (tatiyo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ယမကပါဠိ (တ)	0.00	0.00	无	
+palimyanmarpitaka	1	20	mula_bi_07_01_sheet072	81:3	Paṭṭhānapāḷi(Paṭhamo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ပဋ္ဌာနပါဠိ (ပ)	0.00	0.00	无	
+palimyanmarpitaka	1	21	mula_bi_07_01_sheet073	81:3	Paṭṭhānapāḷi(Paṭhamo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ပဋ္ဌာနပါဠိ (ပ)	0.00	0.00	无	
+palimyanmarpitaka	1	22	mula_bi_07_01_sheet074	81:3	Paṭṭhānapāḷi(Paṭhamo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ပဋ္ဌာနပါဠိ (ပ)	0.00	0.00	无	
+palimyanmarpitaka	1	23	attha_ku_13_sheet150	109:3	Cariyāpiṭaka-aṭṭhakathā	rhecharāto	ရှေးဆရာတော်	palimyanmarpitaka 标签	စရိယာပိဋကအဋ္ဌကထာ	0.00	0.00	无	
+palimyanmarpitaka	1	24	mula_ku_15	147:3	Jātakapāḷi(Dutiyo bhāgo)	miuthimū	မိုးထိမူ	释文对照 0.838	ဇာတကပါဠိ (ဒု)	0.00	0.00	无	
+palimyanmarpitaka	1	25	mula_ku_15_sheet053	147:3	Jātakapāḷi(Dutiyo bhāgo)	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဇာတကပါဠိ (ဒု)	0.00	0.00	无	
+palimyanmarpitaka	1	26	mula_ku_02	156:3	Dhammapadapāḷi	saṅgajāmū	သင်္ဂဇာမူ	释文对照 0.878	ဓမ္မပဒပါဠိ	0.01	0.00	无	
+palimyanmarpitaka	1	27	mula_ku_02_sheet037	156:3	Dhammapadapāḷi	saṅgajāmū	သင်္ဂဇာမူ	palimyanmarpitaka 标签	ဓမ္မပဒပါဠိ	0.01	0.00	无	
+palimyanmarpitaka	1	28	mula_ku_02_sheet523	156:3	Dhammapadapāḷi	pankuṃ	ပန်းကုံး	palimyanmarpitaka 标签	ဓမ္မပဒပါဠိ	0.01	0.00	无	
+palimyanmarpitaka	1	29	annya_bi_05_bhasatika	178:2	Abhidhammatthasaṅgaho	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	အဘိဓမ္မတ္ထသင်္ဂဟော	0.00	0.00	无	
+palimyanmarpitaka	1	30	annya_bi_05_sheet352	178:2	Abhidhammatthasaṅgaho	bākarā	ဗားကရာ	palimyanmarpitaka 标签	အဘိဓမ္မတ္ထသင်္ဂဟော	0.00	0.00	无	
+palimyanmarpitaka	1	31	annya_bi_05_sheet353	178:2	Abhidhammatthasaṅgaho	akhrepru	အခြေပြု	palimyanmarpitaka 标签	အဘိဓမ္မတ္ထသင်္ဂဟော	0.00	0.00	无	
+palimyanmarpitaka	1	32	tika_di_03_sheet526	187:3	(DN)Pāthikavaggaṭīkā	mahājeyyamaṅkyoṅ	မဟာဇေယျမင်းကျောင်း	palimyanmarpitaka 标签	ပါထိကဝဂ္ဂဋီကာ	0.00	0.00	无	
+palimyanmarpitaka	1	33	tika_vi_03_sheet532	206:717	(SAD) Mahāvagga-ṭīkā	rhemū	ရှေးမူ	palimyanmarpitaka 标签	သာရတ္ထဒီပနီဋီကာ (တ)	0.00	0.00	无	
+palimyanmarpitaka	1	34	tika_vi_03_sheet533	206:717	(SAD) Mahāvagga-ṭīkā	rhemū	ရှေးမူ	palimyanmarpitaka 标签	သာရတ္ထဒီပနီဋီကာ (တ)	0.00	0.00	无	
+palimyanmarpitaka	1	35	tika_vi_03_sheet532	206:1753	(SAD) Cūḷavagga-ṭīkā	rhemū	ရှေးမူ	palimyanmarpitaka 标签	သာရတ္ထဒီပနီဋီကာ (တ)	0.00	0.00	无	
+palimyanmarpitaka	1	36	tika_vi_03_sheet533	206:1753	(SAD) Cūḷavagga-ṭīkā	rhemū	ရှေးမူ	palimyanmarpitaka 标签	သာရတ္ထဒီပနီဋီကာ (တ)	0.00	0.00	无	
+palimyanmarpitaka	1	37	tika_vi_03_sheet532	206:2154	(SAD) Parivāra-ṭīkā	rhemū	ရှေးမူ	palimyanmarpitaka 标签	သာရတ္ထဒီပနီဋီကာ (တ)	0.00	0.00	无	
+palimyanmarpitaka	1	38	tika_vi_03_sheet533	206:2154	(SAD) Parivāra-ṭīkā	rhemū	ရှေးမူ	palimyanmarpitaka 标签	သာရတ္ထဒီပနီဋီကာ (တ)	0.00	0.00	无	
+palimyanmarpitaka	1	39	annya_vi_01_01_bhasatika	207:3	Bhikkhupātimokkhapāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ဒွေမာတိကာ	0.01	0.00	无	
+palimyanmarpitaka	1	40	annya_vi_01_01_bhasatika	207:524	Bhikkhunīpātimokkhapāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ဒွေမာတိကာ	0.00	0.00	无	
+palimyanmarpitaka	1	41	mula_vi_02	214:2162	(VN)Bhikkhunīvibhaṅgo	bhurākrīmū	ဘုရားကြီးမူ	截图确认	ပါစိတ္တိယပါဠိ	0.01	0.00	无	
+palimyanmarpitaka	1	42	mula_vi_02_bhasatika	214:2162	(VN)Bhikkhunīvibhaṅgo	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ပါစိတ္တိယပါဠိ	0.01	0.00	无	
+palimyanmarpitaka	1	43	mula_vi_02_bhurakyi	214:2162	(VN)Bhikkhunīvibhaṅgo	bhurākrīmū	ဘုရားကြီးမူ	palimyanmarpitaka 标签	ပါစိတ္တိယပါဠိ	0.01	0.00	无	
+palimyanmarpitaka	2	44	annya_sadda_01_sheet355	14:2	Kaccāyanabyākaraṇaṃ	bhāsāṭīkāmū	ဘာသာဋီကာမူ	palimyanmarpitaka 标签	ကစ္စာယနဗျာကရဏံ	0.99	0.00	Janakābhivaṃsa-ဇနကာဘိဝံသ 0.99→အခြေပြု	
+palimyanmarpitaka	2	45	annya_sadda_01_sheet356	14:2	Kaccāyanabyākaraṇaṃ	bhāsāṭīkāmū	ဘာသာဋီကာမူ	palimyanmarpitaka 标签	ကစ္စာယနဗျာကရဏံ	0.99	0.00	Janakābhivaṃsa-ဇနကာဘိဝံသ 0.99→အခြေပြု	
+palimyanmarpitaka	2	46	mula_bi_01	73:3	Dhammasaṅgaṇīpāḷi	thanoṅvanmū	ထနောင်းဝန်းမူ	释文对照 0.816	ဓမ္မသင်္ဂဏီပါဠိ	0.15	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.15→ဘာသာဋီကာ	mula_bi_01 / bio 134 大段漏文：bio 缺 36 段
+palimyanmarpitaka	2	47	mula_bi_01_sheet062	73:3	Dhammasaṅgaṇīpāḷi	thanoṅvanmū	ထနောင်းဝန်းမူ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီပါဠိ	0.15	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.15→ဘာသာဋီကာ	
+palimyanmarpitaka	2	48	mula_bi_02	74:3	Vibhaṅgapāḷi	rājagurumū	ရာဇဂုရုမူ	截图确认	ဝိဘင်္ဂပါဠိ	0.05	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.05→ဘာသာဋီကာ	mula_bi_02 / bio 135 大段漏文：bio 缺 2 段
+palimyanmarpitaka	2	49	mula_bi_02_sheet064	74:3	Vibhaṅgapāḷi	rājagurumū	ရာဇဂုရုမူ	palimyanmarpitaka 标签	ဝိဘင်္ဂပါဠိ	0.05	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.05→ဘာသာဋီကာ	
+palimyanmarpitaka	2	50	mula_bi_03	75:3	Dhātukathāpāḷi	未知（相近：bhuṃkyomū）	未知（相近：ဘုံကျော်မူ）	释文对照 0.658（相近）	ဓာတုကထာပါဠိ	0.04	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.04→ဘာသာဋီကာ	
+palimyanmarpitaka	2	51	mula_bi_03_sheet066	75:3	Dhātukathāpāḷi	bhuṃkyomū	ဘုံကျော်မူ	palimyanmarpitaka 标签	ဓာတုကထာပါဠိ	0.04	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.04→ဘာသာဋီကာ	
+palimyanmarpitaka	2	52	mula_bi_04	76:3	Puggalapaññattipāḷi	bhuṃkyomū	ဘုံကျော်မူ	全文比对	ပုဂ္ဂလပညတ္တိပါဠိ	0.38	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.38（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	2	53	mula_bi_04_sheet066	76:3	Puggalapaññattipāḷi	bhuṃkyomū	ဘုံကျော်မူ	palimyanmarpitaka 标签	ပုဂ္ဂလပညတ္တိပါဠိ	0.38	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.38（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	2	54	mula_bi_05	77:3	Kathāvatthupāḷi	rājagurumū	ရာဇဂုရုမူ	截图确认	ကထာဝတ္ထုပါဠိ	0.32	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.32（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	报告 5.6：bio 138 质量优于 mula_bi_05；mula_bi_05 / bio 138 大段漏文：bio 缺 1 段；pmp 缺 1 段
+palimyanmarpitaka	2	55	mula_bi_05_sheet068	77:3	Kathāvatthupāḷi	rājagurumū	ရာဇဂုရုမူ	palimyanmarpitaka 标签	ကထာဝတ္ထုပါဠိ	0.32	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.32（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	2	56	mula_an_10	82:3	Dasakanipātapāḷi	bākarāmū	ဗားကရာမူ	全文比对	ဒသကနိပါတပါဠိ	0.57	0.00	sāsanāre-သာသနာရေး 0.57→ဦးပညိဿရမူ (ပဉ္စ)	mula_an_10 / bio 073 大段漏文：bio 缺 1 段
+palimyanmarpitaka	2	57	mula_an_10_sheet518	82:3	Dasakanipātapāḷi	bākarāmū	ဗားကရာမူ	palimyanmarpitaka 标签	ဒသကနိပါတပါဠိ	0.57	0.00	sāsanāre-သာသနာရေး 0.57→ဦးပညိဿရမူ (ပဉ္စ)	
+palimyanmarpitaka	2	58	mula_an_11	83:3	Ekādasakanipātapāḷi	bākarāmū	ဗားကရာမူ	全文比对	ဧကာဒသကနိပါတပါဠိ	0.49	0.00	sāsanāre-သာသနာရေး 0.49→ဦးပညိဿရမူ (ပဉ္စ)	mula_an_11 / bio 074 大段漏文：bio 缺 1 段
+palimyanmarpitaka	2	59	mula_an_11_sheet518	83:3	Ekādasakanipātapāḷi	bākarāmū	ဗားကရာမူ	palimyanmarpitaka 标签	ဧကာဒသကနိပါတပါဠိ	0.49	0.00	sāsanāre-သာသနာရေး 0.49→ဦးပညိဿရမူ (ပဉ္စ)	
+palimyanmarpitaka	2	60	mula_an_01	84:3	Ekakanipātapāḷi	未知	未知	释文对照 0.47（不同）	ဧကကနိပါတပါဠိ	0.58	0.00	sāsanāre-သာသနာရေး 0.58→ဦးပညိဿရမူ (ပ)	mula_an_01 / bio 064 大段漏文：bio 缺约 233 字
+palimyanmarpitaka	2	61	mula_an_01_sheet516	84:3	Ekakanipātapāḷi	bākarāmū	ဗားကရာမူ	palimyanmarpitaka 标签	ဧကကနိပါတပါဠိ	0.58	0.00	sāsanāre-သာသနာရေး 0.58→ဦးပညိဿရမူ (ပ)	
+palimyanmarpitaka	2	62	mula_an_02	85:3	Dukanipātapāḷi	bākarāmū	ဗားကရာမူ	全文比对	ဒုကနိပါတပါဠိ	0.60	0.00	sāsanāre-သာသနာရေး 0.60→ဦးပညိဿရမူ (ပ)	
+palimyanmarpitaka	2	63	mula_an_02_sheet516	85:3	Dukanipātapāḷi	bākarāmū	ဗားကရာမူ	palimyanmarpitaka 标签	ဒုကနိပါတပါဠိ	0.60	0.00	sāsanāre-သာသနာရေး 0.60→ဦးပညိဿရမူ (ပ)	
+palimyanmarpitaka	2	64	mula_an_03	86:3	Tikanipātapāḷi	未知（相近：bākarāmū）	未知（相近：ဗားကရာမူ）	释文对照 0.603（相近）	တိကနိပါတပါဠိ	0.64	0.00	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (ပ)	mula_an_03 / bio 066 大段漏文：bio 缺约 13686 字；pmp 缺约 2475 字
+palimyanmarpitaka	2	65	mula_an_03_sheet516	86:3	Tikanipātapāḷi	bākarāmū	ဗားကရာမူ	palimyanmarpitaka 标签	တိကနိပါတပါဠိ	0.64	0.00	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (ပ)	
+palimyanmarpitaka	2	66	mula_an_04	87:3	Catukkanipātapāḷi	bākarāmū	ဗားကရာမူ	释文对照 0.749	စတုက္ကနိပါတပါဠိ	0.53	0.00	sāsanāre-သာသနာရေး 0.53→ဦးပညိဿရမူ (ဒု)	
+palimyanmarpitaka	2	67	mula_an_04_sheet516	87:3	Catukkanipātapāḷi	bākarāmū	ဗားကရာမူ	palimyanmarpitaka 标签	စတုက္ကနိပါတပါဠိ	0.53	0.00	sāsanāre-သာသနာရေး 0.53→ဦးပညိဿရမူ (ဒု)	
+palimyanmarpitaka	2	68	mula_an_05	88:3	Pañcakanipātapāḷi	未知（相近：bākarāmū）	未知（相近：ဗားကရာမူ）	释文对照 0.597（相近）	ပဉ္စကနိပါတပါဠိ	0.64	0.00	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (တ)	mula_an_05 / bio 068 大段漏文：bio 缺约 2216 字
+palimyanmarpitaka	2	69	mula_an_05_sheet517	88:3	Pañcakanipātapāḷi	bākarāmū	ဗားကရာမူ	palimyanmarpitaka 标签	ပဉ္စကနိပါတပါဠိ	0.64	0.00	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (တ)	
+palimyanmarpitaka	2	70	mula_an_06	89:3	Chakkanipātapāḷi	bākarāmū	ဗားကရာမူ	释文对照 0.75	ဆက္ကနိပါတပါဠိ	0.64	0.00	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (တ)	
+palimyanmarpitaka	2	71	mula_an_06_sheet517	89:3	Chakkanipātapāḷi	bākarāmū	ဗားကရာမူ	palimyanmarpitaka 标签	ဆက္ကနိပါတပါဠိ	0.64	0.00	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (တ)	
+palimyanmarpitaka	2	72	mula_an_07	90:3	Sattakanipātapāḷi	bākarāmū	ဗားကရာမူ	释文对照 0.781	သတ္တကနိပါတပါဠိ	0.72	0.00	sāsanāre-သာသနာရေး 0.72→ဦးပညိဿရမူ (စ)	
+palimyanmarpitaka	2	73	mula_an_07_sheet517	90:3	Sattakanipātapāḷi	bākarāmū	ဗားကရာမူ	palimyanmarpitaka 标签	သတ္တကနိပါတပါဠိ	0.72	0.00	sāsanāre-သာသနာရေး 0.72→ဦးပညိဿရမူ (စ)	
+palimyanmarpitaka	2	74	mula_an_08	91:3	Aṭṭhakanipātapāḷi	bākarāmū	ဗားကရာမူ	全文比对	အဋ္ဌကနိပါတပါဠိ	0.63	0.00	sāsanāre-သာသနာရေး 0.63→ဦးပညိဿရမူ (စ)	
+palimyanmarpitaka	2	75	mula_an_08_sheet518	91:3	Aṭṭhakanipātapāḷi	bākarāmū	ဗားကရာမူ	palimyanmarpitaka 标签	အဋ္ဌကနိပါတပါဠိ	0.63	0.00	sāsanāre-သာသနာရေး 0.63→ဦးပညိဿရမူ (စ)	
+palimyanmarpitaka	2	76	mula_an_09	92:3	Navakanipātapāḷi	未知（相近：bākarāmū）	未知（相近：ဗားကရာမူ）	释文对照 0.634（相近）	နဝကနိပါတပါဠိ	0.69	0.00	sāsanāre-သာသနာရေး 0.69→ဦးပညိဿရမူ (ပဉ္စ)	mula_an_09 / bio 072 大段漏文：bio 缺约 404 字；pmp 缺约 416 字
+palimyanmarpitaka	2	77	mula_an_09_sheet518	92:3	Navakanipātapāḷi	bākarāmū	ဗားကရာမူ	palimyanmarpitaka 标签	နဝကနိပါတပါဠိ	0.69	0.00	sāsanāre-သာသနာရေး 0.69→ဦးပညိဿရမူ (ပဉ္စ)	
+palimyanmarpitaka	2	78	mula_di_01	93:3	(DN) Sīlakkhandhavaggapāḷi	neraṅmū	နေရင်းမူ	释文对照 0.782	သီလက္ခန္ဓဝဂ္ဂပါဠိ	0.58	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.58（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	mula_di_01 / bio 028 大段漏文：bio 缺 2 段
+palimyanmarpitaka	2	79	mula_di_01_pakhokku	93:3	(DN) Sīlakkhandhavaggapāḷi	pakhukkūmū	ပခုက္ကူမူ	palimyanmarpitaka 标签	သီလက္ခန္ဓဝဂ္ဂပါဠိ	0.58	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.58（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	2	80	mula_di_01_sheet014	93:3	(DN) Sīlakkhandhavaggapāḷi	neraṅmū	နေရင်းမူ	palimyanmarpitaka 标签	သီလက္ခန္ဓဝဂ္ဂပါဠိ	0.58	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.58（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	2	81	mula_di_02	94:3	(DN) Mahāvaggapāḷi	neraṅmū	နေရင်းမူ	截图确认	မဟာဝဂ္ဂပါဠိ(သုတ်)	0.28	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.28（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	2	82	mula_di_02_pakhokku	94:3	(DN) Mahāvaggapāḷi	pakhukkūmū	ပခုက္ကူမူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂပါဠိ(သုတ်)	0.28	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.28（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	2	83	mula_di_02_sheet017	94:3	(DN) Mahāvaggapāḷi	neraṅmū	နေရင်းမူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂပါဠိ(သုတ်)	0.28	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.28（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	2	84	mula_di_02_sheet018	94:3	(DN) Mahāvaggapāḷi	neraṅmū	နေရင်းမူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂပါဠိ(သုတ်)	0.28	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.28（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	2	85	mula_di_03	95:3	(DN) Pāthikavaggapāḷi	未知	未知	释文对照 0.448（不同）	ပါထိကဝဂ္ဂပါဠိ	0.26	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.26→版本未定	mula_di_03 / bio 030 大段漏文：bio 缺约 1001 字；pmp 缺约 1569 字
+palimyanmarpitaka	2	86	mula_di_03_pakhokku	95:3	(DN) Pāthikavaggapāḷi	pakhukkūmū	ပခုက္ကူမူ	palimyanmarpitaka 标签	ပါထိကဝဂ္ဂပါဠိ	0.26	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.26→版本未定	
+palimyanmarpitaka	2	87	mula_di_03_sheet022	95:3	(DN) Pāthikavaggapāḷi	neraṅmū	နေရင်းမူ	palimyanmarpitaka 标签	ပါထိကဝဂ္ဂပါဠိ	0.26	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.26→版本未定	
+palimyanmarpitaka	2	88	attha_di_01_sheet097	103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	pakhukkūmū	ပခုက္ကူမူ	palimyanmarpitaka 标签	သီလက္ခန္ဓဝဂ္ဂဋ္ဌကထာ	0.97	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီမူ (ပ)	
+palimyanmarpitaka	2	89	attha_di_01_sheet098	103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	pakhukkūmū	ပခုက္ကူမူ	palimyanmarpitaka 标签	သီလက္ခန္ဓဝဂ္ဂဋ္ဌကထာ	0.97	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီမူ (ပ)	
+palimyanmarpitaka	2	90	attha_di_01_sheet099	103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	neraṅmū	နေရင်းမူ	palimyanmarpitaka 标签	သီလက္ခန္ဓဝဂ္ဂဋ္ဌကထာ	0.97	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီမူ (ပ)	
+palimyanmarpitaka	2	91	attha_di_01_sheet100	103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	neraṅmū	နေရင်းမူ	palimyanmarpitaka 标签	သီလက္ခန္ဓဝဂ္ဂဋ္ဌကထာ	0.97	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီမူ (ပ)	
+palimyanmarpitaka	2	92	attha_di_02_sheet105	104:3	(DN) Mahāvaggaṭṭhakathā	pakhukkūmū	ပခုက္ကူမူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂဋ္ဌကထာ	0.98	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီမူ (ဒု)	
+palimyanmarpitaka	2	93	attha_di_02_sheet106	104:3	(DN) Mahāvaggaṭṭhakathā	pakhukkūmū	ပခုက္ကူမူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂဋ္ဌကထာ	0.98	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီမူ (ဒု)	
+palimyanmarpitaka	2	94	attha_di_03	105:3	(DN) Pāthikavaggaṭṭhakathā	未知（相近：bhāṭī）	未知（相近：ဘာဋီ）	截图存疑	ပါထိကဝဂ္ဂဋ္ဌကထာ	0.39	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.39→ဘာဋီ	attha_di_03 / bio 033 大段漏文：bio 缺约 975 字；pmp 缺约 974 字
+palimyanmarpitaka	2	95	attha_di_03_sheet110	105:3	(DN) Pāthikavaggaṭṭhakathā	pakhukkū	ပခုက္ကူ	palimyanmarpitaka 标签	ပါထိကဝဂ္ဂဋ္ဌကထာ	0.39	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.39→ဘာဋီ	
+palimyanmarpitaka	2	96	attha_ku_10	107:3	Apadāna-aṭṭhakathā	未知	未知	截图与全文均未确认	အပဒါနအဋ္ဌကထာ (ပ)	0.44	0.00	Pāmokkha-ပါမောက္ခ 0.44→နပသ(ရန်ကုန်)မူ (ဒု)	attha_ku_10 / bio 116 大段漏文：bio 缺约 5335 字
+palimyanmarpitaka	2	97	attha_ku_11	107:3	Apadāna-aṭṭhakathā	未知	未知	截图与全文均未确认	အပဒါနအဋ္ဌကထာ (ပ)	0.44	0.00	Pāmokkha-ပါမောက္ခ 0.44→နပသ(ရန်ကုန်)မူ (ဒု)	attha_ku_11 / bio 117 大段漏文：bio 缺约 17133 字
+palimyanmarpitaka	2	98	attha_ku_12	108:3	Buddhavaṃsa-aṭṭhakathā	未知（相近：mahājeyyamaṅkyoṅ）	未知（相近：မဟာဇေယျမင်းကျောင်း）	释文对照 0.653（相近）	ဗုဒ္ဓဝံသအဋ္ဌကထာ	0.90	0.00	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.90→မဟာဇေယျမင်းကျောင်း	
+palimyanmarpitaka	2	99	attha_ku_12_sheet335	108:3	Buddhavaṃsa-aṭṭhakathā	buddhavasaaṭṭhakathā nissayamū	ဗုဒ္ဓဝသအဋ္ဌကထာ နိဿယမူ	palimyanmarpitaka 标签	ဗုဒ္ဓဝံသအဋ္ဌကထာ	0.90	0.00	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.90→မဟာဇေယျမင်းကျောင်း	
+palimyanmarpitaka	2	100	attha_ku_zat_01_sheet337	110:4	Jātaka-aṭṭhakathā(Paṭhamo bhāgo)	jayavatīmū	ဇယဝတီမူ	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (ပ)	0.99	0.00	Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.99→版本未定	
+palimyanmarpitaka	2	101	attha_ku_zat_05_sheet513	113:5312	Jātaka-aṭṭhakathā(Pañcamo bhāgo 16)	napasa	နပသ	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (ပဉ္စ)	0.95	0.00	Kesara-ကေသရ 0.95→版本未定	
+palimyanmarpitaka	2	102	attha_vi_01_01_sheet076	138:3	Pārājikakaṇḍa-aṭṭhakathā	maūmū	မအူမူ	palimyanmarpitaka 标签	ပါရာဇိကကဏ္ဍအဋ္ဌကထာ (ပ)	0.95	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီမူ (တ)	
+palimyanmarpitaka	2	103	attha_vi_01_01_sheet077	138:3	Pārājikakaṇḍa-aṭṭhakathā	maūmū	မအူမူ	palimyanmarpitaka 标签	ပါရာဇိကကဏ္ဍအဋ္ဌကထာ (ပ)	0.95	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီမူ (တ)	
+palimyanmarpitaka	2	104	attha_vi_01_01_sheet080	138:3	Pārājikakaṇḍa-aṭṭhakathā	maūmū	မအူမူ	palimyanmarpitaka 标签	ပါရာဇိကကဏ္ဍအဋ္ဌကထာ (ပ)	0.95	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီမူ (တ)	
+palimyanmarpitaka	2	105	attha_vi_01_02_sheet081	138:3	Pārājikakaṇḍa-aṭṭhakathā	maūmū	မအူမူ	palimyanmarpitaka 标签	ပါရာဇိကကဏ္ဍအဋ္ဌကထာ (ပ)	0.95	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီမူ (တ)	
+palimyanmarpitaka	2	106	attha_vi_03_sheet086	140:3	(SP) Mahāvagga-aṭṭhakathā	maū	မအူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂအဋ္ဌကထာ	0.94	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (ပ)	
+palimyanmarpitaka	2	107	mula_ku_14	148:3	Jātakapāḷi(Paṭhamo bhāgo)	miuthimū	မိုးထိမူ	截图确认	ဇာတကပါဠိ (ပ)	0.13	0.00	နိဿယ-1 0.13→ညောင်ကန်မူ (ပ)	
+palimyanmarpitaka	2	108	mula_ku_14_sheet052	148:3	Jātakapāḷi(Paṭhamo bhāgo)	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဇာတကပါဠိ (ပ)	0.13	0.00	နိဿယ-1 0.13→ညောင်ကန်မူ (ပ)	
+palimyanmarpitaka	2	109	mula_ku_18	151:3	Paṭisambhidāmaggapāḷi	未知（相近：sāsanāremū）	未知（相近：သာသနာရေးမူ）	释文对照 0.678（相近）	ပဋိသမ္ဘိဒါမဂ္ဂပါဠိ	0.64	0.00	နိဿယ 0.64→သာသနာရေးမူ	mula_ku_18 / bio 100 大段漏文：bio 缺约 17142 字；pmp 缺约 864 字
+palimyanmarpitaka	2	110	mula_ku_19	152:3	Milindapañhapāḷi	未知	未知	释文对照 0.397（不同）	မိလိန္ဒပဉှပါဠိ	0.87	0.00	နိဿယ 0.87→အာဒိစ္စဝံသမူ	mula_ku_19 / bio 101 大段漏文：bio 缺约 1448 字；pmp 缺约 3212 字
+palimyanmarpitaka	2	111	mula_ku_19_sheet058	152:3	Milindapañhapāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	မိလိန္ဒပဉှပါဠိ	0.87	0.00	နိဿယ 0.87→အာဒိစ္စဝံသမူ	
+palimyanmarpitaka	2	112	mula_ku_19_sheet059	152:3	Milindapañhapāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	မိလိန္ဒပဉှပါဠိ	0.87	0.00	နိဿယ 0.87→အာဒိစ္စဝံသမူ	
+palimyanmarpitaka	2	113	mula_ku_03	157:3	Udānapāḷi	miuthimū	မိုးထိမူ	截图确认	ဥဒါနပါဠိ	0.85	0.00	miuthi-မိုးထိ 0.85→သဇ္ဇနောဒယ	mula_ku_03 / bio 085 大段漏文：bio 缺 1 段
+palimyanmarpitaka	2	114	mula_ku_03_sheet038	157:3	Udānapāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဥဒါနပါဠိ	0.85	0.00	miuthi-မိုးထိ 0.85→သဇ္ဇနောဒယ	
+palimyanmarpitaka	2	115	mula_ku_04	158:3	Itivuttakapāḷi	miuthimū	မိုးထိမူ	全文比对	ဣတိဝုတ္တကပါဠိ	0.69	0.00	နိဿယ 0.69→သဇ္ဇနောဒယ	
+palimyanmarpitaka	2	116	mula_ku_04_sheet039	158:3	Itivuttakapāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဣတိဝုတ္တကပါဠိ	0.69	0.00	နိဿယ 0.69→သဇ္ဇနောဒယ	
+palimyanmarpitaka	2	117	mula_ku_05_sheet521	159:3	Suttanipātapāḷi	sajjanodaya	သဇ္ဇနောဒယ	palimyanmarpitaka 标签	သုတ္တနိပါတပါဠိ	0.58	0.00	နိဿယ 0.58→မိုးထိမူ	
+palimyanmarpitaka	2	118	mula_ma_01	164:3	(MN)Mūlapaṇṇāsapāḷi	未知	未知	释文对照 0.43（不同）	မူလပဏ္ဏာသပါဠိ	0.61	0.00	Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.61→သာသနာရေးမူ	mula_ma_01 / bio 039 大段漏文：bio 缺约 3896 字；pmp 缺约 1264 字
+palimyanmarpitaka	2	119	mula_ma_03	166:3	(MN)Uparipaṇṇāsapāḷi	未知	未知	释文对照 0.515（不同）	ဥပရိပဏ္ဏာသပါဠိ	0.58	0.00	sāsanāre-သာသနာရေး 0.58→သာသနာရေးမူ	mula_ma_03 / bio 041 大段漏文：bio 缺约 583 字
+palimyanmarpitaka	2	120	mula_sa_01	167:3	(SN)Sagāthāvaggo	未知（相近：sāsanāremū）	未知（相近：သာသနာရေးမူ）	释文对照 0.593（相近）	သဂါထာဝဂ္ဂသံယုတ္တပါဠိ	0.51	0.00	နိဿယ 0.51→သာသနာရေးမူ	mula_sa_01 / bio 049 大段漏文：bio 缺约 744 字
+palimyanmarpitaka	2	121	mula_sa_02	168:3	(SN)Nidānavaggo	未知	未知	释文对照 0.415（不同）	နိဒါနဝဂ္ဂသံယုတ္တပါဠိ	0.64	0.00	sāsanāre-သာသနာရေး 0.64→သာသနာရေးမူ	mula_sa_02 / bio 050 大段漏文：bio 缺约 1411 字
+palimyanmarpitaka	2	122	mula_sa_03	169:3	(SN)Khandhavaggo	未知	未知	释文对照 0.472（不同）	ခန္ဓဝဂ္ဂသံယုတ္တပါဠိ	0.36	0.00	sāsanāre-သာသနာရေး 0.36→သာသနာရေးမူ	mula_sa_03 / bio 051 大段漏文：bio 缺约 3758 字
+palimyanmarpitaka	2	123	mula_sa_04	170:3	(SN)Saḷāyatanavaggo	未知（相近：sāsanāremū）	未知（相近：သာသနာရေးမူ）	释文对照 0.566（相近）	သဠာယတနဝဂ္ဂသံယုတ္တပါဠိ	0.55	0.00	sāsanāre-သာသနာရေး 0.55→သာသနာရေးမူ	mula_sa_04 / bio 052 大段漏文：bio 缺约 2189 字
+palimyanmarpitaka	2	124	mula_sa_05	171:3	(SN)Mahāvaggo	未知（相近：sāsanāremū）	未知（相近：သာသနာရေးမူ）	释文对照 0.646（相近）	မဟာဝဂ္ဂသံယုတ္တပါဠိ	0.63	0.00	sāsanāre-သာသနာရေး 0.63→သာသနာရေးမူ	mula_sa_05 / bio 053 大段漏文：bio 缺约 5307 字；pmp 缺约 1963 字
+palimyanmarpitaka	2	125	tika_bi_01_sheet328	172:3	Dhammasaṅgaṇī-mūlaṭīkā	gūkrī	ဂူကြီး	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီမူလဋီကာ	0.77	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.77→ဘာဋီမူ (ဒု)	
+palimyanmarpitaka	2	126	tika_bi_01_sheet329	172:3	Dhammasaṅgaṇī-mūlaṭīkā	gūkrī	ဂူကြီး	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီမူလဋီကာ	0.77	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.77→ဘာဋီမူ (ဒု)	
+palimyanmarpitaka	2	127	tika_bi_01_sheet535	172:3	Dhammasaṅgaṇī-mūlaṭīkā	krākhaṃ	ကြာခံ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီမူလဋီကာ	0.77	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.77→ဘာဋီမူ (ဒု)	
+palimyanmarpitaka	2	128	tika_bi_02_01_sheet330	173:3	Vibhaṅga-mūlaṭīkā	gūkrī	ဂူကြီး	palimyanmarpitaka 标签	ဝိဘင်္ဂမူလဋီကာ (ပ)	0.81	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.81→ဘာဋီမူ (ဒု)	
+palimyanmarpitaka	2	129	tika_bi_02_01_sheet331	173:3	Vibhaṅga-mūlaṭīkā	gūkrī	ဂူကြီး	palimyanmarpitaka 标签	ဝိဘင်္ဂမူလဋီကာ (ပ)	0.81	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.81→ဘာဋီမူ (ဒု)	
+palimyanmarpitaka	2	130	tika_bi_03_sheet332	174:4	Dhātukathāpakaraṇa-mūlaṭīkā	gūkrī	ဂူကြီး	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	
+palimyanmarpitaka	2	131	tika_bi_03_sheet333	174:4	Dhātukathāpakaraṇa-mūlaṭīkā	gūkrī	ဂူကြီး	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	
+palimyanmarpitaka	2	132	tika_bi_03_sheet536	174:4	Dhātukathāpakaraṇa-mūlaṭīkā	krākhaṃ	ကြာခံ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	
+palimyanmarpitaka	2	133	tika_bi_03_sheet332	174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	gūkrī	ဂူကြီး	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.99	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.99→ဘာဋီ	
+palimyanmarpitaka	2	134	tika_bi_03_sheet333	174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	gūkrī	ဂူကြီး	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.99	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.99→ဘာဋီ	
+palimyanmarpitaka	2	135	tika_bi_03_sheet536	174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	krākhaṃ	ကြာခံ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.99	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.99→ဘာဋီ	
+palimyanmarpitaka	2	136	tika_bi_03_sheet332	174:201	Kathāvatthupakaraṇa-mūlaṭīkā	gūkrī	ဂူကြီး	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	
+palimyanmarpitaka	2	137	tika_bi_03_sheet333	174:201	Kathāvatthupakaraṇa-mūlaṭīkā	gūkrī	ဂူကြီး	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	
+palimyanmarpitaka	2	138	tika_bi_03_sheet536	174:201	Kathāvatthupakaraṇa-mūlaṭīkā	krākhaṃ	ကြာခံ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	
+palimyanmarpitaka	2	139	tika_bi_03_sheet332	174:865	Yamakapakaraṇa-mūlaṭīkā	gūkrī	ဂူကြီး	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီ	
+palimyanmarpitaka	2	140	tika_bi_03_sheet333	174:865	Yamakapakaraṇa-mūlaṭīkā	gūkrī	ဂူကြီး	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီ	
+palimyanmarpitaka	2	141	tika_bi_03_sheet536	174:865	Yamakapakaraṇa-mūlaṭīkā	krākhaṃ	ကြာခံ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီ	
+palimyanmarpitaka	2	142	tika_bi_03_sheet332	174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	gūkrī	ဂူကြီး	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	
+palimyanmarpitaka	2	143	tika_bi_03_sheet333	174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	gūkrī	ဂူကြီး	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	
+palimyanmarpitaka	2	144	tika_bi_03_sheet536	174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	krākhaṃ	ကြာခံ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	
+palimyanmarpitaka	2	145	annya_bi_06_sheet538	178:875	Abhidhammatthavibhāvinīṭīkā	medinī	မေဒိနီ	palimyanmarpitaka 标签	အဘိဓမ္မတ္ထဝိဘာဝိနီဋီကာ	0.96	0.00	နိဿယ 0.96→版本未定	
+palimyanmarpitaka	2	146	annya_bi_06_sheet539	178:875	Abhidhammatthavibhāvinīṭīkā	medinī	မေဒိနီ	palimyanmarpitaka 标签	အဘိဓမ္မတ္ထဝိဘာဝိနီဋီကာ	0.96	0.00	နိဿယ 0.96→版本未定	
+palimyanmarpitaka	2	147	tika_vi_01	204:3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	未知	未知	截图与全文均未确认	သာရတ္ထဒီပနီဋီကာ (ပ)	0.63	0.00	နိဿယ 0.63→版本未定	
+palimyanmarpitaka	2	148	tika_vi_01_sheet527	204:3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	rhemū	ရှေးမူ	palimyanmarpitaka 标签	သာရတ္ထဒီပနီဋီကာ (ပ)	0.63	0.00	နိဿယ 0.63→版本未定	
+palimyanmarpitaka	2	149	tika_vi_01_sheet528	204:3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	rhemū	ရှေးမူ	palimyanmarpitaka 标签	သာရတ္ထဒီပနီဋီကာ (ပ)	0.63	0.00	နိဿယ 0.63→版本未定	
+palimyanmarpitaka	2	150	tika_vi_01_sheet534	204:3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	rhemū	ရှေးမူ	palimyanmarpitaka 标签	သာရတ္ထဒီပနီဋီကာ (ပ)	0.63	0.00	နိဿယ 0.63→版本未定	
+palimyanmarpitaka	2	151	tika_vi_03_sheet532	206:3	(SAD) Pācittiya-ṭīkā	rhemū	ရှေးမူ	palimyanmarpitaka 标签	သာရတ္ထဒီပနီဋီကာ (တ)	0.02	0.00	နိဿယ 0.02→版本未定	
+palimyanmarpitaka	2	152	tika_vi_03_sheet533	206:3	(SAD) Pācittiya-ṭīkā	rhemū	ရှေးမူ	palimyanmarpitaka 标签	သာရတ္ထဒီပနီဋီကာ (တ)	0.02	0.00	နိဿယ 0.02→版本未定	
+palimyanmarpitaka	2	153	annya_vi_02_sheet095	208:3	Vinayasaṅgaha-aṭṭhakathā	malhiuṅcharātomū	မလှိုင်ဆရာတော်မူ	palimyanmarpitaka 标签	ဝိနယသင်္ဂဟအဋ္ဌကထာ	0.92	0.00	malhiuငacharātoa 0.92→版本未定	
+palimyanmarpitaka	2	154	annya_vi_02_sheet096	208:3	Vinayasaṅgaha-aṭṭhakathā	malhiuṅcharātomū	မလှိုင်ဆရာတော်မူ	palimyanmarpitaka 标签	ဝိနယသင်္ဂဟအဋ္ဌကထာ	0.92	0.00	malhiuငacharātoa 0.92→版本未定	
+palimyanmarpitaka	2	155	mula_vi_01_bhurakyi	213:3	(VN)Pārājikapāḷi	bhurākrīmū	ဘုရားကြီးမူ	palimyanmarpitaka 标签	ပါရာဇိကပါဠိ	0.51	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.37（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ; bhurākrī 0.51→ဘုရားကြီးမူ?	
+palimyanmarpitaka	2	156	mula_vi_01_pakhokku	213:3	(VN)Pārājikapāḷi	pakhukkūmū	ပခုက္ကူမူ	palimyanmarpitaka 标签	ပါရာဇိကပါဠိ	0.51	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.37（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ; bhurākrī 0.51→ဘုရားကြီးမူ?	
+palimyanmarpitaka	2	157	mula_vi_02	214:3	(VN)Pācittiyapāḷi	bhurākrīmū	ဘုရားကြီးမူ	截图确认	ပါစိတ္တိယပါဠိ	0.34	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.34（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	2	158	mula_vi_02_bhurakyi	214:3	(VN)Pācittiyapāḷi	bhurākrīmū	ဘုရားကြီးမူ	palimyanmarpitaka 标签	ပါစိတ္တိယပါဠိ	0.34	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.34（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	2	159	mula_vi_03	215:3	(VN)Mahāvaggapāḷi	veyaṃbhuṃsāmū	ဝေယံဘုံသာမူ	截图确认	မဟာဝဂ္ဂပါဠိ	0.18	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.18→ဘာသာဋီကာ; နိဿယ-2 0.16→ဘာသာဋီကာ	
+palimyanmarpitaka	2	160	mula_vi_03_sheet006	215:3	(VN)Mahāvaggapāḷi	veyaṃbhuṃsāmū	ဝေယံဘုံသာမူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂပါဠိ	0.18	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.18→ဘာသာဋီကာ; နိဿယ-2 0.16→ဘာသာဋီကာ	
+palimyanmarpitaka	2	161	mula_vi_03_sheet007	215:3	(VN)Mahāvaggapāḷi	veyaṃbhuṃsāmū	ဝေယံဘုံသာမူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂပါဠိ	0.18	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.18→ဘာသာဋီကာ; နိဿယ-2 0.16→ဘာသာဋီကာ	
+palimyanmarpitaka	2	162	mula_vi_04	216:3	(VN)Cūḷavaggapāḷi	caṃkyoṅmū	စံကျောင်းမူ	截图确认	စူဠဝဂ္ဂပါဠိ	0.30	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.30（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	2	163	mula_vi_04_sheet009	216:3	(VN)Cūḷavaggapāḷi	caṃkyoṅmū	စံကျောင်းမူ	palimyanmarpitaka 标签	စူဠဝဂ္ဂပါဠိ	0.30	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.30（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	2	164	mula_vi_04_sheet010	216:3	(VN)Cūḷavaggapāḷi	caṃkyoṅmū	စံကျောင်းမူ	palimyanmarpitaka 标签	စူဠဝဂ္ဂပါဠိ	0.30	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.30（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	2	165	mula_vi_05	217:3	(VN)Parivārapāḷi	未知	未知	释文对照 0.464（不同）	ပရိဝါရပါဠိ	0.21	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.21（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	2	166	mula_vi_05_sheet012	217:3	(VN)Parivārapāḷi	sacchimmū	သစ်ဆိမ့်မူ	palimyanmarpitaka 标签	ပရိဝါရပါဠိ	0.21	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.21（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	
+palimyanmarpitaka	3	167	mula_bi_01_bhasatika	73:3	Dhammasaṅgaṇīpāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီပါဠိ	0.15	0.15	Bhāsāṭīkā-ဘာသာဋီကာ 0.15→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.15
+palimyanmarpitaka	3	168	mula_bi_02_bhasatika	74:3	Vibhaṅgapāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ဝိဘင်္ဂပါဠိ	0.05	0.05	Bhāsāṭīkā-ဘာသာဋီကာ 0.05→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.05
+palimyanmarpitaka	3	169	mula_bi_03_bhasatika	75:3	Dhātukathāpāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ဓာတုကထာပါဠိ	0.04	0.04	Bhāsāṭīkā-ဘာသာဋီကာ 0.04→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.04
+palimyanmarpitaka	3	170	mula_an_11_sheet035	83:3	Ekādasakanipātapāḷi	ūpaññissaramū	ဦးပညိဿရမူ	palimyanmarpitaka 标签	ဧကာဒသကနိပါတပါဠိ	0.49	0.49	sāsanāre-သာသနာရေး 0.49→ဦးပညိဿရမူ (ပဉ္စ)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.49
+palimyanmarpitaka	3	171	attha_bi_01_sheet173	96:4	Dhammasaṅgaṇī-aṭṭhakathā	prañmū	ပြည်မူ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီအဋ္ဌကထာ	0.94	0.28	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (စ); နိဿယ 0.28→ပြည်မူ (ပ)	WikiPali 同版本 channel：နိဿယ 0.28
+palimyanmarpitaka	3	172	attha_bi_01_sheet174	96:4	Dhammasaṅgaṇī-aṭṭhakathā	prañmū	ပြည်မူ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီအဋ္ဌကထာ	0.94	0.28	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (စ); နိဿယ 0.28→ပြည်မူ (ပ)	WikiPali 同版本 channel：နိဿယ 0.28
+palimyanmarpitaka	3	173	attha_bi_01_sheet175	96:4	Dhammasaṅgaṇī-aṭṭhakathā	prañmū	ပြည်မူ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီအဋ္ဌကထာ	0.94	0.28	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (စ); နိဿယ 0.28→ပြည်မူ (ပ)	WikiPali 同版本 channel：နိဿယ 0.28
+palimyanmarpitaka	3	174	attha_di_03_sheet111	105:3	(DN) Pāthikavaggaṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပါထိကဝဂ္ဂဋ္ဌကထာ	0.39	0.39	Bhāsāṭīkā-ဘာသာဋီကာ 0.39→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.39
+palimyanmarpitaka	3	175	attha_ku_11_sheet514	107:3	Apadāna-aṭṭhakathā	napasa(rankun)mū	နပသ(ရန်ကုန်)မူ	palimyanmarpitaka 标签	အပဒါနအဋ္ဌကထာ (ပ)	0.44	0.44	Pāmokkha-ပါမောက္ခ 0.44→နပသ(ရန်ကုန်)မူ (ဒု)	WikiPali 同版本 channel：Pāmokkha-ပါမောက္ခ 0.44
+palimyanmarpitaka	3	176	attha_ku_11_sheet515	107:3	Apadāna-aṭṭhakathā	napasa(rankun)mū	နပသ(ရန်ကုန်)မူ	palimyanmarpitaka 标签	အပဒါနအဋ္ဌကထာ (ပ)	0.44	0.44	Pāmokkha-ပါမောက္ခ 0.44→နပသ(ရန်ကုန်)မူ (ဒု)	WikiPali 同版本 channel：Pāmokkha-ပါမောက္ခ 0.44
+palimyanmarpitaka	3	177	attha_ku_zat_02_sheet510	111:3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	mahājeyyamaṅkyoṅ	မဟာဇေယျမင်းကျောင်း	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (ဒု)	0.60	0.39	ပါမောက္ခ(待修改) 0.60→版本未定; Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.39→မဟာဇေယျမင်းကျောင်း	WikiPali 同版本 channel：Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.39
+palimyanmarpitaka	3	178	attha_ku_zat_06_sheet151	115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	dantiuṅ	ဒန့်တိုင်	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (ဆ)	0.21	0.12	နိဿယ 0.21→版本未定; danatiuna-ဒန့်တိုင် 0.12→ဒန့်တိုင်	WikiPali 同版本 channel：danatiuna-ဒန့်တိုင် 0.12
+palimyanmarpitaka	3	179	attha_ku_zat_06_sheet152	115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	dantiuṅ	ဒန့်တိုင်	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (ဆ)	0.21	0.12	နိဿယ 0.21→版本未定; danatiuna-ဒန့်တိုင် 0.12→ဒန့်တိုင်	WikiPali 同版本 channel：danatiuna-ဒန့်တိုင် 0.12
+palimyanmarpitaka	3	180	attha_ku_zat_06_sheet153	115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	dantiuṅ	ဒန့်တိုင်	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (ဆ)	0.21	0.12	နိဿယ 0.21→版本未定; danatiuna-ဒန့်တိုင် 0.12→ဒန့်တိုင်	WikiPali 同版本 channel：danatiuna-ဒန့်တိုင် 0.12
+palimyanmarpitaka	3	181	attha_ku_zat_06_sheet154	115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	dantiuṅ	ဒန့်တိုင်	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (ဆ)	0.21	0.12	နိဿယ 0.21→版本未定; danatiuna-ဒန့်တိုင် 0.12→ဒန့်တိုင်	WikiPali 同版本 channel：danatiuna-ဒန့်တိုင် 0.12
+palimyanmarpitaka	3	182	attha_ku_zat_06_sheet155	115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	dantiuṅ	ဒန့်တိုင်	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (ဆ)	0.21	0.12	နိဿယ 0.21→版本未定; danatiuna-ဒန့်တိုင် 0.12→ဒန့်တိုင်	WikiPali 同版本 channel：danatiuna-ဒန့်တိုင် 0.12
+palimyanmarpitaka	3	183	attha_ku_zat_06_sheet156	115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	dantiuṅ	ဒန့်တိုင်	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (ဆ)	0.21	0.12	နိဿယ 0.21→版本未定; danatiuna-ဒန့်တိုင် 0.12→ဒန့်တိုင်	WikiPali 同版本 channel：danatiuna-ဒန့်တိုင် 0.12
+palimyanmarpitaka	3	184	attha_ku_zat_06_sheet157	115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	dantiuṅ	ဒန့်တိုင်	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (ဆ)	0.21	0.12	နိဿယ 0.21→版本未定; danatiuna-ဒန့်တိုင် 0.12→ဒန့်တိုင်	WikiPali 同版本 channel：danatiuna-ဒန့်တိုင် 0.12
+palimyanmarpitaka	3	185	attha_ku_04_sheet139	124:3	Itivuttaka-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဣတိဝုတ္တကအဋ္ဌကထာ	0.47	0.47	miuthi-မိုးထိ 0.47→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.47
+palimyanmarpitaka	3	186	mula_ku_14_sheet050	148:3	Jātakapāḷi(Paṭhamo bhāgo)	ñoṅkanmū	ညောင်ကန်မူ	palimyanmarpitaka 标签	ဇာတကပါဠိ (ပ)	0.13	0.13	နိဿယ-1 0.13→ညောင်ကန်မူ (ပ)	WikiPali 同版本 channel：နိဿယ-1 0.13
+palimyanmarpitaka	3	187	mula_ku_14_sheet051	148:3	Jātakapāḷi(Paṭhamo bhāgo)	ñoṅkanmū	ညောင်ကန်မူ	palimyanmarpitaka 标签	ဇာတကပါဠိ (ပ)	0.13	0.13	နိဿယ-1 0.13→ညောင်ကန်မူ (ပ)	WikiPali 同版本 channel：နိဿယ-1 0.13
+palimyanmarpitaka	3	188	mula_ku_16	149:3	Mahāniddesapāḷi	miuthimū	မိုးထိမူ	全文比对	မဟာနိဒ္ဒေသပါဠိ	0.45	0.45	နိဿယ 0.45→မိုးထိမူ (ပ); miuthi-မိုးထိ 0.06→မိုးထိမူ (ပ)	WikiPali 同版本 channel：နိဿယ 0.45；mula_ku_16 / bio 098 大段漏文：pmp 缺 2 段
+palimyanmarpitaka	3	189	mula_ku_16_sheet054	149:3	Mahāniddesapāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	မဟာနိဒ္ဒေသပါဠိ	0.45	0.45	နိဿယ 0.45→မိုးထိမူ (ပ); miuthi-မိုးထိ 0.06→မိုးထိမူ (ပ)	WikiPali 同版本 channel：နိဿယ 0.45
+palimyanmarpitaka	3	190	mula_ku_16_sheet055	149:3	Mahāniddesapāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	မဟာနိဒ္ဒေသပါဠိ	0.45	0.45	နိဿယ 0.45→မိုးထိမူ (ပ); miuthi-မိုးထိ 0.06→မိုးထိမူ (ပ)	WikiPali 同版本 channel：နိဿယ 0.45
+palimyanmarpitaka	3	191	mula_ku_09	163:3	Therīgāthāpāḷi	miuthimū	မိုးထိမူ	截图确认	ထေရီဂါထာပါဠိ	0.50	0.50	နိဿယ 0.50→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.50；mula_ku_09 / bio 091 大段漏文：bio 缺 1 段；pmp 缺 1 段
+palimyanmarpitaka	3	192	mula_ku_09_sheet044	163:3	Therīgāthāpāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ထေရီဂါထာပါဠိ	0.50	0.50	နိဿယ 0.50→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.50
+palimyanmarpitaka	3	193	mula_ma_02	165:3	(MN)Majjhimapaṇṇāsapāḷi	sāsanāremū	သာသနာရေးမူ	释文对照 0.709	မဇ္ဈိမပဏ္ဏာသပါဠိ	0.11	0.11	နိဿယ 0.11→သာသနာရေးမူ	WikiPali 同版本 channel：နိဿယ 0.11
+palimyanmarpitaka	3	194	mula_ma_02_sheet024	165:3	(MN)Majjhimapaṇṇāsapāḷi	sāsanāremū	သာသနာရေးမူ	palimyanmarpitaka 标签	မဇ္ဈိမပဏ္ဏာသပါဠိ	0.11	0.11	နိဿယ 0.11→သာသနာရေးမူ	WikiPali 同版本 channel：နိဿယ 0.11
+palimyanmarpitaka	3	195	mula_sa_03_sheet028	169:3	(SN)Khandhavaggo	sāsanāremū	သာသနာရေးမူ	palimyanmarpitaka 标签	ခန္ဓဝဂ္ဂသံယုတ္တပါဠိ	0.36	0.36	sāsanāre-သာသနာရေး 0.36→သာသနာရေးမူ	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.36
+palimyanmarpitaka	3	196	tika_vi_02_sheet529	205:3	(SAD) Pārājika-ṭīkā	rhemū	ရှေးမူ	palimyanmarpitaka 标签	သာရတ္ထဒီပနီဋီကာ (ဒု)	0.37	0.37	နိဿယ 0.37→ရှေးမူ	WikiPali 同版本 channel：နိဿယ 0.37
+palimyanmarpitaka	3	197	tika_vi_02_sheet530	205:3	(SAD) Pārājika-ṭīkā	rhemū	ရှေးမူ	palimyanmarpitaka 标签	သာရတ္ထဒီပနီဋီကာ (ဒု)	0.37	0.37	နိဿယ 0.37→ရှေးမူ	WikiPali 同版本 channel：နိဿယ 0.37
+palimyanmarpitaka	3	198	tika_vi_02_sheet531	205:3	(SAD) Pārājika-ṭīkā	rhemū	ရှေးမူ	palimyanmarpitaka 标签	သာရတ္ထဒီပနီဋီကာ (ဒု)	0.37	0.37	နိဿယ 0.37→ရှေးမူ	WikiPali 同版本 channel：နိဿယ 0.37
+palimyanmarpitaka	3	199	mula_vi_03_bhasatika	215:3	(VN)Mahāvaggapāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	မဟာဝဂ္ဂပါဠိ	0.18	0.18	Bhāsāṭīkā-ဘာသာဋီကာ 0.18→ဘာသာဋီကာ; နိဿယ-2 0.16→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.18
+palimyanmarpitaka	4	200	annya_sadda_01_sheet540	14:2	Kaccāyanabyākaraṇaṃ	akhrepru	အခြေပြု	palimyanmarpitaka 标签	ကစ္စာယနဗျာကရဏံ	0.99	0.99	Janakābhivaṃsa-ဇနကာဘိဝံသ 0.99→အခြေပြု	WikiPali 同版本 channel：Janakābhivaṃsa-ဇနကာဘိဝံသ 0.99
+palimyanmarpitaka	4	201	annya_bi_01_sheet168	64:2	Visuddhimaggo(Paṭhamo bhāgo)	prañmū	ပြည်မူ	palimyanmarpitaka 标签	ဝိသုဒ္ဓိမဂ္ဂေါ (ပ)	0.96	0.96	prañña charāto-ပြည် ဆရာတော် 0.96→ပြည်မူ (ဒု)	WikiPali 同版本 channel：prañña charāto-ပြည် ဆရာတော် 0.96
+palimyanmarpitaka	4	202	annya_bi_01_sheet169	64:2	Visuddhimaggo(Paṭhamo bhāgo)	prañmū	ပြည်မူ	palimyanmarpitaka 标签	ဝိသုဒ္ဓိမဂ္ဂေါ (ပ)	0.96	0.96	prañña charāto-ပြည် ဆရာတော် 0.96→ပြည်မူ (ဒု)	WikiPali 同版本 channel：prañña charāto-ပြည် ဆရာတော် 0.96
+palimyanmarpitaka	4	203	annya_bi_02_sheet170	65:2	Visuddhimaggo(Dutiyo bhāgo)	prañmū	ပြည်မူ	palimyanmarpitaka 标签	ဝိသုဒ္ဓိမဂ္ဂေါ (ဒု)	0.97	0.97	prañña charāto-ပြည် ဆရာတော် 0.97→ပြည်မူ (တ)	WikiPali 同版本 channel：prañña charāto-ပြည် ဆရာတော် 0.97
+palimyanmarpitaka	4	204	annya_bi_02_sheet171	65:2	Visuddhimaggo(Dutiyo bhāgo)	prañmū	ပြည်မူ	palimyanmarpitaka 标签	ဝိသုဒ္ဓိမဂ္ဂေါ (ဒု)	0.97	0.97	prañña charāto-ပြည် ဆရာတော် 0.97→ပြည်မူ (တ)	WikiPali 同版本 channel：prañña charāto-ပြည် ဆရာတော် 0.97
+palimyanmarpitaka	4	205	annya_bi_02_sheet172	65:2	Visuddhimaggo(Dutiyo bhāgo)	prañmū (ma)	ပြည်မူ (မ)	palimyanmarpitaka 标签	ဝိသုဒ္ဓိမဂ္ဂေါ (ဒု)	0.97	0.97	prañña charāto-ပြည် ဆရာတော် 0.97→ပြည်မူ (တ)	WikiPali 同版本 channel：prañña charāto-ပြည် ဆရာတော် 0.97
+palimyanmarpitaka	4	206	annya_bi_03	66:2	Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)	mahācañ	မဟာစည်	全文比对	ဝိသုဒ္ဓိမဂ္ဂမဟာဋီကာ (ပ)	0.99	0.99	Mahasi Sayadaw 0.99→မဟာစည်	WikiPali 同版本 channel：Mahasi Sayadaw 0.99
+palimyanmarpitaka	4	207	annya_bi_04	67:2	Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)	mahācañ	မဟာစည်	全文比对	ဝိသုဒ္ဓိမဂ္ဂမဟာဋီကာ (ဒု)	1.00	1.00	Mahasi Sayadaw 1.00→မဟာစည်	WikiPali 同版本 channel：Mahasi Sayadaw 1.00
+palimyanmarpitaka	4	208	mula_bi_04_bhasatika	76:3	Puggalapaññattipāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ပုဂ္ဂလပညတ္တိပါဠိ	0.38	1.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.38（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.38
+palimyanmarpitaka	4	209	mula_bi_05_bhasatika	77:3	Kathāvatthupāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ကထာဝတ္ထုပါဠိ	0.32	1.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.32（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.32
+palimyanmarpitaka	4	210	mula_an_10_sheet035	82:3	Dasakanipātapāḷi	ūpaññissaramū	ဦးပညိဿရမူ	palimyanmarpitaka 标签	ဒသကနိပါတပါဠိ	0.57	0.57	sāsanāre-သာသနာရေး 0.57→ဦးပညိဿရမူ (ပဉ္စ)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.57
+palimyanmarpitaka	4	211	mula_an_01_sheet031	84:3	Ekakanipātapāḷi	ūpaññissaramū	ဦးပညိဿရမူ	palimyanmarpitaka 标签	ဧကကနိပါတပါဠိ	0.58	0.58	sāsanāre-သာသနာရေး 0.58→ဦးပညိဿရမူ (ပ)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.58
+palimyanmarpitaka	4	212	mula_an_02_sheet031	85:3	Dukanipātapāḷi	ūpaññissaramū	ဦးပညိဿရမူ	palimyanmarpitaka 标签	ဒုကနိပါတပါဠိ	0.60	0.60	sāsanāre-သာသနာရေး 0.60→ဦးပညိဿရမူ (ပ)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.60
+palimyanmarpitaka	4	213	mula_an_03_sheet031	86:3	Tikanipātapāḷi	ūpaññissaramū	ဦးပညိဿရမူ	palimyanmarpitaka 标签	တိကနိပါတပါဠိ	0.64	0.64	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (ပ)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.64
+palimyanmarpitaka	4	214	mula_an_04_sheet032	87:3	Catukkanipātapāḷi	ūpaññissaramū	ဦးပညိဿရမူ	palimyanmarpitaka 标签	စတုက္ကနိပါတပါဠိ	0.53	0.53	sāsanāre-သာသနာရေး 0.53→ဦးပညိဿရမူ (ဒု)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.53
+palimyanmarpitaka	4	215	mula_an_05_sheet033	88:3	Pañcakanipātapāḷi	ūpaññissaramū	ဦးပညိဿရမူ	palimyanmarpitaka 标签	ပဉ္စကနိပါတပါဠိ	0.64	0.64	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (တ)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.64
+palimyanmarpitaka	4	216	mula_an_06_sheet033	89:3	Chakkanipātapāḷi	ūpaññissaramū	ဦးပညိဿရမူ	palimyanmarpitaka 标签	ဆက္ကနိပါတပါဠိ	0.64	0.64	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (တ)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.64
+palimyanmarpitaka	4	217	mula_an_07_sheet034	90:3	Sattakanipātapāḷi	ūpaññissaramū	ဦးပညိဿရမူ	palimyanmarpitaka 标签	သတ္တကနိပါတပါဠိ	0.72	0.72	sāsanāre-သာသနာရေး 0.72→ဦးပညိဿရမူ (စ)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.72
+palimyanmarpitaka	4	218	mula_an_08_sheet034	91:3	Aṭṭhakanipātapāḷi	ūpaññissaramū	ဦးပညိဿရမူ	palimyanmarpitaka 标签	အဋ္ဌကနိပါတပါဠိ	0.63	0.63	sāsanāre-သာသနာရေး 0.63→ဦးပညိဿရမူ (စ)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.63
+palimyanmarpitaka	4	219	mula_an_09_sheet035	92:3	Navakanipātapāḷi	ūpaññissaramū	ဦးပညိဿရမူ	palimyanmarpitaka 标签	နဝကနိပါတပါဠိ	0.69	0.69	sāsanāre-သာသနာရေး 0.69→ဦးပညိဿရမူ (ပဉ္စ)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.69
+palimyanmarpitaka	4	220	mula_di_01_bhasatika	93:3	(DN) Sīlakkhandhavaggapāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	သီလက္ခန္ဓဝဂ္ဂပါဠိ	0.58	1.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.58（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.58
+palimyanmarpitaka	4	221	mula_di_02_bhasatika	94:3	(DN) Mahāvaggapāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	မဟာဝဂ္ဂပါဠိ(သုတ်)	0.28	1.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.28（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.28
+palimyanmarpitaka	4	222	attha_bi_01_sheet176	96:4	Dhammasaṅgaṇī-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (စ); နိဿယ 0.28→ပြည်မူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	223	attha_bi_01_sheet177	96:4	Dhammasaṅgaṇī-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (စ); နိဿယ 0.28→ပြည်မူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	224	attha_bi_01_sheet178	96:4	Dhammasaṅgaṇī-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (စ); နိဿယ 0.28→ပြည်မူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	225	attha_bi_01_sheet179	96:4	Dhammasaṅgaṇī-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (စ); နိဿယ 0.28→ပြည်မူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	226	attha_bi_02_sheet180	97:4	Vibhaṅga-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဝိဘင်္ဂအဋ္ဌကထာ	0.93	0.93	Bhāsāṭīkā-ဘာသာဋီကာ 0.93→ဘာဋီမူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.93
+palimyanmarpitaka	4	227	attha_bi_02_sheet181	97:4	Vibhaṅga-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဝိဘင်္ဂအဋ္ဌကထာ	0.93	0.93	Bhāsāṭīkā-ဘာသာဋီကာ 0.93→ဘာဋီမူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.93
+palimyanmarpitaka	4	228	attha_bi_02_sheet182	97:4	Vibhaṅga-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဝိဘင်္ဂအဋ္ဌကထာ	0.93	0.93	Bhāsāṭīkā-ဘာသာဋီကာ 0.93→ဘာဋီမူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.93
+palimyanmarpitaka	4	229	attha_bi_03_sheet183	98:4	Dhātukathā-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.96	0.96	Bhāsāṭīkā-ဘာသာဋီကာ 0.96→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.96
+palimyanmarpitaka	4	230	attha_bi_03_sheet184	98:4	Dhātukathā-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.96	0.96	Bhāsāṭīkā-ဘာသာဋီကာ 0.96→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.96
+palimyanmarpitaka	4	231	attha_bi_03_sheet185	98:4	Dhātukathā-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.96	0.96	Bhāsāṭīkā-ဘာသာဋီကာ 0.96→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.96
+palimyanmarpitaka	4	232	attha_bi_03_sheet186	98:4	Dhātukathā-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.96	0.96	Bhāsāṭīkā-ဘာသာဋီကာ 0.96→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.96
+palimyanmarpitaka	4	233	attha_bi_03_sheet187	98:4	Dhātukathā-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.96	0.96	Bhāsāṭīkā-ဘာသာဋီကာ 0.96→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.96
+palimyanmarpitaka	4	234	attha_bi_03_sheet183	98:173	Puggalapaññatti-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.84	0.84	Bhāsāṭīkā-ဘာသာဋီကာ 0.84→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.84
+palimyanmarpitaka	4	235	attha_bi_03_sheet184	98:173	Puggalapaññatti-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.84	0.84	Bhāsāṭīkā-ဘာသာဋီကာ 0.84→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.84
+palimyanmarpitaka	4	236	attha_bi_03_sheet185	98:173	Puggalapaññatti-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.84	0.84	Bhāsāṭīkā-ဘာသာဋီကာ 0.84→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.84
+palimyanmarpitaka	4	237	attha_bi_03_sheet186	98:173	Puggalapaññatti-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.84	0.84	Bhāsāṭīkā-ဘာသာဋီကာ 0.84→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.84
+palimyanmarpitaka	4	238	attha_bi_03_sheet187	98:173	Puggalapaññatti-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.84	0.84	Bhāsāṭīkā-ဘာသာဋီကာ 0.84→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.84
+palimyanmarpitaka	4	239	attha_bi_03_sheet183	98:474	Kathāvatthu-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.97	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.97
+palimyanmarpitaka	4	240	attha_bi_03_sheet184	98:474	Kathāvatthu-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.97	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.97
+palimyanmarpitaka	4	241	attha_bi_03_sheet185	98:474	Kathāvatthu-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.97	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.97
+palimyanmarpitaka	4	242	attha_bi_03_sheet186	98:474	Kathāvatthu-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.97	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.97
+palimyanmarpitaka	4	243	attha_bi_03_sheet187	98:474	Kathāvatthu-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.97	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.97
+palimyanmarpitaka	4	244	attha_bi_03_sheet183	98:1623	Yamakappakaraṇa-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.95	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.95
+palimyanmarpitaka	4	245	attha_bi_03_sheet184	98:1623	Yamakappakaraṇa-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.95	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.95
+palimyanmarpitaka	4	246	attha_bi_03_sheet185	98:1623	Yamakappakaraṇa-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.95	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.95
+palimyanmarpitaka	4	247	attha_bi_03_sheet186	98:1623	Yamakappakaraṇa-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.95	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.95
+palimyanmarpitaka	4	248	attha_bi_03_sheet187	98:1623	Yamakappakaraṇa-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.95	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.95
+palimyanmarpitaka	4	249	attha_bi_03_sheet183	98:1880	Paṭṭhānappakaraṇa-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.92	0.92	Bhāsāṭīkā-ဘာသာဋီကာ 0.92→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.92
+palimyanmarpitaka	4	250	attha_bi_03_sheet184	98:1880	Paṭṭhānappakaraṇa-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.92	0.92	Bhāsāṭīkā-ဘာသာဋီကာ 0.92→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.92
+palimyanmarpitaka	4	251	attha_bi_03_sheet185	98:1880	Paṭṭhānappakaraṇa-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.92	0.92	Bhāsāṭīkā-ဘာသာဋီကာ 0.92→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.92
+palimyanmarpitaka	4	252	attha_bi_03_sheet186	98:1880	Paṭṭhānappakaraṇa-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.92	0.92	Bhāsāṭīkā-ဘာသာဋီကာ 0.92→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.92
+palimyanmarpitaka	4	253	attha_bi_03_sheet187	98:1880	Paṭṭhānappakaraṇa-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏအဋ္ဌကထာ	0.92	0.92	Bhāsāṭīkā-ဘာသာဋီကာ 0.92→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.92
+palimyanmarpitaka	4	254	attha_an_01	99:3	Ekakanipāta-aṭṭhakathā	miuthi	မိုးထိ	截图确认	ဧကကနိပါတအဋ္ဌကထာ	0.84	0.84	miuthi-မိုးထိ 0.84→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.84；attha_an_01 / bio 075 大段漏文：pmp 缺 1 段
+palimyanmarpitaka	4	255	attha_an_01_sheet126	99:3	Ekakanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဧကကနိပါတအဋ္ဌကထာ	0.84	0.84	miuthi-မိုးထိ 0.84→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.84
+palimyanmarpitaka	4	256	attha_an_01_sheet127	99:3	Ekakanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဧကကနိပါတအဋ္ဌကထာ	0.84	0.84	miuthi-မိုးထိ 0.84→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.84
+palimyanmarpitaka	4	257	attha_an_02	100:3	Dukanipāta-aṭṭhakathā	miuthi (du-du)	မိုးထိ (ဒု-ဒု)	截图确认	ဒုကာဒိနိပါတအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99；attha_an_02 / bio 076 大段漏文：bio 缺 37 段；pmp 缺 2 段
+palimyanmarpitaka	4	258	attha_an_02_sheet127	100:3	Dukanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဒုကာဒိနိပါတအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	259	attha_an_02_sheet128	100:3	Dukanipāta-aṭṭhakathā	miuthimū (du-du)	မိုးထိမူ (ဒု-ဒု)	palimyanmarpitaka 标签	ဒုကာဒိနိပါတအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	260	attha_an_02_sheet129	100:3	Dukanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဒုကာဒိနိပါတအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	261	attha_an_02	100:325	Tikanipāta-aṭṭhakathā	miuthi (du-du)	မိုးထိ (ဒု-ဒု)	截图确认	ဒုကာဒိနိပါတအဋ္ဌကထာ	0.98	0.98	miuthi-မိုးထိ 0.98→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.98；attha_an_02 / bio 076 大段漏文：bio 缺 37 段；pmp 缺 2 段
+palimyanmarpitaka	4	262	attha_an_02_sheet127	100:325	Tikanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဒုကာဒိနိပါတအဋ္ဌကထာ	0.98	0.98	miuthi-မိုးထိ 0.98→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.98
+palimyanmarpitaka	4	263	attha_an_02_sheet128	100:325	Tikanipāta-aṭṭhakathā	miuthimū (du-du)	မိုးထိမူ (ဒု-ဒု)	palimyanmarpitaka 标签	ဒုကာဒိနိပါတအဋ္ဌကထာ	0.98	0.98	miuthi-မိုးထိ 0.98→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.98
+palimyanmarpitaka	4	264	attha_an_02_sheet129	100:325	Tikanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဒုကာဒိနိပါတအဋ္ဌကထာ	0.98	0.98	miuthi-မိုးထိ 0.98→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.98
+palimyanmarpitaka	4	265	attha_an_02	100:997	Catukkanipāta-aṭṭhakathā	miuthi (du-du)	မိုးထိ (ဒု-ဒု)	截图确认	ဒုကာဒိနိပါတအဋ္ဌကထာ	0.97	0.97	miuthi-မိုးထိ 0.97→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.97；attha_an_02 / bio 076 大段漏文：bio 缺 37 段；pmp 缺 2 段
+palimyanmarpitaka	4	266	attha_an_02_sheet127	100:997	Catukkanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဒုကာဒိနိပါတအဋ္ဌကထာ	0.97	0.97	miuthi-မိုးထိ 0.97→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.97
+palimyanmarpitaka	4	267	attha_an_02_sheet128	100:997	Catukkanipāta-aṭṭhakathā	miuthimū (du-du)	မိုးထိမူ (ဒု-ဒု)	palimyanmarpitaka 标签	ဒုကာဒိနိပါတအဋ္ဌကထာ	0.97	0.97	miuthi-မိုးထိ 0.97→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.97
+palimyanmarpitaka	4	268	attha_an_02_sheet129	100:997	Catukkanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဒုကာဒိနိပါတအဋ္ဌကထာ	0.97	0.97	miuthi-မိုးထိ 0.97→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.97
+palimyanmarpitaka	4	269	attha_an_03	101:3	Pañcakanipāta-aṭṭhakathā	miuthimū (ma)	မိုးထိမူ (မ)	全文比对	ပဉ္စကာဒိနိပါတအဋ္ဌကထာ	0.96	0.96	miuthi-မိုးထိ 0.96→မိုးထိမူ (မ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.96
+palimyanmarpitaka	4	270	attha_an_03_sheet130	101:3	Pañcakanipāta-aṭṭhakathā	miuthimū (ma)	မိုးထိမူ (မ)	palimyanmarpitaka 标签	ပဉ္စကာဒိနိပါတအဋ္ဌကထာ	0.96	0.96	miuthi-မိုးထိ 0.96→မိုးထိမူ (မ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.96
+palimyanmarpitaka	4	271	attha_an_03	101:503	Chakkanipāta-aṭṭhakathā	miuthimū (ma)	မိုးထိမူ (မ)	全文比对	ပဉ္စကာဒိနိပါတအဋ္ဌကထာ	0.97	0.97	miuthi-မိုးထိ 0.97→မိုးထိမူ (မ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.97
+palimyanmarpitaka	4	272	attha_an_03_sheet130	101:503	Chakkanipāta-aṭṭhakathā	miuthimū (ma)	မိုးထိမူ (မ)	palimyanmarpitaka 标签	ပဉ္စကာဒိနိပါတအဋ္ဌကထာ	0.97	0.97	miuthi-မိုးထိ 0.97→မိုးထိမူ (မ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.97
+palimyanmarpitaka	4	273	attha_an_03	101:792	Sattakanipāta-aṭṭhakathā	miuthimū (ma)	မိုးထိမူ (မ)	全文比对	ပဉ္စကာဒိနိပါတအဋ္ဌကထာ	0.98	0.98	miuthi-မိုးထိ 0.98→မိုးထိမူ (မ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.98
+palimyanmarpitaka	4	274	attha_an_03_sheet130	101:792	Sattakanipāta-aṭṭhakathā	miuthimū (ma)	မိုးထိမူ (မ)	palimyanmarpitaka 标签	ပဉ္စကာဒိနိပါတအဋ္ဌကထာ	0.98	0.98	miuthi-မိုးထိ 0.98→မိုးထိမူ (မ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.98
+palimyanmarpitaka	4	275	attha_an_04	102:3	Aṭṭhakanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	အဋ္ဌကာဒိနိပါတအဋ္ဌကထာ	0.96	0.96	miuthi-မိုးထိ 0.96→မိုးထိမူ (ဆ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.96
+palimyanmarpitaka	4	276	attha_an_04_sheet131	102:3	Aṭṭhakanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	အဋ္ဌကာဒိနိပါတအဋ္ဌကထာ	0.96	0.96	miuthi-မိုးထိ 0.96→မိုးထိမူ (ဆ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.96
+palimyanmarpitaka	4	277	attha_an_04	102:275	Navakanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	အဋ္ဌကာဒိနိပါတအဋ္ဌကထာ	0.95	0.95	miuthi-မိုးထိ 0.95→မိုးထိမူ (ဆ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.95
+palimyanmarpitaka	4	278	attha_an_04_sheet131	102:275	Navakanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	အဋ္ဌကာဒိနိပါတအဋ္ဌကထာ	0.95	0.95	miuthi-မိုးထိ 0.95→မိုးထိမူ (ဆ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.95
+palimyanmarpitaka	4	279	attha_an_04	102:409	Dasakanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	အဋ္ဌကာဒိနိပါတအဋ္ဌကထာ	0.91	0.91	miuthi-မိုးထိ 0.91→မိုးထိမူ (ဆ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.91
+palimyanmarpitaka	4	280	attha_an_04_sheet131	102:409	Dasakanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	အဋ္ဌကာဒိနိပါတအဋ္ဌကထာ	0.91	0.91	miuthi-မိုးထိ 0.91→မိုးထိမူ (ဆ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.91
+palimyanmarpitaka	4	281	attha_an_04	102:706	Ekādasakanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	အဋ္ဌကာဒိနိပါတအဋ္ဌကထာ	0.96	0.96	miuthi-မိုးထိ 0.96→မိုးထိမူ (ဆ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.96
+palimyanmarpitaka	4	282	attha_an_04_sheet131	102:706	Ekādasakanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	အဋ္ဌကာဒိနိပါတအဋ္ဌကထာ	0.96	0.96	miuthi-မိုးထိ 0.96→မိုးထိမူ (ဆ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.96
+palimyanmarpitaka	4	283	attha_di_01	103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	bhāṭīmū	ဘာဋီမူ	全文比对；截图0.44（可能缺开头）	သီလက္ခန္ဓဝဂ္ဂဋ္ဌကထာ	0.97	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီမူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.97；attha_di_01 / bio 031 大段漏文：pmp 缺 4 段
+palimyanmarpitaka	4	284	attha_di_01_sheet101	103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	သီလက္ခန္ဓဝဂ္ဂဋ္ဌကထာ	0.97	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီမူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.97
+palimyanmarpitaka	4	285	attha_di_01_sheet102	103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	သီလက္ခန္ဓဝဂ္ဂဋ္ဌကထာ	0.97	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီမူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.97
+palimyanmarpitaka	4	286	attha_di_01_sheet103	103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	သီလက္ခန္ဓဝဂ္ဂဋ္ဌကထာ	0.97	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီမူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.97
+palimyanmarpitaka	4	287	attha_di_01_sheet104	103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	သီလက္ခန္ဓဝဂ္ဂဋ္ဌကထာ	0.97	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီမူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.97
+palimyanmarpitaka	4	288	attha_di_02	104:3	(DN) Mahāvaggaṭṭhakathā	bhāṭī	ဘာဋီ	截图确认	မဟာဝဂ္ဂဋ္ဌကထာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	289	attha_di_02_sheet107	104:3	(DN) Mahāvaggaṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂဋ္ဌကထာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	290	attha_di_02_sheet108	104:3	(DN) Mahāvaggaṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂဋ္ဌကထာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	291	attha_di_02_sheet109	104:3	(DN) Mahāvaggaṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂဋ္ဌကထာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	292	attha_ku_09_sheet334	106:3	Therīgāthā-aṭṭhakathā	sakyadhītā	သကျဓီတာ	palimyanmarpitaka 标签	ထေရီဂါထာအဋ္ဌကထာ	0.83	0.83	kusalavatī-ကုသလဝတီ 0.83→သကျဓီတာ	WikiPali 同版本 channel：kusalavatī-ကုသလဝတီ 0.83
+palimyanmarpitaka	4	293	attha_ku_12_sheet336	108:3	Buddhavaṃsa-aṭṭhakathā	mahājeyyamaṅkyoṅ	မဟာဇေယျမင်းကျောင်း	palimyanmarpitaka 标签	ဗုဒ္ဓဝံသအဋ္ဌကထာ	0.90	0.90	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.90→မဟာဇေယျမင်းကျောင်း	WikiPali 同版本 channel：Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.90
+palimyanmarpitaka	4	294	attha_ku_zat_04_sheet511	113:4	Jātaka-aṭṭhakathā(Catuttho bhāgo)	mahājeyyamaṅkyoṅ	မဟာဇေယျမင်းကျောင်း	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (စ)	0.69	0.69	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.69→မဟာဇေယျမင်းကျောင်း	WikiPali 同版本 channel：Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.69
+palimyanmarpitaka	4	295	attha_ku_zat_04_sheet512	113:4	Jātaka-aṭṭhakathā(Catuttho bhāgo)	mahājeyyamaṅkyoṅ	မဟာဇေယျမင်းကျောင်း	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (စ)	0.69	0.69	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.69→မဟာဇေယျမင်းကျောင်း	WikiPali 同版本 channel：Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.69
+palimyanmarpitaka	4	296	attha_ku_zat_05_sheet513	114:1	Jātaka-aṭṭhakathā(Pañcamo bhāgo 17-21)	napasa	နပသ	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (ပဉ္စ)	0.60	0.60	paññananda-ပညနန္ဒ 0.60→နပသ; Kesara-ကေသရ 0.34→版本未定	WikiPali 同版本 channel：paññananda-ပညနန္ဒ 0.60
+palimyanmarpitaka	4	297	attha_ku_01	116:3	Khuddakapāṭha-aṭṭhakathā	miuthi	မိုးထိ	全文比对	ခုဒ္ဒကပါဌအဋ္ဌကထာ	0.98	0.98	miuthi-မိုးထိ 0.98→မိုးထိ	WikiPali 同版本 channel：miuthi-မိုးထိ 0.98
+palimyanmarpitaka	4	298	attha_ku_01_sheet132	116:3	Khuddakapāṭha-aṭṭhakathā	miuthi	မိုးထိ	palimyanmarpitaka 标签	ခုဒ္ဒကပါဌအဋ္ဌကထာ	0.98	0.98	miuthi-မိုးထိ 0.98→မိုးထိ	WikiPali 同版本 channel：miuthi-မိုးထိ 0.98
+palimyanmarpitaka	4	299	attha_ku_zat_07_sheet158	117:3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	dantiuṅ	ဒန့်တိုင်	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (သတ္တ)	0.71	0.71	နိဿယ 0.71→ဒန့်တိုင်	WikiPali 同版本 channel：နိဿယ 0.71
+palimyanmarpitaka	4	300	attha_ku_zat_07_sheet159	117:3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	dantiuṅ	ဒန့်တိုင်	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (သတ္တ)	0.71	0.71	နိဿယ 0.71→ဒန့်တိုင်	WikiPali 同版本 channel：နိဿယ 0.71
+palimyanmarpitaka	4	301	attha_ku_zat_07_sheet160	117:3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	dantiuṅ	ဒန့်တိုင်	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (သတ္တ)	0.71	0.71	နိဿယ 0.71→ဒန့်တိုင်	WikiPali 同版本 channel：နိဿယ 0.71
+palimyanmarpitaka	4	302	attha_ku_zat_07_sheet161	117:3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	dantiuṅ	ဒန့်တိုင်	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (သတ္တ)	0.71	0.71	နိဿယ 0.71→ဒန့်တိုင်	WikiPali 同版本 channel：နိဿယ 0.71
+palimyanmarpitaka	4	303	attha_ku_zat_07_sheet162	117:3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	dantiuṅ	ဒန့်တိုင်	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (သတ္တ)	0.71	0.71	နိဿယ 0.71→ဒန့်တိုင်	WikiPali 同版本 channel：နိဿယ 0.71
+palimyanmarpitaka	4	304	attha_ku_zat_07_sheet163	117:3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	dantiuṅ	ဒန့်တိုင်	palimyanmarpitaka 标签	ဇာတကအဋ္ဌကထာ (သတ္တ)	0.71	0.71	နိဿယ 0.71→ဒန့်တိုင်	WikiPali 同版本 channel：နိဿယ 0.71
+palimyanmarpitaka	4	305	attha_ku_18_01	120:3	Paṭisambhidāmagga-aṭṭhakathā	sāsanāre	သာသနာရေး	截图确认	ပဋိသမ္ဘိဒါမဂ္ဂအဋ္ဌကထာ (ပ)	0.99	0.99	sāsanāre-သာသနာရေး 0.99→သာသနာရေးမူ (ဒု)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.99
+palimyanmarpitaka	4	306	attha_ku_18_01_sheet164	120:3	Paṭisambhidāmagga-aṭṭhakathā	sāsanāremū	သာသနာရေးမူ	palimyanmarpitaka 标签	ပဋိသမ္ဘိဒါမဂ္ဂအဋ္ဌကထာ (ပ)	0.99	0.99	sāsanāre-သာသနာရေး 0.99→သာသနာရေးမူ (ဒု)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.99
+palimyanmarpitaka	4	307	attha_ku_18_02	120:3	Paṭisambhidāmagga-aṭṭhakathā	sāsanāre	သာသနာရေး	截图确认	ပဋိသမ္ဘိဒါမဂ္ဂအဋ္ဌကထာ (ပ)	0.99	0.99	sāsanāre-သာသနာရေး 0.99→သာသနာရေးမူ (ဒု)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.99
+palimyanmarpitaka	4	308	attha_ku_18_02_sheet165	120:3	Paṭisambhidāmagga-aṭṭhakathā	sāsanāremū	သာသနာရေးမူ	palimyanmarpitaka 标签	ပဋိသမ္ဘိဒါမဂ္ဂအဋ္ဌကထာ (ပ)	0.99	0.99	sāsanāre-သာသနာရေး 0.99→သာသနာရေးမူ (ဒု)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.99
+palimyanmarpitaka	4	309	attha_ku_20	121:3	Nettippakaraṇa-aṭṭhakathā	khyoṅkok	ချောင်းကောက်	截图确认	နေတ္တိပ္ပကရဏအဋ္ဌကထာ	0.66	0.66	arhaငasaddhammanandī-အရှင်သဒ္ဓမ္ 0.66→ချောင်းကောက်မူ (ဒု)	WikiPali 同版本 channel：arhaငasaddhammanandī-အရှင်သဒ္ဓမ္ 0.66；报告 5.6：bio 131 质量优于 attha_ku_20
+palimyanmarpitaka	4	310	attha_ku_20_sheet166	121:3	Nettippakaraṇa-aṭṭhakathā	khyoṅkokmū	ချောင်းကောက်မူ	palimyanmarpitaka 标签	နေတ္တိပ္ပကရဏအဋ္ဌကထာ	0.66	0.66	arhaငasaddhammanandī-အရှင်သဒ္ဓမ္ 0.66→ချောင်းကောက်မူ (ဒု)	WikiPali 同版本 channel：arhaငasaddhammanandī-အရှင်သဒ္ဓမ္ 0.66
+palimyanmarpitaka	4	311	attha_ku_20_sheet167	121:3	Nettippakaraṇa-aṭṭhakathā	khyoṅkokmū	ချောင်းကောက်မူ	palimyanmarpitaka 标签	နေတ္တိပ္ပကရဏအဋ္ဌကထာ	0.66	0.66	arhaငasaddhammanandī-အရှင်သဒ္ဓမ္ 0.66→ချောင်းကောက်မူ (ဒု)	WikiPali 同版本 channel：arhaငasaddhammanandī-အရှင်သဒ္ဓမ္ 0.66
+palimyanmarpitaka	4	312	attha_ku_02_01	122:3	Dhammapada-aṭṭhakathā	bhāṭī	ဘာဋီ	全文比对；截图0.32（可能缺开头）	ဓမ္မပဒအဋ္ဌကထာ (ပ)	0.61	0.58	သာရဒဿီ-sāradassī 0.61→ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.58→ဘာဋီ	WikiPali 同版本 channel：Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.58
+palimyanmarpitaka	4	313	attha_ku_02_01_sheet133	122:3	Dhammapada-aṭṭhakathā	prāsādmū	ပြာသာဒ်မူ	palimyanmarpitaka 标签	ဓမ္မပဒအဋ္ဌကထာ (ပ)	0.61	0.61	သာရဒဿီ-sāradassī 0.61→ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.58→ဘာဋီ	WikiPali 同版本 channel：သာရဒဿီ-sāradassī 0.61
+palimyanmarpitaka	4	314	attha_ku_02_01_sheet134	122:3	Dhammapada-aṭṭhakathā	prāsādmū	ပြာသာဒ်မူ	palimyanmarpitaka 标签	ဓမ္မပဒအဋ္ဌကထာ (ပ)	0.61	0.61	သာရဒဿီ-sāradassī 0.61→ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.58→ဘာဋီ	WikiPali 同版本 channel：သာရဒဿီ-sāradassī 0.61
+palimyanmarpitaka	4	315	attha_ku_02_02	122:3	Dhammapada-aṭṭhakathā	bhāṭī	ဘာဋီ	全文比对；截图0.35（可能缺开头）	ဓမ္မပဒအဋ္ဌကထာ (ပ)	0.61	0.58	သာရဒဿီ-sāradassī 0.61→ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.58→ဘာဋီ	WikiPali 同版本 channel：Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.58
+palimyanmarpitaka	4	316	attha_ku_02_02_sheet135	122:3	Dhammapada-aṭṭhakathā	prāsādmū	ပြာသာဒ်မူ	palimyanmarpitaka 标签	ဓမ္မပဒအဋ္ဌကထာ (ပ)	0.61	0.61	သာရဒဿီ-sāradassī 0.61→ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.58→ဘာဋီ	WikiPali 同版本 channel：သာရဒဿီ-sāradassī 0.61
+palimyanmarpitaka	4	317	attha_ku_02_02_sheet136	122:3	Dhammapada-aṭṭhakathā	prāsādmū	ပြာသာဒ်မူ	palimyanmarpitaka 标签	ဓမ္မပဒအဋ္ဌကထာ (ပ)	0.61	0.61	သာရဒဿီ-sāradassī 0.61→ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.58→ဘာဋီ	WikiPali 同版本 channel：သာရဒဿီ-sāradassī 0.61
+palimyanmarpitaka	4	318	attha_ku_03	123:3	Udāna-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	ဥဒါနအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	319	attha_ku_03_sheet137	123:3	Udāna-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဥဒါနအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	320	attha_ku_03_sheet138	123:3	Udāna-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဥဒါနအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	321	attha_ku_05_01	125:3	Suttanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	သုတ္တနိပါတအဋ္ဌကထာ (ပ)	0.66	0.66	miuthi-မိုးထိ 0.66→မိုးထိမူ (ဒု); နိဿယ 0.27→မိုးထိမူ (တ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.66
+palimyanmarpitaka	4	322	attha_ku_05_01_sheet140	125:3	Suttanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	သုတ္တနိပါတအဋ္ဌကထာ (ပ)	0.66	0.66	miuthi-မိုးထိ 0.66→မိုးထိမူ (ဒု); နိဿယ 0.27→မိုးထိမူ (တ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.66
+palimyanmarpitaka	4	323	attha_ku_05_01_sheet141	125:3	Suttanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	သုတ္တနိပါတအဋ္ဌကထာ (ပ)	0.66	0.66	miuthi-မိုးထိ 0.66→မိုးထိမူ (ဒု); နိဿယ 0.27→မိုးထိမူ (တ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.66
+palimyanmarpitaka	4	324	attha_ku_05_02	125:3	Suttanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	သုတ္တနိပါတအဋ္ဌကထာ (ပ)	0.66	0.66	miuthi-မိုးထိ 0.66→မိုးထိမူ (ဒု); နိဿယ 0.27→မိုးထိမူ (တ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.66
+palimyanmarpitaka	4	325	attha_ku_05_02_sheet141	125:3	Suttanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	သုတ္တနိပါတအဋ္ဌကထာ (ပ)	0.66	0.66	miuthi-မိုးထိ 0.66→မိုးထိမူ (ဒု); နိဿယ 0.27→မိုးထိမူ (တ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.66
+palimyanmarpitaka	4	326	attha_ku_05_02_sheet142	125:3	Suttanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	သုတ္တနိပါတအဋ္ဌကထာ (ပ)	0.66	0.66	miuthi-မိုးထိ 0.66→မိုးထိမူ (ဒု); နိဿယ 0.27→မိုးထိမူ (တ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.66
+palimyanmarpitaka	4	327	attha_ku_06	126:3	Vimānavatthu-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	ဝိမာနဝတ္ထုအဋ္ဌကထာ	0.92	0.92	miuthi-မိုးထိ 0.92→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.92
+palimyanmarpitaka	4	328	attha_ku_06_sheet143	126:3	Vimānavatthu-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဝိမာနဝတ္ထုအဋ္ဌကထာ	0.92	0.92	miuthi-မိုးထိ 0.92→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.92
+palimyanmarpitaka	4	329	attha_ku_06_sheet144	126:3	Vimānavatthu-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဝိမာနဝတ္ထုအဋ္ဌကထာ	0.92	0.92	miuthi-မိုးထိ 0.92→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.92
+palimyanmarpitaka	4	330	attha_ku_07_sheet145	127:3	Petavatthu-aṭṭhakathā	miuthi	မိုးထိ	palimyanmarpitaka 标签	ပေတဝတ္ထုအဋ္ဌကထာ	0.90	0.90	miuthi-မိုးထိ 0.90→မိုးထိ	WikiPali 同版本 channel：miuthi-မိုးထိ 0.90
+palimyanmarpitaka	4	331	attha_ku_08_01_sheet146	128:3	Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ထေရဂါထာအဋ္ဌကထာ (ပ)	0.89	0.89	miuthi-မိုးထိ 0.89→မိုးထိ	WikiPali 同版本 channel：miuthi-မိုးထိ 0.89
+palimyanmarpitaka	4	332	attha_ku_08_01_sheet147	128:3	Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ထေရဂါထာအဋ္ဌကထာ (ပ)	0.89	0.89	miuthi-မိုးထိ 0.89→မိုးထိ	WikiPali 同版本 channel：miuthi-မိုးထိ 0.89
+palimyanmarpitaka	4	333	attha_ku_08_02_sheet148	129:3	Theragāthā-aṭṭhakathā(Dutiyo bhāgo)	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ထေရဂါထာအဋ္ဌကထာ (ဒု)	0.95	0.95	miuthi-မိုးထိ 0.95→မိုးထိမူ (တ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.95
+palimyanmarpitaka	4	334	attha_ku_08_02_sheet149	129:3	Theragāthā-aṭṭhakathā(Dutiyo bhāgo)	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ထေရဂါထာအဋ္ဌကထာ (ဒု)	0.95	0.95	miuthi-မိုးထိ 0.95→မိုးထိမူ (တ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.95
+palimyanmarpitaka	4	335	attha_ma_01_01	130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	မူလပဏ္ဏာသအဋ္ဌကထာ (ပ)	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99；attha_ma_01_01 / bio 042 大段漏文：pmp 缺 1 段
+palimyanmarpitaka	4	336	attha_ma_01_01_sheet112	130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	မူလပဏ္ဏာသအဋ္ဌကထာ (ပ)	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	337	attha_ma_01_01_sheet113	130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	မူလပဏ္ဏာသအဋ္ဌကထာ (ပ)	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	338	attha_ma_01_02	130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	မူလပဏ္ဏာသအဋ္ဌကထာ (ပ)	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99；attha_ma_01_02 / bio 043 大段漏文：pmp 缺 1 段
+palimyanmarpitaka	4	339	attha_ma_01_02_sheet113	130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	မူလပဏ္ဏာသအဋ္ဌကထာ (ပ)	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	340	attha_ma_01_02_sheet114	130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	မူလပဏ္ဏာသအဋ္ဌကထာ (ပ)	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	341	attha_ma_02	131:3	(MN) Majjhimapaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	မဇ္ဈိမပဏ္ဏာသအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	342	attha_ma_02_sheet115	131:3	(MN) Majjhimapaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	မဇ္ဈိမပဏ္ဏာသအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	343	attha_ma_02_sheet116	131:3	(MN) Majjhimapaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	မဇ္ဈိမပဏ္ဏာသအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	344	attha_ma_03	132:3	(MN) Uparipaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	ဥပရိပဏ္ဏာသအဋ္ဌကထာ	0.98	0.98	နိဿယ 0.98→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：နိဿယ 0.98
+palimyanmarpitaka	4	345	attha_ma_03_sheet117	132:3	(MN) Uparipaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဥပရိပဏ္ဏာသအဋ္ဌကထာ	0.98	0.98	နိဿယ 0.98→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：နိဿယ 0.98
+palimyanmarpitaka	4	346	attha_ma_03_sheet118	132:3	(MN) Uparipaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဥပရိပဏ္ဏာသအဋ္ဌကထာ	0.98	0.98	နိဿယ 0.98→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：နိဿယ 0.98
+palimyanmarpitaka	4	347	attha_sa_01	133:3	(SN) Sagāthāvagga-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	သဂါထာဝဂ္ဂအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	348	attha_sa_01_sheet119	133:3	(SN) Sagāthāvagga-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	သဂါထာဝဂ္ဂအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	349	attha_sa_01_sheet120	133:3	(SN) Sagāthāvagga-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	သဂါထာဝဂ္ဂအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	350	attha_sa_02	134:3	(SN) Nidānavagga-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	နိဒါနဝဂ္ဂအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	351	attha_sa_02_sheet121	134:3	(SN) Nidānavagga-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	နိဒါနဝဂ္ဂအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	352	attha_sa_02_sheet122	134:3	(SN) Nidānavagga-aṭṭhakathā	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	နိဒါနဝဂ္ဂအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99
+palimyanmarpitaka	4	353	attha_sa_03	135:3	(SN) Khandhavagga-aṭṭhakathā	miuthi	မိုးထိ	全文比对	ခန္ဓဝဂ္ဂအဋ္ဌကထာ	0.97	0.97	miuthi-မိုးထိ 0.97→မိုးထိ	WikiPali 同版本 channel：miuthi-မိုးထိ 0.97
+palimyanmarpitaka	4	354	attha_sa_03_sheet123	135:3	(SN) Khandhavagga-aṭṭhakathā	miuthi	မိုးထိ	palimyanmarpitaka 标签	ခန္ဓဝဂ္ဂအဋ္ဌကထာ	0.97	0.97	miuthi-မိုးထိ 0.97→မိုးထိ	WikiPali 同版本 channel：miuthi-မိုးထိ 0.97
+palimyanmarpitaka	4	355	attha_sa_04	136:3	(SN) Saḷāyatanavagga-aṭṭhakathā	miuthi	မိုးထိ	全文比对	သဠာယတနဝဂ္ဂအဋ္ဌကထာ	0.98	0.98	miuthi-မိုးထိ 0.98→မိုးထိ	WikiPali 同版本 channel：miuthi-မိုးထိ 0.98
+palimyanmarpitaka	4	356	attha_sa_04_sheet124	136:3	(SN) Saḷāyatanavagga-aṭṭhakathā	miuthi	မိုးထိ	palimyanmarpitaka 标签	သဠာယတနဝဂ္ဂအဋ္ဌကထာ	0.98	0.98	miuthi-မိုးထိ 0.98→မိုးထိ	WikiPali 同版本 channel：miuthi-မိုးထိ 0.98
+palimyanmarpitaka	4	357	attha_sa_05	137:3	(SN) Mahāvagga-aṭṭhakathā	miuthi	မိုးထိ	全文比对	မဟာဝဂ္ဂအဋ္ဌကထာ	0.96	0.96	miuthi-မိုးထိ 0.96→မိုးထိ	WikiPali 同版本 channel：miuthi-မိုးထိ 0.96
+palimyanmarpitaka	4	358	attha_sa_05_sheet125	137:3	(SN) Mahāvagga-aṭṭhakathā	miuthi	မိုးထိ	palimyanmarpitaka 标签	မဟာဝဂ္ဂအဋ္ဌကထာ	0.96	0.96	miuthi-မိုးထိ 0.96→မိုးထိ	WikiPali 同版本 channel：miuthi-မိုးထိ 0.96
+palimyanmarpitaka	4	359	attha_vi_01_01	138:3	Pārājikakaṇḍa-aṭṭhakathā	bhāṭī	ဘာဋီ	截图确认	ပါရာဇိကကဏ္ဍအဋ္ဌကထာ (ပ)	0.95	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီမူ (တ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.95；attha_vi_01_01 / bio 006 大段漏文：pmp 缺 3 段
+palimyanmarpitaka	4	360	attha_vi_01_01_sheet078	138:3	Pārājikakaṇḍa-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပါရာဇိကကဏ္ဍအဋ္ဌကထာ (ပ)	0.95	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီမူ (တ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.95
+palimyanmarpitaka	4	361	attha_vi_01_01_sheet079	138:3	Pārājikakaṇḍa-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပါရာဇိကကဏ္ဍအဋ္ဌကထာ (ပ)	0.95	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီမူ (တ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.95
+palimyanmarpitaka	4	362	attha_vi_01_01_sheet082	138:3	Pārājikakaṇḍa-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပါရာဇိကကဏ္ဍအဋ္ဌကထာ (ပ)	0.95	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီမူ (တ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.95
+palimyanmarpitaka	4	363	attha_vi_01_02	138:3	Pārājikakaṇḍa-aṭṭhakathā	bhāṭī	ဘာဋီ	截图确认	ပါရာဇိကကဏ္ဍအဋ္ဌကထာ (ပ)	0.95	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီမူ (တ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.95
+palimyanmarpitaka	4	364	attha_vi_01_02_sheet082	138:3	Pārājikakaṇḍa-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပါရာဇိကကဏ္ဍအဋ္ဌကထာ (ပ)	0.95	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီမူ (တ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.95
+palimyanmarpitaka	4	365	attha_vi_01_02_sheet083	138:3	Pārājikakaṇḍa-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပါရာဇိကကဏ္ဍအဋ္ဌကထာ (ပ)	0.95	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီမူ (တ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.95
+palimyanmarpitaka	4	366	attha_vi_02	139:3	(SP) Pācittiya-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	释文对照 0.944	ပါစိတ္တိယအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	367	attha_vi_02_sheet084	139:3	(SP) Pācittiya-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပါစိတ္တိယအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	368	attha_vi_02_sheet085	139:3	(SP) Pācittiya-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပါစိတ္တိယအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	369	attha_vi_02	139:925	Bhikkhunīvibhaṅgavaṇṇanā	bhāṭīmū	ဘာဋီမူ	释文对照 0.944	ပါစိတ္တိယအဋ္ဌကထာ	0.80	0.80	Bhāsāṭīkā-ဘာသာဋီကာ 0.80→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.80
+palimyanmarpitaka	4	370	attha_vi_02_sheet084	139:925	Bhikkhunīvibhaṅgavaṇṇanā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပါစိတ္တိယအဋ္ဌကထာ	0.80	0.80	Bhāsāṭīkā-ဘာသာဋီကာ 0.80→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.80
+palimyanmarpitaka	4	371	attha_vi_02_sheet085	139:925	Bhikkhunīvibhaṅgavaṇṇanā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပါစိတ္တိယအဋ္ဌကထာ	0.80	0.80	Bhāsāṭīkā-ဘာသာဋီကာ 0.80→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.80
+palimyanmarpitaka	4	372	attha_vi_03	140:3	(SP) Mahāvagga-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	释文对照 0.948	မဟာဝဂ္ဂအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94；attha_vi_03 / bio 009 大段漏文：pmp 缺 4 段
+palimyanmarpitaka	4	373	attha_vi_03_sheet087	140:3	(SP) Mahāvagga-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	374	attha_vi_03_sheet088	140:3	(SP) Mahāvagga-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	375	attha_vi_04	141:3	(SP) Cūḷavagga-aṭṭhakathā	bhāṭī	ဘာဋီ	释文对照 0.933	စူဠဝဂ္ဂအဋ္ဌကထာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	376	attha_vi_04_sheet089	141:3	(SP) Cūḷavagga-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	စူဠဝဂ္ဂအဋ္ဌကထာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	377	attha_vi_05	142:3	(SP) Parivāra-aṭṭhakathā	bhāṭī	ဘာဋီ	释文对照 0.955	ပရိဝါရအဋ္ဌကထာ	0.97	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.97
+palimyanmarpitaka	4	378	attha_vi_05_sheet090	142:3	(SP) Parivāra-aṭṭhakathā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပရိဝါရအဋ္ဌကထာ	0.97	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.97
+palimyanmarpitaka	4	379	mula_ku_10	143:3	Therāpadānapāḷi(Paṭhamo bhāgo)	miuthimū	မိုးထိမူ	全文比对	အပဒါနပါဠိ (ပ)	0.66	0.66	နိဿယ 0.66→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：နိဿယ 0.66
+palimyanmarpitaka	4	380	mula_ku_10_sheet045	143:3	Therāpadānapāḷi(Paṭhamo bhāgo)	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	အပဒါနပါဠိ (ပ)	0.66	0.66	နိဿယ 0.66→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：နိဿယ 0.66
+palimyanmarpitaka	4	381	mula_ku_10_sheet046	143:3	Therāpadānapāḷi(Paṭhamo bhāgo)	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	အပဒါနပါဠိ (ပ)	0.66	0.66	နိဿယ 0.66→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：နိဿယ 0.66
+palimyanmarpitaka	4	382	mula_ku_11	144:3	Therāpadānapāḷi(Dutiyo bhāgo)	miuthimū	မိုးထိမူ	全文比对	အပဒါနပါဠိ (ဒု)	0.51	0.51	နိဿယ 0.51→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.51；mula_ku_11 / bio 093 大段漏文：bio 缺 6 段
+palimyanmarpitaka	4	383	mula_ku_11_sheet046	144:3	Therāpadānapāḷi(Dutiyo bhāgo)	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	အပဒါနပါဠိ (ဒု)	0.51	0.51	နိဿယ 0.51→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.51
+palimyanmarpitaka	4	384	mula_ku_11_sheet047	144:3	Therāpadānapāḷi(Dutiyo bhāgo)	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	အပဒါနပါဠိ (ဒု)	0.51	0.51	နိဿယ 0.51→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.51
+palimyanmarpitaka	4	385	mula_ku_11	144:6534	Therīapadānapāḷi	miuthimū	မိုးထိမူ	全文比对	အပဒါနပါဠိ (ဒု)	0.97	0.97	နိဿယ 0.97→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.97；mula_ku_11 / bio 093 大段漏文：bio 缺 6 段
+palimyanmarpitaka	4	386	mula_ku_11_sheet046	144:6534	Therīapadānapāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	အပဒါနပါဠိ (ဒု)	0.97	0.97	နိဿယ 0.97→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.97
+palimyanmarpitaka	4	387	mula_ku_11_sheet047	144:6534	Therīapadānapāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	အပဒါနပါဠိ (ဒု)	0.97	0.97	နိဿယ 0.97→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.97
+palimyanmarpitaka	4	388	mula_ku_12	145:3	Buddhavaṃsapāḷi	miuthimū	မိုးထိမူ	全文比对	ဗုဒ္ဓဝံသပါဠိ	0.99	0.99	နိဿယ 0.99→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.99
+palimyanmarpitaka	4	389	mula_ku_12_sheet048	145:3	Buddhavaṃsapāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဗုဒ္ဓဝံသပါဠိ	0.99	0.99	နိဿယ 0.99→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.99
+palimyanmarpitaka	4	390	mula_ku_13	146:3	Cariyāpiṭakapāḷi	miuthimū	မိုးထိမူ	释文对照 0.823	စရိယာပိဋကပါဠိ	0.52	0.52	နိဿယ 0.52→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.52
+palimyanmarpitaka	4	391	mula_ku_13_sheet049	146:3	Cariyāpiṭakapāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	စရိယာပိဋကပါဠိ	0.52	0.52	နိဿယ 0.52→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.52
+palimyanmarpitaka	4	392	mula_ku_17	150:3	Cūḷaniddesapāḷi	miuthimū	မိုးထိမူ	全文比对	စူဠနိဒ္ဒေသပါဠိ	0.91	0.91	နိဿယ 0.91→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.91；mula_ku_17 / bio 099 大段漏文：bio 缺 2 段；pmp 缺 4 段
+palimyanmarpitaka	4	393	mula_ku_17_sheet056	150:3	Cūḷaniddesapāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	စူဠနိဒ္ဒေသပါဠိ	0.91	0.91	နိဿယ 0.91→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.91
+palimyanmarpitaka	4	394	mula_ku_18_sheet057	151:3	Paṭisambhidāmaggapāḷi	sāsanāremū	သာသနာရေးမူ	palimyanmarpitaka 标签	ပဋိသမ္ဘိဒါမဂ္ဂပါဠိ	0.64	0.64	နိဿယ 0.64→သာသနာရေးမူ	WikiPali 同版本 channel：နိဿယ 0.64
+palimyanmarpitaka	4	395	mula_ku_19_sheet522	152:3	Milindapañhapāḷi	ādiccavaṃsamū	အာဒိစ္စဝံသမူ	palimyanmarpitaka 标签	မိလိန္ဒပဉှပါဠိ	0.87	0.87	နိဿယ 0.87→အာဒိစ္စဝံသမူ	WikiPali 同版本 channel：နိဿယ 0.87
+palimyanmarpitaka	4	396	mula_ku_20	153:3	Nettippakaraṇapāḷi	miuthimū	မိုးထိမူ	全文比对	နေတ္တိပ္ပကရဏပါဠိ	0.98	0.98	နိဿယ 0.98→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.98；mula_ku_20 / bio 102 大段漏文：pmp 缺 2 段
+palimyanmarpitaka	4	397	mula_ku_20_sheet060	153:3	Nettippakaraṇapāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	နေတ္တိပ္ပကရဏပါဠိ	0.98	0.98	နိဿယ 0.98→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.98
+palimyanmarpitaka	4	398	mula_ku_01	154:3	Khuddakapāṭhapāḷi	miuthimū	မိုးထိမူ	全文比对	ခုဒ္ဒကပါဌပါဠိ	0.65	0.65	နိဿယ 0.65→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.65
+palimyanmarpitaka	4	399	mula_ku_01_sheet036	154:3	Khuddakapāṭhapāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ခုဒ္ဒကပါဌပါဠိ	0.65	0.65	နိဿယ 0.65→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.65
+palimyanmarpitaka	4	400	mula_ku_21	155:3	Peṭakopadesapāḷi	miuthimū	မိုးထိမူ	全文比对	ပေဋကောပဒေသပါဠိ	0.99	0.99	နိဿယ 0.99→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.99
+palimyanmarpitaka	4	401	mula_ku_21_sheet061	155:3	Peṭakopadesapāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ပေဋကောပဒေသပါဠိ	0.99	0.99	နိဿယ 0.99→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.99
+palimyanmarpitaka	4	402	mula_ku_03_sheet519	157:3	Udānapāḷi	sajjanodaya	သဇ္ဇနောဒယ	palimyanmarpitaka 标签	ဥဒါနပါဠိ	0.85	0.85	miuthi-မိုးထိ 0.85→သဇ္ဇနောဒယ	WikiPali 同版本 channel：miuthi-မိုးထိ 0.85
+palimyanmarpitaka	4	403	mula_ku_04_sheet520	158:3	Itivuttakapāḷi	sajjanodaya	သဇ္ဇနောဒယ	palimyanmarpitaka 标签	ဣတိဝုတ္တကပါဠိ	0.69	0.69	နိဿယ 0.69→သဇ္ဇနောဒယ	WikiPali 同版本 channel：နိဿယ 0.69
+palimyanmarpitaka	4	404	mula_ku_05	159:3	Suttanipātapāḷi	miuthimū	မိုးထိမူ	全文比对	သုတ္တနိပါတပါဠိ	0.58	0.58	နိဿယ 0.58→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.58；mula_ku_05 / bio 087 大段漏文：bio 缺 1 段
+palimyanmarpitaka	4	405	mula_ku_05_sheet040	159:3	Suttanipātapāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	သုတ္တနိပါတပါဠိ	0.58	0.58	နိဿယ 0.58→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.58
+palimyanmarpitaka	4	406	mula_ku_06	160:3	Vimānavatthupāḷi	miuthimū	မိုးထိမူ	全文比对	ဝိမာနဝတ္ထုပါဠိ	0.96	0.96	နိဿယ 0.96→မိုးထိမူ (ပ)	WikiPali 同版本 channel：နိဿယ 0.96
+palimyanmarpitaka	4	407	mula_ku_06_sheet041	160:3	Vimānavatthupāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ဝိမာနဝတ္ထုပါဠိ	0.96	0.96	နိဿယ 0.96→မိုးထိမူ (ပ)	WikiPali 同版本 channel：နိဿယ 0.96
+palimyanmarpitaka	4	408	mula_ku_07	161:3	Petavatthupāḷi	miuthimū	မိုးထိမူ	全文比对	ပေတဝတ္ထုပါဠိ	0.87	0.87	နိဿယ 0.87→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.87
+palimyanmarpitaka	4	409	mula_ku_07_sheet042	161:3	Petavatthupāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ပေတဝတ္ထုပါဠိ	0.87	0.87	နိဿယ 0.87→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.87
+palimyanmarpitaka	4	410	mula_ku_08	162:3	Theragāthāpāḷi	miuthimū	မိုးထိမူ	全文比对	ထေရဂါထာပါဠိ	0.92	0.92	နိဿယ 0.92→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.92
+palimyanmarpitaka	4	411	mula_ku_08_sheet043	162:3	Theragāthāpāḷi	miuthimū	မိုးထိမူ	palimyanmarpitaka 标签	ထေရဂါထာပါဠိ	0.92	0.92	နိဿယ 0.92→မိုးထိမူ	WikiPali 同版本 channel：နိဿယ 0.92
+palimyanmarpitaka	4	412	mula_ma_01_sheet023	164:3	(MN)Mūlapaṇṇāsapāḷi	sāsanāremū	သာသနာရေးမူ	palimyanmarpitaka 标签	မူလပဏ္ဏာသပါဠိ	0.61	0.61	Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.61→သာသနာရေးမူ	WikiPali 同版本 channel：Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.61
+palimyanmarpitaka	4	413	mula_ma_03_sheet025	166:3	(MN)Uparipaṇṇāsapāḷi	sāsanāremū	သာသနာရေးမူ	palimyanmarpitaka 标签	ဥပရိပဏ္ဏာသပါဠိ	0.58	0.58	sāsanāre-သာသနာရေး 0.58→သာသနာရေးမူ	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.58
+palimyanmarpitaka	4	414	mula_sa_01_sheet026	167:3	(SN)Sagāthāvaggo	sāsanāremū	သာသနာရေးမူ	palimyanmarpitaka 标签	သဂါထာဝဂ္ဂသံယုတ္တပါဠိ	0.51	0.51	နိဿယ 0.51→သာသနာရေးမူ	WikiPali 同版本 channel：နိဿယ 0.51
+palimyanmarpitaka	4	415	mula_sa_02_sheet027	168:3	(SN)Nidānavaggo	sāsanāremū	သာသနာရေးမူ	palimyanmarpitaka 标签	နိဒါနဝဂ္ဂသံယုတ္တပါဠိ	0.64	0.64	sāsanāre-သာသနာရေး 0.64→သာသနာရေးမူ	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.64
+palimyanmarpitaka	4	416	mula_sa_04_sheet029	170:3	(SN)Saḷāyatanavaggo	sāsanāremū	သာသနာရေးမူ	palimyanmarpitaka 标签	သဠာယတနဝဂ္ဂသံယုတ္တပါဠိ	0.55	0.55	sāsanāre-သာသနာရေး 0.55→သာသနာရေးမူ	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.55
+palimyanmarpitaka	4	417	mula_sa_05_sheet030	171:3	(SN)Mahāvaggo	sāsanāremū	သာသနာရေးမူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂသံယုတ္တပါဠိ	0.63	0.63	sāsanāre-သာသနာရေး 0.63→သာသနာရေးမူ	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.63
+palimyanmarpitaka	4	418	tika_bi_01	172:3	Dhammasaṅgaṇī-mūlaṭīkā	bhāṭī	ဘာဋီ	截图确认	ဓမ္မသင်္ဂဏီမူလဋီကာ	0.77	0.77	Bhāsāṭīkā-ဘာသာဋီကာ 0.77→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.77
+palimyanmarpitaka	4	419	tika_bi_01_sheet204	172:3	Dhammasaṅgaṇī-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီမူလဋီကာ	0.77	0.77	Bhāsāṭīkā-ဘာသာဋီကာ 0.77→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.77
+palimyanmarpitaka	4	420	tika_bi_01_sheet205	172:3	Dhammasaṅgaṇī-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီမူလဋီကာ	0.77	0.77	Bhāsāṭīkā-ဘာသာဋီကာ 0.77→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.77
+palimyanmarpitaka	4	421	tika_bi_01_sheet206	172:3	Dhammasaṅgaṇī-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီမူလဋီကာ	0.77	0.77	Bhāsāṭīkā-ဘာသာဋီကာ 0.77→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.77
+palimyanmarpitaka	4	422	tika_bi_01_sheet207	172:3	Dhammasaṅgaṇī-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီမူလဋီကာ	0.77	0.77	Bhāsāṭīkā-ဘာသာဋီကာ 0.77→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.77
+palimyanmarpitaka	4	423	tika_bi_01_sheet524	172:3	Dhammasaṅgaṇī-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီမူလဋီကာ	0.77	0.77	Bhāsāṭīkā-ဘာသာဋီကာ 0.77→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.77
+palimyanmarpitaka	4	424	tika_bi_01_sheet525	172:3	Dhammasaṅgaṇī-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဓမ္မသင်္ဂဏီမူလဋီကာ	0.77	0.77	Bhāsāṭīkā-ဘာသာဋီကာ 0.77→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.77
+palimyanmarpitaka	4	425	tika_bi_02_01_sheet208	173:3	Vibhaṅga-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဝိဘင်္ဂမူလဋီကာ (ပ)	0.81	0.81	Bhāsāṭīkā-ဘာသာဋီကာ 0.81→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.81
+palimyanmarpitaka	4	426	tika_bi_02_01_sheet209	173:3	Vibhaṅga-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဝိဘင်္ဂမူလဋီကာ (ပ)	0.81	0.81	Bhāsāṭīkā-ဘာသာဋီကာ 0.81→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.81
+palimyanmarpitaka	4	427	tika_bi_02_01_sheet210	173:3	Vibhaṅga-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ဝိဘင်္ဂမူလဋီကာ (ပ)	0.81	0.81	Bhāsāṭīkā-ဘာသာဋီကာ 0.81→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.81
+palimyanmarpitaka	4	428	tika_bi_03_sheet211	174:4	Dhātukathāpakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	429	tika_bi_03_sheet212	174:4	Dhātukathāpakaraṇa-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	430	tika_bi_03_sheet213	174:4	Dhātukathāpakaraṇa-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	431	tika_bi_03_sheet214	174:4	Dhātukathāpakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	432	tika_bi_03_sheet215	174:4	Dhātukathāpakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	433	tika_bi_03_sheet211	174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.99	0.99	Bhāsāṭīkā-ဘာသာဋီကာ 0.99→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.99
+palimyanmarpitaka	4	434	tika_bi_03_sheet212	174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.99	0.99	Bhāsāṭīkā-ဘာသာဋီကာ 0.99→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.99
+palimyanmarpitaka	4	435	tika_bi_03_sheet213	174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.99	0.99	Bhāsāṭīkā-ဘာသာဋီကာ 0.99→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.99
+palimyanmarpitaka	4	436	tika_bi_03_sheet214	174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.99	0.99	Bhāsāṭīkā-ဘာသာဋီကာ 0.99→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.99
+palimyanmarpitaka	4	437	tika_bi_03_sheet215	174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.99	0.99	Bhāsāṭīkā-ဘာသာဋီကာ 0.99→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.99
+palimyanmarpitaka	4	438	tika_bi_03_sheet211	174:201	Kathāvatthupakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	439	tika_bi_03_sheet212	174:201	Kathāvatthupakaraṇa-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	440	tika_bi_03_sheet213	174:201	Kathāvatthupakaraṇa-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	441	tika_bi_03_sheet214	174:201	Kathāvatthupakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	442	tika_bi_03_sheet215	174:201	Kathāvatthupakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	443	tika_bi_03_sheet211	174:865	Yamakapakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	444	tika_bi_03_sheet212	174:865	Yamakapakaraṇa-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	445	tika_bi_03_sheet213	174:865	Yamakapakaraṇa-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	446	tika_bi_03_sheet214	174:865	Yamakapakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	447	tika_bi_03_sheet215	174:865	Yamakapakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	448	tika_bi_03_sheet211	174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	449	tika_bi_03_sheet212	174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	450	tika_bi_03_sheet213	174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	451	tika_bi_03_sheet214	174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	452	tika_bi_03_sheet215	174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	palimyanmarpitaka 标签	ပဉ္စပကရဏမူလဋီကာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98
+palimyanmarpitaka	4	453	tika_di_02_sheet198	186:3	(DN)Mahāvaggaṭīkā	ūpaññissaramū	ဦးပညိဿရမူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂဋီကာ	0.99	0.99	နိဿယ 0.99→ဦးပညိဿရမူ (ပ)	WikiPali 同版本 channel：နိဿယ 0.99
+palimyanmarpitaka	4	454	tika_di_02_sheet199	186:3	(DN)Mahāvaggaṭīkā	ūpaññissaramū	ဦးပညိဿရမူ	palimyanmarpitaka 标签	မဟာဝဂ္ဂဋီကာ	0.99	0.99	နိဿယ 0.99→ဦးပညိဿရမူ (ပ)	WikiPali 同版本 channel：နိဿယ 0.99
+palimyanmarpitaka	4	455	tika_di_01_02	188:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ñoṅram	ညောင်ရမ်း	截图确认	သီလက္ခန္ဓဝဂ္ဂအဘိနဝဋီကာ (ပ)	0.99	0.99	နိဿယ 0.99→ညောင်ရမ်းမူ (ဒု)	WikiPali 同版本 channel：နိဿယ 0.99
+palimyanmarpitaka	4	456	tika_di_01_02_sheet194	188:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ñoṅrammū	ညောင်ရမ်းမူ	palimyanmarpitaka 标签	သီလက္ခန္ဓဝဂ္ဂအဘိနဝဋီကာ (ပ)	0.99	0.99	နိဿယ 0.99→ညောင်ရမ်းမူ (ဒု)	WikiPali 同版本 channel：နိဿယ 0.99
+palimyanmarpitaka	4	457	tika_di_01_02_sheet195	188:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ñoṅrammū	ညောင်ရမ်းမူ	palimyanmarpitaka 标签	သီလက္ခန္ဓဝဂ္ဂအဘိနဝဋီကာ (ပ)	0.99	0.99	နိဿယ 0.99→ညောင်ရမ်းမူ (ဒု)	WikiPali 同版本 channel：နိဿယ 0.99
+palimyanmarpitaka	4	458	tika_di_01_03	189:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ñoṅram	ညောင်ရမ်း	截图确认	သီလက္ခန္ဓဝဂ္ဂအဘိနဝဋီကာ (ဒု)	0.97	0.97	နိဿယ 0.97→ညောင်ရမ်းမူ (စ)	WikiPali 同版本 channel：နိဿယ 0.97
+palimyanmarpitaka	4	459	tika_di_01_03_sheet196	189:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ñoṅrammū	ညောင်ရမ်းမူ	palimyanmarpitaka 标签	သီလက္ခန္ဓဝဂ္ဂအဘိနဝဋီကာ (ဒု)	0.97	0.97	နိဿယ 0.97→ညောင်ရမ်းမူ (စ)	WikiPali 同版本 channel：နိဿယ 0.97
+palimyanmarpitaka	4	460	tika_di_01_03_sheet197	189:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ñoṅrammū	ညောင်ရမ်းမူ	palimyanmarpitaka 标签	သီလက္ခန္ဓဝဂ္ဂအဘိနဝဋီကာ (ဒု)	0.97	0.97	နိဿယ 0.97→ညောင်ရမ်းမူ (စ)	WikiPali 同版本 channel：နိဿယ 0.97
+palimyanmarpitaka	4	461	annya_vi_05_01_bhasatika	203:3	Khuddasikkhā	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ခုဒ္ဒသိက္ခာ	0.52	0.52	နိဿယ 0.52→ဘာသာဋီကာ	WikiPali 同版本 channel：နိဿယ 0.52
+palimyanmarpitaka	4	462	annya_vi_01_02_sheet093	207:1215	Kaṅkhāvitaraṇī-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ကင်္ခါဝိတရဏီအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	463	annya_vi_01_02_sheet094	207:1215	Kaṅkhāvitaraṇī-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	palimyanmarpitaka 标签	ကင်္ခါဝိတရဏီအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	464	annya_vi_01_02_sheet429	207:1215	Kaṅkhāvitaraṇī-aṭṭhakathā	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ကင်္ခါဝိတရဏီအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	465	annya_vi_01_02_sheet430	207:1215	Kaṅkhāvitaraṇī-aṭṭhakathā	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ကင်္ခါဝိတရဏီအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94
+palimyanmarpitaka	4	466	tika_vi_04_sheet190	209:3	Vajirabuddhi-ṭīkā	chaṅtaimū	ဆင်တဲမူ	palimyanmarpitaka 标签	ဝဇိရဗုဒ္ဓိဋီကာ	0.98	0.98	arhaငaindāsabha 0.98→ဆင်တဲမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.98
+palimyanmarpitaka	4	467	tika_vi_04_sheet191	209:3	Vajirabuddhi-ṭīkā	chaṅtaimū	ဆင်တဲမူ	palimyanmarpitaka 标签	ဝဇိရဗုဒ္ဓိဋီကာ	0.98	0.98	arhaငaindāsabha 0.98→ဆင်တဲမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.98
+palimyanmarpitaka	4	468	tika_vi_04_sheet190	209:166	Pārājikavaṇṇanā	chaṅtaimū	ဆင်တဲမူ	palimyanmarpitaka 标签	ဝဇိရဗုဒ္ဓိဋီကာ	0.98	0.98	arhaငaindāsabha 0.98→ဆင်တဲမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.98
+palimyanmarpitaka	4	469	tika_vi_04_sheet191	209:166	Pārājikavaṇṇanā	chaṅtaimū	ဆင်တဲမူ	palimyanmarpitaka 标签	ဝဇိရဗုဒ္ဓိဋီကာ	0.98	0.98	arhaငaindāsabha 0.98→ဆင်တဲမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.98
+palimyanmarpitaka	4	470	tika_vi_04_sheet190	209:992	Pācittiyavaṇṇanā	chaṅtaimū	ဆင်တဲမူ	palimyanmarpitaka 标签	ဝဇိရဗုဒ္ဓိဋီကာ	0.99	0.99	arhaငaindāsabha 0.99→ဆင်တဲမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.99
+palimyanmarpitaka	4	471	tika_vi_04_sheet191	209:992	Pācittiyavaṇṇanā	chaṅtaimū	ဆင်တဲမူ	palimyanmarpitaka 标签	ဝဇိရဗုဒ္ဓိဋီကာ	0.99	0.99	arhaငaindāsabha 0.99→ဆင်တဲမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.99
+palimyanmarpitaka	4	472	tika_vi_04_sheet190	209:1708	Mahāvaggavaṇṇanā	chaṅtaimū	ဆင်တဲမူ	palimyanmarpitaka 标签	ဝဇိရဗုဒ္ဓိဋီကာ	0.98	0.98	arhaငaindāsabha 0.98→ဆင်တဲမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.98
+palimyanmarpitaka	4	473	tika_vi_04_sheet191	209:1708	Mahāvaggavaṇṇanā	chaṅtaimū	ဆင်တဲမူ	palimyanmarpitaka 标签	ဝဇိရဗုဒ္ဓိဋီကာ	0.98	0.98	arhaငaindāsabha 0.98→ဆင်တဲမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.98
+palimyanmarpitaka	4	474	tika_vi_04_sheet190	209:2217	Cūḷavaggavaṇṇanā	chaṅtaimū	ဆင်တဲမူ	palimyanmarpitaka 标签	ဝဇိရဗုဒ္ဓိဋီကာ	0.98	0.98	arhaငaindāsabha 0.98→ဆင်တဲမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.98
+palimyanmarpitaka	4	475	tika_vi_04_sheet191	209:2217	Cūḷavaggavaṇṇanā	chaṅtaimū	ဆင်တဲမူ	palimyanmarpitaka 标签	ဝဇိရဗုဒ္ဓိဋီကာ	0.98	0.98	arhaငaindāsabha 0.98→ဆင်တဲမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.98
+palimyanmarpitaka	4	476	tika_vi_04_sheet190	209:2428	Parivāravaṇṇanā	chaṅtaimū	ဆင်တဲမူ	palimyanmarpitaka 标签	ဝဇိရဗုဒ္ဓိဋီကာ	0.99	0.99	arhaငaindāsabha 0.99→ဆင်တဲမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.99
+palimyanmarpitaka	4	477	tika_vi_04_sheet191	209:2428	Parivāravaṇṇanā	chaṅtaimū	ဆင်တဲမူ	palimyanmarpitaka 标签	ဝဇိရဗုဒ္ဓိဋီကာ	0.99	0.99	arhaငaindāsabha 0.99→ဆင်တဲမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.99
+palimyanmarpitaka	4	478	tika_vi_05	210:3	Bhikkhuvibhaṅgavaṇṇanā	arhaṅindāsabhamū	အရှင်ဣန္ဒာသဘမူ	全文比对	ဝိမတိဝိနောဒနီဋီကာ (ပ)	1.00	1.00	arhaငaindāsabha 1.00→အရှင်ဣန္ဒာသဘမူ (ပ)	WikiPali 同版本 channel：arhaငaindāsabha 1.00；tika_vi_05 / bio 018 大段漏文：bio 缺 2 段
+palimyanmarpitaka	4	479	tika_vi_05_sheet188	210:3	Bhikkhuvibhaṅgavaṇṇanā	arhaṅindāsabhamū	အရှင်ဣန္ဒာသဘမူ	palimyanmarpitaka 标签	ဝိမတိဝိနောဒနီဋီကာ (ပ)	1.00	1.00	arhaငaindāsabha 1.00→အရှင်ဣန္ဒာသဘမူ (ပ)	WikiPali 同版本 channel：arhaငaindāsabha 1.00
+palimyanmarpitaka	4	480	tika_vi_06	210:1658	Bhikkhunīvibhaṅgavaṇṇanā	arhaṅindāsabha	အရှင်ဣန္ဒာသဘ	截图确认	ဝိမတိဝိနောဒနီဋီကာ (ဒု)	0.99	0.99	arhaငaindāsabha 0.99→အရှင်ဣန္ဒာသဘမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.99；报告 5.6：bio 019 质量优于 tika_vi_06
+palimyanmarpitaka	4	481	tika_vi_06_sheet189	210:1658	Bhikkhunīvibhaṅgavaṇṇanā	arhaṅindāsabhamū	အရှင်ဣန္ဒာသဘမူ	palimyanmarpitaka 标签	ဝိမတိဝိနောဒနီဋီကာ (ဒု)	0.99	0.99	arhaငaindāsabha 0.99→အရှင်ဣန္ဒာသဘမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.99
+palimyanmarpitaka	4	482	tika_vi_06	210:1779	Mahāvaggavaṇṇanā	arhaṅindāsabha	အရှင်ဣန္ဒာသဘ	截图确认	ဝိမတိဝိနောဒနီဋီကာ (ဒု)	0.99	0.99	arhaငaindāsabha 0.99→အရှင်ဣန္ဒာသဘမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.99；报告 5.6：bio 019 质量优于 tika_vi_06
+palimyanmarpitaka	4	483	tika_vi_06_sheet189	210:1779	Mahāvaggavaṇṇanā	arhaṅindāsabhamū	အရှင်ဣန္ဒာသဘမူ	palimyanmarpitaka 标签	ဝိမတိဝိနောဒနီဋီကာ (ဒု)	0.99	0.99	arhaငaindāsabha 0.99→အရှင်ဣန္ဒာသဘမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.99
+palimyanmarpitaka	4	484	tika_vi_06	210:2431	Cūḷavaggavaṇṇanā	arhaṅindāsabha	အရှင်ဣန္ဒာသဘ	截图确认	ဝိမတိဝိနောဒနီဋီကာ (ဒု)	1.00	1.00	arhaငaindāsabha 1.00→အရှင်ဣန္ဒာသဘမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 1.00；报告 5.6：bio 019 质量优于 tika_vi_06
+palimyanmarpitaka	4	485	tika_vi_06_sheet189	210:2431	Cūḷavaggavaṇṇanā	arhaṅindāsabhamū	အရှင်ဣန္ဒာသဘမူ	palimyanmarpitaka 标签	ဝိမတိဝိနောဒနီဋီကာ (ဒု)	1.00	1.00	arhaငaindāsabha 1.00→အရှင်ဣန္ဒာသဘမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 1.00
+palimyanmarpitaka	4	486	tika_vi_06	210:2792	Parivāravaṇṇanā	arhaṅindāsabha	အရှင်ဣန္ဒာသဘ	截图确认	ဝိမတိဝိနောဒနီဋီကာ (ဒု)	0.99	0.99	arhaငaindāsabha 0.99→အရှင်ဣန္ဒာသဘမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.99；报告 5.6：bio 019 质量优于 tika_vi_06
+palimyanmarpitaka	4	487	tika_vi_06_sheet189	210:2792	Parivāravaṇṇanā	arhaṅindāsabhamū	အရှင်ဣန္ဒာသဘမူ	palimyanmarpitaka 标签	ဝိမတိဝိနောဒနီဋီကာ (ဒု)	0.99	0.99	arhaငaindāsabha 0.99→အရှင်ဣန္ဒာသဘမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.99
+palimyanmarpitaka	4	488	annya_vi_01_03_sheet437	212:2	Kaṅkhāvitaraṇīpurāṇa-ṭīkā	arhaṅpaññādhika-kaṅkhāṭīho	အရှင်ပညာဓိက-ကင်္ခါဋီဟော	palimyanmarpitaka 标签	ကင်္ခါဝိတရဏီပုရာဏဋီကာ	0.95	0.95	နိဿယ 0.95→အရှင်ပညာဓိက-ကင်္ခါဋီဟော	WikiPali 同版本 channel：နိဿယ 0.95
+palimyanmarpitaka	4	489	annya_vi_01_04_sheet192	212:671	Kaṅkhāvitaraṇī-abhinavaṭīkā	pakhukkūmū	ပခုက္ကူမူ	palimyanmarpitaka 标签	ကင်္ခါဝိတရဏီအဘိနဝဋီကာ	0.99	0.99	နိဿယ 0.99→ပခုက္ကူမူ (ဒု)	WikiPali 同版本 channel：နိဿယ 0.99
+palimyanmarpitaka	4	490	annya_vi_01_04_sheet193	212:671	Kaṅkhāvitaraṇī-abhinavaṭīkā	pakhukkūmū	ပခုက္ကူမူ	palimyanmarpitaka 标签	ကင်္ခါဝိတရဏီအဘိနဝဋီကာ	0.99	0.99	နိဿယ 0.99→ပခုက္ကူမူ (ဒု)	WikiPali 同版本 channel：နိဿယ 0.99
+palimyanmarpitaka	4	491	mula_vi_01	213:3	(VN)Pārājikapāḷi	未知（相近：bhurākrīmū）	未知（相近：ဘုရားကြီးမူ）	释文对照 0.562（相近）	ပါရာဇိကပါဠိ	0.51	0.51	Bhāsāṭīkā-ဘာသာဋီကာ 0.37（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ; bhurākrī 0.51→ဘုရားကြီးမူ?	WikiPali 同版本 channel：bhurākrī 0.51
+palimyanmarpitaka	4	492	mula_vi_01_bhasatika	213:3	(VN)Pārājikapāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ပါရာဇိကပါဠိ	0.51	1.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.37（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ; bhurākrī 0.51→ဘုရားကြီးမူ?	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.37
+palimyanmarpitaka	4	493	mula_vi_02_bhasatika	214:3	(VN)Pācittiyapāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ပါစိတ္တိယပါဠိ	0.34	1.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.34（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.34
+palimyanmarpitaka	4	494	mula_vi_04_bhasatika	216:3	(VN)Cūḷavaggapāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	စူဠဝဂ္ဂပါဠိ	0.30	1.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.30（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.30
+palimyanmarpitaka	4	495	mula_vi_05_bhasatika	217:3	(VN)Parivārapāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ပရိဝါရပါဠိ	0.21	1.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.21（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.21
+bio	1	1	bio 144	72:3	Paṭṭhānapāḷi(Pañcamo bhāgo)	未知	未知	释文对照 0.485（不同）	ပဋ္ဌာနပါဠိ (ပဉ္စ)	0.00	0.00	无	被同章节 palimyanmarpitaka 包含 0.06
+bio	1	2	bio 139	78:3	Yamakapāḷi (paṭhamo bhāgo)	未知	未知	释文对照 0.321（不同）	ယမကပါဠိ (ပ)	0.00	0.00	无	被同章节 palimyanmarpitaka 包含 0.79
+bio	1	3	bio 140	79:3	Yamakapāḷi (dutiyo bhāgo)	未知	未知	未匹配	ယမကပါဠိ (ဒု)	0.00	0.00	无	被同章节 palimyanmarpitaka 包含 0.81
+bio	1	4	bio 141	80:3	Yamakapāḷi (tatiyo bhāgo)	miuthimū	မိုးထိမူ	全文比对	ယမကပါဠိ (တ)	0.00	0.00	无	报告 5.6：bio 141 质量优于 mula_bi_06_03；mula_bi_06_03 / bio 141 大段漏文：bio 缺约 21934 字；pmp 缺约 670 字；被同章节 palimyanmarpitaka 包含 0.87
+bio	1	5	bio 142	81:3	Paṭṭhānapāḷi(Paṭhamo bhāgo)	未知	未知	释文对照 0.42（不同）	ပဋ္ဌာနပါဠိ (ပ)	0.00	0.00	无	被同章节 palimyanmarpitaka 包含 0.42
+bio	1	6	bio 119	109:3	Cariyāpiṭaka-aṭṭhakathā	rhecharāto	ရှေးဆရာတော်	20字片段 0.644	စရိယာပိဋကအဋ္ဌကထာ	0.00	0.00	无	被同章节 palimyanmarpitaka 包含 0.42
+bio	1	7	bio 122	112:4	Jātaka-aṭṭhakathā(Tatiyo bhāgo)	未知	未知	未匹配		0.00	0.00	无	被同章节 palimyanmarpitaka 包含 0.00
+bio	1	8	bio 127	118:3	Mahāniddesa-aṭṭhakathā	未知	未知	未匹配		0.02	0.00	无	被同章节 palimyanmarpitaka 包含 0.00
+bio	1	9	bio 128	119:3	Cūḷaniddesa-aṭṭhakathā	未知	未知	未匹配		0.00	0.00	无	被同章节 palimyanmarpitaka 包含 0.00
+bio	1	10	bio 097	147:3	Jātakapāḷi(Dutiyo bhāgo)	miuthimū	မိုးထိမူ	释文对照 0.838	ဇာတကပါဠိ (ဒု)	0.00	0.00	无	被同章节 palimyanmarpitaka 包含 0.87
+bio	2	11	bio 135	74:3	Vibhaṅgapāḷi	rājagurumū	ရာဇဂုရုမူ	截图确认	ဝိဘင်္ဂပါဠိ	0.05	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.05→ဘာသာဋီကာ	mula_bi_02 / bio 135 大段漏文：bio 缺 2 段；被同章节 palimyanmarpitaka 包含 0.88
+bio	2	12	bio 136	75:3	Dhātukathāpāḷi	未知（相近：bhuṃkyomū）	未知（相近：ဘုံကျော်မူ）	释文对照 0.63（相近）	ဓာတုကထာပါဠိ	0.04	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.04→ဘာသာဋီကာ	被同章节 palimyanmarpitaka 包含 0.70
+bio	2	13	bio 137	76:3	Puggalapaññattipāḷi	bhuṃkyomū	ဘုံကျော်မူ	全文比对	ပုဂ္ဂလပညတ္တိပါဠိ	0.38	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.38（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	被同章节 palimyanmarpitaka 包含 0.89
+bio	2	14	bio 138	77:3	Kathāvatthupāḷi	rājagurumū	ရာဇဂုရုမူ	截图确认	ကထာဝတ္ထုပါဠိ	0.32	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.32（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	报告 5.6：bio 138 质量优于 mula_bi_05；mula_bi_05 / bio 138 大段漏文：bio 缺 1 段；pmp 缺 1 段；被同章节 palimyanmarpitaka 包含 0.88
+bio	2	15	bio 064	84:3	Ekakanipātapāḷi	未知	未知	释文对照 0.47（不同）	ဧကကနိပါတပါဠိ	0.58	0.00	sāsanāre-သာသနာရေး 0.58→ဦးပညိဿရမူ (ပ)	mula_an_01 / bio 064 大段漏文：bio 缺约 233 字；被同章节 palimyanmarpitaka 包含 0.89
+bio	2	16	bio 068	88:3	Pañcakanipātapāḷi	未知（相近：bākarāmū）	未知（相近：ဗားကရာမူ）	释文对照 0.597（相近）	ပဉ္စကနိပါတပါဠိ	0.64	0.00	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (တ)	mula_an_05 / bio 068 大段漏文：bio 缺约 2216 字；被同章节 palimyanmarpitaka 包含 0.90
+bio	2	17	bio 116	107:3	Apadāna-aṭṭhakathā	未知	未知	截图与全文均未确认	အပဒါနအဋ္ဌကထာ (ပ)	0.44	0.00	Pāmokkha-ပါမောက္ခ 0.44→နပသ(ရန်ကုန်)မူ (ဒု)	attha_ku_10 / bio 116 大段漏文：bio 缺约 5335 字；被同章节 palimyanmarpitaka 包含 0.86
+bio	2	18	bio 118	108:3	Buddhavaṃsa-aṭṭhakathā	未知	未知	未匹配	ဗုဒ္ဓဝံသအဋ္ဌကထာ	0.90	0.00	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.90→မဟာဇေယျမင်းကျောင်း	被同章节 palimyanmarpitaka 包含 0.57
+bio	2	19	bio 120	110:4	Jātaka-aṭṭhakathā(Paṭhamo bhāgo)	未知	未知	未匹配	ဇာတကအဋ္ဌကထာ (ပ)	0.99	0.00	Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.99→版本未定	被同章节 palimyanmarpitaka 包含 0.13
+bio	2	20	bio 121	111:3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	未知	未知	未匹配	ဇာတကအဋ္ဌကထာ (ဒု)	0.60	0.00	ပါမောက္ခ(待修改) 0.60→版本未定; Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.39→မဟာဇေယျမင်းကျောင်း	被同章节 palimyanmarpitaka 包含 0.18
+bio	2	21	bio 113	128:3	Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)	未知	未知	未匹配	ထေရဂါထာအဋ္ဌကထာ (ပ)	0.89	0.00	miuthi-မိုးထိ 0.89→မိုးထိ	被同章节 palimyanmarpitaka 包含 0.27
+bio	2	22	bio 114	129:3	Theragāthā-aṭṭhakathā(Dutiyo bhāgo)	未知	未知	未匹配	ထေရဂါထာအဋ္ဌကထာ (ဒု)	0.95	0.00	miuthi-မိုးထိ 0.95→မိုးထိမူ (တ)	被同章节 palimyanmarpitaka 包含 0.35
+bio	2	23	bio 096	148:3	Jātakapāḷi(Paṭhamo bhāgo)	miuthimū	မိုးထိမူ	截图确认	ဇာတကပါဠိ (ပ)	0.13	0.00	နိဿယ-1 0.13→ညောင်ကန်မူ (ပ)	被同章节 palimyanmarpitaka 包含 0.89
+bio	2	24	bio 100	151:3	Paṭisambhidāmaggapāḷi	未知（相近：sāsanāremū）	未知（相近：သာသနာရေးမူ）	释文对照 0.678（相近）	ပဋိသမ္ဘိဒါမဂ္ဂပါဠိ	0.64	0.00	နိဿယ 0.64→သာသနာရေးမူ	mula_ku_18 / bio 100 大段漏文：bio 缺约 17142 字；pmp 缺约 864 字；被同章节 palimyanmarpitaka 包含 0.87
+bio	2	25	bio 101	152:3	Milindapañhapāḷi	未知	未知	释文对照 0.397（不同）	မိလိန္ဒပဉှပါဠိ	0.87	0.00	နိဿယ 0.87→အာဒိစ္စဝံသမူ	mula_ku_19 / bio 101 大段漏文：bio 缺约 1448 字；pmp 缺约 3212 字；被同章节 palimyanmarpitaka 包含 0.84
+bio	2	26	bio 086	158:3	Itivuttakapāḷi	miuthimū	မိုးထိမူ	20字片段 0.443	ဣတိဝုတ္တကပါဠိ	0.69	0.00	နိဿယ 0.69→သဇ္ဇနောဒယ	被同章节 palimyanmarpitaka 包含 0.76
+bio	2	27	bio 041	166:3	(MN)Uparipaṇṇāsapāḷi	未知	未知	释文对照 0.515（不同）	ဥပရိပဏ္ဏာသပါဠိ	0.58	0.00	sāsanāre-သာသနာရေး 0.58→သာသနာရေးမူ	mula_ma_03 / bio 041 大段漏文：bio 缺约 583 字；被同章节 palimyanmarpitaka 包含 0.90
+bio	2	28	bio 013	205:3	(SAD) Pārājika-ṭīkā	未知	未知	释文对照 0.354（不同）	သာရတ္ထဒီပနီဋီကာ (ဒု)	0.37	0.00	နိဿယ 0.37→ရှေးမူ	被同章节 palimyanmarpitaka 包含 0.58
+bio	3	29	bio 125	115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	dantiuṅ	ဒန့်တိုင်	20字片段 0.468	ဇာတကအဋ္ဌကထာ (ဆ)	0.21	0.12	နိဿယ 0.21→版本未定; danatiuna-ဒန့်တိုင် 0.12→ဒန့်တိုင်	WikiPali 同版本 channel：danatiuna-ဒန့်တိုင် 0.12；被同章节 palimyanmarpitaka 包含 0.64
+bio	3	30	bio 098	149:3	Mahāniddesapāḷi	miuthimū	မိုးထိမူ	全文比对	မဟာနိဒ္ဒေသပါဠိ	0.45	0.45	နိဿယ 0.45→မိုးထိမူ (ပ); miuthi-မိုးထိ 0.06→မိုးထိမူ (ပ)	WikiPali 同版本 channel：နိဿယ 0.45；mula_ku_16 / bio 098 大段漏文：pmp 缺 2 段；被同章节 palimyanmarpitaka 包含 0.89
+bio	3	31	bio 014	206:3	(SAD) Pācittiya-ṭīkā	未知	未知	未匹配	သာရတ္ထဒီပနီဋီကာ (တ)	0.02	0.02	နိဿယ 0.02→版本未定	WikiPali 同版本 channel：နိဿယ 0.02；被同章节 palimyanmarpitaka 包含 0.26
+bio	4	32	bio 156	64:2	Visuddhimaggo(Paṭhamo bhāgo)	prañmū	ပြည်မူ	20字片段 0.456	ဝိသုဒ္ဓိမဂ္ဂေါ (ပ)	0.96	0.96	prañña charāto-ပြည် ဆရာတော် 0.96→ပြည်မူ (ဒု)	WikiPali 同版本 channel：prañña charāto-ပြည် ဆရာတော် 0.96；被同章节 palimyanmarpitaka 包含 0.80
+bio	4	33	bio 157	65:2	Visuddhimaggo(Dutiyo bhāgo)	prañmū	ပြည်မူ	20字片段 0.466	ဝိသုဒ္ဓိမဂ္ဂေါ (ဒု)	0.97	0.97	prañña charāto-ပြည် ဆရာတော် 0.97→ပြည်မူ (တ)	WikiPali 同版本 channel：prañña charāto-ပြည် ဆရာတော် 0.97；被同章节 palimyanmarpitaka 包含 0.83
+bio	4	34	bio 147	96:4	Dhammasaṅgaṇī-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	20字片段 0.433	ဓမ္မသင်္ဂဏီအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (စ); နိဿယ 0.28→ပြည်မူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94；被同章节 palimyanmarpitaka 包含 0.81
+bio	4	35	bio 148	97:4	Vibhaṅga-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	20字片段 0.416	ဝိဘင်္ဂအဋ္ဌကထာ	0.93	0.93	Bhāsāṭīkā-ဘာသာဋီကာ 0.93→ဘာဋီမူ (ပ)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.93；被同章节 palimyanmarpitaka 包含 0.78
+bio	4	36	bio 149	98:4	Dhātukathā-aṭṭhakathā	bhāṭī	ဘာဋီ	20字片段 0.536	ပဉ္စပကရဏအဋ္ဌကထာ	0.96	0.96	Bhāsāṭīkā-ဘာသာဋီကာ 0.96→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.96；被同章节 palimyanmarpitaka 包含 0.79
+bio	4	37	bio 149	98:474	Kathāvatthu-aṭṭhakathā	bhāṭī	ဘာဋီ	20字片段 0.536	ပဉ္စပကရဏအဋ္ဌကထာ	0.97	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.97；被同章节 palimyanmarpitaka 包含 0.79
+bio	4	38	bio 077	101:503	Chakkanipāta-aṭṭhakathā	miuthimū (ma)	မိုးထိမူ (မ)	全文比对	ပဉ္စကာဒိနိပါတအဋ္ဌကထာ	0.97	0.97	miuthi-မိုးထိ 0.97→မိုးထိမူ (မ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.97；被同章节 palimyanmarpitaka 包含 0.90
+bio	4	39	bio 077	101:792	Sattakanipāta-aṭṭhakathā	miuthimū (ma)	မိုးထိမူ (မ)	全文比对	ပဉ္စကာဒိနိပါတအဋ္ဌကထာ	0.98	0.98	miuthi-မိုးထိ 0.98→မိုးထိမူ (မ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.98；被同章节 palimyanmarpitaka 包含 0.90
+bio	4	40	bio 126	117:3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	dantiuṅ	ဒန့်တိုင်	20字片段 0.389	ဇာတကအဋ္ဌကထာ (သတ္တ)	0.71	0.71	နိဿယ 0.71→ဒန့်တိုင်	WikiPali 同版本 channel：နိဿယ 0.71；被同章节 palimyanmarpitaka 包含 0.65
+bio	4	41	bio 105	122:3	Dhammapada-aṭṭhakathā	prāsādmū	ပြာသာဒ်မူ	20字片段 0.634	ဓမ္မပဒအဋ္ဌကထာ (ပ)	0.61	0.61	သာရဒဿီ-sāradassī 0.61→ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.58→ဘာဋီ	WikiPali 同版本 channel：သာရဒဿီ-sāradassī 0.61；被同章节 palimyanmarpitaka 包含 0.84
+bio	4	42	bio 106	122:3	Dhammapada-aṭṭhakathā	prāsādmū	ပြာသာဒ်မူ	20字片段 0.516	ဓမ္မပဒအဋ္ဌကထာ (ပ)	0.61	0.61	သာရဒဿီ-sāradassī 0.61→ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.58→ဘာဋီ	WikiPali 同版本 channel：သာရဒဿီ-sāradassī 0.61；被同章节 palimyanmarpitaka 包含 0.78
+bio	4	43	bio 109	125:3	Suttanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	20字片段 0.395	သုတ္တနိပါတအဋ္ဌကထာ (ပ)	0.66	0.66	miuthi-မိုးထိ 0.66→မိုးထိမူ (ဒု); နိဿယ 0.27→မိုးထိမူ (တ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.66；被同章节 palimyanmarpitaka 包含 0.81
+bio	4	44	bio 042	130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	မူလပဏ္ဏာသအဋ္ဌကထာ (ပ)	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99；attha_ma_01_01 / bio 042 大段漏文：pmp 缺 1 段；被同章节 palimyanmarpitaka 包含 0.85
+bio	4	45	bio 043	130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	မူလပဏ္ဏာသအဋ္ဌကထာ (ပ)	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99；attha_ma_01_02 / bio 043 大段漏文：pmp 缺 1 段；被同章节 palimyanmarpitaka 包含 0.86
+bio	4	46	bio 044	131:3	(MN) Majjhimapaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	20字片段 0.442	မဇ္ဈိမပဏ္ဏာသအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99；被同章节 palimyanmarpitaka 包含 0.88
+bio	4	47	bio 054	133:3	(SN) Sagāthāvagga-aṭṭhakathā	miuthimū	မိုးထိမူ	20字片段 0.419	သဂါထာဝဂ္ဂအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：miuthi-မိုးထိ 0.99；被同章节 palimyanmarpitaka 包含 0.78
+bio	4	48	bio 092	143:3	Therāpadānapāḷi(Paṭhamo bhāgo)	miuthimū	မိုးထိမူ	全文比对	အပဒါနပါဠိ (ပ)	0.66	0.66	နိဿယ 0.66→မိုးထိမူ (ဒု)	WikiPali 同版本 channel：နိဿယ 0.66；被同章节 palimyanmarpitaka 包含 0.90
+bio	4	49	bio 152	173:3	Vibhaṅga-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	20字片段 0.645	ဝိဘင်္ဂမူလဋီကာ (ပ)	0.81	0.81	Bhāsāṭīkā-ဘာသာဋီကာ 0.81→ဘာဋီမူ (ဒု)	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.81；被同章节 palimyanmarpitaka 包含 0.87
+bio	4	50	bio 154	174:4	Dhātukathāpakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	20字片段 0.344	ပဉ္စပကရဏမူလဋီကာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98；被同章节 palimyanmarpitaka 包含 0.85
+bio	4	51	bio 154	174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	20字片段 0.344	ပဉ္စပကရဏမူလဋီကာ	0.99	0.99	Bhāsāṭīkā-ဘာသာဋီကာ 0.99→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.99；被同章节 palimyanmarpitaka 包含 0.85
+bio	4	52	bio 154	174:201	Kathāvatthupakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	20字片段 0.344	ပဉ္စပကရဏမူလဋီကာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94；被同章节 palimyanmarpitaka 包含 0.85
+bio	4	53	bio 154	174:865	Yamakapakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	20字片段 0.344	ပဉ္စပကရဏမူလဋီကာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94；被同章节 palimyanmarpitaka 包含 0.85
+bio	4	54	bio 154	174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	bhāṭī	ဘာဋီ	20字片段 0.344	ပဉ္စပကရဏမူလဋီကာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98；被同章节 palimyanmarpitaka 包含 0.85
+bio	4	55	bio 012	204:3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	未知	未知	释文对照 0.442（不同）	သာရတ္ထဒီပနီဋီကာ (ပ)	0.63	0.63	နိဿယ 0.63→版本未定	WikiPali 同版本 channel：နိဿယ 0.63；被同章节 palimyanmarpitaka 包含 0.66
+bio	4	56	bio 015	207:1215	Kaṅkhāvitaraṇī-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	释文对照 0.945	ကင်္ခါဝိတရဏီအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.94；被同章节 palimyanmarpitaka 包含 0.84
+bio	4	57	bio 016	208:3	Vinayasaṅgaha-aṭṭhakathā	未知（相近：malhiuṅcharātomū）	未知（相近：မလှိုင်ဆရာတော်မူ）	释文对照 0.69（相近）	ဝိနယသင်္ဂဟအဋ္ဌကထာ	0.92	0.92	malhiuငacharātoa 0.92→版本未定	WikiPali 同版本 channel：malhiuငacharātoa 0.92；被同章节 palimyanmarpitaka 包含 0.60
+bio	4	58	bio 017	209:3	Vajirabuddhi-ṭīkā	chaṅtaimū	ဆင်တဲမူ	20字片段 0.557	ဝဇိရဗုဒ္ဓိဋီကာ	0.98	0.98	arhaငaindāsabha 0.98→ဆင်တဲမူ (ဒု)	WikiPali 同版本 channel：arhaငaindāsabha 0.98；被同章节 palimyanmarpitaka 包含 0.76
+bio（不上传）	4		bio 158	66:2	Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)	mahācañ	မဟာစည်	20字片段 0.825	ဝိသုဒ္ဓိမဂ္ဂမဟာဋီကာ (ပ)	0.99	0.99	Mahasi Sayadaw 0.99→မဟာစည်	与 palimyanmarpitaka 几乎相同（包含度 0.90）
+bio（不上传）	4		bio 159	67:2	Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)	mahācañ	မဟာစည်	20字片段 0.849	ဝိသုဒ္ဓိမဂ္ဂမဟာဋီကာ (ဒု)	1.00	1.00	Mahasi Sayadaw 1.00→မဟာစည်	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	2		bio 134	73:3	Dhammasaṅgaṇīpāḷi	thanoṅvanmū	ထနောင်းဝန်းမူ	释文对照 0.816	ဓမ္မသင်္ဂဏီပါဠိ	0.15	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.15→ဘာသာဋီကာ	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	2		bio 073	82:3	Dasakanipātapāḷi	bākarāmū	ဗားကရာမူ	全文比对	ဒသကနိပါတပါဠိ	0.57	0.00	sāsanāre-သာသနာရေး 0.57→ဦးပညိဿရမူ (ပဉ္စ)	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	2		bio 074	83:3	Ekādasakanipātapāḷi	bākarāmū	ဗားကရာမူ	全文比对	ဧကာဒသကနိပါတပါဠိ	0.49	0.00	sāsanāre-သာသနာရေး 0.49→ဦးပညိဿရမူ (ပဉ္စ)	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	2		bio 065	85:3	Dukanipātapāḷi	bākarāmū	ဗားကရာမူ	全文比对	ဒုကနိပါတပါဠိ	0.60	0.00	sāsanāre-သာသနာရေး 0.60→ဦးပညိဿရမူ (ပ)	与 palimyanmarpitaka 几乎相同（包含度 0.93）
+bio（不上传）	2		bio 066	86:3	Tikanipātapāḷi	未知（相近：bākarāmū）	未知（相近：ဗားကရာမူ）	释文对照 0.603（相近）	တိကနိပါတပါဠိ	0.64	0.00	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (ပ)	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	2		bio 067	87:3	Catukkanipātapāḷi	bākarāmū	ဗားကရာမူ	释文对照 0.749	စတုက္ကနိပါတပါဠိ	0.53	0.00	sāsanāre-သာသနာရေး 0.53→ဦးပညိဿရမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.90）
+bio（不上传）	2		bio 069	89:3	Chakkanipātapāḷi	bākarāmū	ဗားကရာမူ	释文对照 0.75	ဆက္ကနိပါတပါဠိ	0.64	0.00	sāsanāre-သာသနာရေး 0.64→ဦးပညိဿရမူ (တ)	与 palimyanmarpitaka 几乎相同（包含度 0.91）
+bio（不上传）	2		bio 070	90:3	Sattakanipātapāḷi	bākarāmū	ဗားကရာမူ	释文对照 0.781	သတ္တကနိပါတပါဠိ	0.72	0.00	sāsanāre-သာသနာရေး 0.72→ဦးပညိဿရမူ (စ)	与 palimyanmarpitaka 几乎相同（包含度 0.93）
+bio（不上传）	2		bio 071	91:3	Aṭṭhakanipātapāḷi	bākarāmū	ဗားကရာမူ	全文比对	အဋ္ဌကနိပါတပါဠိ	0.63	0.00	sāsanāre-သာသနာရေး 0.63→ဦးပညိဿရမူ (စ)	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	2		bio 072	92:3	Navakanipātapāḷi	未知（相近：bākarāmū）	未知（相近：ဗားကရာမူ）	释文对照 0.634（相近）	နဝကနိပါတပါဠိ	0.69	0.00	sāsanāre-သာသနာရေး 0.69→ဦးပညိဿရမူ (ပဉ္စ)	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	2		bio 028	93:3	(DN) Sīlakkhandhavaggapāḷi	neraṅmū	နေရင်းမူ	释文对照 0.782	သီလက္ခန္ဓဝဂ္ဂပါဠိ	0.58	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.58（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	与 palimyanmarpitaka 几乎相同（包含度 0.93）
+bio（不上传）	2		bio 029	94:3	(DN) Mahāvaggapāḷi	neraṅmū	နေရင်းမူ	截图确认	မဟာဝဂ္ဂပါဠိ(သုတ်)	0.28	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.28（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	与 palimyanmarpitaka 几乎相同（包含度 0.94）
+bio（不上传）	2		bio 030	95:3	(DN) Pāthikavaggapāḷi	未知	未知	释文对照 0.448（不同）	ပါထိကဝဂ္ဂပါဠိ	0.26	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.26→版本未定	与 palimyanmarpitaka 几乎相同（包含度 0.93）
+bio（不上传）	4		bio 149	98:173	Puggalapaññatti-aṭṭhakathā	bhāṭī	ဘာဋီ	20字片段 0.536	ပဉ္စပကရဏအဋ္ဌကထာ	0.84	0.84	Bhāsāṭīkā-ဘာသာဋီကာ 0.84→ဘာဋီ	与 WikiPali channel Bhāsāṭīkā-ဘာသာဋီကာ 几乎相同（包含度 0.97）
+bio（不上传）	4		bio 149	98:1623	Yamakappakaraṇa-aṭṭhakathā	bhāṭī	ဘာဋီ	20字片段 0.536	ပဉ္စပကရဏအဋ္ဌကထာ	0.95	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီ	与 WikiPali channel Bhāsāṭīkā-ဘာသာဋီကာ 几乎相同（包含度 0.92）
+bio（不上传）	4		bio 149	98:1880	Paṭṭhānappakaraṇa-aṭṭhakathā	bhāṭī	ဘာဋီ	20字片段 0.536	ပဉ္စပကရဏအဋ္ဌကထာ	0.92	0.92	Bhāsāṭīkā-ဘာသာဋီကာ 0.92→ဘာဋီ	与 WikiPali channel Bhāsāṭīkā-ဘာသာဋီကာ 几乎相同（包含度 0.96）
+bio（不上传）	4		bio 075	99:3	Ekakanipāta-aṭṭhakathā	miuthi	မိုးထိ	截图确认	ဧကကနိပါတအဋ္ဌကထာ	0.84	0.84	miuthi-မိုးထိ 0.84→မိုးထိမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	4		bio 076	100:3	Dukanipāta-aṭṭhakathā	miuthi (du-du)	မိုးထိ (ဒု-ဒု)	截图确认	ဒုကာဒိနိပါတအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	4		bio 076	100:325	Tikanipāta-aṭṭhakathā	miuthi (du-du)	မိုးထိ (ဒု-ဒု)	截图确认	ဒုကာဒိနိပါတအဋ္ဌကထာ	0.98	0.98	miuthi-မိုးထိ 0.98→မိုးထိမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	4		bio 076	100:997	Catukkanipāta-aṭṭhakathā	miuthi (du-du)	မိုးထိ (ဒု-ဒု)	截图确认	ဒုကာဒိနိပါတအဋ္ဌကထာ	0.97	0.97	miuthi-မိုးထိ 0.97→မိုးထိမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	4		bio 077	101:3	Pañcakanipāta-aṭṭhakathā	miuthimū (ma)	မိုးထိမူ (မ)	全文比对	ပဉ္စကာဒိနိပါတအဋ္ဌကထာ	0.96	0.96	miuthi-မိုးထိ 0.96→မိုးထိမူ (မ)	与 WikiPali channel miuthi-မိုးထိ 几乎相同（包含度 0.90）
+bio（不上传）	4		bio 078	102:3	Aṭṭhakanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	အဋ္ဌကာဒိနိပါတအဋ္ဌကထာ	0.96	0.96	miuthi-မိုးထိ 0.96→မိုးထိမူ (ဆ)	与 palimyanmarpitaka 几乎相同（包含度 0.94）
+bio（不上传）	4		bio 078	102:275	Navakanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	အဋ္ဌကာဒိနိပါတအဋ္ဌကထာ	0.95	0.95	miuthi-မိုးထိ 0.95→မိုးထိမူ (ဆ)	与 palimyanmarpitaka 几乎相同（包含度 0.94）
+bio（不上传）	4		bio 078	102:409	Dasakanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	အဋ္ဌကာဒိနိပါတအဋ္ဌကထာ	0.91	0.91	miuthi-မိုးထိ 0.91→မိုးထိမူ (ဆ)	与 palimyanmarpitaka 几乎相同（包含度 0.94）
+bio（不上传）	4		bio 078	102:706	Ekādasakanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	အဋ္ဌကာဒိနိပါတအဋ္ဌကထာ	0.96	0.96	miuthi-မိုးထိ 0.96→မိုးထိမူ (ဆ)	与 palimyanmarpitaka 几乎相同（包含度 0.94）
+bio（不上传）	4		bio 031	103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	bhāṭīmū	ဘာဋီမူ	全文比对；截图0.44（可能缺开头）	သီလက္ခန္ဓဝဂ္ဂဋ္ဌကထာ	0.97	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီမူ (ပ)	与 palimyanmarpitaka 几乎相同（包含度 0.98）
+bio（不上传）	4		bio 032	104:3	(DN) Mahāvaggaṭṭhakathā	bhāṭīmū	ဘာဋီမူ	20字片段 0.438	မဟာဝဂ္ဂဋ္ဌကထာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.93）
+bio（不上传）	2		bio 033	105:3	(DN) Pāthikavaggaṭṭhakathā	未知（相近：bhāṭī）	未知（相近：ဘာဋီ）	截图存疑	ပါထိကဝဂ္ဂဋ္ဌကထာ	0.39	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.39→ဘာဋီ	与 palimyanmarpitaka 几乎相同（包含度 0.97）
+bio（不上传）	2		bio 117	107:3	Apadāna-aṭṭhakathā	未知	未知	截图与全文均未确认	အပဒါနအဋ္ဌကထာ (ပ)	0.44	0.00	Pāmokkha-ပါမောက္ခ 0.44→နပသ(ရန်ကုန်)မူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.91）
+bio（不上传）	4		bio 104	116:3	Khuddakapāṭha-aṭṭhakathā	miuthi	မိုးထိ	全文比对	ခုဒ္ဒကပါဌအဋ္ဌကထာ	0.98	0.98	miuthi-မိုးထိ 0.98→မိုးထိ	与 palimyanmarpitaka 几乎相同（包含度 0.94）
+bio（不上传）	4		bio 129	120:3	Paṭisambhidāmagga-aṭṭhakathā	sāsanāre	သာသနာရေး	截图确认	ပဋိသမ္ဘိဒါမဂ္ဂအဋ္ဌကထာ (ပ)	0.99	0.99	sāsanāre-သာသနာရေး 0.99→သာသနာရေးမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.96）
+bio（不上传）	4		bio 130	120:3	Paṭisambhidāmagga-aṭṭhakathā	sāsanāre	သာသနာရေး	截图确认	ပဋိသမ္ဘိဒါမဂ္ဂအဋ္ဌကထာ (ပ)	0.99	0.99	sāsanāre-သာသနာရေး 0.99→သာသနာရေးမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.96）
+bio（不上传）	4		bio 131	121:3	Nettippakaraṇa-aṭṭhakathā	khyoṅkok	ချောင်းကောက်	截图确认	နေတ္တိပ္ပကရဏအဋ္ဌကထာ	0.66	0.66	arhaငasaddhammanandī-အရှင်သဒ္ဓမ္ 0.66→ချောင်းကောက်မူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.97）
+bio（不上传）	4		bio 107	123:3	Udāna-aṭṭhakathā	miuthimū	မိုးထိမူ	20字片段 0.452	ဥဒါနအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ဒု)	与 WikiPali channel miuthi-မိုးထိ 几乎相同（包含度 0.91）
+bio（不上传）	4		bio 110	125:3	Suttanipāta-aṭṭhakathā	miuthimū	မိုးထိမူ	20字片段 0.397	သုတ္တနိပါတအဋ္ဌကထာ (ပ)	0.66	0.66	miuthi-မိုးထိ 0.66→မိုးထိမူ (ဒု); နိဿယ 0.27→မိုးထိမူ (တ)	与 palimyanmarpitaka 几乎相同（包含度 0.93）
+bio（不上传）	4		bio 111	126:3	Vimānavatthu-aṭṭhakathā	miuthimū	မိုးထိမူ	20字片段 0.404	ဝိမာနဝတ္ထုအဋ္ဌကထာ	0.92	0.92	miuthi-မိုးထိ 0.92→မိုးထိမူ (ပ)	与 WikiPali channel miuthi-မိုးထိ 几乎相同（包含度 0.92）
+bio（不上传）	4		bio 045	132:3	(MN) Uparipaṇṇāsa-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	ဥပရိပဏ္ဏာသအဋ္ဌကထာ	0.98	0.98	နိဿယ 0.98→မိုးထိမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	4		bio 055	134:3	(SN) Nidānavagga-aṭṭhakathā	miuthimū	မိုးထိမူ	全文比对	နိဒါနဝဂ္ဂအဋ္ဌကထာ	0.99	0.99	miuthi-မိုးထိ 0.99→မိုးထိမူ (ပ)	与 palimyanmarpitaka 几乎相同（包含度 0.95）
+bio（不上传）	4		bio 056	135:3	(SN) Khandhavagga-aṭṭhakathā	miuthi	မိုးထိ	全文比对	ခန္ဓဝဂ္ဂအဋ္ဌကထာ	0.97	0.97	miuthi-မိုးထိ 0.97→မိုးထိ	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	4		bio 057	136:3	(SN) Saḷāyatanavagga-aṭṭhakathā	miuthi	မိုးထိ	全文比对	သဠာယတနဝဂ္ဂအဋ္ဌကထာ	0.98	0.98	miuthi-မိုးထိ 0.98→မိုးထိ	与 palimyanmarpitaka 几乎相同（包含度 0.91）
+bio（不上传）	4		bio 058	137:3	(SN) Mahāvagga-aṭṭhakathā	miuthi	မိုးထိ	全文比对	မဟာဝဂ္ဂအဋ္ဌကထာ	0.96	0.96	miuthi-မိုးထိ 0.96→မိုးထိ	与 palimyanmarpitaka 几乎相同（包含度 0.91）
+bio（不上传）	4		bio 006	138:3	Pārājikakaṇḍa-aṭṭhakathā	bhāṭī	ဘာဋီ	截图确认	ပါရာဇိကကဏ္ဍအဋ္ဌကထာ (ပ)	0.95	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီမူ (တ)	与 palimyanmarpitaka 几乎相同（包含度 0.98）
+bio（不上传）	4		bio 007	138:3	Pārājikakaṇḍa-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	20字片段 0.488	ပါရာဇိကကဏ္ဍအဋ္ဌကထာ (ပ)	0.95	0.95	Bhāsāṭīkā-ဘာသာဋီကာ 0.95→ဘာဋီမူ (တ)	与 palimyanmarpitaka 几乎相同（包含度 0.98）
+bio（不上传）	4		bio 008	139:3	(SP) Pācittiya-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	20字片段 0.452	ပါစိတ္တိယအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (ပ)	与 palimyanmarpitaka 几乎相同（包含度 0.98）
+bio（不上传）	4		bio 008	139:925	Bhikkhunīvibhaṅgavaṇṇanā	bhāṭīmū	ဘာဋီမူ	20字片段 0.452	ပါစိတ္တိယအဋ္ဌကထာ	0.80	0.80	Bhāsāṭīkā-ဘာသာဋီကာ 0.80→ဘာဋီမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.98）
+bio（不上传）	4		bio 009	140:3	(SP) Mahāvagga-aṭṭhakathā	bhāṭīmū	ဘာဋီမူ	释文对照 0.948	မဟာဝဂ္ဂအဋ္ဌကထာ	0.94	0.94	Bhāsāṭīkā-ဘာသာဋီကာ 0.94→ဘာဋီမူ (ပ)	与 palimyanmarpitaka 几乎相同（包含度 0.98）
+bio（不上传）	4		bio 010	141:3	(SP) Cūḷavagga-aṭṭhakathā	bhāṭī	ဘာဋီ	20字片段 0.698	စူဠဝဂ္ဂအဋ္ဌကထာ	0.98	0.98	Bhāsāṭīkā-ဘာသာဋီကာ 0.98→ဘာဋီ	与 palimyanmarpitaka 几乎相同（包含度 0.98）
+bio（不上传）	4		bio 011	142:3	(SP) Parivāra-aṭṭhakathā	bhāṭī	ဘာဋီ	20字片段 0.648	ပရိဝါရအဋ္ဌကထာ	0.97	0.97	Bhāsāṭīkā-ဘာသာဋီကာ 0.97→ဘာဋီ	与 palimyanmarpitaka 几乎相同（包含度 0.99）
+bio（不上传）	4		bio 093	144:3	Therāpadānapāḷi(Dutiyo bhāgo)	miuthimū	မိုးထိမူ	全文比对	အပဒါနပါဠိ (ဒု)	0.51	0.51	နိဿယ 0.51→မိုးထိမူ	与 palimyanmarpitaka 几乎相同（包含度 0.91）
+bio（不上传）	4		bio 093	144:6534	Therīapadānapāḷi	miuthimū	မိုးထိမူ	全文比对	အပဒါနပါဠိ (ဒု)	0.97	0.97	နိဿယ 0.97→မိုးထိမူ	与 palimyanmarpitaka 几乎相同（包含度 0.91）
+bio（不上传）	4		bio 094	145:3	Buddhavaṃsapāḷi	miuthimū	မိုးထိမူ	全文比对	ဗုဒ္ဓဝံသပါဠိ	0.99	0.99	နိဿယ 0.99→မိုးထိမူ	与 palimyanmarpitaka 几乎相同（包含度 0.93）
+bio（不上传）	4		bio 095	146:3	Cariyāpiṭakapāḷi	miuthimū	မိုးထိမူ	释文对照 0.823	စရိယာပိဋကပါဠိ	0.52	0.52	နိဿယ 0.52→မိုးထိမူ	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	4		bio 099	150:3	Cūḷaniddesapāḷi	miuthimū	မိုးထိမူ	全文比对	စူဠနိဒ္ဒေသပါဠိ	0.91	0.91	နိဿယ 0.91→မိုးထိမူ	与 WikiPali channel နိဿယ 几乎相同（包含度 0.93）
+bio（不上传）	4		bio 102	153:3	Nettippakaraṇapāḷi	miuthimū	မိုးထိမူ	全文比对	နေတ္တိပ္ပကရဏပါဠိ	0.98	0.98	နိဿယ 0.98→မိုးထိမူ	与 WikiPali channel နိဿယ 几乎相同（包含度 0.93）
+bio（不上传）	4		bio 083	154:3	Khuddakapāṭhapāḷi	miuthimū	မိုးထိမူ	全文比对	ခုဒ္ဒကပါဌပါဠိ	0.65	0.65	နိဿယ 0.65→မိုးထိမူ	与 palimyanmarpitaka 几乎相同（包含度 0.96）
+bio（不上传）	4		bio 103	155:3	Peṭakopadesapāḷi	miuthimū	မိုးထိမူ	全文比对	ပေဋကောပဒေသပါဠိ	0.99	0.99	နိဿယ 0.99→မိုးထိမူ	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	1		bio 084	156:3	Dhammapadapāḷi	saṅgajāmū	သင်္ဂဇာမူ	释文对照 0.878	ဓမ္မပဒပါဠိ	0.01	0.00	无	与 palimyanmarpitaka 几乎相同（包含度 0.90）
+bio（不上传）	2		bio 085	157:3	Udānapāḷi	miuthimū	မိုးထိမူ	截图确认	ဥဒါနပါဠိ	0.85	0.00	miuthi-မိုးထိ 0.85→သဇ္ဇနောဒယ	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	4		bio 087	159:3	Suttanipātapāḷi	miuthimū	မိုးထိမူ	全文比对	သုတ္တနိပါတပါဠိ	0.58	0.58	နိဿယ 0.58→မိုးထိမူ	与 palimyanmarpitaka 几乎相同（包含度 0.94）
+bio（不上传）	4		bio 088	160:3	Vimānavatthupāḷi	miuthimū	မိုးထိမူ	全文比对	ဝိမာနဝတ္ထုပါဠိ	0.96	0.96	နိဿယ 0.96→မိုးထိမူ (ပ)	与 palimyanmarpitaka 几乎相同（包含度 0.92）
+bio（不上传）	4		bio 089	161:3	Petavatthupāḷi	miuthimū	မိုးထိမူ	全文比对	ပေတဝတ္ထုပါဠိ	0.87	0.87	နိဿယ 0.87→မိုးထိမူ	与 palimyanmarpitaka 几乎相同（包含度 0.93）
+bio（不上传）	4		bio 090	162:3	Theragāthāpāḷi	miuthimū	မိုးထိမူ	全文比对	ထေရဂါထာပါဠိ	0.92	0.92	နိဿယ 0.92→မိုးထိမူ	与 palimyanmarpitaka 几乎相同（包含度 0.93）
+bio（不上传）	3		bio 091	163:3	Therīgāthāpāḷi	miuthimū	မိုးထိမူ	截图确认	ထေရီဂါထာပါဠိ	0.50	0.50	နိဿယ 0.50→မိုးထိမူ	与 palimyanmarpitaka 几乎相同（包含度 0.94）
+bio（不上传）	2		bio 039	164:3	(MN)Mūlapaṇṇāsapāḷi	未知	未知	释文对照 0.43（不同）	မူလပဏ္ဏာသပါဠိ	0.61	0.00	Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.61→သာသနာရေးမူ	与 palimyanmarpitaka 几乎相同（包含度 0.90）
+bio（不上传）	3		bio 040	165:3	(MN)Majjhimapaṇṇāsapāḷi	sāsanāremū	သာသနာရေးမူ	释文对照 0.709	မဇ္ဈိမပဏ္ဏာသပါဠိ	0.11	0.11	နိဿယ 0.11→သာသနာရေးမူ	与 palimyanmarpitaka 几乎相同（包含度 0.91）
+bio（不上传）	2		bio 049	167:3	(SN)Sagāthāvaggo	未知（相近：sāsanāremū）	未知（相近：သာသနာရေးမူ）	释文对照 0.593（相近）	သဂါထာဝဂ္ဂသံယုတ္တပါဠိ	0.51	0.00	နိဿယ 0.51→သာသနာရေးမူ	与 palimyanmarpitaka 几乎相同（包含度 0.97）
+bio（不上传）	2		bio 050	168:3	(SN)Nidānavaggo	未知	未知	释文对照 0.415（不同）	နိဒါနဝဂ္ဂသံယုတ္တပါဠိ	0.64	0.00	sāsanāre-သာသနာရေး 0.64→သာသနာရေးမူ	与 palimyanmarpitaka 几乎相同（包含度 0.95）
+bio（不上传）	2		bio 051	169:3	(SN)Khandhavaggo	未知	未知	释文对照 0.472（不同）	ခန္ဓဝဂ္ဂသံယုတ္တပါဠိ	0.36	0.00	sāsanāre-သာသနာရေး 0.36→သာသနာရေးမူ	与 palimyanmarpitaka 几乎相同（包含度 0.90）
+bio（不上传）	2		bio 052	170:3	(SN)Saḷāyatanavaggo	未知（相近：sāsanāremū）	未知（相近：သာသနာရေးမူ）	释文对照 0.566（相近）	သဠာယတနဝဂ္ဂသံယုတ္တပါဠိ	0.55	0.00	sāsanāre-သာသနာရေး 0.55→သာသနာရေးမူ	与 palimyanmarpitaka 几乎相同（包含度 0.94）
+bio（不上传）	2		bio 053	171:3	(SN)Mahāvaggo	未知（相近：sāsanāremū）	未知（相近：သာသနာရေးမူ）	释文对照 0.646（相近）	မဟာဝဂ္ဂသံယုတ္တပါဠိ	0.63	0.00	sāsanāre-သာသနာရေး 0.63→သာသနာရေးမူ	与 palimyanmarpitaka 几乎相同（包含度 0.93）
+bio（不上传）	4		bio 150	172:3	Dhammasaṅgaṇī-mūlaṭīkā	bhāṭīmū	ဘာဋီမူ	20字片段 0.548	ဓမ္မသင်္ဂဏီမူလဋီကာ	0.77	0.77	Bhāsāṭīkā-ဘာသာဋီကာ 0.77→ဘာဋီမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.96）
+bio（不上传）	4		bio 037	188:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ñoṅram	ညောင်ရမ်း	截图确认	သီလက္ခန္ဓဝဂ္ဂအဘိနဝဋီကာ (ပ)	0.99	0.99	နိဿယ 0.99→ညောင်ရမ်းမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.97）
+bio（不上传）	4		bio 038	189:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ñoṅram	ညောင်ရမ်း	截图确认	သီလက္ခန္ဓဝဂ္ဂအဘိနဝဋီကာ (ဒု)	0.97	0.97	နိဿယ 0.97→ညောင်ရမ်းမူ (စ)	与 palimyanmarpitaka 几乎相同（包含度 0.97）
+bio（不上传）	4		bio 017	209:166	Pārājikavaṇṇanā	chaṅtaimū	ဆင်တဲမူ	20字片段 0.557	ဝဇိရဗုဒ္ဓိဋီကာ	0.98	0.98	arhaငaindāsabha 0.98→ဆင်တဲမူ (ဒု)	与 WikiPali channel arhaငaindāsabha 几乎相同（包含度 0.95）
+bio（不上传）	4		bio 017	209:992	Pācittiyavaṇṇanā	chaṅtaimū	ဆင်တဲမူ	20字片段 0.557	ဝဇိရဗုဒ္ဓိဋီကာ	0.99	0.99	arhaငaindāsabha 0.99→ဆင်တဲမူ (ဒု)	与 WikiPali channel arhaငaindāsabha 几乎相同（包含度 0.94）
+bio（不上传）	4		bio 017	209:1708	Mahāvaggavaṇṇanā	chaṅtaimū	ဆင်တဲမူ	20字片段 0.557	ဝဇိရဗုဒ္ဓိဋီကာ	0.98	0.98	arhaငaindāsabha 0.98→ဆင်တဲမူ (ဒု)	与 WikiPali channel arhaငaindāsabha 几乎相同（包含度 0.95）
+bio（不上传）	4		bio 017	209:2217	Cūḷavaggavaṇṇanā	chaṅtaimū	ဆင်တဲမူ	20字片段 0.557	ဝဇိရဗုဒ္ဓိဋီကာ	0.98	0.98	arhaငaindāsabha 0.98→ဆင်တဲမူ (ဒု)	与 WikiPali channel arhaငaindāsabha 几乎相同（包含度 0.93）
+bio（不上传）	4		bio 017	209:2428	Parivāravaṇṇanā	chaṅtaimū	ဆင်တဲမူ	20字片段 0.557	ဝဇိရဗုဒ္ဓိဋီကာ	0.99	0.99	arhaငaindāsabha 0.99→ဆင်တဲမူ (ဒု)	与 WikiPali channel arhaငaindāsabha 几乎相同（包含度 0.94）
+bio（不上传）	4		bio 018	210:3	Bhikkhuvibhaṅgavaṇṇanā	arhaṅindāsabhamū	အရှင်ဣန္ဒာသဘမူ	全文比对	ဝိမတိဝိနောဒနီဋီကာ (ပ)	1.00	1.00	arhaငaindāsabha 1.00→အရှင်ဣန္ဒာသဘမူ (ပ)	与 palimyanmarpitaka 几乎相同（包含度 0.94）
+bio（不上传）	4		bio 019	210:1658	Bhikkhunīvibhaṅgavaṇṇanā	arhaṅindāsabha	အရှင်ဣန္ဒာသဘ	截图确认	ဝိမတိဝိနောဒနီဋီကာ (ဒု)	0.99	0.99	arhaငaindāsabha 0.99→အရှင်ဣန္ဒာသဘမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.96）
+bio（不上传）	4		bio 019	210:1779	Mahāvaggavaṇṇanā	arhaṅindāsabha	အရှင်ဣန္ဒာသဘ	截图确认	ဝိမတိဝိနောဒနီဋီကာ (ဒု)	0.99	0.99	arhaငaindāsabha 0.99→အရှင်ဣန္ဒာသဘမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.96）
+bio（不上传）	4		bio 019	210:2431	Cūḷavaggavaṇṇanā	arhaṅindāsabha	အရှင်ဣန္ဒာသဘ	截图确认	ဝိမတိဝိနောဒနီဋီကာ (ဒု)	1.00	1.00	arhaငaindāsabha 1.00→အရှင်ဣန္ဒာသဘမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.96）
+bio（不上传）	4		bio 019	210:2792	Parivāravaṇṇanā	arhaṅindāsabha	အရှင်ဣန္ဒာသဘ	截图确认	ဝိမတိဝိနောဒနီဋီကာ (ဒု)	0.99	0.99	arhaငaindāsabha 0.99→အရှင်ဣန္ဒာသဘမူ (ဒု)	与 palimyanmarpitaka 几乎相同（包含度 0.96）
+bio（不上传）	4		bio 001	213:3	(VN)Pārājikapāḷi	未知（相近：bhurākrīmū）	未知（相近：ဘုရားကြီးမူ）	释文对照 0.562（相近）	ပါရာဇိကပါဠိ	0.51	0.51	Bhāsāṭīkā-ဘာသာဋီကာ 0.37（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ; bhurākrī 0.51→ဘုရားကြီးမူ?	与 palimyanmarpitaka 几乎相同（包含度 0.95）
+bio（不上传）	2		bio 002	214:3	(VN)Pācittiyapāḷi	bhurākrīmū	ဘုရားကြီးမူ	截图确认	ပါစိတ္တိယပါဠိ	0.34	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.34（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	与 palimyanmarpitaka 几乎相同（包含度 0.96）
+bio（不上传）	1		bio 002	214:2162	(VN)Bhikkhunīvibhaṅgo	bhurākrīmū	ဘုရားကြီးမူ	截图确认	ပါစိတ္တိယပါဠိ	0.01	0.00	无	与 palimyanmarpitaka 几乎相同（包含度 0.96）
+bio（不上传）	2		bio 003	215:3	(VN)Mahāvaggapāḷi	veyaṃbhuṃsāmū	ဝေယံဘုံသာမူ	截图确认	မဟာဝဂ္ဂပါဠိ	0.18	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.18→ဘာသာဋီကာ; နိဿယ-2 0.16→ဘာသာဋီကာ	与 palimyanmarpitaka 几乎相同（包含度 0.96）
+bio（不上传）	2		bio 004	216:3	(VN)Cūḷavaggapāḷi	caṃkyoṅmū	စံကျောင်းမူ	截图确认	စူဠဝဂ္ဂပါဠိ	0.30	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.30（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	与 palimyanmarpitaka 几乎相同（包含度 0.97）
+bio（不上传）	2		bio 005	217:3	(VN)Parivārapāḷi	未知	未知	释文对照 0.464（不同）	ပရိဝါရပါဠိ	0.21	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.21（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	与 palimyanmarpitaka 几乎相同（包含度 0.96）

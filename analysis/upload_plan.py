@@ -1,25 +1,22 @@
-"""把 bio / palimyanmarpitaka 中 WikiPali 缺的 nissaya 分三批上传，生成计划表。
+"""上传计划（2026-12-19 用户定的原则）：palimyanmarpitaka 全部上传；bio 去掉与 WikiPali / palimyanmarpitaka 几乎相同的，其余上传。
 
-单位：WikiPali 一级章节（books 的 book:paragraph）× 版本组（同 edition_inventory.py 的归并规则）。
-WikiPali 覆盖度：该章节缅文 nissaya channel 的最高完成度（reports/wikipali_nissaya_progress.tsv，一级章节）。
-某版本组“WikiPali 已有同版本”：该章节有 channel 被判为同一版本（edition_inventory 的推断，不含“X?”），
-     或该 channel 样本与组内某文件 8 字片段包含度 ≥ COVER；取这些 channel 的最高完成度为“同版本完成度”。
-Bhāsāṭīkā 根本（ဘာသာဋီကာ，只注约 20–30% 的巴利句子）：channel 完成度 ≥ BHASA_MULA_FULL 视为全本（按 1.0 计）；
-     义注的 Bhāsāṭīkā 是全注，不做此调整。
-分批：
-  跳过   同版本完成度 ≥ HALF（WikiPali 已有该版本且基本完整）
-  第一批 章节覆盖度 < HALF（含 WikiPali 完全没有）：每章节选一个版本（主版本）
-  第二批 章节覆盖度 ≥ HALF，但 WikiPali 现有版本与之不同：每章节选一个版本（主版本）
-  第三批 其余未收录的版本（第一、二批章节里主版本以外的版本）
-  例外：WikiPali 有 Bhāsāṭīkā 根本 channel 的章节（Bhāsāṭīkā 只注 20–30%，需要一个全注本），
-       不论覆盖度，选一个 palimyanmarpitaka 有的、非 Bhāsāṭīkā 版本作主版本，放第一批。
-主版本优先级：WikiPali 已有同版本但不全（补全）> 版本已知 > bio 与 palimyanmarpitaka 基础本都有（可互校）> 文件多。
-底本：组内有 palimyanmarpitaka 基础本时用基础本或对应 bio（按 reports/bio_vs_pmp_choice.tsv 的“建议取”），
-     同组的带标签本子列为校对参考；否则用 bio 或带标签本子本身。
-版本未知的文本：bio 与基础本互相包含度 ≥ SAME_TEXT（reports/bio_vs_pmp.tsv）视为同一文本，同一典籍的分册归为一组。
-输入：work/edition_state.json（edition_inventory.py 生成）、reports/bio_vs_pmp_choice.tsv、work/wikipali/books.json
+单位：文件 × WikiPali 一级章节（一个文件对应几个章节就有几行）。文件 → 章节、版本归组沿用 work/edition_state.json
+（edition_inventory.py 生成；版本按名称主体归并，忽略册次和“မူ”）。
+上传顺序（palimyanmarpitaka、bio 各自按此排，章节内按 book:para）：
+  1 WikiPali 没有这本书：该章节没有完成度 ≥ MIN_PROGRESS 的缅文 nissaya channel
+  2 有这本书，但没有这个版本：章节有 channel，但没有一个被判为与该文件同版本
+  3 有这个版本，但完成度低：同版本 channel 的最高完成度 < HALF
+  4 其余（WikiPali 已有同版本，完成度 ≥ HALF）
+同版本 channel：channel 的推断版本与该文件版本组同名（不含“X?”），或 channel 样本与组内某文件 8 字片段包含度 ≥ COVER。
+Bhāsāṭīkā 根本（只注约 20–30% 的巴利句子）：channel 完成度 ≥ BHASA_MULA_FULL 按 1.0 计；义注的 Bhāsāṭīkā 是全注，不调整。
+bio 不上传：
+  与 palimyanmarpitaka 几乎相同：bio 被同章节全部 palimyanmarpitaka 文件合起来包含 ≥ NEAR_SAME
+      （reports/bio_vs_pmp_union.tsv，analysis/bio_pmp_union.py 生成）；
+  与 WikiPali 几乎相同：某个完成度 ≥ HALF 的 channel 样本被该 bio 文件包含 ≥ NEAR_SAME。
+输入：work/edition_state.json、reports/wikipali_nissaya_progress.tsv、reports/bio_vs_pmp_union.tsv、
+     reports/bio_vs_pmp_choice.tsv（质量结论，写入备注）、work/wikipali/books.json
 输出：reports/upload_plan.tsv、reports/上传计划.md
-用法：python3 -I analysis/edition_inventory.py && python3 -I analysis/upload_plan.py
+用法：python3 -I analysis/edition_inventory.py && python3 -I analysis/bio_pmp_union.py && python3 -I analysis/upload_plan.py
 """
 import collections
 import csv
@@ -30,12 +27,15 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from catalog_roman import roman  # noqa: E402
-from edition_inventory import COVER, NOT_IN_WIKIPALI, gkey, key  # noqa: E402
+from edition_inventory import COVER, MIN_PROGRESS, NOT_IN_WIKIPALI, gkey, key  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 HALF = 0.5
 BHASA_MULA_FULL = 0.2   # Bhāsāṭīkā 根本只注约 20–30% 的巴利句子：完成度达到此值即视为全本
+NEAR_SAME = 0.90        # bio “几乎相同”的包含度
 SAME_TEXT = 0.75
+TIERS = {1: "WikiPali 没有这本书", 2: "WikiPali 有这本书，但没有这个版本", 3: "WikiPali 有这个版本，但完成度低（< 50%）",
+         4: "其余（WikiPali 已有同版本，完成度 ≥ 50%）"}
 # 卷号（不是版本名的一部分）：(ပ) (ဒု) (တ) (စ) (စတု) (ပဉ္စ) (ဆ) (သတ္တ) … (ပထမတွဲ)
 VOL = re.compile(r"\s*\((?:ပ|ဒု|တ|စ|စတု|ပဉ္စ|ပဉ္စမ|ဆ|ဆဋ္ဌ|သတ္တ|အဋ္ဌ|နဝ|ဒသ|ပထမ|ဒုတိယ|တတိယ|စတုတ္ထ)?(?:တွဲ)?\)")
 
@@ -59,7 +59,16 @@ def main():
     st = json.loads((ROOT / "work/edition_state.json").read_text(encoding="utf-8"))
     pmp = {b["id"]: b for b in json.loads((ROOT / "palimyanmarpitaka/nissaya_downloads.json").read_text(encoding="utf-8"))["books"]}
     wbooks = {f"{b['book']}:{b['paragraph']}": b for b in json.loads((ROOT / "work/wikipali/books.json").read_text(encoding="utf-8"))}
-    choice = {x["palimyanmarpitaka"]: x for x in tsv("reports/bio_vs_pmp_choice.tsv")}
+    union = {x["bio"]: float(x["bio⊂pmp并集"]) for x in tsv("reports/bio_vs_pmp_union.tsv")}
+    choice = {}
+    for x in tsv("reports/bio_vs_pmp_choice.tsv"):
+        n = []
+        if x["建议取"] == "bio":
+            n.append(f"报告 5.6：bio {x['bio']} 质量优于 {x['palimyanmarpitaka']}")
+        if x["大段漏文（用另一方补）"]:
+            n.append(f"{x['palimyanmarpitaka']} / bio {x['bio']} 大段漏文：{x['大段漏文（用另一方补）']}")
+        if n:
+            choice[x["palimyanmarpitaka"]] = choice[f"bio {x['bio']}"] = "；".join(n)
 
     # 版本未知的文本：bio 与基础本互相包含度 ≥ SAME_TEXT 的视为同一文本；同一典籍的分册（书名只差册次）归为一组
     same_text = {}
@@ -74,7 +83,6 @@ def main():
         t = pmp.get(fid, {}).get("title")
         return "版本未知（" + (re.sub(r"\s*\([^()]*\)$", "", t) if t else fid) + "）"
 
-    # 章节覆盖度：全部缅文 nissaya channel（不设最低完成度）
     chap = collections.defaultdict(list)
     for x in tsv("reports/wikipali_nissaya_progress.tsv"):
         if x["channel"]:
@@ -84,90 +92,7 @@ def main():
     for c, e, f, v in st["chscore"]:
         chscore[(c, e)][f] = v
 
-    plan = []          # [批次, 章节, 组名, 版本显示, 依据, 底本, 参考, 同版本完成度, 备注]
-    skipped = []
-    for ent in sorted(st["cand"], key=lambda e: tuple(map(int, e.split(":")))):
-        is_mula = any(fid_of(f).startswith("mula_") for f in st["cand"][ent])
-        raw = {c: p for c, _, p in chap.get(ent, [])}
-        chs = [(c, n, 1.0 if is_mula and p >= BHASA_MULA_FULL and key(label.get((c, ent), "")) == "ဘာသာဋီကာ" else p)
-               for c, n, p in chap.get(ent, [])]
-        cov = max((p for _, _, p in chs), default=0.0)
-        bhasa = is_mula and any(p > 0 and key(label.get((c, ent), "")) == "ဘာသာဋီကာ" for c, _, p in chap.get(ent, []))
-        groups = collections.defaultdict(list)
-        for f, (v, why) in st["cand"][ent].items():
-            groups[gkey(v) if not v.startswith("版本未知") else unknown_key(v)].append((f, v, why))
-        cands = []
-        for g, items in groups.items():
-            files = [f for f, _, _ in items]
-            same = [(c, n, p) for c, n, p in chs
-                    if ((c, ent) in label and not label[(c, ent)].endswith("?") and not g.startswith("版本未知")
-                        and not g.endswith("?") and key(label[(c, ent)]) == g)
-                    or max((chscore[(c, ent)].get(f, 0) for f in files), default=0) >= COVER]
-            same_p = max((p for _, _, p in same), default=0.0)
-            names = sorted({no_vol(v) for _, v, _ in items})
-            if g.startswith("版本未知"):
-                ver = "未知"
-            elif g.endswith("?"):
-                ver = "未知（相近：" + " / ".join(n.rstrip("?") for n in names) + "）"
-            else:
-                ver = " / ".join(names)
-            why = "；".join(sorted({w.split("：")[-1] for _, _, w in items}))
-            # 底本与参考
-            bases = sorted(f for f in files if f.startswith("palimyanmarpitaka/") and "edition_of" not in pmp.get(fid_of(f), {}))
-            bios = sorted(f for f in files if f.startswith("bio/"))
-            sheets = sorted(f for f in files if f.startswith("palimyanmarpitaka/") and f not in bases)
-            note = []
-            if bases:
-                main_src = []
-                for b in bases:
-                    c = choice.get(fid_of(b))
-                    if c and c["建议取"] == "bio":
-                        main_src.append(f"bio {c['bio']}")
-                        note.append(f"bio {c['bio']} 质量优于 {fid_of(b)}")
-                    else:
-                        main_src.append(fid_of(b))
-                    if c and c["大段漏文（用另一方补）"]:
-                        note.append(f"{fid_of(b)}/bio {c['bio']} 大段漏文互补：{c['大段漏文（用另一方补）']}")
-                src = "、".join(main_src)
-                refs = [fid_of(f) for f in bios if f"bio {fid_of(f)[4:]}" not in main_src] + [fid_of(f) for f in bases if fid_of(f) not in main_src] + [fid_of(f) for f in sheets]
-            elif bios:
-                src, refs = "、".join(fid_of(f) for f in bios), [fid_of(f) for f in sheets]
-            else:
-                src, refs = "、".join(fid_of(f) for f in sheets), []
-            both = bool(bases and bios)
-            has_pmp = any(f.startswith("palimyanmarpitaka/") for f in files)
-            origin = "两者" if has_pmp and bios else ("bio" if bios else "palimyanmarpitaka")
-            if 0 < same_p < HALF:
-                note.insert(0, f"补全 WikiPali 同版本 channel（{max(same, key=lambda z: z[2])[1]}，{same_p:.2f}）")
-            rec = dict(ent=ent, g=g, ver=ver, origin=origin, has_pmp=has_pmp, why=why, src=src, refs="、".join(refs), same_p=same_p,
-                       note="；".join(note), nfiles=len(files),
-                       prio=(0 < same_p < HALF, ver != "未知" and not ver.startswith("未知（"), both, len(files)))
-            if same_p >= HALF:
-                skipped.append(rec)
-            else:
-                cands.append(rec)
-        if not cands:
-            continue
-        cands.sort(key=lambda r: r["prio"], reverse=True)
-        first = 1 if cov < HALF else 2
-        if bhasa:
-            pick = [r for r in cands if r["has_pmp"] and r["g"] != "ဘာသာဋီကာ"]
-            if pick:
-                cands.remove(pick[0])
-                cands.insert(0, pick[0])
-                pick[0]["note"] = "；".join(x for x in ["WikiPali 只有 Bhāsāṭīkā 根本（只注 20–30%），补一个全注本", pick[0]["note"]] if x)
-                first = 1
-        for i, r in enumerate(cands):
-            r["batch"] = first if i == 0 else 3
-            r["cov"] = cov
-            rawmax = max(raw.values(), default=0.0)
-            r["cov_show"] = f"{rawmax:.2f}" + ("（Bhāsāṭīkā 根本，视为全本）" if cov != rawmax else "")
-            r["chs"] = "; ".join(f"{n or '（无名）'} {raw[c]:.2f}{'（Bhāsāṭīkā 根本，视为全本）' if p != raw[c] else ''}→{label.get((c, ent), '版本未定')}"
-                                 for c, n, p in sorted(chs, key=lambda z: -z[2]) if p > 0) or "无"
-            plan.append(r)
-
-    def title(ent, r):
-        w = wbooks.get(ent, {})
+    def title(ent):
         my = ""
         for f in st["cand"][ent]:
             b = pmp.get(fid_of(f))
@@ -175,57 +100,158 @@ def main():
                 base = pmp.get(b.get("edition_of", b["id"]))
                 my = base["title"] if base else re.sub(r"\s*\((?:[^()]|\([^()]*\))*\)$", "", b["title"])
                 break
-        return w.get("toc", ""), my
+        return wbooks.get(ent, {}).get("toc", ""), my
 
+    rows, skipped = [], []
+    for ent in sorted(st["cand"], key=lambda e: tuple(map(int, e.split(":")))):
+        is_mula = any(fid_of(f).startswith("mula_") for f in st["cand"][ent])
+        raw = {c: p for c, _, p in chap.get(ent, [])}
+        chs = [(c, n, 1.0 if is_mula and p >= BHASA_MULA_FULL and key(label.get((c, ent), "")) == "ဘာသာဋီကာ" else p)
+               for c, n, p in chap.get(ent, []) if p >= MIN_PROGRESS]
+        groups = collections.defaultdict(list)
+        for f, (v, why) in st["cand"][ent].items():
+            groups[gkey(v) if not v.startswith("版本未知") else unknown_key(v)].append((f, v, why))
+        chs_show = "; ".join(f"{n or '（无名）'} {raw[c]:.2f}{'（Bhāsāṭīkā 根本，视为全本）' if p != raw[c] else ''}→{label.get((c, ent), '版本未定')}"
+                             for c, n, p in sorted(chs, key=lambda z: -z[2])) or "无"
+        pl, my = title(ent)
+        for g, items in groups.items():
+            files = [f for f, _, _ in items]
+            same = [(c, n, p) for c, n, p in chs
+                    if ((c, ent) in label and not label[(c, ent)].endswith("?") and not g.startswith("版本未知")
+                        and not g.endswith("?") and key(label[(c, ent)]) == g)
+                    or max((chscore[(c, ent)].get(f, 0) for f in files), default=0) >= COVER]
+            same_p = max((p for _, _, p in same), default=0.0)
+            tier = 1 if not chs else 2 if not same else 3 if same_p < HALF else 4
+            for f, v, why in sorted(items):
+                fid = fid_of(f)
+                ver = "未知" if g.startswith("版本未知") else no_vol(v)
+                ver = ("未知（相近：" + ver.rstrip("?") + "）") if ver.endswith("?") else ver
+                note = [choice[fid]] if fid in choice else []
+                if same:
+                    c, n, p = max(same, key=lambda z: z[2])
+                    note.insert(0, f"WikiPali 同版本 channel：{n or '（无名）'} {raw[c]:.2f}")
+                r = dict(ent=ent, pl=pl, my=my, fid=fid, ver=ver, why=why.split("：")[-1], tier=tier, same_p=same_p,
+                         cov=max(raw.values(), default=0.0), chs=chs_show, src="bio" if f.startswith("bio/") else "palimyanmarpitaka")
+                wp = [(chscore[(c, ent)].get(f, 0), n, raw[c]) for c, n, p in chs]
+                r["wp"] = max(wp) if wp else None
+                if r["src"] == "bio":
+                    u = union.get(fid[4:], 0.0)
+                    r["union"] = u
+                    near_w = [(n, chscore[(c, ent)].get(f, 0)) for c, n, p in chs
+                              if raw[c] >= HALF and chscore[(c, ent)].get(f, 0) >= NEAR_SAME]
+                    if u >= NEAR_SAME:
+                        r["skip"] = f"与 palimyanmarpitaka 几乎相同（包含度 {u:.2f}）"
+                    elif near_w:
+                        n, sc = max(near_w, key=lambda z: z[1])
+                        r["skip"] = f"与 WikiPali channel {n or '（无名）'} 几乎相同（包含度 {sc:.2f}）"
+                    else:
+                        note.append(f"被同章节 palimyanmarpitaka 包含 {u:.2f}")
+                r["note"] = "；".join(note)
+                (skipped if r.get("skip") else rows).append(r)
+
+    rows.sort(key=lambda r: (r["src"] != "palimyanmarpitaka", r["tier"], tuple(map(int, r["ent"].split(":"))), r["fid"]))
     with open(ROOT / "reports/upload_plan.tsv", "w", encoding="utf-8") as f:
-        f.write("批次\t序号\tbook:para\t书名\t版本罗马化\t缅文名\tWikiPali覆盖度\tWikiPali现有channel→版本\t版本\t版本依据\t来源\t底本\t校对参考\t备注\n")
-        tables, stats = {}, {}
-        for b in (1, 2, 3):
-            rows = [r for r in plan if r["batch"] == b]
-            stats[b] = (len(rows), len({r["ent"] for r in rows}), sum(r["ver"] == "未知" or r["ver"].startswith("未知（") for r in rows))
-            head = ["序号", "book:para", "书名", "版本罗马化", "缅文名", "WikiPali 覆盖度", "版本", "来源", "底本", "校对参考", "备注"]
-            if b == 2:
-                head.insert(6, "WikiPali 现有版本")
-            out = ["| " + " | ".join(head) + " |", "|" + "|".join("-" for _ in head) + "|"]
-            for i, r in enumerate(rows, 1):
-                pl, my = title(r["ent"], r)
-                f.write("\t".join(map(str, [b, i, r["ent"], pl, roman(r["ver"]), my, r["cov_show"], r["chs"], r["ver"], r["why"],
-                                            r["origin"], r["src"], r["refs"], r["note"]])) + "\n")
-                cells = [i, r["ent"], pl, roman(r["ver"]), my, "无" if r["cov"] == 0 else r["cov_show"], f"**{r['ver']}**" if r["ver"] == "未知" else r["ver"],
-                         r["origin"], r["src"], r["refs"], r["note"]]
-                if b == 2:
-                    cells.insert(6, "<br>".join(r["chs"].split("; ")))
-                out.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
-            tables[b] = "\n".join(out)
+        f.write("来源\t顺序\t序号\t文件\tbook:para\t书名\t版本罗马化\t版本\t版本依据\t缅文名\tWikiPali最高完成度\t同版本完成度\tWikiPali现有channel→版本\t备注\n")
+        for src in ("palimyanmarpitaka", "bio"):
+            for i, r in enumerate((r for r in rows if r["src"] == src), 1):
+                f.write("\t".join(map(str, [src, r["tier"], i, r["fid"], r["ent"], r["pl"], roman(r["ver"]), r["ver"], r["why"], r["my"],
+                                            f"{r['cov']:.2f}", f"{r['same_p']:.2f}", r["chs"], r["note"]])) + "\n")
+        for r in skipped:
+            f.write("\t".join(map(str, ["bio（不上传）", r["tier"], "", r["fid"], r["ent"], r["pl"], roman(r["ver"]), r["ver"], r["why"], r["my"],
+                                        f"{r['cov']:.2f}", f"{r['same_p']:.2f}", r["chs"], r["skip"]])) + "\n")
 
+    def table(rs, extra=False):
+        head = ["序号", "文件", "book:para", "书名", "版本罗马化", "缅文名", "WikiPali 最高完成度"] + \
+               (["WikiPali 现有 channel → 版本"] if extra else []) + ["版本", "备注"]
+        out = ["| " + " | ".join(head) + " |", "|" + "|".join("-" for _ in head) + "|"]
+        for i, r in enumerate(rs, 1):
+            cells = [i, r["fid"], r["ent"], r["pl"], roman(r["ver"]), r["my"], "无" if r["cov"] < MIN_PROGRESS else f"{r['cov']:.2f}"] + \
+                    (["<br>".join(r["chs"].split("; "))] if extra else []) + [f"**{r['ver']}**" if r["ver"] == "未知" else r["ver"], r.get("skip") or r["note"]]
+            out.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
+        return "\n".join(out)
+
+    stat = collections.Counter((r["src"], r["tier"]) for r in rows)
     md = ["# 上传计划（bio / palimyanmarpitaka → WikiPali）", "",
-          "由 `analysis/upload_plan.py` 生成；明细见 `reports/upload_plan.tsv`。版本结论来自 `reports/text_edition_final.tsv`（证据：段落释文对照 > 截图 > 20 字片段），"
-          "WikiPali 覆盖度为一级章节缅文 nissaya channel 的最高完成度。", "",
-          "## 规则", "",
-          f"- 单位：WikiPali 一级章节 × 版本（版本名忽略册次和“မူ”归并）。",
-          f"- **第一批**：WikiPali 没有缅文 nissaya，或最高完成度 < {HALF:.0%}。每个章节先上一个版本。",
-          f"- **第二批**：WikiPali 已有（完成度 ≥ {HALF:.0%}），但版本与 bio / palimyanmarpitaka 的不同。每个章节先上一个版本。",
-          "- **第三批**：其余 WikiPali 未收录的版本，即第一、二批章节中主版本以外的版本。",
-          f"- 不上传：WikiPali 已有同一版本且完成度 ≥ {HALF:.0%}。",
-          f"- Bhāsāṭīkā 根本只注约 20–30% 的巴利句子，WikiPali 上其 channel 完成度 ≥ {BHASA_MULA_FULL} 即视为全本（章节按已有处理，表中标“视为全本”）；义注的 Bhāsāṭīkā 是全注，不做调整。",
-          "- 例外：WikiPali 有 Bhāsāṭīkā 根本 channel 的章节，不论覆盖度，都选一个 palimyanmarpitaka 有的非 Bhāsāṭīkā 版本放第一批（Bhāsāṭīkā 只注 20–30%，需要一个全注本；备注中注明）。",
-          "- 每章节的主版本按以下顺序选：能补全 WikiPali 已有的同版本 channel > 版本已知 > bio 和 palimyanmarpitaka 都有（可互校）> 文件多。",
-          "- 底本：有 palimyanmarpitaka 基础本的，默认用基础本；报告 5.6 判 bio 更好的（131、138、141、019）用 bio。另一方和同版本的带标签本子作校对参考，大段漏文用另一方补。",
-          "- 来源：palimyanmarpitaka / bio / 两者（该版本两个来源都有文本，底本之外的一方列在校对参考）。",
-          "- 版本：不含卷号（(ပ)、(ဒု) 等）；不知道的标“未知”；与某版本相近但未确认的标“未知（相近：X）”。", "",
-          "## 统计", "",
-          "| 批次 | 版本条目 | 章节 | 其中版本未知 |", "|-|-|-|-|"]
-    for b in (1, 2, 3):
-        md.append(f"| 第{'一二三'[b - 1]}批 | {stats[b][0]} | {stats[b][1]} | {stats[b][2]} |")
-    md += ["", f"不上传（WikiPali 已有同版本，完成度 ≥ {HALF:.0%}）：{len(skipped)} 个版本条目。",
-           "WikiPali books 中没有对应章节、暂不能上传的：" + "、".join(f"{k}（{v}）" for k, v in NOT_IN_WIKIPALI.items()) + "。", ""]
-    names = {1: f"第一批：WikiPali 没有或覆盖度 < {HALF:.0%}", 2: "第二批：WikiPali 已有，但版本不同", 3: "第三批：其他版本"}
-    for b in (1, 2, 3):
-        md += [f"## {names[b]}", "", tables[b], ""]
+          "由 `analysis/upload_plan.py` 生成；明细见 `reports/upload_plan.tsv`。版本结论来自 `reports/text_edition_final.tsv`"
+          "（证据：段落释文对照 > 截图 > 20 字片段），WikiPali 完成度为一级章节缅文 nissaya channel 的完成度。", "",
+          "## 原则（2026-12-19）", "",
+          "- **palimyanmarpitaka 全部对齐后上传**，顺序：",
+          *[f"  {k}. {v}" for k, v in TIERS.items()],
+          f"- **bio 不全部上传**：与 palimyanmarpitaka 或 WikiPali 现有文本几乎相同的不传，其余上传，顺序同上。",
+          f"  - 与 palimyanmarpitaka 几乎相同：bio 被同章节全部 palimyanmarpitaka 文件合起来包含 ≥ {NEAR_SAME}（8 字片段，`reports/bio_vs_pmp_union.tsv`）。",
+          f"  - 与 WikiPali 几乎相同：某个完成度 ≥ {HALF:.0%} 的 channel 样本被该 bio 文件包含 ≥ {NEAR_SAME}。",
+          "- 单位：文件 × WikiPali 一级章节；一个文件对应几个章节就有几行。同一顺序内按 book:para 排。",
+          f"- “WikiPali 没有这本书”：该章节没有完成度 ≥ {MIN_PROGRESS} 的缅文 nissaya channel。"
+          f"“同版本”：channel 的推断版本与该文件同名（不含“X?”），或 channel 样本与同版本某文件 8 字片段包含度 ≥ {COVER}。",
+          f"- Bhāsāṭīkā 根本只注约 20–30% 的巴利句子，其 channel 完成度 ≥ {BHASA_MULA_FULL} 视为全本；义注的 Bhāsāṭīkā 是全注，不调整。",
+          "- 版本：不含卷号；不知道的标“未知”；与某版本相近但未确认的标“未知（相近：X）”。", "",
+          "## 统计", "", "| 顺序 | palimyanmarpitaka | bio |", "|-|-|-|"]
+    for t in TIERS:
+        md.append(f"| {t}. {TIERS[t]} | {stat[('palimyanmarpitaka', t)]} | {stat[('bio', t)]} |")
+    md += [f"| 合计 | {sum(v for (s, _), v in stat.items() if s == 'palimyanmarpitaka')} | {sum(v for (s, _), v in stat.items() if s == 'bio')} |", "",
+           f"bio 不上传：{len(skipped)} 行（{len({r['fid'] for r in skipped})} 个文件），见文末。",
+           "WikiPali books 中没有对应章节、暂不能上传的 palimyanmarpitaka 文件：" + "、".join(f"{k}（{v}）" for k, v in NOT_IN_WIKIPALI.items()) + "。", ""]
+    for src in ("palimyanmarpitaka", "bio"):
+        md += [f"## {src}", ""]
+        for t in TIERS:
+            rs = [r for r in rows if r["src"] == src and r["tier"] == t]
+            if rs:
+                md += [f"### {t}. {TIERS[t]}（{len(rs)}）", "", table(rs, extra=t > 1), ""]
+    md += ["## bio 不上传", "", table(sorted(skipped, key=lambda r: (r["fid"], r["ent"]))), ""]
     (ROOT / "reports/上传计划.md").write_text("\n".join(md), encoding="utf-8")
-    for b in (1, 2, 3):
-        print(f"第{b}批：{stats[b][0]} 条，{stats[b][1]} 章节，未知 {stats[b][2]}")
-    print("跳过", len(skipped))
+    bio_readme(rows + skipped, union)
+    for (s, t), v in sorted(stat.items()):
+        print(s, t, v)
+    print("bio 不上传", len(skipped))
+
+
+def bio_readme(rs, union):
+    """bio/README.md：每个 bio 文件的版本、与 WikiPali / palimyanmarpitaka 的比对结果、上传优先级"""
+    ed = {x["文件名"].split("/")[-1][:-4]: x for x in tsv("bio/edition_table.tsv")}
+    best = {}
+    for x in tsv("reports/bio_vs_pmp.tsv"):
+        if x["名次"] == "1":
+            best[x["bio"]] = f"{x['目标'].removeprefix('pmp/')}（{x['bio⊂目标']} / {x['目标⊂bio']}）"
+    by = collections.defaultdict(list)
+    for r in rs:
+        by[r["fid"][4:]].append(r)
+    head = ["文件", "书名", "版本", "版本依据", "WikiPali 章节", "WikiPali 最高完成度", "WikiPali 同版本完成度",
+            "与 WikiPali 最接近的 channel（包含度，完成度）", "与 pmp 同章节全部文件（包含度）", "最相近的 pmp 文件（bio⊂pmp / pmp⊂bio）", "上传优先级"]
+    out = ["| " + " | ".join(head) + " |", "|" + "|".join("-" for _ in head) + "|"]
+    cnt = collections.Counter()
+    for n in sorted(ed):
+        e = ed[n]
+        for r in sorted(by.get(n, []), key=lambda r: tuple(map(int, r["ent"].split(":")))) or [None]:
+            if r is None:
+                cells = [n, e["书名（罗马）"], e["版本名称（罗马）"], e["版本依据"], "—", "", "", "", f"{union.get(n, 0):.2f}", best.get(n, ""), "无对应章节"]
+            else:
+                wp = r.get("wp")
+                pri = f"不上传：{r['skip']}" if r.get("skip") else f"{r['tier']}. {TIERS[r['tier']]}"
+                cnt["不上传" if r.get("skip") else r["tier"]] += 1
+                cells = [n, e["书名（罗马）"], e["版本名称（罗马）"], e["版本依据"], r["ent"],
+                         "无" if r["cov"] < MIN_PROGRESS else f"{r['cov']:.2f}", f"{r['same_p']:.2f}" if r["same_p"] else "无同版本",
+                         f"{wp[1] or '（无名）'}（{wp[0]:.2f}，{wp[2]:.2f}）" if wp and wp[0] else "—",
+                         f"{r.get('union', 0):.2f}", best.get(n, ""), pri]
+            out.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
+    md = ["# bio：手工录入的缅文 nissaya", "",
+          "本文件由 `analysis/upload_plan.py` 生成，版本结论或比对结果变了要重跑（见 `reports/上传计划.md`）。", "",
+          "## 目录", "",
+          "| 路径 | 内容 |", "|-|-|",
+          "| `NsyData/*.txt` | 原始录入文本，Zawgyi 编码，只读 |",
+          "| `NsyUni/*.txt` | 转成 Unicode 的版本（旧转换器，留有转码残留） |",
+          "| `NsyMd/*.md` | WikiPali nissaya 格式（`analysis/bio_to_nissaya.py`；参照 NsyData 修正了转码残留） |",
+          "| `edition_table.tsv` | 文件版本表（`analysis/file_edition_tables.py`） |", "",
+          "## 上传原则", "",
+          "palimyanmarpitaka 全部上传；bio 中与 palimyanmarpitaka 或 WikiPali 现有文本几乎相同的不上传，其余按以下顺序上传：", "",
+          *[f"{k}. {v}" for k, v in TIERS.items()], "",
+          f"- 与 pmp 几乎相同：bio 被同一 WikiPali 章节的全部 palimyanmarpitaka 文件合起来包含 ≥ {NEAR_SAME}（8 字片段抽样，`reports/bio_vs_pmp_union.tsv`）。",
+          f"- 与 WikiPali 几乎相同：某个完成度 ≥ {HALF:.0%} 的 channel 样本被该 bio 文件包含 ≥ {NEAR_SAME}。",
+          f"- 同版本：channel 推断版本与 bio 同名，或 channel 样本与同版本文件包含度 ≥ {COVER}。WikiPali 完成度为一级章节缅文 nissaya channel 的完成度。",
+          "- 一个文件对应几个 WikiPali 章节就有几行。", "",
+          "## 统计", "", "| 上传优先级 | 行数 |", "|-|-|",
+          *[f"| {k}. {v} | {cnt[k]} |" for k, v in TIERS.items()], f"| 不上传 | {cnt['不上传']} |", "",
+          "## 文件", "", *out, ""]
+    (ROOT / "bio/README.md").write_text("\n".join(md), encoding="utf-8")
 
 
 if __name__ == "__main__":
