@@ -2,7 +2,7 @@
 
 比较两边的缅文字符序列（U+1000–U+109F，含缅文数字，不含 ၊；页码标记单独比）：
 HTML 取 <body> 内全部文字（去标签，unescape，NFC；粗体后的词条分隔符 ၊ / = / – 去掉，md 里换成了“= ”），md 取全文。页码标记单独比（个数、顺序）；去掉页码后两边序列完全相同 = 无丢字、无增字、顺序不变。
-页码位置：md 里的页码不拆词，可能比原文晚，最多晚到它前面那个词的开头（容许落后 = 前一个词的字数）。
+页码位置：md 里页码原位嵌入，前面的字数应与原文相同（不容许偏移）。
 不同的文件列出第一处差异的上下文。
 用法：python3 -I analysis/pmp_md_check.py [id ...]
 """
@@ -37,7 +37,7 @@ def md_seq(p):
 
 def split_pages(t, lines=False):
     """→ (页码列表, 各页码前的字数, 去掉页码后的缅文字符序列[, 各页码可容许的落后字数])
-    lines=True（md）：可容许落后 = 页码前那个词的字数（页码落在词中间时移到了词尾）。"""
+    lines=True（md）：可容许落后为 0（页码原位嵌入）。"""
     t = unicodedata.normalize("NFC", re.sub(r"[ \xa0]+", " ", t))
     pages, offs, slack, seq, pos, last = [], [], [], [], 0, 0
     for m in PAGE.finditer(t):
@@ -46,9 +46,8 @@ def split_pages(t, lines=False):
         pos += len(seg)
         pages.append(m.group(0))
         offs.append(pos)
-        if lines:                               # 页码前最近一个词（跳过其他页码）
-            prev = PAGE.sub(" ", t[max(0, m.start() - 3000):m.start()]).replace("`", " ").split()
-            slack.append(len(MY.sub("", prev[-1])) if prev else 0)
+        if lines:
+            slack.append(0)
         last = m.end()
     seq.append(MY.sub("", t[last:]))
     return pages, offs, "".join(seq), slack
@@ -86,7 +85,7 @@ def main():
     tot, exact = sum(r[2] for r in res), sum(r[4] for r in res)
     far = sorted(((r[0],) + x for r in res for x in r[5]), key=lambda z: -z[2])
     print(f"核对 {len(ids)} 个文件：完全一致 {len(ids) - len(bad)} 个，有问题 {len(bad)} 个；页码共 {tot} 个，"
-          f"位置与原文完全相同 {exact} 个（{exact / max(tot, 1):.2%}），其余后移到所在词的末尾；"
+          f"位置与原文完全相同 {exact} 个（{exact / max(tot, 1):.2%}），其余有偏移；"
           f"落后超过 100 字的 {len(far)} 个，最多 {max(lags, default=0)} 字")
     for f, pg, d in far[:10]:
         print(f"  落后 {d} 字：{f} {pg}")

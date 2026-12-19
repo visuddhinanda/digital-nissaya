@@ -11,8 +11,8 @@ WikiPali nissaya 格式（取自 WikiPali 现有 channel，如 213:20 bhurākrī
   - <h2>/<h3>/<h4> → markdown 标题（## / ### / ####），单独成段；
   - 每个 <p> 为一段；不在 <p> 里、夹在标签之间的裸文本也当作一段（原文有些段落没有 <p>）；被 nissaya 纸本页码（(နိဿယစာအုပ် စာမျက်နှာ N)）或巴利页码（[စာမျက်နှာ-N]）
     从中间切开的段落（前段不以 ။ 结尾、后段不以段号开头）接回去；
-  - 页码默认原样保留，写成行内代码 `[စာမျက်နှာ-N]`，不插空行、不切断段落：落在词条行（巴利= 释义）里的原位嵌入该行（前后各一个空格）；
-    落在解说文字里的原位断行、单独一行；落在两行之间的单独一行；都不拆词，落在词中间的后移到该词末尾；
+  - 页码默认原样保留，写成行内代码 `[စာမျက်နှာ-N]`，不插空行、不切断段落：落在行内的（巴利词、释义、解说文字，
+    包括词中间）一律原位嵌入，两边各一个空格；落在两行之间的单独一行；
     两段之间的页码单独成段；--no-pages 时去掉；
   - 段首段号（၁။、[၁၃၅]）单独一行；
   - 粗体后不跟分隔符、紧接着又是粗体的（如 <b>ဝါ</b>-<b>အဿောသိ ခေါ</b>၊），合并为一个巴利词条；
@@ -142,7 +142,7 @@ def blocks(raw, keep_pages):
                 a, b = prev[1].rstrip(), t.lstrip()
                 if a.endswith("</b>") and b.startswith("<b>"):
                     text = a[:-4] + SENT * len(between) + b[3:]           # </b><b> → 连成一个粗体
-                else:                                                     # 原文两边无空白、都是缅文字、前段是满页正文（≥80 字，不是短标题）：词被页码切开，直接相连
+                else:                                                     # 原文两边无空白、都是缅文字、前段是满页正文（≥80 字，不是短标题）：词被页码切开，不补空格
                     word = a == prev[1] and b == t and len(MYC.sub("", a.split(SENT)[-1])) >= 80 \
                         and re.match(r"[\u1000-\u1049\u104C-\u109F]", a[-1:] or " ") \
                         and re.match(r"[\u1000-\u1049\u104C-\u109F]", b[:1] or " ")
@@ -157,9 +157,9 @@ def blocks(raw, keep_pages):
 
 
 def place_pages(lines, text, pages, seps):
-    """把段内页码插回段内各行：按缅文字符数（不计 ၊）定位。
-    词条行（巴利= 释义）里的页码原位嵌入该行，前后各一个空格；解说行里的页码在原位断行、单独一行。
-    都不拆开一个词：落在词中间的页码后移到该词末尾（下一个空白处）；移到行尾的放在该行之后、单独一行。"""
+    """把段内页码插回段内各行：按缅文字符数（不计 ၊）定位，原位嵌入所在行，两边各一个空格；
+    词中间也照原位嵌入（巴利词、缅文释义、解说文字一样）。落在“巴利= ”交界处的放在“= ”之后；
+    落在行首、行尾（两行之间）的单独一行。"""
     if not pages:
         return lines
     offs, pos = [], 0
@@ -181,24 +181,14 @@ def place_pages(lines, text, pages, seps):
                 c += not MYC.match(ln[i])
                 i += 1
             j = i
-            while j < len(ln) and not ln[j].isspace() and not (j > 0 and ln[j - 1].isspace()):
-                j += 1                               # 不拆词：移到词尾
+            while j < len(ln) and ln[j] in "= " and "=" in ln[i:j + 1]:   # “巴利= ”的等号留在巴利词后
+                j += 1
             inside.append((j, pages[k]))
             k += 1
         tail = [pg for j, pg in inside if not ln[j:].strip()]
-        inside = [(j, pg) for j, pg in inside if ln[j:].strip()]
-        if "= " in ln:                               # 词条行：嵌入行内
-            for j, pg in reversed(inside):
-                ln = ln[:j].rstrip() + " " + pg + " " + ln[j:].lstrip()
-            out.append(ln)
-        else:                                        # 解说行：原位断行
-            last = 0
-            for j, pg in inside:
-                if ln[last:j].strip():
-                    out.append(ln[last:j].strip())
-                out.append(pg)
-                last = j
-            out.append(ln[last:].strip())
+        for j, pg in reversed([(j, pg) for j, pg in inside if ln[j:].strip()]):
+            ln = ln[:j].rstrip() + " " + pg + " " + ln[j:].lstrip()
+        out.append(ln)
         out.extend(tail)
         cum += n
         while k < len(pages) and offs[k] <= cum:
@@ -304,17 +294,11 @@ def convert(fid, keep_pages=True):
         elif kind == "page":
             paras.append(code(t))
         elif kind == "note":
-            parts = [clean(BOLD.sub(lambda m: emph_keep(m.group(1)), x)) for x in t.split(SENT)]
-            for i in range(1, len(parts)):          # 不拆词：页码落在词中间时，把词的后半移到页码前
-                if parts[i - 1][-1:].strip() and parts[i][:1].strip():
-                    m = re.match(r"\S+", parts[i])
-                    parts[i - 1] += m.group(0)
-                    parts[i] = parts[i][m.end():]
-            parts = [x.strip() for x in parts]
-            ls = [parts[0]]
-            for pg, x in zip(pages, parts[1:]):
-                ls += [code(pg), x]
-            paras.append("\n".join(x for x in ls if x))
+            parts = [clean(BOLD.sub(lambda m: emph_keep(m.group(1)), x)).strip() for x in t.split(SENT)]
+            ls = parts[0]
+            for pg, x in zip(pages, parts[1:]):     # 页码原位嵌入，两边各一个空格
+                ls = (ls + " " + code(pg) + " " + x).strip()
+            paras.append(ls)
         else:
             ls = place_pages(entries(t.replace(SENT, ""), seps), t, [code(x) for x in pages], seps)
             if ls:
