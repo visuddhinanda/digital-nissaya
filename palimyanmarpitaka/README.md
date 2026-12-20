@@ -25,7 +25,7 @@ palimyanmarpitaka 全部对齐后上传，按以下顺序：
 
 同一章节、同一版本有几个文件时（如 214:2162 的 `mula_vi_02` 与 `mula_vi_02_bhurakyi`），每一批里只传文件较大的；按 md 大小从大到小，与已选文件重复的标“暂不上传”并注明原因（8 字片段包含度任一方向 ≥ 0.35，两个都是带版本后缀的本子时 ≥ 0.8）。分册之间不重复，都上传。版本未知或未确认的不合并。
 
-同一章节在同一批里有几个版本时，只留文件较大的版本（同版本分册大小合计）在本批，其余移到最后一批（第 4 批），备注注明原属第几批。
+同一章节在同一批里有几个 sheet 版本时，只留文件较大的版本（同版本分册大小合计）在本批，其余移到最后一批（第 4 批），备注注明原属第几批。
 
 - “WikiPali 没有这本书”：该章节没有完成度 ≥ 0.02 的缅文 nissaya channel。
 - 同版本：channel 推断版本与该文件同名（不含“X?”），或 channel 样本与同版本文件 8 字片段包含度 ≥ 0.7。WikiPali 完成度为一级章节缅文 nissaya channel 的完成度。
@@ -38,9 +38,9 @@ palimyanmarpitaka 全部对齐后上传，按以下顺序：
 | 上传顺序 | 行数 |
 |-|-|
 | 1. WikiPali 没有这本书 | 32 |
-| 2. WikiPali 有这本书，但没有这个版本 | 78 |
+| 2. WikiPali 有这本书，但没有这个版本 | 70 |
 | 3. WikiPali 有这个版本，但完成度低（< 50%） | 30 |
-| 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 351 |
+| 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 359 |
 | 暂不上传（同章节同版本重复） | 4 |
 | 暂不能上传（WikiPali 无对应章节） | 4 |
 
@@ -50,14 +50,14 @@ palimyanmarpitaka 全部对齐后上传，按以下顺序：
 
 | 版本 | 罗马化 | 文件数 | 第 1 批 | 第 2 批 | 第 3 批 | 第 4 批 | 暂不上传（重复） | 暂不能上传（无章节） |
 |-|-|-|-|-|-|-|-|-|
-| မိုးထိ | miuthi | 97 | 2 | 5 | 4 | 86 |  |  |
-| ဘာသာဋီကာ | bhāsāṭīkā | 79 | 4 | 2 | 5 | 64 | 4 |  |
-| ဗားကရာ | bākarā | 19 |  | 7 |  | 12 |  |  |
+| မိုးထိ | miuthi | 97 | 1 | 5 | 4 | 87 |  |  |
+| ဘာသာဋီကာ | bhāsāṭīkā | 79 | 5 | 2 | 5 | 63 | 4 |  |
+| ဗားကရာ | bākarā | 19 |  | 11 |  | 8 |  |  |
 | သာသနာရေး | sāsanāre | 14 |  |  | 2 | 12 |  |  |
 | ဒန့်တိုင် | dantiuṅ | 13 |  |  | 7 | 6 |  |  |
 | ဦးပညိဿရ | ūpaññissara | 13 |  |  | 1 | 12 |  |  |
 | ပခုက္ကူ | pakhukkū | 11 |  | 9 |  | 2 |  |  |
-| အရှင်နန္ဒမေဓာ | arhaṅnandamedhā | 10 | 7 |  |  | 3 |  |  |
+| အရှင်နန္ဒမေဓာ | arhaṅnandamedhā | 10 | 10 |  |  |  |  |  |
 | နေရင်း | neraṅ | 8 |  |  |  | 8 |  |  |
 | ပြည် | prañ | 8 |  |  | 3 | 5 |  |  |
 | ရှေး | rhe | 8 | 2 | 3 | 3 |  |  |  |
@@ -69,13 +69,13 @@ palimyanmarpitaka 全部对齐后上传，按以下顺序：
 | အရှင်ဣန္ဒာသဘ | arhaṅindāsabha | 4 |  |  |  | 4 |  |  |
 | ပြာသာဒ် | prāsād | 4 |  |  |  | 4 |  |  |
 | ရာဇဂုရု | rājaguru | 4 |  | 2 |  | 2 |  |  |
-| ဘုရားကြီး | bhurākrī | 3 | 1 |  |  | 2 |  |  |
-| ဘုံကျော် | bhuṃkyo | 3 |  | 1 |  | 2 |  |  |
-| စံကျောင်း | caṃkyoṅ | 3 |  | 1 |  | 2 |  |  |
+| ဘုရားကြီး | bhurākrī | 3 |  | 1 |  | 2 |  |  |
+| ဘုံကျော် | bhuṃkyo | 3 |  | 2 |  | 1 |  |  |
+| စံကျောင်း | caṃkyoṅ | 3 |  | 2 |  | 1 |  |  |
 | ချောင်းကောက် | khyoṅkok | 3 |  |  |  | 3 |  |  |
 | နပသ | napasa | 3 |  | 1 | 2 |  |  |  |
 | သဇ္ဇနောဒယ | sajjanodaya | 3 |  | 1 |  | 2 |  |  |
-| ဝေယံဘုံသာ | veyaṃbhuṃsā | 3 |  | 1 |  | 2 |  |  |
+| ဝေယံဘုံသာ | veyaṃbhuṃsā | 3 |  | 2 |  | 1 |  |  |
 | အခြေပြု | akhrepru | 2 |  |  |  | 2 |  |  |
 | ဆင်တဲ | chaṅtai | 2 |  |  |  | 2 |  |  |
 | ကြာခံ | krākhaṃ | 2 |  |  |  | 2 |  |  |
@@ -90,31 +90,31 @@ palimyanmarpitaka 全部对齐后上传，按以下顺序：
 | ဘာသာဋီကာ-အလင်္ကာ | bhāsāṭīkā-alaṅkā | 1 | 1 |  |  |  |  |  |
 | bhāsāṭīkā-bhedacintā | bhāsāṭīkā-bhedacintā | 1 |  |  |  |  |  | 1 |
 | bhāsāṭīkā-kaccāyanasāra | bhāsāṭīkā-kaccāyanasāra | 1 |  |  |  |  |  | 1 |
-| ဗုဒ္ဓဝသအဋ္ဌကထာ နိဿယ | buddhavasaaṭṭhakathā nissaya | 1 |  |  |  | 1 |  |  |
+| ဗုဒ္ဓဝသအဋ္ဌကထာ နိဿယ | buddhavasaaṭṭhakathā nissaya | 1 |  | 1 |  |  |  |  |
 | စည်ရှင် | cañrhaṅ | 1 |  |  |  | 1 |  |  |
 | ဇယဝတီ | jayavatī | 1 |  | 1 |  |  |  |  |
 | ပန်းကုံး | pankuṃ | 1 | 1 |  |  |  |  |  |
 | ရှေးဆရာတော် | rhecharāto | 1 | 1 |  |  |  |  |  |
-| သစ်ဆိမ့် | sacchim | 1 |  |  |  | 1 |  |  |
+| သစ်ဆိမ့် | sacchim | 1 |  | 1 |  |  |  |  |
 | သကျဓီတာ | sakyadhītā | 1 |  |  |  | 1 |  |  |
 | အာဒိစ္စဝံသ | ādiccavaṃsa | 1 |  |  |  | 1 |  |  |
-| 未知 | — | 24 | 2 | 17 |  | 5 |  |  |
+| 未知 | — | 24 |  |  |  | 24 |  |  |
 
-### 第 1 批：WikiPali 没有这本书（12 个版本，27 个文件）
+### 第 1 批：WikiPali 没有这本书（10 个版本，27 个文件）
 
-အရှင်နန္ဒမေဓာ（arhaṅnandamedhā，7）、ဘာသာဋီကာ（bhāsāṭīkā，4）、ဦးဗုဓ်（ūbudh，4）、မိုးထိ（miuthi，2）、ရှေး（rhe，2）、အဘယာရာမ（abhayārāma，1）、ဘုရားကြီး（bhurākrī，1）、ဘာသာဋီကာ-အလင်္ကာ（bhāsāṭīkā-alaṅkā，1）、မဟာဇေယျမင်းကျောင်း（mahājeyyamaṅkyoṅ，1）、ပန်းကုံး（pankuṃ，1）、ရှေးဆရာတော်（rhecharāto，1）、未知（未知，2）
+အရှင်နန္ဒမေဓာ（arhaṅnandamedhā，10）、ဘာသာဋီကာ（bhāsāṭīkā，5）、ဦးဗုဓ်（ūbudh，4）、ရှေး（rhe，2）、အဘယာရာမ（abhayārāma，1）、ဘာသာဋီကာ-အလင်္ကာ（bhāsāṭīkā-alaṅkā，1）、မဟာဇေယျမင်းကျောင်း（mahājeyyamaṅkyoṅ，1）、မိုးထိ（miuthi，1）、ပန်းကုံး（pankuṃ，1）、ရှေးဆရာတော်（rhecharāto，1）
 
-### 第 2 批：WikiPali 有这本书，但没有这个版本（18 个版本，67 个文件）
+### 第 2 批：WikiPali 有这本书，但没有这个版本（20 个版本，60 个文件）
 
-ပခုက္ကူ（pakhukkū，9）、ဗားကရာ（bākarā，7）、ဂူကြီး（gūkrī，6）、မအူ（maū，5）、မိုးထိ（miuthi，5）、ရှေး（rhe，3）、ဘာသာဋီကာ（bhāsāṭīkā，2）、မလှိုင်ဆရာတော်（malhiuṅcharāto，2）、မေဒိနီ（medinī，2）、ရာဇဂုရု（rājaguru，2）、ဘုံကျော်（bhuṃkyo，1）、စံကျောင်း（caṃkyoṅ，1）、ဇယဝတီ（jayavatī，1）、နပသ（napasa，1）、သဇ္ဇနောဒယ（sajjanodaya，1）、ထနောင်းဝန်း（thanoṅvan，1）、ဝေယံဘုံသာ（veyaṃbhuṃsā，1）、未知（未知，17）
+ဗားကရာ（bākarā，11）、ပခုက္ကူ（pakhukkū，9）、ဂူကြီး（gūkrī，6）、မအူ（maū，5）、မိုးထိ（miuthi，5）、ရှေး（rhe，3）、ဘုံကျော်（bhuṃkyo，2）、ဘာသာဋီကာ（bhāsāṭīkā，2）、စံကျောင်း（caṃkyoṅ，2）、မလှိုင်ဆရာတော်（malhiuṅcharāto，2）、မေဒိနီ（medinī，2）、ရာဇဂုရု（rājaguru，2）、ဝေယံဘုံသာ（veyaṃbhuṃsā，2）、ဘုရားကြီး（bhurākrī，1）、ဗုဒ္ဓဝသအဋ္ဌကထာ နိဿယ（buddhavasaaṭṭhakathā nissaya，1）、ဇယဝတီ（jayavatī，1）、နပသ（napasa，1）、သစ်ဆိမ့်（sacchim，1）、သဇ္ဇနောဒယ（sajjanodaya，1）、ထနောင်းဝန်း（thanoṅvan，1）
 
 ### 第 3 批：WikiPali 有这个版本，但完成度低（< 50%）（10 个版本，30 个文件）
 
 ဒန့်တိုင်（dantiuṅ，7）、ဘာသာဋီကာ（bhāsāṭīkā，5）、မိုးထိ（miuthi，4）、ပြည်（prañ，3）、ရှေး（rhe，3）、နပသ（napasa，2）、သာသနာရေး（sāsanāre，2）、ညောင်ကန်（ñoṅkan，2）、မဟာဇေယျမင်းကျောင်း（mahājeyyamaṅkyoṅ，1）、ဦးပညိဿရ（ūpaññissara，1）
 
-### 第 4 批：其余（WikiPali 已有同版本，完成度 ≥ 50%）（34 个版本，264 个文件）
+### 第 4 批：其余（WikiPali 已有同版本，完成度 ≥ 50%）（31 个版本，271 个文件）
 
-မိုးထိ（miuthi，86）、ဘာသာဋီကာ（bhāsāṭīkā，64）、ဗားကရာ（bākarā，12）、သာသနာရေး（sāsanāre，12）、ဦးပညိဿရ（ūpaññissara，12）、နေရင်း（neraṅ，8）、ဒန့်တိုင်（dantiuṅ，6）、ညောင်ရမ်း（ñoṅram，6）、ပြည်（prañ，5）、အရှင်ဣန္ဒာသဘ（arhaṅindāsabha，4）、ပြာသာဒ်（prāsād，4）、အရှင်နန္ဒမေဓာ（arhaṅnandamedhā，3）、ချောင်းကောက်（khyoṅkok，3）、မဟာဇေယျမင်းကျောင်း（mahājeyyamaṅkyoṅ，3）、အခြေပြု（akhrepru，2）、ဘုရားကြီး（bhurākrī，2）、ဘုံကျော်（bhuṃkyo，2）、စံကျောင်း（caṃkyoṅ，2）、ဆင်တဲ（chaṅtai，2）、ကြာခံ（krākhaṃ，2）、မဟာစည်（mahācañ，2）、ပခုက္ကူ（pakhukkū，2）、ရာဇဂုရု（rājaguru，2）、သဇ္ဇနောဒယ（sajjanodaya，2）、သင်္ဂဇာ（saṅgajā，2）、ဝေယံဘုံသာ（veyaṃbhuṃsā，2）、အရှင်ပညာဓိက-ကင်္ခါဋီဟော（arhaṅpaññādhika-kaṅkhāṭīho，1）、ဗုဒ္ဓဝသအဋ္ဌကထာ နိဿယ（buddhavasaaṭṭhakathā nissaya，1）、စည်ရှင်（cañrhaṅ，1）、သစ်ဆိမ့်（sacchim，1）、သကျဓီတာ（sakyadhītā，1）、ထနောင်းဝန်း（thanoṅvan，1）、အာဒိစ္စဝံသ（ādiccavaṃsa，1）、未知（未知，5）
+မိုးထိ（miuthi，87）、ဘာသာဋီကာ（bhāsāṭīkā，63）、သာသနာရေး（sāsanāre，12）、ဦးပညိဿရ（ūpaññissara，12）、ဗားကရာ（bākarā，8）、နေရင်း（neraṅ，8）、ဒန့်တိုင်（dantiuṅ，6）、ညောင်ရမ်း（ñoṅram，6）、ပြည်（prañ，5）、အရှင်ဣန္ဒာသဘ（arhaṅindāsabha，4）、ပြာသာဒ်（prāsād，4）、ချောင်းကောက်（khyoṅkok，3）、မဟာဇေယျမင်းကျောင်း（mahājeyyamaṅkyoṅ，3）、အခြေပြု（akhrepru，2）、ဘုရားကြီး（bhurākrī，2）、ဆင်တဲ（chaṅtai，2）、ကြာခံ（krākhaṃ，2）、မဟာစည်（mahācañ，2）、ပခုက္ကူ（pakhukkū，2）、ရာဇဂုရု（rājaguru，2）、သဇ္ဇနောဒယ（sajjanodaya，2）、သင်္ဂဇာ（saṅgajā，2）、အရှင်ပညာဓိက-ကင်္ခါဋီဟော（arhaṅpaññādhika-kaṅkhāṭīho，1）、ဘုံကျော်（bhuṃkyo，1）、စည်ရှင်（cañrhaṅ，1）、စံကျောင်း（caṃkyoṅ，1）、သကျဓီတာ（sakyadhītā，1）、ထနောင်းဝန်း（thanoṅvan，1）、ဝေယံဘုံသာ（veyaṃbhuṃsā，1）、အာဒိစ္စဝံသ（ādiccavaṃsa，1）、未知（未知，24）
 
 ## 文件
 
@@ -124,93 +124,93 @@ palimyanmarpitaka 全部对齐后上传，按以下顺序：
 | mula_vi_01_pakhokku | pārājikapāḷi | pakhukkūmū | 网站标签 | 213:3 | 0.51 | 无同版本 | bhurākrī（0.64，0.51） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
 | mula_vi_01_bhurakyi | pārājikapāḷi | bhurākrīmū | 网站标签 | 213:3 | 0.51 | 无同版本 | bhurākrī（0.68，0.51） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_vi_01_pakhokku（5.3 MB，本版本 3.1 MB），移到最后一批 |
 | mula_vi_01_bhasatika | pārājikapāḷi | bhāsāṭīkā | 网站标签 | 213:3 | 0.51 | 1.00 | Bhāsāṭīkā-ဘာသာဋီကာ（0.90，0.37） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.37 |
-| mula_vi_02 | pācittiyapāḷi | bhurākrīmū | 截图确认 | 214:3 | 0.34 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.36，0.34） | 002（0.960 / 0.973） | 2. WikiPali 有这本书，但没有这个版本 |  |
-| mula_vi_02 | pācittiyapāḷi | bhurākrīmū | 截图确认 | 214:2162 | 无 | 无同版本 | — | 002（0.960 / 0.973） | 1. WikiPali 没有这本书 |  |
-| mula_vi_02_bhurakyi | pācittiyapāḷi | bhurākrīmū | 网站标签 | 214:3 | 0.34 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.39，0.34） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_vi_02（5.4 MB，本版本 3.1 MB），移到最后一批 |
-| mula_vi_02_bhurakyi | pācittiyapāḷi | bhurākrīmū | 网站标签 | 214:2162 | 无 | 无同版本 | — |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 1 批；同章节第 1 批已有较大的另一版本 mula_vi_02（5.4 MB，本版本 3.1 MB），移到最后一批 |
+| mula_vi_02 | pācittiyapāḷi | bhurākrīmū | 截图确认 | 214:3 | 0.34 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.36，0.34） | 002（0.960 / 0.973） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
+| mula_vi_02 | pācittiyapāḷi | bhurākrīmū | 截图确认 | 214:2162 | 无 | 无同版本 | — | 002（0.960 / 0.973） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 1 批；同章节有带版本的本子，基础本移到最后一批 |
+| mula_vi_02_bhurakyi | pācittiyapāḷi | bhurākrīmū | 网站标签 | 214:3 | 0.34 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.39，0.34） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_vi_02_bhurakyi | pācittiyapāḷi | bhurākrīmū | 网站标签 | 214:2162 | 无 | 无同版本 | — |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 1 批；同章节第 1 批已有较大的另一版本 mula_vi_02_bhasatika（3.3 MB，本版本 3.1 MB），移到最后一批 |
 | mula_vi_02_bhasatika | pācittiyapāḷi | bhāsāṭīkā | 网站标签 | 214:3 | 0.34 | 1.00 | Bhāsāṭīkā-ဘာသာဋီကာ（0.86，0.34） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.34 |
-| mula_vi_02_bhasatika | pācittiyapāḷi | bhāsāṭīkā | 网站标签 | 214:2162 | 无 | 无同版本 | — |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 1 批；同章节第 1 批已有较大的另一版本 mula_vi_02（5.4 MB，本版本 3.3 MB），移到最后一批 |
-| mula_vi_03 | mahāvaggapāḷi | veyaṃbhuṃsāmū | 截图确认 | 215:3 | 0.18 | 无同版本 | နိဿယ-2（0.52，0.16） | 003（0.957 / 0.977） | 2. WikiPali 有这本书，但没有这个版本 |  |
-| mula_vi_03_sheet006 | mahāvaggapāḷi | veyaṃbhuṃsāmū | 网站标签 | 215:3 | 0.18 | 无同版本 | နိဿယ-2（0.51，0.16） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_vi_03（6.3 MB，本版本 4.4 MB），移到最后一批 |
+| mula_vi_02_bhasatika | pācittiyapāḷi | bhāsāṭīkā | 网站标签 | 214:2162 | 无 | 无同版本 | — |  | 1. WikiPali 没有这本书 |  |
+| mula_vi_03 | mahāvaggapāḷi | veyaṃbhuṃsāmū | 截图确认 | 215:3 | 0.18 | 无同版本 | နိဿယ-2（0.52，0.16） | 003（0.957 / 0.977） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
+| mula_vi_03_sheet006 | mahāvaggapāḷi | veyaṃbhuṃsāmū | 网站标签 | 215:3 | 0.18 | 无同版本 | နိဿယ-2（0.51，0.16） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
 | mula_vi_03_bhasatika | mahāvaggapāḷi | bhāsāṭīkā | 网站标签 | 215:3 | 0.18 | 0.18 | နိဿယ-2（0.94，0.16） |  | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.18 |
-| mula_vi_03_sheet007 | mahāvaggapāḷi | veyaṃbhuṃsāmū | 网站标签 | 215:3 | 0.18 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.30，0.18） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_vi_03（6.3 MB，本版本 4.4 MB），移到最后一批 |
-| mula_vi_04 | cūḷavaggapāḷi | caṃkyoṅmū | 截图确认 | 216:3 | 0.30 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.33，0.30） | 004（0.961 / 0.979） | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_vi_03_sheet007 | mahāvaggapāḷi | veyaṃbhuṃsāmū | 网站标签 | 215:3 | 0.18 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.30，0.18） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_vi_04 | cūḷavaggapāḷi | caṃkyoṅmū | 截图确认 | 216:3 | 0.30 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.33，0.30） | 004（0.961 / 0.979） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
 | mula_vi_04_bhasatika | cūḷavaggapāḷi | bhāsāṭīkā | 网站标签 | 216:3 | 0.30 | 1.00 | Bhāsāṭīkā-ဘာသာဋီကာ（0.87，0.30） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.30 |
-| mula_vi_04_sheet010 | cūḷavaggapāḷi | caṃkyoṅmū | 网站标签 | 216:3 | 0.30 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.28，0.30） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_vi_04（6.1 MB，本版本 4.6 MB），移到最后一批 |
-| mula_vi_04_sheet009 | cūḷavaggapāḷi | caṃkyoṅmū | 网站标签 | 216:3 | 0.30 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.37，0.30） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_vi_04（6.1 MB，本版本 4.6 MB），移到最后一批 |
-| mula_vi_05 | parivārapāḷi | 未知 | 未知 | 217:3 | 0.21 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.36，0.21） | 005（0.959 / 0.978） | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_vi_04_sheet010 | cūḷavaggapāḷi | caṃkyoṅmū | 网站标签 | 216:3 | 0.30 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.28，0.30） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_vi_04_sheet009 | cūḷavaggapāḷi | caṃkyoṅmū | 网站标签 | 216:3 | 0.30 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.37，0.30） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_vi_05 | parivārapāḷi | 未知 | 未知 | 217:3 | 0.21 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.36，0.21） | 005（0.959 / 0.978） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
 | mula_vi_05_bhasatika | parivārapāḷi | bhāsāṭīkā | 网站标签 | 217:3 | 0.21 | 1.00 | Bhāsāṭīkā-ဘာသာဋီကာ（0.93，0.21） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.21 |
-| mula_vi_05_sheet012 | parivārapāḷi | sacchimmū | 网站标签 | 217:3 | 0.21 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.37，0.21） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_vi_05（4.8 MB，本版本 3.1 MB），移到最后一批 |
-| mula_di_01 | sīlakkhandhavaggapāḷi | neraṅmū | 文本比对推测 | 93:3 | 0.58 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.40，0.58） | 028（0.921 / 0.958） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_di_01_pakhokku（5.4 MB，本版本 3.1 MB），移到最后一批；mula_di_01 / bio 028 大段漏文：bio 缺 2 段 |
+| mula_vi_05_sheet012 | parivārapāḷi | sacchimmū | 网站标签 | 217:3 | 0.21 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.37，0.21） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_di_01 | sīlakkhandhavaggapāḷi | neraṅmū | 文本比对推测 | 93:3 | 0.58 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.40，0.58） | 028（0.921 / 0.958） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_di_01 / bio 028 大段漏文：bio 缺 2 段 |
 | mula_di_01_pakhokku | sīlakkhandhavaggapāḷi | pakhukkūmū | 网站标签 | 93:3 | 0.58 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.56，0.58） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
 | mula_di_01_bhasatika | sīlakkhandhavaggapāḷi | bhāsāṭīkā | 网站标签 | 93:3 | 0.58 | 1.00 | Bhāsāṭīkā-ဘာသာဋီကာ（0.93，0.58） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.58 |
 | mula_di_01_sheet014 | sīlakkhandhavaggapāḷi | neraṅmū | 网站标签 | 93:3 | 0.58 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.46，0.58） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_di_01_pakhokku（5.4 MB，本版本 2.8 MB），移到最后一批 |
-| mula_di_02 | mahāvaggapāḷi(sut) | neraṅmū | 截图确认 | 94:3 | 0.28 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.36，0.28） | 029（0.927 / 0.953） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_di_02_pakhokku（6.0 MB，本版本 3.7 MB），移到最后一批 |
+| mula_di_02 | mahāvaggapāḷi(sut) | neraṅmū | 截图确认 | 94:3 | 0.28 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.36，0.28） | 029（0.927 / 0.953） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
 | mula_di_02_pakhokku | mahāvaggapāḷi(sut) | pakhukkūmū | 网站标签 | 94:3 | 0.28 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.50，0.28） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
 | mula_di_02_bhasatika | mahāvaggapāḷi(sut) | bhāsāṭīkā | 网站标签 | 94:3 | 0.28 | 1.00 | Bhāsāṭīkā-ဘာသာဋီကာ（0.85，0.28） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.28 |
 | mula_di_02_sheet017 | mahāvaggapāḷi(sut) | neraṅmū | 网站标签 | 94:3 | 0.28 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.24，0.28） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_di_02_pakhokku（6.0 MB，本版本 3.5 MB），移到最后一批 |
 | mula_di_02_sheet018 | mahāvaggapāḷi(sut) | neraṅmū | 网站标签 | 94:3 | 0.28 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.32，0.28） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_di_02_pakhokku（6.0 MB，本版本 3.5 MB），移到最后一批 |
-| mula_di_03 | pāthikavaggapāḷi | 未知 | 未知 | 95:3 | 0.26 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.40，0.26） | 030（0.923 / 0.953） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_di_03_pakhokku（5.1 MB，本版本 3.2 MB），移到最后一批；mula_di_03 / bio 030 大段漏文：bio 缺约 1001 字；pmp 缺约 1569 字 |
+| mula_di_03 | pāthikavaggapāḷi | 未知 | 未知 | 95:3 | 0.26 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.40，0.26） | 030（0.923 / 0.953） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_di_03 / bio 030 大段漏文：bio 缺约 1001 字；pmp 缺约 1569 字 |
 | mula_di_03_pakhokku | pāthikavaggapāḷi | pakhukkūmū | 网站标签 | 95:3 | 0.26 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.48，0.26） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
 | mula_di_03_sheet022 | pāthikavaggapāḷi | neraṅmū | 网站标签 | 95:3 | 0.26 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.43，0.26） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_di_03_pakhokku（5.1 MB，本版本 3.0 MB），移到最后一批 |
-| mula_ma_01 | mūlapaṇṇāsapāḷi | 未知 | 未知 | 164:3 | 0.61 | 无同版本 | Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.59，0.61） | 039（0.898 / 0.936） | 2. WikiPali 有这本书，但没有这个版本 | mula_ma_01 / bio 039 大段漏文：bio 缺约 3896 字；pmp 缺约 1264 字 |
+| mula_ma_01 | mūlapaṇṇāsapāḷi | 未知 | 未知 | 164:3 | 0.61 | 无同版本 | Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.59，0.61） | 039（0.898 / 0.936） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_ma_01 / bio 039 大段漏文：bio 缺约 3896 字；pmp 缺约 1264 字 |
 | mula_ma_01_sheet023 | mūlapaṇṇāsapāḷi | sāsanāremū | 网站标签 | 164:3 | 0.61 | 0.61 | Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.92，0.61） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：Sujanābhivaṃsa-သုဇနာဘိဝံသ 0.61 |
-| mula_ma_02 | majjhimapaṇṇāsapāḷi | sāsanāremū | 文本比对推测 | 165:3 | 0.11 | 0.11 | နိဿယ（0.57，0.11） | 040（0.903 / 0.936） | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：နိဿယ 0.11 |
-| mula_ma_02_sheet024 | majjhimapaṇṇāsapāḷi | sāsanāremū | 网站标签 | 165:3 | 0.11 | 0.11 | နိဿယ（0.94，0.11） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 3 批；同章节第 3 批已有较大的另一版本 mula_ma_02（6.3 MB，本版本 5.6 MB），移到最后一批；WikiPali 同版本 channel：နိဿယ 0.11 |
-| mula_ma_03 | uparipaṇṇāsapāḷi | 未知 | 未知 | 166:3 | 0.58 | 无同版本 | sāsanāre-သာသနာရေး（0.46，0.58） | 041（0.892 / 0.932） | 2. WikiPali 有这本书，但没有这个版本 | mula_ma_03 / bio 041 大段漏文：bio 缺约 583 字 |
+| mula_ma_02 | majjhimapaṇṇāsapāḷi | sāsanāremū | 文本比对推测 | 165:3 | 0.11 | 0.11 | နိဿယ（0.57，0.11） | 040（0.903 / 0.936） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 3 批；同章节有带版本的本子，基础本移到最后一批；WikiPali 同版本 channel：နိဿယ 0.11 |
+| mula_ma_02_sheet024 | majjhimapaṇṇāsapāḷi | sāsanāremū | 网站标签 | 165:3 | 0.11 | 0.11 | နိဿယ（0.94，0.11） |  | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：နိဿယ 0.11 |
+| mula_ma_03 | uparipaṇṇāsapāḷi | 未知 | 未知 | 166:3 | 0.58 | 无同版本 | sāsanāre-သာသနာရေး（0.46，0.58） | 041（0.892 / 0.932） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_ma_03 / bio 041 大段漏文：bio 缺约 583 字 |
 | mula_ma_03_sheet025 | uparipaṇṇāsapāḷi | sāsanāremū | 网站标签 | 166:3 | 0.58 | 0.58 | sāsanāre-သာသနာရေး（0.84，0.58） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.58 |
-| mula_sa_01 | sagāthāvaggasaṃyuttapāḷi | sāsanāremū? | 文本比对推测（相近，未确认） | 167:3 | 0.51 | 无同版本 | နိဿယ（0.57，0.51） | 049（0.972 / 0.971） | 2. WikiPali 有这本书，但没有这个版本 | mula_sa_01 / bio 049 大段漏文：bio 缺约 744 字 |
+| mula_sa_01 | sagāthāvaggasaṃyuttapāḷi | sāsanāremū? | 文本比对推测（相近，未确认） | 167:3 | 0.51 | 无同版本 | နိဿယ（0.57，0.51） | 049（0.972 / 0.971） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_sa_01 / bio 049 大段漏文：bio 缺约 744 字 |
 | mula_sa_01_sheet026 | sagāthāvaggasaṃyuttapāḷi | sāsanāremū | 网站标签 | 167:3 | 0.51 | 0.51 | နိဿယ（0.89，0.51） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.51 |
-| mula_sa_02 | nidānavaggasaṃyuttapāḷi | 未知 | 未知 | 168:3 | 0.64 | 无同版本 | sāsanāre-သာသနာရေး（0.44，0.64） | 050（0.941 / 0.963） | 2. WikiPali 有这本书，但没有这个版本 | mula_sa_02 / bio 050 大段漏文：bio 缺约 1411 字 |
+| mula_sa_02 | nidānavaggasaṃyuttapāḷi | 未知 | 未知 | 168:3 | 0.64 | 无同版本 | sāsanāre-သာသနာရေး（0.44，0.64） | 050（0.941 / 0.963） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_sa_02 / bio 050 大段漏文：bio 缺约 1411 字 |
 | mula_sa_02_sheet027 | nidānavaggasaṃyuttapāḷi | sāsanāremū | 网站标签 | 168:3 | 0.64 | 0.64 | sāsanāre-သာသနာရေး（0.77，0.64） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.64 |
-| mula_sa_03 | khandhavaggasaṃyuttapāḷi | 未知 | 未知 | 169:3 | 0.36 | 无同版本 | sāsanāre-သာသနာရေး（0.46，0.36） | 051（0.893 / 0.922） | 2. WikiPali 有这本书，但没有这个版本 | mula_sa_03 / bio 051 大段漏文：bio 缺约 3758 字 |
+| mula_sa_03 | khandhavaggasaṃyuttapāḷi | 未知 | 未知 | 169:3 | 0.36 | 无同版本 | sāsanāre-သာသနာရေး（0.46，0.36） | 051（0.893 / 0.922） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_sa_03 / bio 051 大段漏文：bio 缺约 3758 字 |
 | mula_sa_03_sheet028 | khandhavaggasaṃyuttapāḷi | sāsanāremū | 网站标签 | 169:3 | 0.36 | 0.36 | sāsanāre-သာသနာရေး（0.84，0.36） |  | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.36 |
-| mula_sa_04 | saḷāyatanavaggasaṃyuttapāḷi | sāsanāremū? | 文本比对推测（相近，未确认） | 170:3 | 0.55 | 无同版本 | sāsanāre-သာသနာရေး（0.55，0.55） | 052（0.935 / 0.954） | 2. WikiPali 有这本书，但没有这个版本 | mula_sa_04 / bio 052 大段漏文：bio 缺约 2189 字 |
+| mula_sa_04 | saḷāyatanavaggasaṃyuttapāḷi | sāsanāremū? | 文本比对推测（相近，未确认） | 170:3 | 0.55 | 无同版本 | sāsanāre-သာသနာရေး（0.55，0.55） | 052（0.935 / 0.954） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_sa_04 / bio 052 大段漏文：bio 缺约 2189 字 |
 | mula_sa_04_sheet029 | saḷāyatanavaggasaṃyuttapāḷi | sāsanāremū | 网站标签 | 170:3 | 0.55 | 0.55 | sāsanāre-သာသနာရေး（0.87，0.55） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.55 |
-| mula_sa_05 | mahāvaggasaṃyuttapāḷi | sāsanāremū? | 文本比对推测（相近，未确认） | 171:3 | 0.63 | 无同版本 | sāsanāre-သာသနာရေး（0.47，0.63） | 053（0.920 / 0.950） | 2. WikiPali 有这本书，但没有这个版本 | mula_sa_05 / bio 053 大段漏文：bio 缺约 5307 字；pmp 缺约 1963 字 |
+| mula_sa_05 | mahāvaggasaṃyuttapāḷi | sāsanāremū? | 文本比对推测（相近，未确认） | 171:3 | 0.63 | 无同版本 | sāsanāre-သာသနာရေး（0.47，0.63） | 053（0.920 / 0.950） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_sa_05 / bio 053 大段漏文：bio 缺约 5307 字；pmp 缺约 1963 字 |
 | mula_sa_05_sheet030 | mahāvaggasaṃyuttapāḷi | sāsanāremū | 网站标签 | 171:3 | 0.63 | 0.63 | sāsanāre-သာသနာရေး（0.89，0.63） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.63 |
-| mula_an_01 | ekakanipātapāḷi | 未知 | 未知 | 84:3 | 0.58 | 无同版本 | sāsanāre-သာသနာရေး（0.28，0.58） | 064（0.882 / 0.883） | 2. WikiPali 有这本书，但没有这个版本 | mula_an_01 / bio 064 大段漏文：bio 缺约 233 字 |
+| mula_an_01 | ekakanipātapāḷi | 未知 | 未知 | 84:3 | 0.58 | 无同版本 | sāsanāre-သာသနာရေး（0.28，0.58） | 064（0.882 / 0.883） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_an_01 / bio 064 大段漏文：bio 缺约 233 字 |
 | mula_an_01_sheet031 | ekakanipātapāḷi | ūpaññissaramū | 网站标签 | 84:3 | 0.58 | 0.58 | sāsanāre-သာသနာရေး（0.91，0.58） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.58 |
-| mula_an_01_sheet516 | ekakanipātapāḷi | bākarāmū | 网站标签 | 84:3 | 0.58 | 无同版本 | sāsanāre-သာသနာရေး（0.30，0.58） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_an_01（0.6 MB，本版本 0.4 MB），移到最后一批 |
-| mula_an_02 | dukanipātapāḷi | bākarāmū | 文本比对推测 | 85:3 | 0.60 | 无同版本 | sāsanāre-သာသနာရေး（0.39，0.60） | 065（0.926 / 0.934） | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_an_01_sheet516 | ekakanipātapāḷi | bākarāmū | 网站标签 | 84:3 | 0.58 | 无同版本 | sāsanāre-သာသနာရေး（0.30，0.58） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_an_02 | dukanipātapāḷi | bākarāmū | 文本比对推测 | 85:3 | 0.60 | 无同版本 | sāsanāre-သာသနာရေး（0.39，0.60） | 065（0.926 / 0.934） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
 | mula_an_02_sheet031 | dukanipātapāḷi | ūpaññissaramū | 网站标签 | 85:3 | 0.60 | 0.60 | sāsanāre-သာသနာရေး（0.89，0.60） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.60 |
-| mula_an_02_sheet516 | dukanipātapāḷi | bākarāmū | 网站标签 | 85:3 | 0.60 | 无同版本 | sāsanāre-သာသနာရေး（0.41，0.60） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_an_02（0.7 MB，本版本 0.5 MB），移到最后一批 |
-| mula_an_03 | tikanipātapāḷi | bākarāmū? | 文本比对推测（相近，未确认） | 86:3 | 0.64 | 无同版本 | sāsanāre-သာသနာရေး（0.43，0.64） | 066（0.905 / 0.922） | 2. WikiPali 有这本书，但没有这个版本 | mula_an_03 / bio 066 大段漏文：bio 缺约 13686 字；pmp 缺约 2475 字 |
+| mula_an_02_sheet516 | dukanipātapāḷi | bākarāmū | 网站标签 | 85:3 | 0.60 | 无同版本 | sāsanāre-သာသနာရေး（0.41，0.60） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_an_03 | tikanipātapāḷi | bākarāmū? | 文本比对推测（相近，未确认） | 86:3 | 0.64 | 无同版本 | sāsanāre-သာသနာရေး（0.43，0.64） | 066（0.905 / 0.922） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_an_03 / bio 066 大段漏文：bio 缺约 13686 字；pmp 缺约 2475 字 |
 | mula_an_03_sheet031 | tikanipātapāḷi | ūpaññissaramū | 网站标签 | 86:3 | 0.64 | 0.64 | sāsanāre-သာသနာရေး（0.90，0.64） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.64 |
-| mula_an_03_sheet516 | tikanipātapāḷi | bākarāmū | 网站标签 | 86:3 | 0.64 | 无同版本 | sāsanāre-သာသနာရေး（0.44，0.64） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_an_03（2.9 MB，本版本 2.3 MB），移到最后一批 |
-| mula_an_04 | catukkanipātapāḷi | bākarāmū | 文本比对推测 | 87:3 | 0.53 | 无同版本 | sāsanāre-သာသနာရေး（0.40，0.53） | 067（0.893 / 0.913） | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_an_03_sheet516 | tikanipātapāḷi | bākarāmū | 网站标签 | 86:3 | 0.64 | 无同版本 | sāsanāre-သာသနာရေး（0.44，0.64） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_an_04 | catukkanipātapāḷi | bākarāmū | 文本比对推测 | 87:3 | 0.53 | 无同版本 | sāsanāre-သာသနာရေး（0.40，0.53） | 067（0.893 / 0.913） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
 | mula_an_04_sheet032 | catukkanipātapāḷi | ūpaññissaramū | 网站标签 | 87:3 | 0.53 | 0.53 | sāsanāre-သာသနာရေး（0.97，0.53） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.53 |
-| mula_an_04_sheet516 | catukkanipātapāḷi | bākarāmū | 网站标签 | 87:3 | 0.53 | 无同版本 | sāsanāre-သာသနာရေး（0.41，0.53） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_an_04（3.7 MB，本版本 2.7 MB），移到最后一批 |
-| mula_an_05 | pañcakanipātapāḷi | bākarāmū? | 文本比对推测（相近，未确认） | 88:3 | 0.64 | 无同版本 | sāsanāre-သာသနာရေး（0.43，0.64） | 068（0.889 / 0.918） | 2. WikiPali 有这本书，但没有这个版本 | mula_an_05 / bio 068 大段漏文：bio 缺约 2216 字 |
+| mula_an_04_sheet516 | catukkanipātapāḷi | bākarāmū | 网站标签 | 87:3 | 0.53 | 无同版本 | sāsanāre-သာသနာရေး（0.41，0.53） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_an_05 | pañcakanipātapāḷi | bākarāmū? | 文本比对推测（相近，未确认） | 88:3 | 0.64 | 无同版本 | sāsanāre-သာသနာရေး（0.43，0.64） | 068（0.889 / 0.918） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_an_05 / bio 068 大段漏文：bio 缺约 2216 字 |
 | mula_an_05_sheet033 | pañcakanipātapāḷi | ūpaññissaramū | 网站标签 | 88:3 | 0.64 | 0.64 | sāsanāre-သာသနာရေး（0.95，0.64） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.64 |
-| mula_an_05_sheet517 | pañcakanipātapāḷi | bākarāmū | 网站标签 | 88:3 | 0.64 | 无同版本 | sāsanāre-သာသနာရေး（0.40，0.64） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_an_05（3.4 MB，本版本 2.4 MB），移到最后一批 |
-| mula_an_06 | chakkanipātapāḷi | bākarāmū | 文本比对推测 | 89:3 | 0.64 | 无同版本 | sāsanāre-သာသနာရေး（0.37，0.64） | 069（0.900 / 0.923） | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_an_05_sheet517 | pañcakanipātapāḷi | bākarāmū | 网站标签 | 88:3 | 0.64 | 无同版本 | sāsanāre-သာသနာရေး（0.40，0.64） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_an_06 | chakkanipātapāḷi | bākarāmū | 文本比对推测 | 89:3 | 0.64 | 无同版本 | sāsanāre-သာသနာရေး（0.37，0.64） | 069（0.900 / 0.923） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
 | mula_an_06_sheet033 | chakkanipātapāḷi | ūpaññissaramū | 网站标签 | 89:3 | 0.64 | 0.64 | sāsanāre-သာသနာရေး（0.95，0.64） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.64 |
-| mula_an_06_sheet517 | chakkanipātapāḷi | bākarāmū | 网站标签 | 89:3 | 0.64 | 无同版本 | sāsanāre-သာသနာရေး（0.37，0.64） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_an_06（2.2 MB，本版本 1.6 MB），移到最后一批 |
-| mula_an_07 | sattakanipātapāḷi | bākarāmū | 文本比对推测 | 90:3 | 0.72 | 无同版本 | sāsanāre-သာသနာရေး（0.41，0.72） | 070（0.926 / 0.947） | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_an_06_sheet517 | chakkanipātapāḷi | bākarāmū | 网站标签 | 89:3 | 0.64 | 无同版本 | sāsanāre-သာသနာရေး（0.37，0.64） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_an_07 | sattakanipātapāḷi | bākarāmū | 文本比对推测 | 90:3 | 0.72 | 无同版本 | sāsanāre-သာသနာရေး（0.41，0.72） | 070（0.926 / 0.947） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
 | mula_an_07_sheet034 | sattakanipātapāḷi | ūpaññissaramū | 网站标签 | 90:3 | 0.72 | 0.72 | sāsanāre-သာသနာရေး（0.96，0.72） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.72 |
-| mula_an_07_sheet517 | sattakanipātapāḷi | bākarāmū | 网站标签 | 90:3 | 0.72 | 无同版本 | sāsanāre-သာသနာရေး（0.40，0.72） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_an_07（1.6 MB，本版本 1.3 MB），移到最后一批 |
-| mula_an_08 | aṭṭhakanipātapāḷi | bākarāmū | 文本比对推测 | 91:3 | 0.63 | 无同版本 | sāsanāre-သာသနာရေး（0.40，0.63） | 071（0.904 / 0.942） | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_an_07_sheet517 | sattakanipātapāḷi | bākarāmū | 网站标签 | 90:3 | 0.72 | 无同版本 | sāsanāre-သာသနာရေး（0.40，0.72） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_an_08 | aṭṭhakanipātapāḷi | bākarāmū | 文本比对推测 | 91:3 | 0.63 | 无同版本 | sāsanāre-သာသနာရေး（0.40，0.63） | 071（0.904 / 0.942） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
 | mula_an_08_sheet034 | aṭṭhakanipātapāḷi | ūpaññissaramū | 网站标签 | 91:3 | 0.63 | 0.63 | sāsanāre-သာသနာရေး（0.97，0.63） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.63 |
-| mula_an_08_sheet518 | aṭṭhakanipātapāḷi | bākarāmū | 网站标签 | 91:3 | 0.63 | 无同版本 | sāsanāre-သာသနာရေး（0.40，0.63） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_an_08（2.2 MB，本版本 1.6 MB），移到最后一批 |
-| mula_an_09 | navakanipātapāḷi | bākarāmū? | 文本比对推测（相近，未确认） | 92:3 | 0.69 | 无同版本 | sāsanāre-သာသနာရေး（0.41，0.69） | 072（0.908 / 0.938） | 2. WikiPali 有这本书，但没有这个版本 | mula_an_09 / bio 072 大段漏文：bio 缺约 404 字；pmp 缺约 416 字 |
+| mula_an_08_sheet518 | aṭṭhakanipātapāḷi | bākarāmū | 网站标签 | 91:3 | 0.63 | 无同版本 | sāsanāre-သာသနာရေး（0.40，0.63） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_an_09 | navakanipātapāḷi | bākarāmū? | 文本比对推测（相近，未确认） | 92:3 | 0.69 | 无同版本 | sāsanāre-သာသနာရေး（0.41，0.69） | 072（0.908 / 0.938） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_an_09 / bio 072 大段漏文：bio 缺约 404 字；pmp 缺约 416 字 |
 | mula_an_09_sheet035 | navakanipātapāḷi | ūpaññissaramū | 网站标签 | 92:3 | 0.69 | 0.69 | sāsanāre-သာသနာရေး（0.91，0.69） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.69 |
-| mula_an_09_sheet518 | navakanipātapāḷi | bākarāmū | 网站标签 | 92:3 | 0.69 | 无同版本 | sāsanāre-သာသနာရေး（0.38，0.69） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_an_09（1.4 MB，本版本 1.0 MB），移到最后一批 |
-| mula_an_10 | dasakanipātapāḷi | bākarāmū | 文本比对推测 | 82:3 | 0.57 | 无同版本 | sāsanāre-သာသနာရေး（0.43，0.57） | 073（0.912 / 0.945） | 2. WikiPali 有这本书，但没有这个版本 | mula_an_10 / bio 073 大段漏文：bio 缺 1 段 |
+| mula_an_09_sheet518 | navakanipātapāḷi | bākarāmū | 网站标签 | 92:3 | 0.69 | 无同版本 | sāsanāre-သာသနာရေး（0.38，0.69） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_an_10 | dasakanipātapāḷi | bākarāmū | 文本比对推测 | 82:3 | 0.57 | 无同版本 | sāsanāre-သာသနာရေး（0.43，0.57） | 073（0.912 / 0.945） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_an_10 / bio 073 大段漏文：bio 缺 1 段 |
 | mula_an_10_sheet035 | dasakanipātapāḷi | ūpaññissaramū | 网站标签 | 82:3 | 0.57 | 0.57 | sāsanāre-သာသနာရေး（0.94，0.57） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.57 |
-| mula_an_10_sheet518 | dasakanipātapāḷi | bākarāmū | 网站标签 | 82:3 | 0.57 | 无同版本 | sāsanāre-သာသနာရေး（0.40，0.57） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_an_10（3.7 MB，本版本 2.4 MB），移到最后一批 |
-| mula_an_11 | ekādasakanipātapāḷi | bākarāmū | 文本比对推测 | 83:3 | 0.49 | 无同版本 | sāsanāre-သာသနာရေး（0.41，0.49） | 074（0.915 / 0.921） | 2. WikiPali 有这本书，但没有这个版本 | mula_an_11 / bio 074 大段漏文：bio 缺 1 段 |
+| mula_an_10_sheet518 | dasakanipātapāḷi | bākarāmū | 网站标签 | 82:3 | 0.57 | 无同版本 | sāsanāre-သာသနာရေး（0.40，0.57） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_an_11 | ekādasakanipātapāḷi | bākarāmū | 文本比对推测 | 83:3 | 0.49 | 无同版本 | sāsanāre-သာသနာရေး（0.41，0.49） | 074（0.915 / 0.921） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_an_11 / bio 074 大段漏文：bio 缺 1 段 |
 | mula_an_11_sheet035 | ekādasakanipātapāḷi | ūpaññissaramū | 网站标签 | 83:3 | 0.49 | 0.49 | sāsanāre-သာသနာရေး（0.94，0.49） |  | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.49 |
-| mula_an_11_sheet518 | ekādasakanipātapāḷi | bākarāmū | 网站标签 | 83:3 | 0.49 | 无同版本 | sāsanāre-သာသနာရေး（0.24，0.49） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_an_11（0.6 MB，本版本 0.4 MB），移到最后一批 |
+| mula_an_11_sheet518 | ekādasakanipātapāḷi | bākarāmū | 网站标签 | 83:3 | 0.49 | 无同版本 | sāsanāre-သာသနာရေး（0.24，0.49） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
 | mula_ku_01 | khuddakapāṭhapāḷi | miuthimū | 文本比对推测 | 154:3 | 0.65 | 0.65 | နိဿယ（0.94，0.65） | 083（0.954 / 0.919） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.65 |
 | mula_ku_01_sheet036 | khuddakapāṭhapāḷi | miuthimū | 网站标签 | 154:3 | 0.65 | 0.65 | နိဿယ（0.78，0.65） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.65 |
-| mula_ku_02 | dhammapadapāḷi | saṅgajāmū | 文本比对推测 | 156:3 | 无 | 无同版本 | — | 084（0.884 / 0.888） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 1 批；同章节第 1 批已有较大的另一版本 mula_ku_02_sheet523（2.6 MB，本版本 0.4 MB），移到最后一批 |
+| mula_ku_02 | dhammapadapāḷi | saṅgajāmū | 文本比对推测 | 156:3 | 无 | 无同版本 | — | 084（0.884 / 0.888） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 1 批；同章节有带版本的本子，基础本移到最后一批 |
 | mula_ku_02_sheet037 | dhammapadapāḷi | saṅgajāmū | 网站标签 | 156:3 | 无 | 无同版本 | — |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 1 批；同章节第 1 批已有较大的另一版本 mula_ku_02_sheet523（2.6 MB，本版本 1.1 MB），移到最后一批 |
 | mula_ku_02_sheet523 | dhammapadapāḷi | pankuṃ | 网站标签 | 156:3 | 无 | 无同版本 | — |  | 1. WikiPali 没有这本书 |  |
-| mula_ku_03 | udānapāḷi | miuthimū | 截图确认 | 157:3 | 0.85 | 无同版本 | miuthi-မိုးထိ（0.43，0.85） | 085（0.910 / 0.930） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_ku_03_sheet038（1.9 MB，本版本 1.3 MB），移到最后一批；mula_ku_03 / bio 085 大段漏文：bio 缺 1 段 |
+| mula_ku_03 | udānapāḷi | miuthimū | 截图确认 | 157:3 | 0.85 | 无同版本 | miuthi-မိုးထိ（0.43，0.85） | 085（0.910 / 0.930） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_ku_03 / bio 085 大段漏文：bio 缺 1 段 |
 | mula_ku_03_sheet038 | udānapāḷi | miuthimū | 网站标签 | 157:3 | 0.85 | 无同版本 | miuthi-မိုးထိ（0.43，0.85） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
 | mula_ku_03_sheet519 | udānapāḷi | sajjanodaya | 网站标签 | 157:3 | 0.85 | 0.85 | miuthi-မိုးထိ（0.91，0.85） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：miuthi-မိုးထိ 0.85 |
-| mula_ku_04 | itivuttakapāḷi | miuthimū | 文本比对推测 | 158:3 | 0.69 | 无同版本 | — |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_ku_04_sheet039（1.3 MB，本版本 0.2 MB），移到最后一批 |
+| mula_ku_04 | itivuttakapāḷi | miuthimū | 文本比对推测 | 158:3 | 0.69 | 无同版本 | — |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
 | mula_ku_04_sheet039 | itivuttakapāḷi | miuthimū | 网站标签 | 158:3 | 0.69 | 无同版本 | နိဿယ（0.30，0.69） | 086（0.644 / 0.661） | 2. WikiPali 有这本书，但没有这个版本 |  |
 | mula_ku_04_sheet520 | itivuttakapāḷi | sajjanodaya | 网站标签 | 158:3 | 0.69 | 0.69 | နိဿယ（0.89，0.69） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.69 |
 | mula_ku_05 | suttanipātapāḷi | miuthimū | 文本比对推测 | 159:3 | 0.58 | 0.58 | နိဿယ（0.95，0.58） | 087（0.929 / 0.929） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.58；mula_ku_05 / bio 087 大段漏文：bio 缺 1 段 |
@@ -222,7 +222,7 @@ palimyanmarpitaka 全部对齐后上传，按以下顺序：
 | mula_ku_07_sheet042 | petavatthupāḷi | miuthimū | 网站标签 | 161:3 | 0.87 | 0.87 | နိဿယ（0.63，0.87） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.87 |
 | mula_ku_08 | theragāthāpāḷi | miuthimū | 文本比对推测 | 162:3 | 0.92 | 0.92 | နိဿယ（0.82，0.92） | 090（0.915 / 0.908） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.92 |
 | mula_ku_08_sheet043 | theragāthāpāḷi | miuthimū | 网站标签 | 162:3 | 0.92 | 0.92 | နိဿယ（0.64，0.92） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.92 |
-| mula_ku_09 | therīgāthāpāḷi | miuthimū | 截图确认 | 163:3 | 0.50 | 0.50 | နိဿယ（0.90，0.50） | 091（0.926 / 0.922） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 3 批；同章节第 3 批已有较大的另一版本 mula_ku_09_sheet044（0.8 MB，本版本 0.5 MB），移到最后一批；WikiPali 同版本 channel：နိဿယ 0.50；mula_ku_09 / bio 091 大段漏文：bio 缺 1 段；pmp 缺 1 段 |
+| mula_ku_09 | therīgāthāpāḷi | miuthimū | 截图确认 | 163:3 | 0.50 | 0.50 | နိဿယ（0.90，0.50） | 091（0.926 / 0.922） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 3 批；同章节有带版本的本子，基础本移到最后一批；WikiPali 同版本 channel：နိဿယ 0.50；mula_ku_09 / bio 091 大段漏文：bio 缺 1 段；pmp 缺 1 段 |
 | mula_ku_09_sheet044 | therīgāthāpāḷi | miuthimū | 网站标签 | 163:3 | 0.50 | 0.50 | နိဿယ（0.72，0.50） |  | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：နိဿယ 0.50 |
 | mula_ku_10 | apadānapāḷi (pa) | miuthimū | 文本比对推测 | 143:3 | 0.66 | 0.66 | နိဿယ（0.89，0.66） | 092（0.886 / 0.902） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.66 |
 | mula_ku_10_sheet046 | apadānapāḷi (pa) | miuthimū | 网站标签 | 143:3 | 0.66 | 0.66 | နိဿယ（0.33，0.66） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.66 |
@@ -237,20 +237,20 @@ palimyanmarpitaka 全部对齐后上传，按以下顺序：
 | mula_ku_12_sheet048 | buddhavaṃsapāḷi | miuthimū | 网站标签 | 145:3 | 0.99 | 0.99 | နိဿယ（0.77，0.99） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.99 |
 | mula_ku_13 | cariyāpiṭakapāḷi | miuthimū | 文本比对推测 | 146:3 | 0.52 | 0.52 | နိဿယ（0.86，0.52） | 095（0.901 / 0.895） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.52 |
 | mula_ku_13_sheet049 | cariyāpiṭakapāḷi | miuthimū | 网站标签 | 146:3 | 0.52 | 0.52 | နိဿယ（0.54，0.52） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.52 |
-| mula_ku_14 | jātakapāḷi (pa) | miuthimū | 截图确认 | 148:3 | 0.13 | 无同版本 | နိဿယ-1（0.26，0.13） | 096（0.874 / 0.883） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_ku_14_sheet052（4.5 MB，本版本 3.0 MB），移到最后一批 |
+| mula_ku_14 | jātakapāḷi (pa) | miuthimū | 截图确认 | 148:3 | 0.13 | 无同版本 | နိဿယ-1（0.26，0.13） | 096（0.874 / 0.883） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
 | mula_ku_14_sheet050 | jātakapāḷi (pa) | ñoṅkanmū | 网站标签 | 148:3 | 0.13 | 0.13 | နိဿယ-1（0.85，0.13） |  | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：နိဿယ-1 0.13 |
 | mula_ku_14_sheet051 | jātakapāḷi (pa) | ñoṅkanmū | 网站标签 | 148:3 | 0.13 | 0.13 | နိဿယ-1（0.35，0.13） |  | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：နိဿယ-1 0.13 |
 | mula_ku_14_sheet052 | jātakapāḷi (pa) | miuthimū | 网站标签 | 148:3 | 0.13 | 无同版本 | နိဿယ-1（0.26，0.13） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
-| mula_ku_15 | jātakapāḷi (du) | miuthimū | 文本比对推测 | 147:3 | 无 | 无同版本 | — | 097（0.865 / 0.882） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 1 批；同章节第 1 批已有较大的另一版本 mula_ku_15_sheet053（1.9 MB，本版本 1.4 MB），移到最后一批 |
+| mula_ku_15 | jātakapāḷi (du) | miuthimū | 文本比对推测 | 147:3 | 无 | 无同版本 | — | 097（0.865 / 0.882） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 1 批；同章节有带版本的本子，基础本移到最后一批 |
 | mula_ku_15_sheet053 | jātakapāḷi (du) | miuthimū | 网站标签 | 147:3 | 无 | 无同版本 | — |  | 1. WikiPali 没有这本书 |  |
-| mula_ku_16 | mahāniddesapāḷi | miuthimū | 文本比对推测 | 149:3 | 0.45 | 0.45 | miuthi-မိုးထိ（0.89，0.06） | 098（0.875 / 0.911） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 3 批；同章节第 3 批已有较大的另一版本 mula_ku_16_sheet054、mula_ku_16_sheet055（7.2 MB，本版本 5.2 MB），移到最后一批；WikiPali 同版本 channel：နိဿယ 0.45；mula_ku_16 / bio 098 大段漏文：pmp 缺 2 段 |
+| mula_ku_16 | mahāniddesapāḷi | miuthimū | 文本比对推测 | 149:3 | 0.45 | 0.45 | miuthi-မိုးထိ（0.89，0.06） | 098（0.875 / 0.911） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 3 批；同章节有带版本的本子，基础本移到最后一批；WikiPali 同版本 channel：နိဿယ 0.45；mula_ku_16 / bio 098 大段漏文：pmp 缺 2 段 |
 | mula_ku_16_sheet054 | mahāniddesapāḷi | miuthimū | 网站标签 | 149:3 | 0.45 | 0.45 | miuthi-မိုးထိ（0.79，0.06） |  | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：နိဿယ 0.45 |
 | mula_ku_16_sheet055 | mahāniddesapāḷi | miuthimū | 网站标签 | 149:3 | 0.45 | 0.45 | miuthi-မိုးထိ（0.45，0.06） |  | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：နိဿယ 0.45 |
 | mula_ku_17 | cūḷaniddesapāḷi | miuthimū | 文本比对推测 | 150:3 | 0.91 | 0.91 | နိဿယ（0.94，0.91） | 099（0.868 / 0.901） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.91；mula_ku_17 / bio 099 大段漏文：bio 缺 2 段；pmp 缺 4 段 |
 | mula_ku_17_sheet056 | cūḷaniddesapāḷi | miuthimū | 网站标签 | 150:3 | 0.91 | 0.91 | နိဿယ（0.80，0.91） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.91 |
-| mula_ku_18 | paṭisambhidāmaggapāḷi | sāsanāremū? | 文本比对推测（相近，未确认） | 151:3 | 0.64 | 无同版本 | နိဿယ（0.67，0.64） | 100（0.862 / 0.892） | 2. WikiPali 有这本书，但没有这个版本 | mula_ku_18 / bio 100 大段漏文：bio 缺约 17142 字；pmp 缺约 864 字 |
+| mula_ku_18 | paṭisambhidāmaggapāḷi | sāsanāremū? | 文本比对推测（相近，未确认） | 151:3 | 0.64 | 无同版本 | နိဿယ（0.67，0.64） | 100（0.862 / 0.892） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_ku_18 / bio 100 大段漏文：bio 缺约 17142 字；pmp 缺约 864 字 |
 | mula_ku_18_sheet057 | paṭisambhidāmaggapāḷi | sāsanāremū | 网站标签 | 151:3 | 0.64 | 0.64 | နိဿယ（0.94，0.64） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.64 |
-| mula_ku_19 | milindapañhapāḷi | 未知 | 未知 | 152:3 | 0.87 | 无同版本 | နိဿယ（0.48，0.87） | 101（0.815 / 0.845） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_ku_19_sheet058、mula_ku_19_sheet059（6.2 MB，本版本 2.4 MB），移到最后一批；mula_ku_19 / bio 101 大段漏文：bio 缺约 1448 字；pmp 缺约 3212 字 |
+| mula_ku_19 | milindapañhapāḷi | 未知 | 未知 | 152:3 | 0.87 | 无同版本 | နိဿယ（0.48，0.87） | 101（0.815 / 0.845） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_ku_19 / bio 101 大段漏文：bio 缺约 1448 字；pmp 缺约 3212 字 |
 | mula_ku_19_sheet058 | milindapañhapāḷi | miuthimū | 网站标签 | 152:3 | 0.87 | 无同版本 | နိဿယ（0.42，0.87） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
 | mula_ku_19_sheet059 | milindapañhapāḷi | miuthimū | 网站标签 | 152:3 | 0.87 | 无同版本 | နိဿယ（0.41，0.87） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
 | mula_ku_19_sheet522 | milindapañhapāḷi | ādiccavaṃsamū | 网站标签 | 152:3 | 0.87 | 0.87 | နိဿယ（0.68，0.87） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.87 |
@@ -258,27 +258,27 @@ palimyanmarpitaka 全部对齐后上传，按以下顺序：
 | mula_ku_20_sheet060 | nettippakaraṇapāḷi | miuthimū | 网站标签 | 153:3 | 0.98 | 0.98 | နိဿယ（0.81，0.98） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.98 |
 | mula_ku_21 | peṭakopadesapāḷi | miuthimū | 文本比对推测 | 155:3 | 0.99 | 0.99 | နိဿယ（0.92，0.99） | 103（0.904 / 0.922） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.99 |
 | mula_ku_21_sheet061 | peṭakopadesapāḷi | miuthimū | 网站标签 | 155:3 | 0.99 | 0.99 | နိဿယ（0.89，0.99） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：နိဿယ 0.99 |
-| mula_bi_01 | dhammasaṅgaṇīpāḷi | thanoṅvanmū | 文本比对推测 | 73:3 | 0.15 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.38，0.15） | 134（0.896 / 0.885） | 2. WikiPali 有这本书，但没有这个版本 | mula_bi_01 / bio 134 大段漏文：bio 缺 36 段 |
-| mula_bi_01_sheet062 | dhammasaṅgaṇīpāḷi | thanoṅvanmū | 网站标签 | 73:3 | 0.15 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.41，0.15） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_bi_01（3.0 MB，本版本 2.8 MB），移到最后一批 |
+| mula_bi_01 | dhammasaṅgaṇīpāḷi | thanoṅvanmū | 文本比对推测 | 73:3 | 0.15 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.38，0.15） | 134（0.896 / 0.885） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_bi_01 / bio 134 大段漏文：bio 缺 36 段 |
+| mula_bi_01_sheet062 | dhammasaṅgaṇīpāḷi | thanoṅvanmū | 网站标签 | 73:3 | 0.15 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.41，0.15） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
 | mula_bi_01_bhasatika | dhammasaṅgaṇīpāḷi | bhāsāṭīkā | 网站标签 | 73:3 | 0.15 | 0.15 | Bhāsāṭīkā-ဘာသာဋီကာ（0.91，0.15） |  | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.15 |
-| mula_bi_02 | vibhaṅgapāḷi | rājagurumū | 截图确认 | 74:3 | 0.05 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.54，0.05） | 135（0.865 / 0.901） | 2. WikiPali 有这本书，但没有这个版本 | mula_bi_02 / bio 135 大段漏文：bio 缺 2 段 |
+| mula_bi_02 | vibhaṅgapāḷi | rājagurumū | 截图确认 | 74:3 | 0.05 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.54，0.05） | 135（0.865 / 0.901） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_bi_02 / bio 135 大段漏文：bio 缺 2 段 |
 | mula_bi_02_bhasatika | vibhaṅgapāḷi | bhāsāṭīkā | 网站标签 | 74:3 | 0.05 | 0.05 | Bhāsāṭīkā-ဘာသာဋီကာ（0.94，0.05） |  | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.05 |
-| mula_bi_02_sheet064 | vibhaṅgapāḷi | rājagurumū | 网站标签 | 74:3 | 0.05 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.61，0.05） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_bi_02（5.5 MB，本版本 3.1 MB），移到最后一批 |
-| mula_bi_03 | dhātukathāpāḷi | bhuṃkyomū? | 文本比对推测（相近，未确认） | 75:3 | 0.04 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.52，0.04） | 136（0.673 / 0.830） | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_bi_02_sheet064 | vibhaṅgapāḷi | rājagurumū | 网站标签 | 74:3 | 0.05 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.61，0.05） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_bi_03 | dhātukathāpāḷi | bhuṃkyomū? | 文本比对推测（相近，未确认） | 75:3 | 0.04 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.52，0.04） | 136（0.673 / 0.830） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
 | mula_bi_03_bhasatika | dhātukathāpāḷi | bhāsāṭīkā | 网站标签 | 75:3 | 0.04 | 0.04 | Bhāsāṭīkā-ဘာသာဋီကာ（0.95，0.04） |  | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.04 |
-| mula_bi_03_sheet066 | dhātukathāpāḷi | bhuṃkyomū | 网站标签 | 75:3 | 0.04 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.59，0.04） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_bi_03（1.5 MB，本版本 1.0 MB），移到最后一批 |
-| mula_bi_04 | puggalapaññattipāḷi | bhuṃkyomū | 文本比对推测 | 76:3 | 0.38 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.46，0.38） | 137（0.881 / 0.916） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_bi_04_sheet066（1.1 MB，本版本 1.0 MB），移到最后一批 |
+| mula_bi_03_sheet066 | dhātukathāpāḷi | bhuṃkyomū | 网站标签 | 75:3 | 0.04 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.59，0.04） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_bi_04 | puggalapaññattipāḷi | bhuṃkyomū | 文本比对推测 | 76:3 | 0.38 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.46，0.38） | 137（0.881 / 0.916） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
 | mula_bi_04_bhasatika | puggalapaññattipāḷi | bhāsāṭīkā | 网站标签 | 76:3 | 0.38 | 1.00 | Bhāsāṭīkā-ဘာသာဋီကာ（0.95，0.38） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.38 |
 | mula_bi_04_sheet066 | puggalapaññattipāḷi | bhuṃkyomū | 网站标签 | 76:3 | 0.38 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.43，0.38） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
-| mula_bi_05 | kathāvatthupāḷi | rājagurumū | 截图确认 | 77:3 | 0.32 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.47，0.32） | 138（0.860 / 0.883） | 2. WikiPali 有这本书，但没有这个版本 | 报告 5.6：bio 138 质量优于 mula_bi_05；mula_bi_05 / bio 138 大段漏文：bio 缺 1 段；pmp 缺 1 段 |
+| mula_bi_05 | kathāvatthupāḷi | rājagurumū | 截图确认 | 77:3 | 0.32 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.47，0.32） | 138（0.860 / 0.883） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；报告 5.6：bio 138 质量优于 mula_bi_05；mula_bi_05 / bio 138 大段漏文：bio 缺 1 段；pmp 缺 1 段 |
 | mula_bi_05_bhasatika | kathāvatthupāḷi | bhāsāṭīkā | 网站标签 | 77:3 | 0.32 | 1.00 | Bhāsāṭīkā-ဘာသာဋီကာ（0.89，0.32） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.32 |
-| mula_bi_05_sheet068 | kathāvatthupāḷi | rājagurumū | 网站标签 | 77:3 | 0.32 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.41，0.32） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 mula_bi_05（5.8 MB，本版本 3.5 MB），移到最后一批 |
-| mula_bi_06_01 | yamakapāḷi (pa) | 未知 | 未知 | 78:3 | 无 | 无同版本 | — | 139（0.779 / 0.841） | 1. WikiPali 没有这本书 |  |
-| mula_bi_06_01_sheet070 | yamakapāḷi (pa) | arhaṅnandamedhāmū | 网站标签 | 78:3 | 无 | 无同版本 | — |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 1 批；同章节第 1 批已有较大的另一版本 mula_bi_06_01（3.7 MB，本版本 2.3 MB），移到最后一批 |
-| mula_bi_06_02 | yamakapāḷi (du) | 未知 | 未知 | 79:3 | 无 | 无同版本 | — | 140（0.789 / 0.792） | 1. WikiPali 没有这本书 |  |
-| mula_bi_06_02_sheet071 | yamakapāḷi (du) | arhaṅnandamedhāmū | 网站标签 | 79:3 | 无 | 无同版本 | — |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 1 批；同章节第 1 批已有较大的另一版本 mula_bi_06_02（4.9 MB，本版本 1.9 MB），移到最后一批 |
-| mula_bi_06_03 | yamakapāḷi (ta) | miuthimū | 文本比对推测 | 80:3 | 无 | 无同版本 | — | 141（0.870 / 0.874） | 1. WikiPali 没有这本书 | 报告 5.6：bio 141 质量优于 mula_bi_06_03；mula_bi_06_03 / bio 141 大段漏文：bio 缺约 21934 字；pmp 缺约 670 字 |
-| mula_bi_06_03_sheet071 | yamakapāḷi (ta) | arhaṅnandamedhāmū | 网站标签 | 80:3 | 无 | 无同版本 | — |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 1 批；同章节第 1 批已有较大的另一版本 mula_bi_06_03（4.7 MB，本版本 1.9 MB），移到最后一批 |
+| mula_bi_05_sheet068 | kathāvatthupāḷi | rājagurumū | 网站标签 | 77:3 | 0.32 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.41，0.32） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
+| mula_bi_06_01 | yamakapāḷi (pa) | 未知 | 未知 | 78:3 | 无 | 无同版本 | — | 139（0.779 / 0.841） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 1 批；同章节有带版本的本子，基础本移到最后一批 |
+| mula_bi_06_01_sheet070 | yamakapāḷi (pa) | arhaṅnandamedhāmū | 网站标签 | 78:3 | 无 | 无同版本 | — |  | 1. WikiPali 没有这本书 |  |
+| mula_bi_06_02 | yamakapāḷi (du) | 未知 | 未知 | 79:3 | 无 | 无同版本 | — | 140（0.789 / 0.792） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 1 批；同章节有带版本的本子，基础本移到最后一批 |
+| mula_bi_06_02_sheet071 | yamakapāḷi (du) | arhaṅnandamedhāmū | 网站标签 | 79:3 | 无 | 无同版本 | — |  | 1. WikiPali 没有这本书 |  |
+| mula_bi_06_03 | yamakapāḷi (ta) | miuthimū | 文本比对推测 | 80:3 | 无 | 无同版本 | — | 141（0.870 / 0.874） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 1 批；同章节有带版本的本子，基础本移到最后一批；报告 5.6：bio 141 质量优于 mula_bi_06_03；mula_bi_06_03 / bio 141 大段漏文：bio 缺约 21934 字；pmp 缺约 670 字 |
+| mula_bi_06_03_sheet071 | yamakapāḷi (ta) | arhaṅnandamedhāmū | 网站标签 | 80:3 | 无 | 无同版本 | — |  | 1. WikiPali 没有这本书 |  |
 | mula_bi_07_01_sheet072 | paṭṭhānapāḷi (pa) | arhaṅnandamedhāmū | 网站标签 | 81:3 | 无 | 无同版本 | — | 142（0.294 / 0.108） | 1. WikiPali 没有这本书 |  |
 | mula_bi_07_01_sheet073 | paṭṭhānapāḷi (pa) | arhaṅnandamedhāmū | 网站标签 | 81:3 | 无 | 无同版本 | — |  | 1. WikiPali 没有这本书 |  |
 | mula_bi_07_01_sheet074 | paṭṭhānapāḷi (pa) | arhaṅnandamedhāmū | 网站标签 | 81:3 | 无 | 无同版本 | — |  | 1. WikiPali 没有这本书 |  |
@@ -326,7 +326,7 @@ palimyanmarpitaka 全部对齐后上传，按以下顺序：
 | attha_di_02_sheet106 | mahāvaggaṭṭhakathā | pakhukkūmū | 网站标签 | 104:3 | 0.98 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.41，0.98） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
 | attha_di_02_sheet107 | mahāvaggaṭṭhakathā | bhāṭīmū | 网站标签 | 104:3 | 0.98 | 0.98 | Bhāsāṭīkā-ဘာသာဋီကာ（0.43，0.98） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98 |
 | attha_di_02_sheet109 | mahāvaggaṭṭhakathā | bhāṭīmū | 网站标签 | 104:3 | 0.98 | 0.98 | Bhāsāṭīkā-ဘာသာဋီကာ（0.58，0.98） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.98 |
-| attha_di_03 | pāthikavaggaṭṭhakathā | bhāṭī? | 文本比对推测（相近，未确认） | 105:3 | 0.39 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.47，0.39） | 033（0.968 / 0.960） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 attha_di_03_sheet110（5.2 MB，本版本 2.5 MB），移到最后一批；attha_di_03 / bio 033 大段漏文：bio 缺约 975 字；pmp 缺约 974 字 |
+| attha_di_03 | pāthikavaggaṭṭhakathā | bhāṭī? | 文本比对推测（相近，未确认） | 105:3 | 0.39 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.47，0.39） | 033（0.968 / 0.960） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；attha_di_03 / bio 033 大段漏文：bio 缺约 975 字；pmp 缺约 974 字 |
 | attha_di_03_sheet110 | pāthikavaggaṭṭhakathā | pakhukkū | 网站标签 | 105:3 | 0.39 | 无同版本 | Bhāsāṭīkā-ဘာသာဋီကာ（0.47，0.39） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
 | attha_di_03_sheet111 | pāthikavaggaṭṭhakathā | bhāṭī | 网站标签 | 105:3 | 0.39 | 0.39 | Bhāsāṭīkā-ဘာသာဋီကာ（0.79，0.39） |  | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.39 |
 | attha_ma_01_01 | mūlapaṇṇāsaaṭṭhakathā (pa) | miuthimū | 文本比对推测 | 130:3 | 0.99 | 0.99 | miuthi-မိုးထိ（0.59，0.99） | 042（0.830 / 0.854） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：miuthi-မိုးထိ 0.99；attha_ma_01_01 / bio 042 大段漏文：pmp 缺 1 段 |
@@ -409,13 +409,13 @@ palimyanmarpitaka 全部对齐后上传，按以下顺序：
 | attha_ku_08_02_sheet148 | theragāthāaṭṭhakathā (du) | miuthimū | 网站标签 | 129:3 | 0.95 | 0.95 | miuthi-မိုးထိ（0.58，0.95） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：miuthi-မိုးထိ 0.95 |
 | attha_ku_08_02_sheet149 | theragāthāaṭṭhakathā (du) | miuthimū | 网站标签 | 129:3 | 0.95 | 0.95 | miuthi-မိုးထိ（0.34，0.95） | 114（0.298 / 0.270） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：miuthi-မိုးထိ 0.95 |
 | attha_ku_09_sheet334 | therīgāthāaṭṭhakathā | sakyadhītā | 网站标签 | 106:3 | 0.83 | 0.83 | kusalavatī-ကုသလဝတီ（0.91，0.83） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：kusalavatī-ကုသလဝတီ 0.83 |
-| attha_ku_10 | apadānaaṭṭhakathā (pa) | 未知 | 未知 | 107:3 | 0.44 | 无同版本 | — | 116（0.855 / 0.852） | 2. WikiPali 有这本书，但没有这个版本 | attha_ku_10 / bio 116 大段漏文：bio 缺约 5335 字 |
-| attha_ku_11 | apadānaaṭṭhakathā (du) | 未知 | 未知 | 107:3 | 0.44 | 无同版本 | Pāmokkha-ပါမောက္ခ（0.35，0.44） | 117（0.906 / 0.884） | 2. WikiPali 有这本书，但没有这个版本 | attha_ku_11 / bio 117 大段漏文：bio 缺约 17133 字 |
+| attha_ku_10 | apadānaaṭṭhakathā (pa) | 未知 | 未知 | 107:3 | 0.44 | 无同版本 | — | 116（0.855 / 0.852） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；attha_ku_10 / bio 116 大段漏文：bio 缺约 5335 字 |
+| attha_ku_11 | apadānaaṭṭhakathā (du) | 未知 | 未知 | 107:3 | 0.44 | 无同版本 | Pāmokkha-ပါမောက္ခ（0.35，0.44） | 117（0.906 / 0.884） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批；attha_ku_11 / bio 117 大段漏文：bio 缺约 17133 字 |
 | attha_ku_11_sheet515 | apadānaaṭṭhakathā (du) | napasa(rankun)mū | 网站标签 | 107:3 | 0.44 | 0.44 | Pāmokkha-ပါမောက္ခ（0.61，0.44） |  | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：Pāmokkha-ပါမောက္ခ 0.44 |
 | attha_ku_11_sheet514 | apadānaaṭṭhakathā (du) | napasa(rankun)mū | 网站标签 | 107:3 | 0.44 | 0.44 | Pāmokkha-ပါမောက္ခ（0.60，0.44） |  | 3. WikiPali 有这个版本，但完成度低（< 50%） | WikiPali 同版本 channel：Pāmokkha-ပါမောက္ခ 0.44 |
-| attha_ku_12 | buddhavaṃsaaṭṭhakathā | mahājeyyamaṅkyoṅ? | 文本比对推测（相近，未确认） | 108:3 | 0.90 | 无同版本 | Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ（0.58，0.90） | 118（0.549 / 0.557） | 2. WikiPali 有这本书，但没有这个版本 |  |
+| attha_ku_12 | buddhavaṃsaaṭṭhakathā | mahājeyyamaṅkyoṅ? | 文本比对推测（相近，未确认） | 108:3 | 0.90 | 无同版本 | Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ（0.58，0.90） | 118（0.549 / 0.557） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
 | attha_ku_12_sheet336 | buddhavaṃsaaṭṭhakathā | mahājeyyamaṅkyoṅ | 网站标签 | 108:3 | 0.90 | 0.90 | Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ（0.83，0.90） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ 0.90 |
-| attha_ku_12_sheet335 | buddhavaṃsaaṭṭhakathā | buddhavasaaṭṭhakathā nissayamū | 网站标签 | 108:3 | 0.90 | 无同版本 | Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ（0.58，0.90） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 attha_ku_12（3.6 MB，本版本 3.5 MB），移到最后一批 |
+| attha_ku_12_sheet335 | buddhavaṃsaaṭṭhakathā | buddhavasaaṭṭhakathā nissayamū | 网站标签 | 108:3 | 0.90 | 无同版本 | Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ（0.58，0.90） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
 | attha_ku_13_sheet150 | cariyāpiṭakaaṭṭhakathā | rhecharāto | 网站标签 | 109:3 | 无 | 无同版本 | — | 119（0.417 / 0.815） | 1. WikiPali 没有这本书 |  |
 | attha_ku_18_01 | paṭisambhidāmaggaaṭṭhakathā (pa) | sāsanāre | 截图确认 | 120:3 | 0.99 | 0.99 | sāsanāre-သာသနာရေး（0.66，0.99） | 129（0.943 / 0.944） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.99 |
 | attha_ku_18_01_sheet164 | paṭisambhidāmaggaaṭṭhakathā (pa) | sāsanāremū | 网站标签 | 120:3 | 0.99 | 0.99 | sāsanāre-သာသနာရေး（0.65，0.99） | 127（0.201 / 0.244）、128（0.211 / 0.150） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.99 |
@@ -478,7 +478,7 @@ palimyanmarpitaka 全部对齐后上传，按以下顺序：
 | attha_bi_03_sheet187 | pañcapakaraṇaaṭṭhakathā | bhāṭī | 网站标签 | 98:474 | 0.97 | 0.97 | Bhāsāṭīkā-ဘာသာဋီကာ（0.21，0.97） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.97 |
 | attha_bi_03_sheet187 | pañcapakaraṇaaṭṭhakathā | bhāṭī | 网站标签 | 98:1623 | 0.95 | 0.95 | Bhāsāṭīkā-ဘာသာဋီကာ（0.32，0.95） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.95 |
 | attha_bi_03_sheet187 | pañcapakaraṇaaṭṭhakathā | bhāṭī | 网站标签 | 98:1880 | 0.92 | 0.92 | Bhāsāṭīkā-ဘာသာဋီကာ（0.85，0.92） |  | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.92 |
-| tika_vi_01 | sāratthadīpanīṭīkā (pa) | 未知 | 未知 | 204:3 | 0.63 | 无同版本 | နိဿယ（0.60，0.63） | 012（0.389 / 0.430） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节第 2 批已有较大的另一版本 tika_vi_01_sheet527、tika_vi_01_sheet528、tika_vi_01_sheet534（8.2 MB，本版本 4.1 MB），移到最后一批 |
+| tika_vi_01 | sāratthadīpanīṭīkā (pa) | 未知 | 未知 | 204:3 | 0.63 | 无同版本 | နိဿယ（0.60，0.63） | 012（0.389 / 0.430） | 4. 其余（WikiPali 已有同版本，完成度 ≥ 50%） | 原属第 2 批；同章节有带版本的本子，基础本移到最后一批 |
 | tika_vi_01_sheet528 | sāratthadīpanīṭīkā (pa) | rhemū | 网站标签 | 204:3 | 0.63 | 无同版本 | နိဿယ（0.57，0.63） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
 | tika_vi_01_sheet527 | sāratthadīpanīṭīkā (pa) | rhemū | 网站标签 | 204:3 | 0.63 | 无同版本 | နိဿယ（0.35，0.63） |  | 2. WikiPali 有这本书，但没有这个版本 |  |
 | tika_vi_01_sheet534 | sāratthadīpanīṭīkā (pa) | rhemū | 网站标签 | 204:3 | 0.63 | 无同版本 | နိဿယ（0.50，0.63） |  | 2. WikiPali 有这本书，但没有这个版本 |  |

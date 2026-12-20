@@ -195,12 +195,19 @@ def main():
                 k["note"] = "；".join(x for x in [k["note"], "同章节同版本的 " + "、".join(k["dups"]) + " 暂不上传（重复）"] if x)
     pskip = [r for r in rows if r.get("skip")]
     rows = [r for r in rows if not r.get("skip")]
-    # palimyanmarpitaka 同一章节在同一批里有几个版本：只留文件较大的版本（同版本分册合计）在本批，其余移到最后一批
+    # palimyanmarpitaka 基础本另外排（用户定，2026-12-20）：同一章节有带版本的本子（sheet）要上传时，sheet 优先，
+    # 基础本移到最后一批；只有基础本的章节，基础本按原批次。
     last = max(TIERS)
+    has_sheet = {r["ent"] for r in rows if r["src"] == "palimyanmarpitaka" and not r["base"]}
+    for r in rows:
+        if r["src"] == "palimyanmarpitaka" and r["base"] and r["ent"] in has_sheet and r["tier"] < last:
+            r["note"] = "；".join(x for x in [f"原属第 {r['tier']} 批；同章节有带版本的本子，基础本移到最后一批", r["note"]] if x)
+            r["moved"], r["tier"] = r["tier"], last
+    # 同一章节在同一批里有几个 sheet 版本：只留文件较大的版本（同版本分册合计）在本批，其余移到最后一批
     byb = collections.defaultdict(lambda: collections.defaultdict(list))
     for r in rows:
-        if r["src"] == "palimyanmarpitaka" and r["tier"] < last:
-            byb[(r["ent"], r["tier"])][(r["g"], r["base"])].append(r)   # 基础本单独算一个“版本”
+        if r["src"] == "palimyanmarpitaka" and not r["base"] and r["tier"] < last:
+            byb[(r["ent"], r["tier"])][r["g"]].append(r)
     for (ent, t), eds in byb.items():
         if len(eds) < 2:
             continue
@@ -255,10 +262,10 @@ def main():
           f"- **palimyanmarpitaka 同章节同版本有几个文件时**，每一批里只传文件较大的：按 md 大小从大到小，与已选文件重复的暂不上传"
           f"（8 字片段包含度任一方向 ≥ {DUP}；两个都是带版本后缀的本子时 ≥ {DUP_SHEETS}，`reports/pmp_pair_overlap.tsv`），"
           "分册之间不重复，都上传。版本未知或未确认的不合并。",
-          f"- **palimyanmarpitaka 同一章节在同一批里有几个版本时**，只留文件较大的版本（同版本分册大小合计）在本批，其余移到最后一批（第 {max(TIERS)} 批），备注注明原属第几批。",
+          f"- **palimyanmarpitaka 同一章节在同一批里有几个 sheet 版本时**，只留文件较大的版本（同版本分册大小合计）在本批，其余移到最后一批（第 {max(TIERS)} 批），备注注明原属第几批。",
           "- **palimyanmarpitaka 基础本（无版本后缀，网站标签 မူလနိဿယ）与带版本的本子分开上传**：来源记为 `palimyanmarpitaka-base`，"
-          "上传到 `pmp-base-` 前缀的 channel（2026-12-20 用户定）。基础本是改编过的通俗本，带版本的本子逐页照印本录入；两者不算同版本重复，"
-          "同一批里基础本单独算一个版本。",
+          "上传到 `pmp-base-` 前缀的 channel（2026-12-20 用户定）。基础本是改编过的通俗本，带版本的本子逐页照印本录入；两者不算同版本重复。"
+          "同一章节有带版本的本子时 sheet 优先，基础本移到最后一批；只有基础本的章节，基础本按原批次。同一批里几个 sheet 版本只留较大的，其余移到最后一批。",
           "- 单位：文件 × WikiPali 一级章节；一个文件对应几个章节就有几行。同一顺序内按 book:para 排。",
           f"- “WikiPali 没有这本书”：该章节没有完成度 ≥ {MIN_PROGRESS} 的缅文 nissaya channel。"
           f"“同版本”：channel 的推断版本与该文件同名（不含“X?”），或 channel 样本与同版本某文件 8 字片段包含度 ≥ {COVER}。",
@@ -414,7 +421,7 @@ def pmp_readme(rs, pskip):
           "同一章节、同一版本有几个文件时（如 214:2162 的 `mula_vi_02` 与 `mula_vi_02_bhurakyi`），每一批里只传文件较大的；"
           f"按 md 大小从大到小，与已选文件重复的标“暂不上传”并注明原因（8 字片段包含度任一方向 ≥ {DUP}，两个都是带版本后缀的本子时 ≥ {DUP_SHEETS}）。"
           "分册之间不重复，都上传。版本未知或未确认的不合并。", "",
-          f"同一章节在同一批里有几个版本时，只留文件较大的版本（同版本分册大小合计）在本批，其余移到最后一批（第 {max(TIERS)} 批），备注注明原属第几批。", "",
+          f"同一章节在同一批里有几个 sheet 版本时，只留文件较大的版本（同版本分册大小合计）在本批，其余移到最后一批（第 {max(TIERS)} 批），备注注明原属第几批。", "",
           f"- “WikiPali 没有这本书”：该章节没有完成度 ≥ {MIN_PROGRESS} 的缅文 nissaya channel。",
           f"- 同版本：channel 推断版本与该文件同名（不含“X?”），或 channel 样本与同版本文件 8 字片段包含度 ≥ {COVER}。"
           "WikiPali 完成度为一级章节缅文 nissaya channel 的完成度。",
