@@ -1,0 +1,22 @@
+{
+ "base": "tika_vi_05",
+ "cands": [
+  {
+   "label": "အရှင်ဣန္ဒာသဘ",
+   "sheet": "tika_vi_05_sheet188",
+   "same": 0.614,
+   "anchors": 7320
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "အရှင်ဣန္ဒာသဘ",
+    "verdict": "same",
+    "reason": "Where the candidate has glosses, they match X's wording (e.g. စန္ဒေ= လသည်, ဇာတော= ဖွား၏, ဣတိဝစနံယထာ= ဤသို့သောစကားကဲ့သို့တည်း, ဟေဋ္ဌာ= အောက်၌, ပုဗ္ဗေ= ရှေး၌, ကပ္ပိယဥဒကေန= အပ်သောရေဖြင့်, with the same word grouping and the same ။ explanations). The differences are scattered revisions: X completes endings, and the candidate truncates many glosses to bare particles such as ကား, ၌ and ကုန်သော. The identical share of 0.61 is in the same-edition range."
+   }
+  ],
+  "edition": "အရှင်ဣန္ဒာသဘ"
+ },
+ "cost": 0.0229614
+}

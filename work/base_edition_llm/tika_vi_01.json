@@ -1,0 +1,22 @@
+{
+ "base": "tika_vi_01",
+ "cands": [
+  {
+   "label": "ရှေး",
+   "sheet": "tika_vi_01_sheet527",
+   "same": 0.222,
+   "anchors": 3599
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ရှေး",
+    "verdict": "different",
+    "reason": "The identical-gloss share is 0.22, and the passages show independent glossing. X has terse glosses such as 'ကား', 'ငှာ' and 'ကြောင့်'. ရှေး gives fuller, differently worded glosses, for example 'ကိလေသာတည်းဟူသောရန်သူတို့၏', 'ပြုခြင်းငှာ' versus X's 'ငှာ', and 'စွမ်းနိုင်၏' versus X's 'စွန့်နိုင်၏'. The two also group words differently, and ရှေး adds alternative glosses introduced by ဝါ."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.023185400000000002
+}

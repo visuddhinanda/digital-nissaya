@@ -1,0 +1,22 @@
+{
+ "base": "mula_ma_02",
+ "cands": [
+  {
+   "label": "သာသနာရေး",
+   "sheet": "mula_ma_02_sheet024",
+   "same": 0.172,
+   "anchors": 483
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "သာသနာရေး",
+    "verdict": "different",
+    "reason": "The identical-gloss share is only 0.17. The wording is independent throughout: passage 1 has X 'ထိုငါမေးတော်မူလတ္တံ့သောစကားကို' against 'ကို', and passage 3 has 'ခြောက်တတ်ပေစေ' against 'ကြွင်းကျန်မူလည်းကြွင်းကျန်ပါစေ'. The candidate also adds different explanations and groups words differently."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.0229554
+}

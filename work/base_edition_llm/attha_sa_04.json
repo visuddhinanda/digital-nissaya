@@ -1,0 +1,22 @@
+{
+ "base": "attha_sa_04",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_sa_04_sheet124",
+   "same": 0.494,
+   "anchors": 3463
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The 0.49 identical share is in the same-edition range. Many entries match exactly or nearly (ပဋိစ္ဆာဒယမာနောဝိယ= ဖုံးလွှမ်းသကဲ့သို့လည်းကောင်း, ကဉ္စနပဗ္ဗတမတ္ထကေ= ရွှေတောင်ထိပ်၌, ဣတိ= ဤသို့သောယုတ္ထိဖြင့်, ကာရဏဝိတက္ကော). The other differences are scattered, such as ကျက်/မျက်, နဖါး/နဖား, and the added အာကာရ/အနက် wording. They look like editorial revisions or typos, not independent glossing."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0234054
+}

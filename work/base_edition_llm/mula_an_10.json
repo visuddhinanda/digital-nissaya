@@ -1,0 +1,33 @@
+{
+ "base": "mula_an_10",
+ "cands": [
+  {
+   "label": "ဦးပညိဿရ",
+   "sheet": "mula_an_10_sheet035",
+   "same": 0.1,
+   "anchors": 677
+  },
+  {
+   "label": "ဗားကရာ",
+   "sheet": "mula_an_10_sheet518",
+   "same": 0.463,
+   "anchors": 382
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဦးပညိဿရ",
+    "verdict": "different",
+    "reason": "Share is 0.10; the glosses are worded independently (e.g. ဂိလာန၏ပစ္စည်းဖြစ်သောဆေး vs X's ဆန့်ကျင်ဘက်…, X's ဟောတိ=ဖြစ်၏ vs ၏), and this candidate adds long explanations that X lacks."
+   },
+   {
+    "label": "ဗားကရာ",
+    "verdict": "same",
+    "reason": "Share is 0.46, in the same-edition range. Wording is nearly identical (ဇင်္ဂလာနံ, ပါဏာနံ, ပရိယာဒိယေယျာထ=ကုန်စေနိုင်ကုန်ရာ၏, အာဇာနန္တိ=သိကုန်၏). The differences are scattered ones: X completes endings (ဆိုအပ်၏ vs ၏), and ခြေတို့ is ခြေရာတို့ here."
+   }
+  ],
+  "edition": "ဗားကရာ"
+ },
+ "cost": 0.0424294
+}

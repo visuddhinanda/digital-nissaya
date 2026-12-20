@@ -1,0 +1,33 @@
+{
+ "base": "attha_di_02",
+ "cands": [
+  {
+   "label": "ပခုက္ကူ",
+   "sheet": "attha_di_02_sheet105",
+   "same": 0.242,
+   "anchors": 3184
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "attha_di_02_sheet107",
+   "same": 0.651,
+   "anchors": 2980
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ပခုက္ကူ",
+    "verdict": "different",
+    "reason": "Glossing is independent: X has short glosses like 'ဆောင်းမိုးကြကုန်ပြီ' and 'တလွှဲလွှဲယပ်ကုန်၏', whereas ပခုက္ကူ gives long, differently worded entries and different groupings (share 0.24)."
+   },
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "same",
+    "reason": "Most entries are identical or nearly so (e.g. 'ကောင်းကင်၌ရောက်ကုန်တောင်၌ရောက်ကုန်သစ်ပင်၌ရောက်ကုန်သော', 'မယာ= သည်'). The differences are scattered revisions such as 'မစောင့်အပ်' vs 'မစောင့်ရှောက်အပ်', and the share is 0.65."
+   }
+  ],
+  "edition": "ဘာသာဋီကာ"
+ },
+ "cost": 0.039435399999999995
+}

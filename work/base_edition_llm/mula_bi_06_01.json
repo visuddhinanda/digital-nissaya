@@ -1,0 +1,12 @@
+{
+ "base": "mula_bi_06_01",
+ "cands": [
+  {
+   "label": "အရှင်နန္ဒမေဓာ",
+   "sheet": "mula_bi_06_01_sheet070",
+   "same": 0.0,
+   "anchors": 4,
+   "skipped": true
+  }
+ ]
+}

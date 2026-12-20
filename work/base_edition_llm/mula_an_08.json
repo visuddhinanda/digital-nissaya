@@ -1,0 +1,33 @@
+{
+ "base": "mula_an_08",
+ "cands": [
+  {
+   "label": "ဦးပညိဿရ",
+   "sheet": "mula_an_08_sheet034",
+   "same": 0.105,
+   "anchors": 544
+  },
+  {
+   "label": "ဗားကရာ",
+   "sheet": "mula_an_08_sheet518",
+   "same": 0.407,
+   "anchors": 162
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဦးပညိဿရ",
+    "verdict": "different",
+    "reason": "Glossing is independent throughout (e.g. ယဝကရဏေ= မုယောတို့ကိုပြုလုပ်ရာ… vs မယောစပါးလယ်ခင်း၌; သရဏံ and ပရိသံ glossed with entirely different wording and long added explanations), and the share is only 0.10."
+   },
+   {
+    "label": "ဗားကရာ",
+    "verdict": "same",
+    "reason": "Many entries are identical or nearly so (ယဝကရဏေ, ဝိဟရတိ, ရဟောဂတဿ, ဥဒ္ဒိဿ, စေတောဝသိပ္ပတ္တော, the long eight-factor sutta glosses), and the differences are scattered revisions such as ၍ vs ၎င်း, spelling fixes and abbreviated endings, with a share of 0.41."
+   }
+  ],
+  "edition": "ဗားကရာ"
+ },
+ "cost": 0.0419034
+}

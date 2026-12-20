@@ -1,0 +1,22 @@
+{
+ "base": "attha_an_02",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_an_02_sheet129",
+   "same": 0.627,
+   "anchors": 3856
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Most aligned entries are identical across all passages (passages 2 and 3 are fully identical), and the differences are scattered small revisions (ပွားစေ vs ပွားများစေ, ကင်းသည် vs တပ်ခြင်းကင်းသည်, လွတ်ခြင်း vs ဝိမုတ္တိ). They fit the stated 0.63 identical-gloss share."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0224754
+}

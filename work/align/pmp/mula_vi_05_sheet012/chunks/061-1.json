@@ -1,0 +1,230 @@
+{
+ "chunk": 61,
+ "sents": [
+  5949,
+  6000
+ ],
+ "lines": [
+  15939,
+  16411
+ ],
+ "final": false,
+ "try_": 1,
+ "model": "opus",
+ "answer": {
+  "starts": [
+   {
+    "s": 1,
+    "line": null
+   },
+   {
+    "s": 2,
+    "line": null
+   },
+   {
+    "s": 3,
+    "line": null
+   },
+   {
+    "s": 4,
+    "line": null
+   },
+   {
+    "s": 5,
+    "line": null
+   },
+   {
+    "s": 6,
+    "line": null
+   },
+   {
+    "s": 7,
+    "line": null
+   },
+   {
+    "s": 8,
+    "line": 15940
+   },
+   {
+    "s": 9,
+    "line": 15943
+   },
+   {
+    "s": 10,
+    "line": 15945
+   },
+   {
+    "s": 11,
+    "line": 15955
+   },
+   {
+    "s": 12,
+    "line": 15964
+   },
+   {
+    "s": 13,
+    "line": 15970
+   },
+   {
+    "s": 14,
+    "line": 15975
+   },
+   {
+    "s": 15,
+    "line": 15976
+   },
+   {
+    "s": 16,
+    "line": 15981
+   },
+   {
+    "s": 17,
+    "line": 15985
+   },
+   {
+    "s": 18,
+    "line": 15986
+   },
+   {
+    "s": 19,
+    "line": 15987
+   },
+   {
+    "s": 20,
+    "line": 15988
+   },
+   {
+    "s": 21,
+    "line": 15993
+   },
+   {
+    "s": 22,
+    "line": 16001
+   },
+   {
+    "s": 23,
+    "line": 16002
+   },
+   {
+    "s": 24,
+    "line": 16005
+   },
+   {
+    "s": 25,
+    "line": 16011
+   },
+   {
+    "s": 26,
+    "line": 16013
+   },
+   {
+    "s": 27,
+    "line": null
+   },
+   {
+    "s": 28,
+    "line": null
+   },
+   {
+    "s": 29,
+    "line": null
+   },
+   {
+    "s": 30,
+    "line": 16018
+   },
+   {
+    "s": 31,
+    "line": null
+   },
+   {
+    "s": 32,
+    "line": null
+   },
+   {
+    "s": 33,
+    "line": null
+   },
+   {
+    "s": 34,
+    "line": 16025
+   },
+   {
+    "s": 35,
+    "line": null
+   },
+   {
+    "s": 36,
+    "line": null
+   },
+   {
+    "s": 37,
+    "line": null
+   },
+   {
+    "s": 38,
+    "line": null
+   },
+   {
+    "s": 39,
+    "line": null
+   },
+   {
+    "s": 40,
+    "line": null
+   },
+   {
+    "s": 41,
+    "line": null
+   },
+   {
+    "s": 42,
+    "line": null
+   },
+   {
+    "s": 43,
+    "line": null
+   },
+   {
+    "s": 44,
+    "line": null
+   },
+   {
+    "s": 45,
+    "line": null
+   },
+   {
+    "s": 46,
+    "line": null
+   },
+   {
+    "s": 47,
+    "line": null
+   },
+   {
+    "s": 48,
+    "line": null
+   },
+   {
+    "s": 49,
+    "line": null
+   },
+   {
+    "s": 50,
+    "line": null
+   },
+   {
+    "s": 51,
+    "line": null
+   }
+  ],
+  "next": 16027
+ },
+ "error": "",
+ "agree": 1.0,
+ "cost": 0.1419812,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "prompt": "You align a Burmese nissaya with its Pāli source text.\n\nThe nissaya is a word-by-word gloss: each entry line is `pāli word(s) = Burmese gloss` (the Pāli is shown here romanized, the gloss truncated).\nIt follows the Pāli source in order, but inside a sentence it reorders words, it may add commentary lines `(text)`, headings and paragraph numbers `[...]`, page markers `[page]`, and it may skip or merge sentences.\n\nPāli sentences, in order:\nS1: Na tattha paṭiññātakaraṇaṃ labbhati , na tattha tassapāpiyasikā labbhati , na tattha tiṇavatthārako labbhati , na tattha yebhuyyasikā labbhati , na tattha sativinayo labbhati .\nS2: Yasmiṃ samaye sammukhāvinayena ca paṭiññātakaraṇena ca adhikaraṇaṃ vūpasammati , yattha paṭiññātakaraṇaṃ labbhati tattha sammukhāvinayo labbhati , yattha sammukhāvinayo labbhati tattha paṭiññātakaraṇaṃ labbhati .\nS3: Na tattha tassapāpiyasikā labbhati , na tattha tiṇavatthārako labbhati , na tattha yebhuyyasikā labbhati , na tattha sativinayo labbhati , na tattha amūḷhavinayo labbhati .\nS4: Yasmiṃ samaye sammukhāvinayena ca tassapāpiyasikāya ca adhikaraṇaṃ vūpasammati , yattha tassapāpiyasikā labbhati tattha sammukhāvinayo labbhati , yattha sammukhāvinayo labbhati tattha tassapāpiyasikā labbhati .\nS5: Na tattha tiṇavatthārako labbhati , na tattha yebhuyyasikā labbhati , na tattha sativinayo labbhati , na tattha amūḷhavinayo labbhati , na tattha paṭiññātakaraṇaṃ labbhati .\nS6: Yasmiṃ samaye sammukhāvinayena ca tiṇavatthārakena ca adhikaraṇaṃ vūpasammati , yattha tiṇavatthārako labbhati tattha sammukhāvinayo labbhati , yattha sammukhāvinayo labbhati tattha tiṇavatthārako labbhati .\nS7: Na tattha yebhuyyasikā labbhati , na tattha sativinayo labbhati , na tattha amūḷhavinayo labbhati , na tattha paṭiññātakaraṇaṃ labbhati , na tattha tassapāpiyasikā labbhati .\nS8: Samathavāro niṭṭhito pannarasamo .\nS9: 16. Saṃsaṭṭhavāro\nS10: 306. Adhikaraṇanti vā samathāti vā ime dhammā saṃsaṭṭhā udāhu visaṃsaṭṭhā ?\nS11: Labbhā ca panimesaṃ dhammānaṃ vinibbhujitvā vinibbhujitvā [ vinibbhujjitvā vinibbhujjitvā ( ka .), ṭīkāyaṃ ekapadameva dissati ] nānākaraṇaṃ paññāpetunti ?\nS12: Adhikaraṇanti vā samathāti vā ime dhammā visaṃsaṭṭhā , no saṃsaṭṭhā .\nS13: Labbhā ca panimesaṃ dhammānaṃ vinibbhujitvā vinibbhujitvā nānākaraṇaṃ paññāpetunti .\nS14: So –\nS15: ‘‘ mā hevan ’’ tissa vacanīyo .\nS16: Adhikaraṇanti vā samathāti vā ime dhammā saṃsaṭṭhā , no visaṃsaṭṭhā .\nS17: No ca labbhā [ na ca labbhā ( ka .)] imesaṃ dhammānaṃ vinibbhujitvā vinibbhujitvā nānākaraṇaṃ paññāpetuṃ .\nS18: Taṃ kissa hetu ?\nS19: Nanu vuttaṃ bhagavatā –\nS20: ‘‘ cattārimāni , bhikkhave , adhikaraṇāni , satta samathā .\nS21: Adhikaraṇā samathehi sammanti , samathā adhikaraṇehi sammanti .\nS22: Evaṃ , ime dhammā saṃsaṭṭhā no visaṃsaṭṭhā ;\nS23: no ca labbhā imesaṃ dhammānaṃ vinibbhujitvā vinibbhujitvā nānākaraṇaṃ paññāpetun ’’ ti .\nS24: Saṃsaṭṭhavāro niṭṭhito soḷasamo .\nS25: 17. Sammativāro\nS26: 307. Vivādādhikaraṇaṃ katihi samathehi sammati ?\nS27: Anuvādādhikaraṇaṃ katihi samathehi sammati ?\nS28: Āpattādhikaraṇaṃ katihi samathehi sammati ?\nS29: Kiccādhikaraṇaṃ katihi samathehi sammati ?\nS30: [ cūḷava .228,236 ādayo ] Vivādādhikaraṇaṃ dvīhi samathehi sammati – sammukhāvinayena ca yebhuyyasikāya ca .\nS31: [ cūḷava .228,236 ādayo ] Anuvādādhikaraṇaṃ catūhi samathehi sammati – sammukhāvinayena ca sativinayena ca amūḷhavinayena ca tassapāpiyasikāya ca .\nS32: [ cūḷava .239,242 ādayo ] Āpattādhikaraṇaṃ tīhi samathehi sammati – sammukhāvinayena ca paṭiññātakaraṇena ca tiṇavatthārakena ca .\nS33: [ cūḷava .239,242 ādayo ] Kiccādhikaraṇaṃ ekena samathena sammati – sammukhāvinayena .\nS34: Vivādādhikaraṇañca anuvādādhikaraṇañca katihi samathehi sammanti ?\nS35: Vivādādhikaraṇañca anuvādādhikaraṇañca pañcahi samathehi sammanti – sammukhāvinayena ca yebhuyyasikāya ca sativinayena ca amūḷhavinayena ca tassapāpiyasikāya ca .\nS36: Vivādādhikaraṇañca āpattādhikaraṇañca katihi samathehi sammanti ?\nS37: Vivādādhikaraṇañca āpattādhikaraṇañca catūhi samathehi sammanti – sammukhāvinayena ca yebhuyyasikāya ca paṭiññātakaraṇena ca tiṇavatthārakena ca .\nS38: Vivādādhikaraṇañca kiccādhikaraṇañca katihi samathehi sammanti ?\nS39: Vivādādhikaraṇañca kiccādhikaraṇañca dvīhi samathehi sammanti – sammukhāvinayena ca yebhuyyasikāya ca .\nS40: Anuvādādhikaraṇañca āpattādhikaraṇañca katihi samathehi sammanti ?\nS41: Anuvādādhikaraṇañca āpattādhikaraṇañca chahi samathehi sammanti – sammukhāvinayena ca sativinayena ca amūḷhavinayena ca paṭiññātakaraṇena ca tassapāpiyasikāya ca tiṇavatthārakena ca .\nS42: Anuvādādhikaraṇañca kiccādhikaraṇañca katihi samathehi sammanti ?\nS43: Anuvādādhikaraṇañca kiccādhikaraṇañca catūhi samathehi sammanti – sammukhāvinayena ca sativinayena ca amūḷhavinayena ca tassapāpiyasikāya ca .\nS44: Āpattādhikaraṇañca kiccādhikaraṇañca katihi samathehi sammanti ?\nS45: Āpattādhikaraṇañca kiccādhikaraṇañca tīhi samathehi sammanti – sammukhāvinayena ca paṭiññātakaraṇena ca tiṇavatthārakena ca .\nS46: Vivādādhikaraṇañca anuvādādhikaraṇañca āpattādhikaraṇañca katihi samathehi sammanti ?\nS47: Vivādādhikaraṇañca anuvādādhikaraṇañca āpattādhikaraṇañca sattahi samathehi sammanti – sammukhāvinayena ca yebhuyyasikāya ca sativinayena ca amūḷhavinayena ca paṭiññātakaraṇena ca tassapāpiyasikāya ca tiṇavatthārakena ca .\nS48: Vivādādhikaraṇañca anuvādādhikaraṇañca kiccādhikaraṇañca katihi samathehi sammanti ?\nS49: Vivādādhikaraṇañca anuvādādhikaraṇañca kiccādhikaraṇañca pañcahi samathehi sammanti – sammukhāvinayena ca yebhuyyasikāya ca sativinayena ca amūḷhavinayena ca tassapāpiyasikāya ca .\nS50: Anuvādādhikaraṇañca āpattādhikaraṇañca kiccādhikaraṇañca katihi samathehi sammanti ?\nS51: Anuvādādhikaraṇañca āpattādhikaraṇañca kiccādhikaraṇañca chahi samathehi sammanti – sammukhāvinayena ca sativinayena ca amūḷhavinayena ca paṭiññātakaraṇena ca tassapāpiyasikāya ca tiṇavatthārakena ca .\n\nLookahead (the sentence after the last one above; do not assign lines to it, only locate its start):\nL1: Vivādādhikaraṇañca anuvādādhikaraṇañca āpattādhikaraṇañca kiccādhikaraṇañca katihi samathehi sammanti ?\nL2: Vivādādhikaraṇañca anuvādādhikaraṇañca āpattādhikaraṇañca kiccādhikaraṇañca sattahi samathehi sammanti – sammukhāvinayena ca yebhuyyasikāya ca sativinayena ca amūḷhavinayena ca paṭiññātakaraṇena ca tassapāpiyasikāya ca tiṇavatthārakena ca .\n\nNissaya lines (line numbers are file line numbers; blank lines omitted):\n15940: pannarasamo = တစ်ဆယ့်ငါးမြ\n15941: samathavāro = သမထဝါရသည်။\n15942: niṭṭhito = ပြီးပြီ။\n15943: saṃsaṭṭhavāro = \n15945: [၃၀၆။]\n15946: adhikaraṇanti vā = အဓိကရုဏ်းဟူသ\n15947: samathāti = သမထဟူသည်လည်း\n15948: ime dhammā = ဤတရားတို့သည်\n15949: saṃsaṭṭhā = နှီးနှောရောရ\n15950: udāhu = ထိုသို့မဟုတ်\n15952: [page]\n15954: saṃsaṭṭhā = မနှီးမနှော မ\n15955: imesaṃ dhammānaṃ = ဤတရားတို့၏။\n15956: vinibbhujitvā vinibbhujitvā = ခွဲ၍ခွဲ၍။\n15957: vā = အဓိကရုဏ်းမှ \n15958: nānākaraṇaṃ = အထူးကို။ အချ\n15959: pañāpetuṃ = ပညတ်ခြင်း၄။\n15960: labbhā ca pana = ရကောင်းအံ့လေ\n15961: iti = ဤသို့။\n15962: pucchati = မေး၏။။ (ဤတွင\n15963: vinibbhujitvā vinibbhujitvā = ဟူ၍ နှစ်ချက်\n15964: adhikaraṇanti vā = လည်းကောင်း။\n15965: samathāti vā = လည်းကောင်း။\n15966: ime dhammā = တို့သည်။\n15967: visaṃsaṭṭhā = မနှီးမနှော မ\n15968: saṃsaṭṭhā = ကုန်သည်။\n15969: no = မဟုတ်ကုန်။\n15970: imesaṃ dhammānaṃ = တို့၏။ ပ။\n15971: pañāpetuṃ = ၄။\n15972: labbhā ca pana = ရကောင်း၏။\n15973: iti = ဤသို့။\n15974: vissajjati = ဖြေ၏။\n15975: yo = အကြင်သူသည်။\n15976: evaṃ = ဤသို့။ ဆိုအံ\n15977: ve = ဤသို့။\n15978: mā vada = မဆို။\n15979: iti = ဤသို့။\n15980: vacanīyo = ဆိုအပ်သည်။ အ\n15981: adhikaraṇanti = လည်းကောင်း။\n15982: [၁။]\n15983: saṃsaṭṭhā = ကုန်၏။\n15984: visaṃsaṭṭhā = ကုန်။ ပ။\n15985: no ca labbhā = မရကောင်း၊ ထိ\n15986: kissa hetu = အဘယ်အကြောင်း\n15987: bhagavatā = မြတ်စွာဘုရား\n15988: bhikkhave = ရဟန်းတို့။\n15989: adhikaraṇāni = တို့သည်။\n15990: imāni cattāri = တို့တည်း။\n15991: samathā = ရှိသည်။\n15992: satta = တို့တည်း။\n15993: adhikaraṇā = တို့သည်။\n15994: samathehi = တို့ဖြင့်။\n15995: sammanti = ငြိမ်းကုန်၏။\n15996: samathā = တို့သည်။\n15997: adhikaraṇehi = တို့ဖြင့်။\n15998: sammanti = ကုန်၏။\n15999: iti = ဤသို့။\n16000: vuttaṃ nanu = ဟောတော်မူအပ်\n16001: evaṃ = ဤဆိုအပ်ပြီးသ\n16002: no ca labbhā = မရကောင်း။\n16003: iti = ဤသို့။\n16004: paṭikkhipati = ပယ်၏။\n16005: soḷasamo = ၁၆-ခုမြောက်သ\n16006: saṃsaṭṭhavāro = ၁သည်။\n16007: niṭṭhito = ပြီးပြီ။\n16009: [page]\n16011: (text) **သမ္မတိဝါရော**။\n16013: [၃၀၇။]\n16014: vivādādhikaraṇaṃ = သည်။\n16015: katihi = ကုန်သော။\n16016: samathehi = တို့ဖြင့်။\n16017: sammati = ငြိမ်းသနည်း။\n16018: vivādādhikaraṇaṃ = သည်။\n16019: sammukhāvinayena = ဖြင့်လည်းကော\n16020: yebhuyyasikāya ca = ဖြင့်လည်းကော\n16021: iti = ဤသို့။\n16022: dvīhi = ကုန်သော။\n16023: samathehi = တို့ဖြင့်။\n16024: sammati = ၏။ ပ။ ။\n16025: vivādādhikaraṇaṃ = သည်လည်းကောင်\n16026: anuvādādhikaraṇañca = သည်လည်းကောင်\n16027: sattarasamo = ၁၇-ခုမြောက်သ\n16028: sammativāro = သည်။\n16029: niṭṭhito = ပြီးပြီ။ **သ\n16031: [၃၀၈။]\n16032: vivādādhikaraṇaṃ = သည်။\n16033: katihi = ကုန်သော။\n16034: samathehi = တို့ဖြင့်။\n16035: sammati = ငြိမ်းသနည်း။\n16036: katihi = ကုန်သော။\n16037: samathehi = တို့ဖြင့်။\n16038: na sammati = မငြိမ်းသနည်း\n16039: aṭṭhārasamo = ၁၈-ခုမြောက်သ\n16040: sammantinasammantivāro = သည်။\n16041: niṭṭhito = ပြီးပြီ။ **သ\n16043: [၃၀၉။]\n16044: samathā = တို့သည်။\n16045: samathehi = တို့ဖြင့်။\n16046: sammanti = ပြည့်စုံကုန်\n16047: samathā = တို့သည်။\n16048: adhikaraṇehi = ဖြင့်။\n16049: sammanti = ငြိမ်းကုန်သလ\n16050: vā = ငြိမ်းခြင်းသ\n16051: samathā = တို့သည်။ သမထ\n16052: saddhiṃ = တကွ။\n16053: sammanti vūpasamaṃ gacchanti = ငြိမ်းခြင်းသ\n16054: samathā = တို့သည်။ အဓိ\n16055: saddhiṃ = တကွ။\n16056: sammanti vūpasamaṃ gacchanti = လော။ ဟူ၍ **သ\n16057: samathā samathehi sammantīti ettha sammantīti sammanti = အဓိကရဏေန ဝိန\n16059: [page]\n16061: [page]\n16063: (text) **သမ္မတိဝါရော**။\n16065: [၃၀၇။]\n16066: vivādādhikaraṇaṃ = သည်။\n16067: katihi = ကုန်သော။\n16068: samathehi = တို့ဖြင့်။\n16069: sammati = ငြိမ်းသနည်း။\n16070: vivādādhikaraṇaṃ = သည်။\n16071: sammukhāvinayena = ဖြင့်လည်းကော\n16072: yebhuyyasikāya ca = ဖြင့်လည်းကော\n16073: iti = ဤသို့။\n16074: dvīhi = ကုန်သော။\n16075: samathehi = တို့ဖြင့်။\n16076: sammati = ၏။ ပ။ ။\n16077: vivādādhikaraṇaṃ = သည်လည်းကောင်\n16078: anuvādādhikaraṇañca = သည်လည်းကောင်\n16079: sattarasamo = ၁၇-ခုမြောက်သ\n16080: sammativāro = သည်။\n16081: niṭṭhito = ပြီးပြီ။ **သ\n16083: [၃၀၈။]\n16084: vivādādhikaraṇaṃ = သည်။\n16085: katihi = ကုန်သော။\n16086: samathehi = တို့ဖြင့်။\n16087: sammati = ငြိမ်းသနည်း။\n16088: katihi = ကုန်သော။\n16089: samathehi = တို့ဖြင့်။\n16090: na sammati = မငြိမ်းသနည်း\n16091: aṭṭhārasamo = ၁၈-ခုမြောက်သ\n16092: sammantinasammantivāro = သည်။\n16093: niṭṭhito = ပြီးပြီ။ **သ\n16095: [၃၀၉။]\n16096: samathā = တို့သည်။\n16097: samathehi = တို့ဖြင့်။\n16098: sammanti = ပြည့်စုံကုန်\n16099: samathā = တို့သည်။\n16100: adhikaraṇehi = ဖြင့်။\n16101: sammanti = ငြိမ်းကုန်သလ\n16102: vā = ငြိမ်းခြင်းသ\n16103: samathā = တို့သည်။ သမထ\n16104: saddhiṃ = တကွ။\n16105: sammanti vūpasamaṃ gacchanti = ငြိမ်းခြင်းသ\n16106: samathā = တို့သည်။ အဓိ\n16107: saddhiṃ = တကွ။\n16108: sammanti vūpasamaṃ gacchanti = လော။ ဟူ၍ **သ\n16109: samathā samathehi sammantīti ettha sammantīti sammanti = အဓိကရဏေန ဝိန\n16111: [page]\n16113: [page]\n16115: (text) **သမ္မတိဝါရော**။\n16117: [၃၀၇။]\n16118: vivādādhikaraṇaṃ = သည်။\n16119: katihi = ကုန်သော။\n16120: samathehi = တို့ဖြင့်။\n16121: sammati = ငြိမ်းသနည်း။\n16122: vivādādhikaraṇaṃ = သည်။\n16123: sammukhāvinayena = ဖြင့်လည်းကော\n16124: yebhuyyasikāya ca = ဖြင့်လည်းကော\n16125: iti = ဤသို့။\n16126: dvīhi = ကုန်သော။\n16127: samathehi = တို့ဖြင့်။\n16128: sammati = ၏။ ပ။ ။\n16129: vivādādhikaraṇaṃ = သည်လည်းကောင်\n16130: anuvādādhikaraṇañca = သည်လည်းကောင်\n16131: sattarasamo = ၁၇-ခုမြောက်သ\n16132: sammativāro = သည်။\n16133: niṭṭhito = ပြီးပြီ။ **သ\n16135: [၃၀၈။]\n16136: vivādādhikaraṇaṃ = သည်။\n16137: katihi = ကုန်သော။\n16138: samathehi = တို့ဖြင့်။\n16139: sammati = ငြိမ်းသနည်း။\n16140: katihi = ကုန်သော။\n16141: samathehi = တို့ဖြင့်။\n16142: na sammati = မငြိမ်းသနည်း\n16143: aṭṭhārasamo = ၁၈-ခုမြောက်သ\n16144: sammantinasammantivāro = သည်။\n16145: niṭṭhito = ပြီးပြီ။ **သ\n16147: [၃၀၉။]\n16148: samathā = တို့သည်။\n16149: samathehi = တို့ဖြင့်။\n16150: sammanti = ပြည့်စုံကုန်\n16151: samathā = တို့သည်။\n16152: adhikaraṇehi = ဖြင့်။\n16153: sammanti = ငြိမ်းကုန်သလ\n16154: vā = ငြိမ်းခြင်းသ\n16155: samathā = တို့သည်။ သမထ\n16156: saddhiṃ = တကွ။\n16157: sammanti vūpasamaṃ gacchanti = ငြိမ်းခြင်းသ\n16158: samathā = တို့သည်။ အဓိ\n16159: saddhiṃ = တကွ။\n16160: sammanti vūpasamaṃ gacchanti = လော။ ဟူ၍ **သ\n16161: samathā samathehi sammantīti ettha sammantīti sammanti = အဓိကရဏေန ဝိန\n16163: [page]\n16165: [page]\n16167: (text) **သမ္မတိဝါရော**။\n16169: [၃၀၇။]\n16170: vivādādhikaraṇaṃ = သည်။\n16171: katihi = ကုန်သော။\n16172: samathehi = တို့ဖြင့်။\n16173: sammati = ငြိမ်းသနည်း။\n16174: vivādādhikaraṇaṃ = သည်။\n16175: sammukhāvinayena = ဖြင့်လည်းကော\n16176: yebhuyyasikāya ca = ဖြင့်လည်းကော\n16177: iti = ဤသို့။\n16178: dvīhi = ကုန်သော။\n16179: samathehi = တို့ဖြင့်။\n16180: sammati = ၏။ ပ။ ။\n16181: vivādādhikaraṇaṃ = သည်လည်းကောင်\n16182: anuvādādhikaraṇañca = သည်လည်းကောင်\n16183: sattarasamo = ၁၇-ခုမြောက်သ\n16184: sammativāro = သည်။\n16185: niṭṭhito = ပြီးပြီ။ **သ\n16187: [၃၀၈။]\n16188: vivādādhikaraṇaṃ = သည်။\n16189: katihi = ကုန်သော။\n16190: samathehi = တို့ဖြင့်။\n16191: sammati = ငြိမ်းသနည်း။\n16192: katihi = ကုန်သော။\n16193: samathehi = တို့ဖြင့်။\n16194: na sammati = မငြိမ်းသနည်း\n16195: aṭṭhārasamo = ၁၈-ခုမြောက်သ\n16196: sammantinasammantivāro = သည်။\n16197: niṭṭhito = ပြီးပြီ။ **သ\n16199: [၃၀၉။]\n16200: samathā = တို့သည်။\n16201: samathehi = တို့ဖြင့်။\n16202: sammanti = ပြည့်စုံကုန်\n16203: samathā = တို့သည်။\n16204: adhikaraṇehi = ဖြင့်။\n16205: sammanti = ငြိမ်းကုန်သလ\n16206: vā = ငြိမ်းခြင်းသ\n16207: samathā = တို့သည်။ သမထ\n16208: saddhiṃ = တကွ။\n16209: sammanti vūpasamaṃ gacchanti = ငြိမ်းခြင်းသ\n16210: samathā = တို့သည်။ အဓိ\n16211: saddhiṃ = တကွ။\n16212: sammanti vūpasamaṃ gacchanti = လော။ ဟူ၍ **သ\n16213: samathā samathehi sammantīti ettha sammantīti sammanti = အဓိကရဏေန ဝိန\n16215: [page]\n16217: [page]\n16219: (text) **သမ္မတိဝါရော**။\n16221: [၃၀၇။]\n16222: vivādādhikaraṇaṃ = သည်။\n16223: katihi = ကုန်သော။\n16224: samathehi = တို့ဖြင့်။\n16225: sammati = ငြိမ်းသနည်း။\n16226: vivādādhikaraṇaṃ = သည်။\n16227: sammukhāvinayena = ဖြင့်လည်းကော\n16228: yebhuyyasikāya ca = ဖြင့်လည်းကော\n16229: iti = ဤသို့။\n16230: dvīhi = ကုန်သော။\n16231: samathehi = တို့ဖြင့်။\n16232: sammati = ၏။ ပ။ ။\n16233: vivādādhikaraṇaṃ = သည်လည်းကောင်\n16234: anuvādādhikaraṇañca = သည်လည်းကောင်\n16235: sattarasamo = ၁၇-ခုမြောက်သ\n16236: sammativāro = သည်။\n16237: niṭṭhito = ပြီးပြီ။ **သ\n16239: [၃၀၈။]\n16240: vivādādhikaraṇaṃ = သည်။\n16241: katihi = ကုန်သော။\n16242: samathehi = တို့ဖြင့်။\n16243: sammati = ငြိမ်းသနည်း။\n16244: katihi = ကုန်သော။\n16245: samathehi = တို့ဖြင့်။\n16246: na sammati = မငြိမ်းသနည်း\n16247: aṭṭhārasamo = ၁၈-ခုမြောက်သ\n16248: sammantinasammantivāro = သည်။\n16249: niṭṭhito = ပြီးပြီ။ **သ\n16251: [၃၀၉။]\n16252: samathā = တို့သည်။\n16253: samathehi = တို့ဖြင့်။\n16254: sammanti = ပြည့်စုံကုန်\n16255: samathā = တို့သည်။\n16256: adhikaraṇehi = ဖြင့်။\n16257: sammanti = ငြိမ်းကုန်သလ\n16258: vā = ငြိမ်းခြင်းသ\n16259: samathā = တို့သည်။ သမထ\n16260: saddhiṃ = တကွ။\n16261: sammanti vūpasamaṃ gacchanti = ငြိမ်းခြင်းသ\n16262: samathā = တို့သည်။ အဓိ\n16263: saddhiṃ = တကွ။\n16264: sammanti vūpasamaṃ gacchanti = လော။ ဟူ၍ **သ\n16265: samathā samathehi sammantīti ettha sammantīti sammanti = အဓိကရဏေန ဝိန\n16267: [page]\n16269: [page]\n16271: (text) **သမ္မတိဝါရော**။\n16273: [၃၀၇။]\n16274: vivādādhikaraṇaṃ = သည်။\n16275: katihi = ကုန်သော။\n16276: samathehi = တို့ဖြင့်။\n16277: sammati = ငြိမ်းသနည်း။\n16278: vivādādhikaraṇaṃ = သည်။\n16279: sammukhāvinayena = ဖြင့်လည်းကော\n16280: yebhuyyasikāya ca = ဖြင့်လည်းကော\n16281: iti = ဤသို့။\n16282: dvīhi = ကုန်သော။\n16283: samathehi = တို့ဖြင့်။\n16284: sammati = ၏။ ပ။ ။\n16285: vivādādhikaraṇaṃ = သည်လည်းကောင်\n16286: anuvādādhikaraṇañca = သည်လည်းကောင်\n16287: sattarasamo = ၁၇-ခုမြောက်သ\n16288: sammativāro = သည်။\n16289: niṭṭhito = ပြီးပြီ။ **သ\n16291: [၃၀၈။]\n16292: vivādādhikaraṇaṃ = သည်။\n16293: katihi = ကုန်သော။\n16294: samathehi = တို့ဖြင့်။\n16295: sammati = ငြိမ်းသနည်း။\n16296: katihi = ကုန်သော။\n16297: samathehi = တို့ဖြင့်။\n16298: na sammati = မငြိမ်းသနည်း\n16299: aṭṭhārasamo = ၁၈-ခုမြောက်သ\n16300: sammantinasammantivāro = သည်။\n16301: niṭṭhito = ပြီးပြီ။ **သ\n16303: [၃၀၉။]\n16304: samathā = တို့သည်။\n16305: samathehi = တို့ဖြင့်။\n16306: sammanti = ပြည့်စုံကုန်\n16307: samathā = တို့သည်။\n16308: adhikaraṇehi = ဖြင့်။\n16309: sammanti = ငြိမ်းကုန်သလ\n16310: vā = ငြိမ်းခြင်းသ\n16311: samathā = တို့သည်။ သမထ\n16312: saddhiṃ = တကွ။\n16313: sammanti vūpasamaṃ gacchanti = ငြိမ်းခြင်းသ\n16314: samathā = တို့သည်။ အဓိ\n16315: saddhiṃ = တကွ။\n16316: sammanti vūpasamaṃ gacchanti = လော။ ဟူ၍ **သ\n16317: samathā samathehi sammantīti ettha sammantīti sammanti = အဓိကရဏေန ဝိန\n16319: [page]\n16321: (text) သန္တိံ သမ္ပပ္ပုဏန္တိ အဓိကရဏေ ဝ\n16322: adhikaraṇā = တို့သည်။\n16323: samathehi = တို့ဖြင့်။\n16324: sammanti = ငြိမ်းကုန်သလ\n16325: adhikaraṇā = တို့သည်။\n16326: adhikaraṇehi = တို့ဖြင့်။\n16327: sammanti = ပြည့်စုံကုန်\n16328: siyā = အချို့ကုန်သေ\n16329: samathā = တို့သည်။\n16330: samathehi = တို့ဖြင့်။\n16331: sammanti = ပြည့်စုံကုန်\n16332: siyā = အချို့ကုန်သေ\n16333: samathā = တို့သည်။\n16334: samathehi = တို့ဖြင့်။\n16335: na sammanti = မပြည့်စုံကုန\n16337: [၃၁၀။]\n16338: kathaṃ = အဘယ်သို့လျှင\n16339: siyā = အချို့ကုန်သေ\n16340: samathā = တို့သည်။\n16341: samathehi = တို့ဖြင့်။\n16342: sammanti = နည်း။ ပ။\n16343: sammukhāvinayena = သမ္မုခါဝိနယသ\n16344: saddhiṃ = တကွ။\n16345: yebhuyyasikā = ယေဘုယျသိကသမထ\n16346: sammati = ပြည့်စုံ၏။ -\n16347: sammukhāvinayena = နှင့်။\n16348: saddhiṃ = တကွ။\n16349: sammati vūpasamaṃ gacchati = ငြိမ်းခြင်းသ\n16350: yebhuyyasikā sammukhāvinayena sammatīti ettha sammukhāvinayena saddhiṃ yebhuyyasikā sammajjati = ဟူသော ဝဇိရ။ \n16351: lañး samathehi = တို့နှင့်။\n16352: saddhiṃ = တကွ။\n16353: samathā = တို့သည်။\n16354: sammanti = ပြည့်စုံကုန်\n16355: sativinayena = သတိဝိနယသမထနှ\n16356: saddhiṃ = တကွ။\n16357: na sammati = မပြည့်စုံ။ ပ\n16358: sammukhāvinayena = နှင့်။\n16359: saddhiṃ = တကွ။\n16360: sativinayo = သည်။\n16361: sammati = ၏။\n16362: amūḷhavinayena = နှင့်။\n16363: saddhiṃ = တကွ။\n16364: na sammati = မပြည့်စုံ။ ပ\n16366: [၃၁၁။]\n16367: kathaṃ = အဘယ်သို့လျှင\n16368: siyā = အချို့ကုန်သေ\n16369: samathā = တို့သည်။\n16370: adhikaraṇehi = တို့ဖြင့်။\n16371: sammati = ငြိမ်းကုန်သန\n16372: sammukhāvinayo = သည်။\n16373: vivādādhikaraṇena = ဖြင့်။\n16374: na sammati = မငြိမ်း။\n16376: [page]\n16378: [page]\n16380: (text) သန္တိံ သမ္ပပ္ပုဏန္တိ အဓိကရဏေ ဝ\n16381: adhikaraṇā = တို့သည်။\n16382: samathehi = တို့ဖြင့်။\n16383: sammanti = ငြိမ်းကုန်သလ\n16384: adhikaraṇā = တို့သည်။\n16385: adhikaraṇehi = တို့ဖြင့်။\n16386: sammanti = ပြည့်စုံကုန်\n16387: siyā = အချို့ကုန်သေ\n16388: samathā = တို့သည်။\n16389: samathehi = တို့ဖြင့်။\n16390: sammanti = ပြည့်စုံကုန်\n16391: siyā = အချို့ကုန်သေ\n16392: samathā = တို့သည်။\n16393: samathehi = တို့ဖြင့်။\n16394: na sammanti = မပြည့်စုံကုန\n16396: [၃၁၀။]\n16397: kathaṃ = အဘယ်သို့လျှင\n16398: siyā = အချို့ကုန်သေ\n16399: samathā = တို့သည်။\n16400: samathehi = တို့ဖြင့်။\n16401: sammanti = နည်း။ ပ။\n16402: sammukhāvinayena = သမ္မုခါဝိနယသ\n16403: saddhiṃ = တကွ။\n16404: yebhuyyasikā = ယေဘုယျသိကသမထ\n16405: sammati = ပြည့်စုံ၏။ -\n16406: sammukhāvinayena = နှင့်။\n16407: saddhiṃ = တကွ။\n16408: sammati vūpasamaṃ gacchati = ငြိမ်းခြင်းသ\n16409: yebhuyyasikā sammukhāvinayena sammatīti ettha sammukhāvinayena saddhiṃ yebhuyyasikā sammajjati = ဟူသော ဝဇိရ။ \n16410: lañး samathehi = တို့နှင့်။\n16411: saddhiṃ = တကွ။\n16412: samathā = တို့သည်။\n\nHints — automatic exact matches of rare Pāli words (usually right, occasionally wrong):\nline 15940 ↔ S8\nline 16005 ↔ S24\n\nTask: for each sentence S1..S51 give the line number where its nissaya begins, as {\"s\": k, \"line\": L} for Sk (all n sentences, in order).\nRules:\n- A sentence owns the lines from its start up to the line before the next non-null start. Every line must belong to some sentence, so choose starts at the real boundaries.\n- A sentence starts at the heading or paragraph number `[...]` that introduces it, if there is one (e.g. `[၄။]` before \"4. Yaṃ tena ...\"); otherwise at the first line that glosses a word of it. Page markers `[page]` do not start a sentence.\n- Starts must strictly increase.\n- Line 15940 is where this block begins: it continues right after the previous block, so S1 normally starts there.\n- Use null for a sentence the nissaya does not gloss at all, or whose words are glossed inside a neighbouring sentence's lines so that no separate block exists.\n- \"next\": the first line after the end of S51's gloss, i.e. where the gloss of any later sentence begins (the lookahead sentences may themselves be skipped by the nissaya, e.g. abbreviated with `ပ`). If the lines run out before it, give null.\nReturn only the JSON; do not copy any text."
+}

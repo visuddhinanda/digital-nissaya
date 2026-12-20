@@ -1,0 +1,33 @@
+{
+ "base": "attha_vi_01_01",
+ "cands": [
+  {
+   "label": "မအူ",
+   "sheet": "attha_vi_01_01_sheet080",
+   "same": 0.201,
+   "anchors": 2662
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "attha_vi_01_01_sheet079",
+   "same": 0.752,
+   "anchors": 4295
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မအူ",
+    "verdict": "different",
+    "reason": "Share is only 0.20 and the Burmese wording is independent (e.g. ဂဒြဘော/ဝိယ split vs X's grouped gloss, ကတွာ= ၍ vs ပြု၍, ဒွေပိ and ဒဿိတော rendered differently, different added explanations)."
+   },
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "same",
+    "reason": "Share is 0.75 and many entries are identical (passage 4 is entirely identical, passage 3 nearly so, and passages 1 and 6 match: ရုစိယာ= အလိုအားဖြင့်, ဥပဋ္ဌဟိတွာ= လုပ်ကျွေးပြီး၍), with only scattered differences such as ၂ခုကုန်သော and ထေရ်မ."
+   }
+  ],
+  "edition": "ဘာသာဋီကာ"
+ },
+ "cost": 0.0349974
+}

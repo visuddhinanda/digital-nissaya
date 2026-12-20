@@ -1,0 +1,22 @@
+{
+ "base": "attha_ku_01",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_ku_01_sheet132",
+   "same": 0.591,
+   "anchors": 4487
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Most aligned entries are identical or near-identical (e.g. ဧတံ= ဤသို့သောအဖြေကို, ဝုတ္တံ= ဆိုအပ်၏, ဒဋ္ဌဗ္ဗော= မှတ်အပ်၏, ဗုဒ္ဓဝရံ), and the differences are scattered revisions (ဒုက္ခိဏေယျာ/ဒက္ခိဏေယျာ spelling, ပွားစေ/ပွါးစေ, ထိုအခါမှ/ထိုမှ, ပေးလောဟု/ပေးလော့ဟူ၍). This fits the 0.59 identical-gloss share."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.022107400000000003
+}

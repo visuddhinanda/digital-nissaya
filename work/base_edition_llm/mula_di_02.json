@@ -1,0 +1,44 @@
+{
+ "base": "mula_di_02",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "mula_di_02_bhasatika",
+   "same": 0.111,
+   "anchors": 998
+  },
+  {
+   "label": "ပခုက္ကူ",
+   "sheet": "mula_di_02_pakhokku",
+   "same": 0.144,
+   "anchors": 1393
+  },
+  {
+   "label": "နေရင်း",
+   "sheet": "mula_di_02_sheet018",
+   "same": 0.507,
+   "anchors": 747
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "different",
+    "reason": "Share is 0.11, and the glosses are independent: the ဘာသာဋီကာ text is a sub-commentary with long explanations, such as the စေတီ/နတ်ကွန်း passage, and it often has fragments like 'သည်' or 'တို့၏'."
+   },
+   {
+    "label": "ပခုက္ကူ",
+    "verdict": "different",
+    "reason": "Share is 0.14, and the wording is independent: ပခုက္ကူ adds long ဝါ explanations and uses different Burmese, for example 'ခြံရံစေကုန်၍' where X has 'ရံစေ၍' and 'လွှတ်ရုံးစရပ်၌' where X has 'မင်းကွန်း၌'."
+   },
+   {
+    "label": "နေရင်း",
+    "verdict": "same",
+    "reason": "Share is 0.51, in the confirmed same-edition range. Passages 1, 2, 5 and 6 are nearly identical, for example 'ကောက်ရိုးစုသို့/ပုံသို့' and 'အိုးဝကို ဖွင့်၍'. The differences are scattered revisions, such as 'ညီနောင်' for 'ညီ', and 'သည်' and 'ရား' fragments in passage 3."
+   }
+  ],
+  "edition": "နေရင်း"
+ },
+ "cost": 0.052825399999999995
+}

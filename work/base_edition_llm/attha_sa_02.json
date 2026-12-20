@@ -1,0 +1,22 @@
+{
+ "base": "attha_sa_02",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_sa_02_sheet121",
+   "same": 0.536,
+   "anchors": 2960
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Most entries are identical or near-identical (e.g. မိစ္ဆာပဋိပဒ်သည်, ဘဝသုံးပါးအပေါင်းဟုဆိုအပ်သော, ဤဆိုအပ်ပြီးသောပရိညာဉ်သည်, မူလပရိညာနာမ gloss), and differences are scattered revisions (သဘောဝေါ/သဘာဝေါ, ကာရေတွာ/ကာရာပေတွာ, small word swaps), consistent with the 0.54 share."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.024559400000000002
+}

@@ -1,0 +1,44 @@
+{
+ "base": "tika_bi_01",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "tika_bi_01_sheet525",
+   "same": 0.746,
+   "anchors": 1988
+  },
+  {
+   "label": "ဂူကြီး",
+   "sheet": "tika_bi_01_sheet329",
+   "same": 0.143,
+   "anchors": 3190
+  },
+  {
+   "label": "ကြာခံ",
+   "sheet": "tika_bi_01_sheet535",
+   "same": 0.166,
+   "anchors": 840
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "same",
+    "reason": "Most entries are identical or near-identical (e.g. ကာမာဝစရဓမ္မာဝ, လောကုတ္တရမဂ္ဂေါ, ဥပမာယ, မောဟသမ္ပယုတ္တာဝိယ), with 0.75 share; differences are scattered revisions such as spelling variants and abbreviated or extended notes."
+   },
+   {
+    "label": "ဂူကြီး",
+    "verdict": "different",
+    "reason": "The glossing is independently worded throughout (e.g. အဝိပန္နလဟုတာ, ပရိဂ္ဂဟေတွာ, ဒွိဟေတုကပဋိသန္ဓိကဿပိ), and the share is only 0.14."
+   },
+   {
+    "label": "ကြာခံ",
+    "verdict": "different",
+    "reason": "The wording and grouping differ independently (e.g. ဒီပေတိ, ဝံသောတိ, သံဃဋ္ဋန), and the share is only 0.17."
+   }
+  ],
+  "edition": "ဘာသာဋီကာ"
+ },
+ "cost": 0.06788939999999999
+}

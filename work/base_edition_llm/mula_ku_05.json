@@ -1,0 +1,33 @@
+{
+ "base": "mula_ku_05",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_05_sheet040",
+   "same": 0.439,
+   "anchors": 1476
+  },
+  {
+   "label": "သဇ္ဇနောဒယ",
+   "sheet": "mula_ku_05_sheet521",
+   "same": 0.075,
+   "anchors": 1879
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Glosses largely match in wording and structure (e.g. ပေးတတ်သောသူသည်, အဆွေခင်ပွန်းတို့ကို, ဆိတ်နှင့်တူကုန်သည်ဖြစ်၍, မြေအိုးမြေခွက်တို့သည်, ခပ်သိမ်းကုန်သော), with differences only as scattered revisions, and the 0.44 share fits same-edition calibration."
+   },
+   {
+    "label": "သဇ္ဇနောဒယ",
+    "verdict": "different",
+    "reason": "The Burmese is worded independently, with long added explanations and different word grouping (e.g. ဝါ= alternatives, extended commentary), and the share is only 0.07."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0400834
+}

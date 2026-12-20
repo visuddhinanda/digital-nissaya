@@ -1,0 +1,22 @@
+{
+ "base": "mula_ku_20",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_20_sheet060",
+   "same": 0.547,
+   "anchors": 2018
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The 0.55 identical share is in the same-edition range. Passages 1, 2 and 6 are nearly identical, with the same wording and grouping, for example သူတော်ကောင်းကိုမှီဝဲဆည်းကပ်(ရ)ခြင်း and ကောင်းသောလုံ့လရှိသော. The differences are scattered revisions such as ရ added, တနည်း vs တစ်နည်း, and a fuller gloss for ဘုဇိဿေဟိ."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0227254
+}

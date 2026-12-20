@@ -1,0 +1,29 @@
+{
+ "base": "mula_bi_03",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "mula_bi_03_bhasatika",
+   "same": 0.0,
+   "anchors": 5,
+   "skipped": true
+  },
+  {
+   "label": "ဘုံကျော်",
+   "sheet": "mula_bi_03_sheet066",
+   "same": 0.2,
+   "anchors": 21
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘုံကျော်",
+    "verdict": "different",
+    "reason": "The share is only 0.20. The wording is independent: X has သင်္ဂဟနယသမ္ပယောဂနယတို့ဖြင့် where ဘုံကျော် has သင်္ဂဟနည်းသမ္ပယောဂနည်းတို့နှင့်. X glosses ဓမ္မေဟိ as တရားတို့ကို where ဘုံကျော် has ရူပါရုံကြဉ်သော…. ဘုံကျော် also adds long explanatory insertions and uses different word grouping, and it gives 'နှစ်ဆယ့်ခြောက်' where X has 'ခြောက်ဆယ့်ခြောက်'."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.0287894
+}

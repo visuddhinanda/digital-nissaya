@@ -1,0 +1,33 @@
+{
+ "base": "mula_vi_02",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "mula_vi_02_bhasatika",
+   "same": 0.102,
+   "anchors": 158
+  },
+  {
+   "label": "ဘုရားကြီး",
+   "sheet": "mula_vi_02_bhurakyi",
+   "same": 0.488,
+   "anchors": 393
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "different",
+    "reason": "Share is only 0.10, and the passages show a commentary-style text with long added notes and different grouping (e.g. 'မည်သည်', 'ကြောင့်', 'ကို'), unlike X's plain word glosses."
+   },
+   {
+    "label": "ဘုရားကြီး",
+    "verdict": "same",
+    "reason": "The share is 0.49, within the same-edition range. Many glosses are identical or nearly so (e.g. အပ္ပမတ္တိကာ, ယေဘုယျေနသက္ခရာ, ကဌလာ, မရုမ္ဗာ, ပဋိဗလော= စွမ်းနိုင်၏). The differences are scattered revisions, such as ကျောက်ရှိ vs ကျောက်ခဲရှိ, လျောင်း vs အိပ်, and ထိတွေ့ vs နှီးနှော."
+   }
+  ],
+  "edition": "ဘုရားကြီး"
+ },
+ "cost": 0.0446514
+}

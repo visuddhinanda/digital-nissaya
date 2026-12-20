@@ -1,0 +1,33 @@
+{
+ "base": "mula_vi_05",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "mula_vi_05_bhasatika",
+   "same": 0.085,
+   "anchors": 274
+  },
+  {
+   "label": "သစ်ဆိမ့်",
+   "sheet": "mula_vi_05_sheet012",
+   "same": 0.297,
+   "anchors": 950
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "different",
+    "reason": "Share is only 0.09, and the wording differs throughout (e.g. ကောသိယာ= ကောသိယသိက္ခာပုဒ်လည်းကောင်း vs ကောသိယမိဿက; ဝိညုပသတ္ထာနိ and အပရာမဋ္ဌာနိ are glossed independently). The grouping and explanations are also independent."
+   },
+   {
+    "label": "သစ်ဆိမ့်",
+    "verdict": "same",
+    "reason": "Many entries match exactly or nearly (ဇာယန္တိ= ဖြစ်ကုန်၏, ပရိဘုဉ္ဇိတဗ္ဗာနိ, ဥမ္မင်္ဂေါ, ဘဒ္ဒကော, ယောနိသော, မဒ္ဒဝေန, ဥပစရိတဗ္ဗော, အညဝိဟိတော). The remaining differences are scattered, e.g. completed endings (ဟောတိ= ဖြစ်၏ vs ၏; လည်းကောင်း added) and small word changes. The share of 0.30 is within a plausible same-edition range given the revisions."
+   }
+  ],
+  "edition": "သစ်ဆိမ့်"
+ },
+ "cost": 0.040747399999999996
+}

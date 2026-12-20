@@ -1,0 +1,33 @@
+{
+ "base": "mula_vi_03",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "mula_vi_03_bhasatika",
+   "same": 0.091,
+   "anchors": 791
+  },
+  {
+   "label": "ဝေယံဘုံသာ",
+   "sheet": "mula_vi_03_sheet006",
+   "same": 0.405,
+   "anchors": 578
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "different",
+    "reason": "The share is 0.09. The Burmese is worded independently: this edition is a sparse commentary with entries like 'ပန်ပြောထိုက်၏' and 'ဘာသာဋီကာ၌ပြထားပြီ', where X glosses fully, and many entries are empty."
+   },
+   {
+    "label": "ဝေယံဘုံသာ",
+    "verdict": "same",
+    "reason": "The share is 0.41. Many entries are identical or nearly so (e.g. 'အထခေါ= ထိုအခါ၌', 'တဒဝသေသေ= ထိုသုံးယောက်တို့မှကြွင်းကုန်သော', 'နီဟာရဘတ္တော= ရွာမှဆောင်အပ်သောဆွမ်းရှိသည်ဖြစ်၍'). The differences are scattered revisions, such as completed endings ('ဘဂဝါ= သည်' vs 'မြတ်စွာဘုရားသည်') and small wording changes."
+   }
+  ],
+  "edition": "ဝေယံဘုံသာ"
+ },
+ "cost": 0.0363654
+}

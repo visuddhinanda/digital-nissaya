@@ -1,0 +1,22 @@
+{
+ "base": "mula_sa_04",
+ "cands": [
+  {
+   "label": "သာသနာရေး",
+   "sheet": "mula_sa_04_sheet029",
+   "same": 0.221,
+   "anchors": 357
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "သာသနာရေး",
+    "verdict": "different",
+    "reason": "Share is 0.22, and the passages show independent glossing: X has ဆေး၍, သန္ထာဂါရံ=မင်းကွန်းသို့ and အလတ်ဖြစ်သော, while the candidate has ဆေးတော်မူ၍, ဇရပ်သို့ and အလယ်၌ဖြစ်သော. Passage 5 also differs (ခံစားခြင်းဝေဒနာ vs ဆင်ခြင်သုံးသပ်တတ်သောတရား). The word grouping and added explanations differ too."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.021869399999999997
+}

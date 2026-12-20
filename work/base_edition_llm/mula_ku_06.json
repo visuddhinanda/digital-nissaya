@@ -1,0 +1,22 @@
+{
+ "base": "mula_ku_06",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_06_sheet041",
+   "same": 0.408,
+   "anchors": 754
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The share is 0.41, at the low end of the same-edition range. Many entries are identical or nearly so: ထိုအကျွန်ုပ်သည်, ခြေတို့ကို, ရှိခိုးခြင်းကြောင့်, ဖြစ်ခဲ့ဖူး၏, သိကြကုန်၏, သင်္ကန်းဖြင့်လည်းကောင်း, ခဲဖွယ်ဖြင့်လည်းကောင်း, and the long ဝိမာန် colophon gloss. The differences look like scattered revisions, such as ဒွန်းစဏ္ဍား vs ဒွန်စဏ္ဍာလ, ချွေးမ and နာဠက spellings, and ဆွမ်းအဖျော် vs ဆွမ်း. They are not independent glossing."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0259394
+}

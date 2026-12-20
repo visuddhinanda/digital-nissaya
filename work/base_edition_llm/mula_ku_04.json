@@ -1,0 +1,33 @@
+{
+ "base": "mula_ku_04",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_04_sheet039",
+   "same": 0.56,
+   "anchors": 125
+  },
+  {
+   "label": "သဇ္ဇနောဒယ",
+   "sheet": "mula_ku_04_sheet520",
+   "same": 0.051,
+   "anchors": 156
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Glosses match closely across passages (e.g. များသောလူတို့၏မချမ်းသာခြင်းငှာ/ငှါ, ခံစာဘူးသည်ကို vs ခံစားဖူးသည်ကို, သူရဲကြီးတို့ကိုချီးမြှောက်ခြင်း၌လိမ္မာခြင်း, ငြိမ်သက်သောကိုယ်ဝိတ်၏ဖြစ်ခြင်းရှိသော), differing only in spelling/minor revisions, consistent with 0.56 identical share."
+   },
+   {
+    "label": "သဇ္ဇနောဒယ",
+    "verdict": "different",
+    "reason": "Independent glossing with long added explanations and different wording (e.g. အပါယ်လားသောအားဖြင့်အကျိုးမဲ့ခြင်းငှာ, ခံစားအပ်ဖူးသည်ကို, ဓီရော= လုံ့လနှင့်ပြည့်စုံသော), with only 0.05 identical share."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.041623400000000005
+}

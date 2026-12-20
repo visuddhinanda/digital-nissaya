@@ -1,0 +1,33 @@
+{
+ "base": "mula_an_11",
+ "cands": [
+  {
+   "label": "ဦးပညိဿရ",
+   "sheet": "mula_an_11_sheet035",
+   "same": 0.16,
+   "anchors": 107
+  },
+  {
+   "label": "ဗားကရာ",
+   "sheet": "mula_an_11_sheet518",
+   "same": 0.429,
+   "anchors": 21
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဦးပညိဿရ",
+    "verdict": "different",
+    "reason": "The share is only 0.16, and the wording is independent. For example, X has နေဝသညာနာသညာယတနဈာန်၌ where the candidate has ...တရား၌, and the candidate adds long explanations and ။ပ abbreviations that X lacks."
+   },
+   {
+    "label": "ဗားကရာ",
+    "verdict": "same",
+    "reason": "The share is 0.43, which is in the same-edition range. The two share the same wording: မိမိလက်ဖြင့်, ရောင့်ရဲစေ၏, မွန်မြတ်သော, တစ်ပါးတစ်ပါးသော, ချမ်းသာခြင်းကို and တံခါးဖြင့်. They even share similar typos (မိးလောင်/မီးထောင်). The candidate's terse entries (ကိုလည်းကောင်း, ဖြင့်) look like abbreviations that X completed (ခဲဖွယ်ဖြင့်လည်းကောင်း)."
+   }
+  ],
+  "edition": "ဗားကရာ"
+ },
+ "cost": 0.0380914
+}

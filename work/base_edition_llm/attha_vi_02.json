@@ -1,0 +1,22 @@
+{
+ "base": "attha_vi_02",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "attha_vi_02_sheet084",
+   "same": 0.705,
+   "anchors": 2819
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "same",
+    "reason": "Most aligned entries are identical or near-identical (e.g. ဒူရံ, ဂန္တွာပိ, ပစ္စာဂမိဿတိ, သောကာ, ပဏီတသံသဋ္ဌာနိ), and the differences are scattered revisions (အစပြု၍ vs ၍, dropped ။-explanations, spelling variants like နပဲ/ကင်္ဂု), which fits the 0.70 share."
+   }
+  ],
+  "edition": "ဘာသာဋီကာ"
+ },
+ "cost": 0.0214214
+}

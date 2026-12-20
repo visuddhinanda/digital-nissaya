@@ -1,0 +1,33 @@
+{
+ "base": "mula_ku_19",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_19_sheet059",
+   "same": 0.23,
+   "anchors": 427
+  },
+  {
+   "label": "အာဒိစ္စဝံသ",
+   "sheet": "mula_ku_19_sheet522",
+   "same": 0.395,
+   "anchors": 938
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "different",
+    "reason": "Share is 0.23, and the wording is independent. Examples: ပါတရာသံ 'နံနက်ပွဲတော်စာကို' vs 'နံနက်စာကို', ဩက္ခိတ္တစက္ခု 'မျက်လွှာအောက်ချလျှက်' vs 'ချထားသောမျက်စိရှိသည်ဖြစ်၍'. The candidate also adds long grammatical notes that X lacks."
+   },
+   {
+    "label": "အာဒိစ္စဝံသ",
+    "verdict": "same",
+    "reason": "Share is 0.40, and the wording is nearly identical in many entries. Examples: ဒသမာသာဓိကာနံ, သီဟနာဒံ 'မကြောက်မရွံ့ခြင်္သေ့သံကို', နဒန္တော 'ဟိန်းဟောက်လျက်', ကရုဏာဇလဘရိတေန. The differences are scattered spelling variants (ထစ်ချုံး/ထစ်ချုန်း, မိုဃ်း/မိုး) and shortened entries."
+   }
+  ],
+  "edition": "အာဒိစ္စဝံသ"
+ },
+ "cost": 0.040045399999999995
+}

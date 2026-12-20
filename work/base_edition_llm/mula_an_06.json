@@ -1,0 +1,33 @@
+{
+ "base": "mula_an_06",
+ "cands": [
+  {
+   "label": "ဦးပညိဿရ",
+   "sheet": "mula_an_06_sheet033",
+   "same": 0.07,
+   "anchors": 520
+  },
+  {
+   "label": "ဗားကရာ",
+   "sheet": "mula_an_06_sheet517",
+   "same": 0.379,
+   "anchors": 214
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဦးပညိဿရ",
+    "verdict": "different",
+    "reason": "Share is 0.07 and the wording is independent: X has 'ဤငြင်းခုံခြင်း၏အကြောင်း...' where the candidate has 'ထိုငြင်းခုံခြင်း၏အကြောင်းရင်းကို', and X has 'လားရှိကုန်သော' where the candidate has 'အားကောင်းကုန်သော'. The candidate's glosses are also shorter and often just give endings."
+   },
+   {
+    "label": "ဗားကရာ",
+    "verdict": "same",
+    "reason": "Share is 0.38, near the same-edition range. Many glosses match exactly or nearly: 'ကျောက်ကုန်းရိုးကို', 'ပခုံးရိုးကို', 'လည်ရိုးကို', 'မေးရိုးကို', 'အာရဒ္ဓဝီရိယော= အားထုတ်အပ်သော...ရှိသော', and 'ထိုင်နေတော်မူသော်လည်း'. The differences are scattered. The candidate abbreviates some entries to endings, and X completes them or adds explanations. This fits the editorial revisions described."
+   }
+  ],
+  "edition": "ဗားကရာ"
+ },
+ "cost": 0.0375114
+}

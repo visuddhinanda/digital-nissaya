@@ -1,0 +1,22 @@
+{
+ "base": "attha_ku_18_01",
+ "cands": [
+  {
+   "label": "သာသနာရေး",
+   "sheet": "attha_ku_18_01_sheet164",
+   "same": 0.831,
+   "anchors": 7182
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "သာသနာရေး",
+    "verdict": "same",
+    "reason": "Glosses are nearly identical in all passages (passages 2 and 4 are word-for-word the same), and the differences are small revisions like ဆင်ခြင်၍ spelling, လေးပါးကုန်သော added, ဣဒ္ဓိပါဒ်, and အကြင်ကြောင့်. This fits the 0.83 share."
+   }
+  ],
+  "edition": "သာသနာရေး"
+ },
+ "cost": 0.0241974
+}

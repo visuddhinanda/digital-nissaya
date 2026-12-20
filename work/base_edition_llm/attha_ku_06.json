@@ -1,0 +1,22 @@
+{
+ "base": "attha_ku_06",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_ku_06_sheet143",
+   "same": 0.533,
+   "anchors": 2384
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Most entries are identical or near-identical (e.g. မနုဿာ, တစ္ဆတော, ဝိဟရန္တေ…သာယနှသမယံ, long compounds like သတိသူရဘာဝ… word-for-word), and differences are scattered revisions (ငှာ/ငှါ, ရောက်/ရေခံ, ဆည်းဘူး/ဆည်းပူး, extra/missing lines), consistent with the 0.53 share."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0247474
+}

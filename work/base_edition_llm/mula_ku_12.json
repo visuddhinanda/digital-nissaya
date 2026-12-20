@@ -1,0 +1,22 @@
+{
+ "base": "mula_ku_12",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_12_sheet048",
+   "same": 0.507,
+   "anchors": 900
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The identical-gloss share of 0.51 falls in the same-edition range. Many entries match exactly (နိကီဠိတံ, လဘတိ, ရေဝတော, ဘဂဝတော, အဂါရံ, ဥတ္တမာ), and the wording and grouping are parallel. The differences are scattered revisions, such as ပကာသတိ vs ပကာသယီ, ဟောတော်မူ vs မိန့်တော်မူ, and ၌လည်းကောင်း endings, plus a few Pāli reading variants."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.021687400000000003
+}

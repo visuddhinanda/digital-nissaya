@@ -1,0 +1,22 @@
+{
+ "base": "attha_sa_05",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_sa_05_sheet125",
+   "same": 0.49,
+   "anchors": 4135
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The share of 0.49 is within the same-edition range. The glosses match closely in many entries, e.g. ယုတ္တယာနံဝိယကတာ, ဝတ္ထုဝိယကတာ with its long explanation, သကိဉ္စနသပလိဗောဓဋ္ဌေန, ပရိဝီမံသမာပဇ္ဇတီတိ, and အဓိဋ္ဌိတာ/ပရိစိတာ. The differences are scattered revisions: ဟူသည်ကား spelling, ဘေးရန်ရှိ vs မရှိ, and ဥပါသိကာ wording."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.027143399999999998
+}

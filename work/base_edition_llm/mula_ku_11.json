@@ -1,0 +1,22 @@
+{
+ "base": "mula_ku_11",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_11_sheet046",
+   "same": 0.558,
+   "anchors": 857
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Most glosses are identical or near-identical (e.g. ဇဂတိဒါယကမထေရ်သည်, ဤဂါထာတို့ကို, ဆုံးမ၍, နတ်ပြည်၌, ရှုကြလော/ရှုကြကုန်လော့, ဒွါရရောဓံ= မြို့တံခါးပိတ်ခြင်းကို), and the differences are scattered revisions (တဖန်ပြန့်ပြီ vs တစ်ဖန်ရောက်ပြီ, spelling, a few Pāli readings) rather than independent glossing, which fits the 0.56 identical share."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0212274
+}

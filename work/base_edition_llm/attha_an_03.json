@@ -1,0 +1,22 @@
+{
+ "base": "attha_an_03",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_an_03_sheet130",
+   "same": 0.576,
+   "anchors": 4334
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The two texts share the same Burmese wording in most aligned entries (identical-gloss share 0.58). The differences are scattered revisions: ကပ်၏ vs ချဉ်းကပ်၏, spelling variants such as အဖို့ vs အဘို့, and minor word-order or Pāli reading changes. The glossing and word grouping are not independent."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0223014
+}

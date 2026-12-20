@@ -1,0 +1,33 @@
+{
+ "base": "attha_ku_12",
+ "cands": [
+  {
+   "label": "ဗုဒ္ဓဝသအဋ္ဌကထာ နိဿယ",
+   "sheet": "attha_ku_12_sheet335",
+   "same": 0.168,
+   "anchors": 2529
+  },
+  {
+   "label": "မဟာဇေယျမင်းကျောင်း",
+   "sheet": "attha_ku_12_sheet336",
+   "same": 0.157,
+   "anchors": 1506
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဗုဒ္ဓဝသအဋ္ဌကထာ နိဿယ",
+    "verdict": "different",
+    "reason": "Share is 0.17, and the wording is independent. Examples: X has 'ဗလဉ္စ= ခွန်အားလည်းကောင်း' where the candidate has 'အားသည်၎င်း'. X has 'ကုဋ္ဋာ= တံတိုင်းနံရံတို့သည်လည်းကောင်း' where the candidate has 'နံရံတို့သည်၎င်း'. The candidate also adds 'ထည့်' notes and gāthā-meaning blocks that X lacks."
+   },
+   {
+    "label": "မဟာဇေယျမင်းကျောင်း",
+    "verdict": "different",
+    "reason": "Share is 0.16, and the glosses are worded differently throughout. Examples: X has 'ပညာသဟတ္ထော'-type explanations with different grouping. For 'ဝိကိရိတွာ', X has 'ကြဲ၍' where the candidate has 'ပြန့်ကြဲ၍'. For 'ပတိဋ္ဌာပေတွာ', X has '၍' where the candidate has 'တည်စေပြီး၍'. The two texts also differ in word splitting and in how they treat the Pāli text."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.038865399999999994
+}

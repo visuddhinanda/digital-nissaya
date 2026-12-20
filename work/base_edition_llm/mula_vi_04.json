@@ -1,0 +1,33 @@
+{
+ "base": "mula_vi_04",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "mula_vi_04_bhasatika",
+   "same": 0.13,
+   "anchors": 423
+  },
+  {
+   "label": "စံကျောင်း",
+   "sheet": "mula_vi_04_sheet010",
+   "same": 0.484,
+   "anchors": 577
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "different",
+    "reason": "The share is 0.13, and the passages show a different kind of text. The candidate is a sub-commentary with abbreviated glosses such as 'က်', 'သည်' and 'ပေ', while X has full word-by-word glosses with different wording, for example ဒုဿေဟိ= ပုဆိုးတို့ဖြင့် against အဝတ်တို့ဖြင့်."
+   },
+   {
+    "label": "စံကျောင်း",
+    "verdict": "same",
+    "reason": "The share is 0.48, in the same-edition range. Many entries are identical or nearly so (နီဟရေ, ပုဉ္ဇ/မဒ္ဍ, နေဝါသနံ= နေရာမခင်းခြင်း, the အန္တရာယ်ကြောင့်လည်းကောင်း series). The remaining differences are scattered spelling and wording revisions, such as ရိပ်/ရိတ် and ကျီကြ/ကျီ."
+   }
+  ],
+  "edition": "စံကျောင်း"
+ },
+ "cost": 0.0376374
+}

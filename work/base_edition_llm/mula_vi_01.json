@@ -1,0 +1,44 @@
+{
+ "base": "mula_vi_01",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "mula_vi_01_bhasatika",
+   "same": 0.139,
+   "anchors": 566
+  },
+  {
+   "label": "ဘုရားကြီး",
+   "sheet": "mula_vi_01_bhurakyi",
+   "same": 0.451,
+   "anchors": 814
+  },
+  {
+   "label": "ပခုက္ကူ",
+   "sheet": "mula_vi_01_pakhokku",
+   "same": 0.197,
+   "anchors": 1203
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "different",
+    "reason": "Share is 0.14, and the wording is independent: X says ဝေရဉ္ဇာပြည်သို့ and မရကုန်သည်ရှိသော်, where the candidate says သို့ and မရကုန်လသော်, and it has different explanations and groupings."
+   },
+   {
+    "label": "ဘုရားကြီး",
+    "verdict": "same",
+    "reason": "Share is 0.45, in the confirmed same-edition range, and many entries match exactly (e.g. အကျိုးအကြောင်းနှင့်စပ်သောစကားကို, နှောင်ဖွဲ့မူလည်းနှောင်ဖွဲ့ရအံ့နည်း, တစ်ဖက်ပွင့်ညှာဆိုင်သောပန်းကုံးကို). The candidate is often just abbreviated, with endings dropped, which fits scattered editorial revision."
+   },
+   {
+    "label": "ပခုက္ကူ",
+    "verdict": "different",
+    "reason": "Share is 0.20, and the Burmese is worded independently (e.g. ယနေ့ကိုအစပြု၍ vs မှစ၍, ခိုးလိုသောစိတ် vs ခိုးတတ်သောသူ၏အဖြစ်တည်းဟူသောစိတ်)."
+   }
+  ],
+  "edition": "ဘုရားကြီး"
+ },
+ "cost": 0.0495114
+}

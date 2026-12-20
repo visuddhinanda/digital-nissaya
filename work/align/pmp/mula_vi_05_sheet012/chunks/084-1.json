@@ -1,0 +1,302 @@
+{
+ "chunk": 84,
+ "sents": [
+  7595,
+  7664
+ ],
+ "lines": [
+  25591,
+  26057
+ ],
+ "final": false,
+ "try_": 1,
+ "model": "opus",
+ "answer": {
+  "starts": [
+   {
+    "s": 1,
+    "line": 25592
+   },
+   {
+    "s": 2,
+    "line": null
+   },
+   {
+    "s": 3,
+    "line": null
+   },
+   {
+    "s": 4,
+    "line": null
+   },
+   {
+    "s": 5,
+    "line": null
+   },
+   {
+    "s": 6,
+    "line": null
+   },
+   {
+    "s": 7,
+    "line": null
+   },
+   {
+    "s": 8,
+    "line": null
+   },
+   {
+    "s": 9,
+    "line": null
+   },
+   {
+    "s": 10,
+    "line": null
+   },
+   {
+    "s": 11,
+    "line": null
+   },
+   {
+    "s": 12,
+    "line": null
+   },
+   {
+    "s": 13,
+    "line": null
+   },
+   {
+    "s": 14,
+    "line": null
+   },
+   {
+    "s": 15,
+    "line": null
+   },
+   {
+    "s": 16,
+    "line": null
+   },
+   {
+    "s": 17,
+    "line": null
+   },
+   {
+    "s": 18,
+    "line": null
+   },
+   {
+    "s": 19,
+    "line": null
+   },
+   {
+    "s": 20,
+    "line": null
+   },
+   {
+    "s": 21,
+    "line": null
+   },
+   {
+    "s": 22,
+    "line": null
+   },
+   {
+    "s": 23,
+    "line": null
+   },
+   {
+    "s": 24,
+    "line": null
+   },
+   {
+    "s": 25,
+    "line": null
+   },
+   {
+    "s": 26,
+    "line": null
+   },
+   {
+    "s": 27,
+    "line": null
+   },
+   {
+    "s": 28,
+    "line": null
+   },
+   {
+    "s": 29,
+    "line": null
+   },
+   {
+    "s": 30,
+    "line": null
+   },
+   {
+    "s": 31,
+    "line": null
+   },
+   {
+    "s": 32,
+    "line": null
+   },
+   {
+    "s": 33,
+    "line": null
+   },
+   {
+    "s": 34,
+    "line": null
+   },
+   {
+    "s": 35,
+    "line": null
+   },
+   {
+    "s": 36,
+    "line": null
+   },
+   {
+    "s": 37,
+    "line": null
+   },
+   {
+    "s": 38,
+    "line": null
+   },
+   {
+    "s": 39,
+    "line": null
+   },
+   {
+    "s": 40,
+    "line": null
+   },
+   {
+    "s": 41,
+    "line": null
+   },
+   {
+    "s": 42,
+    "line": null
+   },
+   {
+    "s": 43,
+    "line": null
+   },
+   {
+    "s": 44,
+    "line": null
+   },
+   {
+    "s": 45,
+    "line": null
+   },
+   {
+    "s": 46,
+    "line": null
+   },
+   {
+    "s": 47,
+    "line": null
+   },
+   {
+    "s": 48,
+    "line": null
+   },
+   {
+    "s": 49,
+    "line": null
+   },
+   {
+    "s": 50,
+    "line": null
+   },
+   {
+    "s": 51,
+    "line": null
+   },
+   {
+    "s": 52,
+    "line": null
+   },
+   {
+    "s": 53,
+    "line": null
+   },
+   {
+    "s": 54,
+    "line": null
+   },
+   {
+    "s": 55,
+    "line": null
+   },
+   {
+    "s": 56,
+    "line": null
+   },
+   {
+    "s": 57,
+    "line": null
+   },
+   {
+    "s": 58,
+    "line": null
+   },
+   {
+    "s": 59,
+    "line": 25595
+   },
+   {
+    "s": 60,
+    "line": null
+   },
+   {
+    "s": 61,
+    "line": null
+   },
+   {
+    "s": 62,
+    "line": null
+   },
+   {
+    "s": 63,
+    "line": null
+   },
+   {
+    "s": 64,
+    "line": null
+   },
+   {
+    "s": 65,
+    "line": null
+   },
+   {
+    "s": 66,
+    "line": null
+   },
+   {
+    "s": 67,
+    "line": 25611
+   },
+   {
+    "s": 68,
+    "line": 25888
+   },
+   {
+    "s": 69,
+    "line": 25893
+   }
+  ],
+  "next": 25898
+ },
+ "error": "",
+ "agree": 1.0,
+ "cost": 0.1448532,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "prompt": "You align a Burmese nissaya with its Pāli source text.\n\nThe nissaya is a word-by-word gloss: each entry line is `pāli word(s) = Burmese gloss` (the Pāli is shown here romanized, the gloss truncated).\nIt follows the Pāli source in order, but inside a sentence it reorders words, it may add commentary lines `(text)`, headings and paragraph numbers `[...]`, page markers `[page]`, and it may skip or merge sentences.\n\nPāli sentences, in order:\nS1: Tā āpattiyo catunnaṃ vipattīnaṃ kati vipattiyo bhajanti ?\nS2: Catunnaṃ adhikaraṇānaṃ katamaṃ adhikaraṇaṃ ?\nS3: Sattannaṃ āpattikkhandhānaṃ katihi āpattikkhandhehi saṅgahitā ?\nS4: Channaṃ āpattisamuṭṭhānānaṃ katihi samuṭṭhānehi samuṭṭhanti ?\nS5: Katihi adhikaraṇehi katisu ṭhānesu katihi samathehi sammanti ?\nS6: Tā āpattiyo catunnaṃ vipattīnaṃ dve vipattiyo bhajanti – siyā sīlavipattiṃ , siyā ācāravipattiṃ .\nS7: Catunnaṃ adhikaraṇānaṃ , āpattādhikaraṇaṃ .\nS8: Sattannaṃ āpattikkhandhānaṃ tīhi āpattikkhandhehi saṅgahitā – siyā saṅghādisesāpattikkhandhena , siyā pācittiyāpattikkhandhena , siyā dukkaṭāpattikkhandhena .\nS9: Channaṃ āpattisamuṭṭhānānaṃ tīhi samuṭṭhānehi samuṭṭhanti .\nS10: Yā tā āpattiyo garukā tā āpattiyo ekena adhikaraṇena – kiccādhikaraṇena ;\nS11: ekamhi ṭhāne – saṅghamajjhe ;\nS12: dvīhi samathehi sammanti – sammukhāvinayena ca paṭiññātakaraṇena ca .\nS13: Yā tā āpattiyo lahukā tā āpattiyo ekena adhikaraṇena – kiccādhikaraṇena ;\nS14: tīsu ṭhānesu – saṅghamajjhe gaṇamajjhe puggalassa santike ;\nS15: tīhi samathehi sammanti – siyā sammukhāvinayena ca paṭiññātakaraṇena ca , siyā sammukhāvinayena ca tiṇavatthārakena ca .\nS16: 346. Āpattādhikaraṇaṃ āpattānāpattīti ?\nS17: Āpattādhikaraṇaṃ āpatti .\nS18: Kiṃ pana āpattādhikaraṇapaccayā āpattiṃ āpajjeyyāti ?\nS19: Āma , āpattādhikaraṇapaccayā āpattiṃ āpajjeyya .\nS20: Āpattādhikaraṇapaccayā kati āpattiyo āpajjati ?\nS21: Āpattādhikaraṇapaccayā catasso āpattiyo āpajjati .\nS22: Bhikkhunī jānaṃ pārājikaṃ dhammaṃ [ pārājikaṃ dhammaṃ ajjhāpannaṃ ( syā .)] paṭicchādeti , āpatti pārājikassa ;\nS23: vematikā paṭicchādeti , āpatti thullaccayassa ;\nS24: bhikkhu saṅghādisesaṃ paṭicchādeti , āpatti pācittiyassa ;\nS25: ācāravipattiṃ paṭicchādeti , āpatti dukkaṭassa – āpattādhikaraṇapaccayā imā catasso āpattiyo āpajjati .\nS26: Tā āpattiyo catunnaṃ vipattīnaṃ kati vipattiyo bhajanti ?\nS27: Catunnaṃ adhikaraṇānaṃ katamaṃ adhikaraṇaṃ ?\nS28: Sattannaṃ āpattikkhandhānaṃ katihi āpattikkhandhehi saṅgahitā ?\nS29: Channaṃ āpattisamuṭṭhānānaṃ katihi samuṭṭhānehi samuṭṭhanti ?\nS30: Katihi adhikaraṇehi katisu ṭhānesu katihi samathehi sammanti ?\nS31: Tā āpattiyo catunnaṃ vipattīnaṃ dve vipattiyo bhajanti – siyā sīlavipattiṃ siyā ācāravipattiṃ .\nS32: Catunnaṃ adhikaraṇānaṃ – āpattādhikaraṇaṃ .\nS33: Sattannaṃ āpattikkhandhānaṃ catūhi āpattikkhandhehi saṅgahitā – siyā pārājikāpattikkhandhena , siyā thullaccayāpattikkhandhena , siyā pācittiyāpattikkhandhena , siyā dukkaṭāpattikkhandhena .\nS34: Channaṃ āpattisamuṭṭhānānaṃ ekena samuṭṭhānena samuṭṭhanti – kāyato ca vācato ca cittato ca samuṭṭhanti .\nS35: Yā sā āpatti anavasesā sā āpatti na katamena adhikaraṇena , na katamamhi ṭhāne , na katamena samathena sammati .\nS36: Yā tā āpattiyo lahukā tā āpattiyo ekena adhikaraṇena – kiccādhikaraṇena ;\nS37: tīsu ṭhānesu – saṅghamajjhe , gaṇamajjhe , puggalassa santike ;\nS38: tīhi samathehi sammanti – siyā sammukhāvinayena ca paṭiññātakaraṇena ca , siyā sammukhāvinayena ca tiṇavatthārakena ca .\nS39: 347. Kiccādhikaraṇaṃ āpattānāpattīti ?\nS40: Kiccādhikaraṇaṃ na āpatti .\nS41: Kiṃ pana kiccādhikaraṇapaccayā āpattiṃ āpajjeyyāti ?\nS42: Āma , kiccādhikaraṇapaccayā āpattiṃ āpajjeyya .\nS43: Kiccādhikaraṇapaccayā kati āpattiyo āpajjati ?\nS44: Kiccādhikaraṇapaccayā pañca āpattiyo āpajjati .\nS45: Ukkhittānuvattikā bhikkhunī yāvatatiyaṃ samanubhāsanāya na paṭinissajjati , ñattiyā dukkaṭaṃ ;\nS46: dvīhi kammavācāhi thullaccayā ;\nS47: kammavācāpariyosāne āpatti pārājikassa ;\nS48: bhedakānuvattakā bhikkhū yāvatatiyaṃ samanubhāsanāya na paṭinissajjanti , āpatti saṅghādisesassa ;\nS49: pāpikāya diṭṭhiyā yāvatatiyaṃ samanubhāsanāya na paṭinissajjanti , āpatti pācittiyassa – kiccādhikaraṇapaccayā imā pañca āpattiyo āpajjati .\nS50: Tā āpattiyo catunnaṃ vipattīnaṃ kati vipattiyo bhajanti ?\nS51: Catunnaṃ adhikaraṇānaṃ katamaṃ adhikaraṇaṃ ?\nS52: Sattannaṃ āpattikkhandhānaṃ katihi āpattikkhandhehi saṅgahitā ?\nS53: Channaṃ āpattisamuṭṭhānānaṃ katihi samuṭṭhānehi samuṭṭhanti ?\nS54: Katihi adhikaraṇehi katisu ṭhānesu katihi samathehi sammanti ?\nS55: Tā āpattiyo catunnaṃ vipattīnaṃ dve vipattiyo bhajanti – siyā sīlavipattiṃ siyā ācāravipattiṃ .\nS56: Catunnaṃ adhikaraṇānaṃ – āpattādhikaraṇaṃ .\nS57: Sattannaṃ āpattikkhandhānaṃ pañcahi āpattikkhandhehi saṅgahitā – siyā pārājikāpattikkhandhena , siyā saṅghādisesāpattikkhandhena , siyā thullaccayāpattikkhandhena , siyā pācittiyāpattikkhandhena , siyā dukkaṭāpattikkhandhena .\nS58: Channaṃ āpattisamuṭṭhānānaṃ ekena samuṭṭhānena samuṭṭhanti – kāyato ca vācato ca cittato ca samuṭṭhanti .\nS59: Yā sā āpatti anavasesā sā āpatti na katamena adhikaraṇena , na katamamhi ṭhāne , na katamena samathena sammati .\nS60: Yā sā āpatti garukā sā āpatti ekena adhikaraṇena – kiccādhikaraṇena ;\nS61: ekamhi ṭhāne – saṅghamajjhe ;\nS62: dvīhi samathehi sammati – sammukhāvinayena ca paṭiññātakaraṇena ca .\nS63: Yā tā āpattiyo lahukā tā āpattiyo ekena adhikaraṇena – kiccādhikaraṇena ;\nS64: tīsu ṭhānesu – saṅghamajjhe , gaṇamajjhe , puggalassa santike ;\nS65: tīhi samathehi sammanti – siyā sammukhāvinayena ca paṭiññātakaraṇena ca , siyā sammukhāvinayena ca tiṇavatthārakena ca .\nS66: 5. Adhikaraṇādhippāyo\nS67: 348. Vivādādhikaraṇaṃ hoti anuvādādhikaraṇaṃ , hoti āpattādhikaraṇaṃ , hoti kiccādhikaraṇaṃ .\nS68: Vivādādhikaraṇaṃ na hoti anuvādādhikaraṇaṃ , na hoti āpattādhikaraṇaṃ , na hoti kiccādhikaraṇaṃ ;\nS69: api ca , vivādādhikaraṇapaccayā hoti anuvādādhikaraṇaṃ , hoti āpattādhikaraṇaṃ , hoti kiccādhikaraṇaṃ .\n\nLookahead (the sentence after the last one above; do not assign lines to it, only locate its start):\nL1: Yathā kathaṃ viya ?[ cūḷava .215; pari .314] Idha bhikkhū vivadanti – dhammoti vā adhammoti vā duṭṭhullāpattīti vā aduṭṭhullāpattīti vā .\nL2: Yaṃ tattha bhaṇḍanaṃ kalaho viggaho vivādo nānāvādo aññathāvādo vipaccatāya vohāro medhakaṃ , idaṃ vuccati vivādādhikaraṇaṃ .\n\nNissaya lines (line numbers are file line numbers; blank lines omitted):\n25592: yā tā āpattiyo = အကြင်အာပတ္တိ\n25593: garukā = ဂရုကတို့တည်း\n25594: tā āpattiyo = ထိုအာပတ်တို့\n25595: yā sā āpatti = အကြင်အာပတ်သည\n25596: anavasesā = အနဝသေသတည်း။\n25597: sā āpatti = ထိုအာပတ်သည်။\n25598: katamena = အဘယ်မည်သော။\n25599: adhikaraṇena = ဖြင့်။\n25600: sammati = ငြိမ်းအံ့သနည\n25601: na sammati = မငြိမ်းသည်သာ\n25602: katamasmiṃ = အဘယ်မည်သော။\n25603: ṭhāne = ၌။\n25604: sammati = အံ့နည်း။\n25605: sammanti = ငြိမ်းကုန်၏။\n25606: katamena = သော။\n25607: samathena = ဖြင့်။\n25608: sammati = အံ့နည်း။\n25609: sammati = ငြိမ်း၏။ ပ။ \n25611: [၃၄၈။]\n25612: vivādādhikaraṇaṃ = သည်။\n25613: anuvādādhikaraṇaṃ = သည်လည်း။\n25614: hoti = ဖြစ်အံ့လော။\n25615: āpattādhikaraṇaṃ = သည်။\n25616: hoti = ဖြစ်အံ့လော။\n25618: [page]\n25620: [page]\n25622: (text) ရဏာနံ၊ တို့၏။\n25623: mūlāni = မူလတို့သည်။\n25624: imāni tettiṃsa = ဤသုံးဆဲ့သုံး\n25626: [၃၄၄။]\n25627: vivādādhikaraṇaṃ = ဝိဝါဒါဓိကရုဏ\n25628: āpatti = အာပတ်လော။\n25629: anāpatti = အာပတ်မဟုတ်လေ\n25630: itiayaṃ = ဤသည်ကား။\n25631: pucchā = အမေးတည်း။\n25632: vivādādhikaraṇaṃ = သည်။\n25633: na āpatti = အာပတ်မဟုတ်။\n25634: itiayaṃ = ကား။\n25635: vissajjanā = အဖြေတည်း။\n25636: pana = အဘယ်သို့နည်း\n25637: vivādādhikaraṇapaccayā = ဝိဝါဒါဓိကရုဏ\n25638: āpattiṃ = သို့။\n25639: āpajjeyya = ရောက်ရာအံ့လေ\n25640: itiayaṃ = ကား။\n25641: pucchā = တည်း။\n25642: vivādādhikaraṇapaccayā = ကြောင့်။\n25643: āpattiṃ = သို့။\n25644: āma = \n25645: āpajjeyya = အေး ရောက်ရာ၏\n25646: itiayaṃ = ကား။\n25647: vissajjanā = တည်း။ ပ။\n25648: katisu = ကုန်သော။\n25649: ṭhānesu = ဌာနတို့၌။ ပ။\n25650: ekena = သော။\n25651: adhikaraṇena = ဖြင့်။\n25652: kiccādhikaraṇena = ဖြင့်။\n25653: tīsu = ကုန်သော။\n25654: ṭhānesu = တို့၌။\n25655: saṃghamajjhe = သံဃာ၏အလယ်၌။\n25656: gaṇamajjhe = ၌။\n25657: puggalassa = ၏။\n25658: santike = ၌။ ပ။\n25659: yā tā āpattiyo = အကြင်အာပတ္တိ\n25660: garukā = ဂရုကတို့တည်း\n25661: tā āpattiyo = ထိုအာပတ်တို့\n25662: yā sā āpatti = အကြင်အာပတ်သည\n25663: anavasesā = အနဝသေသတည်း။\n25664: sā āpatti = ထိုအာပတ်သည်။\n25665: katamena = အဘယ်မည်သော။\n25666: adhikaraṇena = ဖြင့်။\n25667: sammati = ငြိမ်းအံ့သနည\n25668: na sammati = မငြိမ်းသည်သာ\n25669: katamasmiṃ = အဘယ်မည်သော။\n25670: ṭhāne = ၌။\n25671: sammati = အံ့နည်း။\n25672: sammanti = ငြိမ်းကုန်၏။\n25673: katamena = သော။\n25674: samathena = ဖြင့်။\n25675: sammati = အံ့နည်း။\n25676: sammati = ငြိမ်း၏။ ပ။ \n25678: [၃၄၈။]\n25679: vivādādhikaraṇaṃ = သည်။\n25680: anuvādādhikaraṇaṃ = သည်လည်း။\n25681: hoti = ဖြစ်အံ့လော။\n25682: āpattādhikaraṇaṃ = သည်။\n25683: hoti = ဖြစ်အံ့လော။\n25685: [page]\n25687: [page]\n25689: (text) ရဏာနံ၊ တို့၏။\n25690: mūlāni = မူလတို့သည်။\n25691: imāni tettiṃsa = ဤသုံးဆဲ့သုံး\n25693: [၃၄၄။]\n25694: vivādādhikaraṇaṃ = ဝိဝါဒါဓိကရုဏ\n25695: āpatti = အာပတ်လော။\n25696: anāpatti = အာပတ်မဟုတ်လေ\n25697: itiayaṃ = ဤသည်ကား။\n25698: pucchā = အမေးတည်း။\n25699: vivādādhikaraṇaṃ = သည်။\n25700: na āpatti = အာပတ်မဟုတ်။\n25701: itiayaṃ = ကား။\n25702: vissajjanā = အဖြေတည်း။\n25703: pana = အဘယ်သို့နည်း\n25704: vivādādhikaraṇapaccayā = ဝိဝါဒါဓိကရုဏ\n25705: āpattiṃ = သို့။\n25706: āpajjeyya = ရောက်ရာအံ့လေ\n25707: itiayaṃ = ကား။\n25708: pucchā = တည်း။\n25709: vivādādhikaraṇapaccayā = ကြောင့်။\n25710: āpattiṃ = သို့။\n25711: āma = \n25712: āpajjeyya = အေး ရောက်ရာ၏\n25713: itiayaṃ = ကား။\n25714: vissajjanā = တည်း။ ပ။\n25715: katisu = ကုန်သော။\n25716: ṭhānesu = ဌာနတို့၌။ ပ။\n25717: ekena = သော။\n25718: adhikaraṇena = ဖြင့်။\n25719: kiccādhikaraṇena = ဖြင့်။\n25720: tīsu = ကုန်သော။\n25721: ṭhānesu = တို့၌။\n25722: saṃghamajjhe = သံဃာ၏အလယ်၌။\n25723: gaṇamajjhe = ၌။\n25724: puggalassa = ၏။\n25725: santike = ၌။ ပ။\n25726: yā tā āpattiyo = အကြင်အာပတ္တိ\n25727: garukā = ဂရုကတို့တည်း\n25728: tā āpattiyo = ထိုအာပတ်တို့\n25729: yā sā āpatti = အကြင်အာပတ်သည\n25730: anavasesā = အနဝသေသတည်း။\n25731: sā āpatti = ထိုအာပတ်သည်။\n25732: katamena = အဘယ်မည်သော။\n25733: adhikaraṇena = ဖြင့်။\n25734: sammati = ငြိမ်းအံ့သနည\n25735: na sammati = မငြိမ်းသည်သာ\n25736: katamasmiṃ = အဘယ်မည်သော။\n25737: ṭhāne = ၌။\n25738: sammati = အံ့နည်း။\n25739: sammanti = ငြိမ်းကုန်၏။\n25740: katamena = သော။\n25741: samathena = ဖြင့်။\n25742: sammati = အံ့နည်း။\n25743: sammati = ငြိမ်း၏။ ပ။ \n25745: [၃၄၈။]\n25746: vivādādhikaraṇaṃ = သည်။\n25747: anuvādādhikaraṇaṃ = သည်လည်း။\n25748: hoti = ဖြစ်အံ့လော။\n25749: āpattādhikaraṇaṃ = သည်။\n25750: hoti = ဖြစ်အံ့လော။\n25752: [page]\n25754: [page]\n25756: (text) ရဏာနံ၊ တို့၏။\n25757: mūlāni = မူလတို့သည်။\n25758: imāni tettiṃsa = ဤသုံးဆဲ့သုံး\n25760: [၃၄၄။]\n25761: vivādādhikaraṇaṃ = ဝိဝါဒါဓိကရုဏ\n25762: āpatti = အာပတ်လော။\n25763: anāpatti = အာပတ်မဟုတ်လေ\n25764: itiayaṃ = ဤသည်ကား။\n25765: pucchā = အမေးတည်း။\n25766: vivādādhikaraṇaṃ = သည်။\n25767: na āpatti = အာပတ်မဟုတ်။\n25768: itiayaṃ = ကား။\n25769: vissajjanā = အဖြေတည်း။\n25770: pana = အဘယ်သို့နည်း\n25771: vivādādhikaraṇapaccayā = ဝိဝါဒါဓိကရုဏ\n25772: āpattiṃ = သို့။\n25773: āpajjeyya = ရောက်ရာအံ့လေ\n25774: itiayaṃ = ကား။\n25775: pucchā = တည်း။\n25776: vivādādhikaraṇapaccayā = ကြောင့်။\n25777: āpattiṃ = သို့။\n25778: āma = \n25779: āpajjeyya = အေး ရောက်ရာ၏\n25780: itiayaṃ = ကား။\n25781: vissajjanā = တည်း။ ပ။\n25782: katisu = ကုန်သော။\n25783: ṭhānesu = ဌာနတို့၌။ ပ။\n25784: ekena = သော။\n25785: adhikaraṇena = ဖြင့်။\n25786: kiccādhikaraṇena = ဖြင့်။\n25787: tīsu = ကုန်သော။\n25788: ṭhānesu = တို့၌။\n25789: saṃghamajjhe = သံဃာ၏အလယ်၌။\n25790: gaṇamajjhe = ၌။\n25791: puggalassa = ၏။\n25792: santike = ၌။ ပ။\n25793: yā tā āpattiyo = အကြင်အာပတ္တိ\n25794: garukā = ဂရုကတို့တည်း\n25795: tā āpattiyo = ထိုအာပတ်တို့\n25796: yā sā āpatti = အကြင်အာပတ်သည\n25797: anavasesā = အနဝသေသတည်း။\n25798: sā āpatti = ထိုအာပတ်သည်။\n25799: katamena = အဘယ်မည်သော။\n25800: adhikaraṇena = ဖြင့်။\n25801: sammati = ငြိမ်းအံ့သနည\n25802: na sammati = မငြိမ်းသည်သာ\n25803: katamasmiṃ = အဘယ်မည်သော။\n25804: ṭhāne = ၌။\n25805: sammati = အံ့နည်း။\n25806: sammanti = ငြိမ်းကုန်၏။\n25807: katamena = သော။\n25808: samathena = ဖြင့်။\n25809: sammati = အံ့နည်း။\n25810: sammati = ငြိမ်း၏။ ပ။ \n25812: [၃၄၈။]\n25813: vivādādhikaraṇaṃ = သည်။\n25814: anuvādādhikaraṇaṃ = သည်လည်း။\n25815: hoti = ဖြစ်အံ့လော။\n25816: āpattādhikaraṇaṃ = သည်။\n25817: hoti = ဖြစ်အံ့လော။\n25819: [page]\n25821: [page]\n25823: (text) ရဏာနံ၊ တို့၏။\n25824: mūlāni = မူလတို့သည်။\n25825: imāni tettiṃsa = ဤသုံးဆဲ့သုံး\n25827: [၃၄၄။]\n25828: vivādādhikaraṇaṃ = ဝိဝါဒါဓိကရုဏ\n25829: āpatti = အာပတ်လော။\n25830: anāpatti = အာပတ်မဟုတ်လေ\n25831: itiayaṃ = ဤသည်ကား။\n25832: pucchā = အမေးတည်း။\n25833: vivādādhikaraṇaṃ = သည်။\n25834: na āpatti = အာပတ်မဟုတ်။\n25835: itiayaṃ = ကား။\n25836: vissajjanā = အဖြေတည်း။\n25837: pana = အဘယ်သို့နည်း\n25838: vivādādhikaraṇapaccayā = ဝိဝါဒါဓိကရုဏ\n25839: āpattiṃ = သို့။\n25840: āpajjeyya = ရောက်ရာအံ့လေ\n25841: itiayaṃ = ကား။\n25842: pucchā = တည်း။\n25843: vivādādhikaraṇapaccayā = ကြောင့်။\n25844: āpattiṃ = သို့။\n25845: āma = \n25846: āpajjeyya = အေး ရောက်ရာ၏\n25847: itiayaṃ = ကား။\n25848: vissajjanā = တည်း။ ပ။\n25849: katisu = ကုန်သော။\n25850: ṭhānesu = ဌာနတို့၌။ ပ။\n25851: ekena = သော။\n25852: adhikaraṇena = ဖြင့်။\n25853: kiccādhikaraṇena = ဖြင့်။\n25854: tīsu = ကုန်သော။\n25855: ṭhānesu = တို့၌။\n25856: saṃghamajjhe = သံဃာ၏အလယ်၌။\n25857: gaṇamajjhe = ၌။\n25858: puggalassa = ၏။\n25859: santike = ၌။ ပ။\n25860: yā tā āpattiyo = အကြင်အာပတ္တိ\n25861: garukā = ဂရုကတို့တည်း\n25862: tā āpattiyo = ထိုအာပတ်တို့\n25863: yā sā āpatti = အကြင်အာပတ်သည\n25864: anavasesā = အနဝသေသတည်း။\n25865: sā āpatti = ထိုအာပတ်သည်။\n25866: katamena = အဘယ်မည်သော။\n25867: adhikaraṇena = ဖြင့်။\n25868: sammati = ငြိမ်းအံ့သနည\n25869: na sammati = မငြိမ်းသည်သာ\n25870: katamasmiṃ = အဘယ်မည်သော။\n25871: ṭhāne = ၌။\n25872: sammati = အံ့နည်း။\n25873: sammanti = ငြိမ်းကုန်၏။\n25874: katamena = သော။\n25875: samathena = ဖြင့်။\n25876: sammati = အံ့နည်း။\n25877: sammati = ငြိမ်း၏။ ပ။ \n25879: [၃၄၈။]\n25880: vivādādhikaraṇaṃ = သည်။\n25881: anuvādādhikaraṇaṃ = သည်လည်း။\n25882: hoti = ဖြစ်အံ့လော။\n25883: āpattādhikaraṇaṃ = သည်။\n25884: hoti = ဖြစ်အံ့လော။\n25886: [page]\n25888: kiccādhikaraṇaṃ = သည်။\n25889: hoti = ဖြစ်၏။\n25890: vivādādhikaraṇaṃ = သည်။\n25891: anuvādādhikaraṇaṃ = သည်။\n25892: na hoti = မဖြစ်။ ပ။ အစ\n25893: vivādādhikaraṇapaccayā = ဝိဝါဒါဓိကရဏက\n25894: anuvādādhikaraṇaṃ = သည်။\n25895: hoti = ဖြစ်၏။ ပ။ (အ\n25896: pucchāvāra = \n25898: [၃၄၉။]\n25900: [၃၅၀။]\n25901: yattha = အကြင် အဓိကရဏ\n25902: sativinayo = ကို။\n25903: labhati = ရ၏။\n25904: tattha = ထိုအဓိကရုဏ်း\n25905: sativinayo = ကို။\n25906: labhati = ရအပ်သလော။။ (\n25907: yathā = အဘယ်သို့နည်း\n25908: (text) **သတ္တသမထနိဒါန**\n25910: [၃၅၂။]\n25911: sammukhāvinayo = သည်။\n25912: kiṃnidāno = အဘယ်နိဒါန်း \n25913: sammukhāvinayo = သည်။\n25914: nidānanidāno = သံဃသမ္မုခတာ \n25915: sattannaṃ = ကုန်သော။\n25916: samathānaṃ = တို့၏။\n25917: mūlāni = မူလတို့သည်။\n25918: kati = ဘယ်နှစ်ပါးတိ\n25919: samuṭṭhānā = သမုဋ္ဌာန်တို\n25920: kati = ဘယ်နှစ်ပါးတိ\n25922: [page]\n25924: [page]\n25926: kiccādhikaraṇaṃ = သည်။\n25927: hoti = ဖြစ်၏။\n25928: vivādādhikaraṇaṃ = သည်။\n25929: anuvādādhikaraṇaṃ = သည်။\n25930: na hoti = မဖြစ်။ ပ။ အစ\n25931: vivādādhikaraṇapaccayā = ဝိဝါဒါဓိကရဏက\n25932: anuvādādhikaraṇaṃ = သည်။\n25933: hoti = ဖြစ်၏။ ပ။ (အ\n25934: pucchāvāra = \n25936: [၃၄၉။]\n25938: [၃၅၀။]\n25939: yattha = အကြင် အဓိကရဏ\n25940: sativinayo = ကို။\n25941: labhati = ရ၏။\n25942: tattha = ထိုအဓိကရုဏ်း\n25943: sativinayo = ကို။\n25944: labhati = ရအပ်သလော။။ (\n25945: yathā = အဘယ်သို့နည်း\n25946: (text) **သတ္တသမထနိဒါန**\n25948: [၃၅၂။]\n25949: sammukhāvinayo = သည်။\n25950: kiṃnidāno = အဘယ်နိဒါန်း \n25951: sammukhāvinayo = သည်။\n25952: nidānanidāno = သံဃသမ္မုခတာ \n25953: sattannaṃ = ကုန်သော။\n25954: samathānaṃ = တို့၏။\n25955: mūlāni = မူလတို့သည်။\n25956: kati = ဘယ်နှစ်ပါးတိ\n25957: samuṭṭhānā = သမုဋ္ဌာန်တို\n25958: kati = ဘယ်နှစ်ပါးတိ\n25960: [page]\n25962: [page]\n25964: kiccādhikaraṇaṃ = သည်။\n25965: hoti = ဖြစ်၏။\n25966: vivādādhikaraṇaṃ = သည်။\n25967: anuvādādhikaraṇaṃ = သည်။\n25968: na hoti = မဖြစ်။ ပ။ အစ\n25969: vivādādhikaraṇapaccayā = ဝိဝါဒါဓိကရဏက\n25970: anuvādādhikaraṇaṃ = သည်။\n25971: hoti = ဖြစ်၏။ ပ။ (အ\n25972: pucchāvāra = \n25974: [၃၄၉။]\n25976: [၃၅၀။]\n25977: yattha = အကြင် အဓိကရဏ\n25978: sativinayo = ကို။\n25979: labhati = ရ၏။\n25980: tattha = ထိုအဓိကရုဏ်း\n25981: sativinayo = ကို။\n25982: labhati = ရအပ်သလော။။ (\n25983: yathā = အဘယ်သို့နည်း\n25984: (text) **သတ္တသမထနိဒါန**\n25986: [၃၅၂။]\n25987: sammukhāvinayo = သည်။\n25988: kiṃnidāno = အဘယ်နိဒါန်း \n25989: sammukhāvinayo = သည်။\n25990: nidānanidāno = သံဃသမ္မုခတာ \n25991: sattannaṃ = ကုန်သော။\n25992: samathānaṃ = တို့၏။\n25993: mūlāni = မူလတို့သည်။\n25994: kati = ဘယ်နှစ်ပါးတိ\n25995: samuṭṭhānā = သမုဋ္ဌာန်တို\n25996: kati = ဘယ်နှစ်ပါးတိ\n25998: [page]\n26000: [page]\n26002: kiccādhikaraṇaṃ = သည်။\n26003: hoti = ဖြစ်၏။\n26004: vivādādhikaraṇaṃ = သည်။\n26005: anuvādādhikaraṇaṃ = သည်။\n26006: na hoti = မဖြစ်။ ပ။ အစ\n26007: vivādādhikaraṇapaccayā = ဝိဝါဒါဓိကရဏက\n26008: anuvādādhikaraṇaṃ = သည်။\n26009: hoti = ဖြစ်၏။ ပ။ (အ\n26010: pucchāvāra = \n26012: [၃၄၉။]\n26014: [၃၅၀။]\n26015: yattha = အကြင် အဓိကရဏ\n26016: sativinayo = ကို။\n26017: labhati = ရ၏။\n26018: tattha = ထိုအဓိကရုဏ်း\n26019: sativinayo = ကို။\n26020: labhati = ရအပ်သလော။။ (\n26021: yathā = အဘယ်သို့နည်း\n26022: (text) **သတ္တသမထနိဒါန**\n26024: [၃၅၂။]\n26025: sammukhāvinayo = သည်။\n26026: kiṃnidāno = အဘယ်နိဒါန်း \n26027: sammukhāvinayo = သည်။\n26028: nidānanidāno = သံဃသမ္မုခတာ \n26029: sattannaṃ = ကုန်သော။\n26030: samathānaṃ = တို့၏။\n26031: mūlāni = မူလတို့သည်။\n26032: kati = ဘယ်နှစ်ပါးတိ\n26033: samuṭṭhānā = သမုဋ္ဌာန်တို\n26034: kati = ဘယ်နှစ်ပါးတိ\n26036: [page]\n26038: [page]\n26040: kiccādhikaraṇaṃ = သည်။\n26041: hoti = ဖြစ်၏။\n26042: vivādādhikaraṇaṃ = သည်။\n26043: anuvādādhikaraṇaṃ = သည်။\n26044: na hoti = မဖြစ်။ ပ။ အစ\n26045: vivādādhikaraṇapaccayā = ဝိဝါဒါဓိကရဏက\n26046: anuvādādhikaraṇaṃ = သည်။\n26047: hoti = ဖြစ်၏။ ပ။ (အ\n26048: pucchāvāra = \n26050: [၃၄၉။]\n26052: [၃၅၀။]\n26053: yattha = အကြင် အဓိကရဏ\n26054: sativinayo = ကို။\n26055: labhati = ရ၏။\n26056: tattha = ထိုအဓိကရုဏ်း\n26057: sativinayo = ကို။\n26058: labhati = ရအပ်သလော။။ (\n\nHints — automatic exact matches of rare Pāli words (usually right, occasionally wrong):\n(none)\n\nTask: for each sentence S1..S69 give the line number where its nissaya begins, as {\"s\": k, \"line\": L} for Sk (all n sentences, in order).\nRules:\n- A sentence owns the lines from its start up to the line before the next non-null start. Every line must belong to some sentence, so choose starts at the real boundaries.\n- A sentence starts at the heading or paragraph number `[...]` that introduces it, if there is one (e.g. `[၄။]` before \"4. Yaṃ tena ...\"); otherwise at the first line that glosses a word of it. Page markers `[page]` do not start a sentence.\n- Starts must strictly increase.\n- Line 25592 is where this block begins: it continues right after the previous block, so S1 normally starts there.\n- Use null for a sentence the nissaya does not gloss at all, or whose words are glossed inside a neighbouring sentence's lines so that no separate block exists.\n- \"next\": the first line after the end of S69's gloss, i.e. where the gloss of any later sentence begins (the lookahead sentences may themselves be skipped by the nissaya, e.g. abbreviated with `ပ`). If the lines run out before it, give null.\nReturn only the JSON; do not copy any text."
+}

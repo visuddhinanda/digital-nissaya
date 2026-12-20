@@ -1,0 +1,33 @@
+{
+ "base": "mula_bi_01",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "mula_bi_01_bhasatika",
+   "same": 0.0,
+   "anchors": 16
+  },
+  {
+   "label": "ထနောင်းဝန်း",
+   "sheet": "mula_bi_01_sheet062",
+   "same": 0.533,
+   "anchors": 180
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "different",
+    "reason": "Identical share is 0.00, and the glosses are independent. For example, X has ဥပေက္ခကော... ဖြစ်၍ where the candidate has long ṭīkā-style explanations, and the candidate's text is a different kind of commentary."
+   },
+   {
+    "label": "ထနောင်းဝန်း",
+    "verdict": "same",
+    "reason": "The identical share is 0.53 over 180 entries, which is within the same-edition range. Passages 3, 4 and 6 have near-identical wording, such as သောတာပတ္တိမဂ်...ပယ်အပ်သည်လည်းမဟုတ်သည်သာလျှင်တည်း and the မုဒိင်္ဂသဒ္ဒေါ series. The differences are scattered: ဖြင့် in place of သည်, completed endings, and spelling."
+   }
+  ],
+  "edition": "ထနောင်းဝန်း"
+ },
+ "cost": 0.0477454
+}

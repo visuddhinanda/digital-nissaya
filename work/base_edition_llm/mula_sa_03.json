@@ -1,0 +1,22 @@
+{
+ "base": "mula_sa_03",
+ "cands": [
+  {
+   "label": "သာသနာရေး",
+   "sheet": "mula_sa_03_sheet028",
+   "same": 0.177,
+   "anchors": 282
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "သာသနာရေး",
+    "verdict": "different",
+    "reason": "The identical-gloss share is 0.18, which is in the range of different editions. The Burmese wording is independent throughout. For example, X has ဆယ်ပါးကုန်သော where the candidate has ၁ဝပါးကုန်သော, and X has စွဲ၍ where the candidate has အမှီပြု၍. X has ကပ်ကုန်၏ where the candidate has ကပ်ရောက်ကုန်၏, and X has နှိပ်စက်အပ်ကုန်သည်ဖြစ်၍ where the candidate has ရှေးရှုဆောင်အပ်ကုန်သည်ဖြစ်၍. The candidate also adds long ṭīkā explanations that X lacks, and the word grouping differs."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.0266974
+}

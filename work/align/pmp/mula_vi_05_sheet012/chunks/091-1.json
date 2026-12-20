@@ -1,0 +1,138 @@
+{
+ "chunk": 91,
+ "sents": [
+  8069,
+  8097
+ ],
+ "lines": [
+  28293,
+  28905
+ ],
+ "final": false,
+ "try_": 1,
+ "model": "opus",
+ "answer": {
+  "starts": [
+   {
+    "s": 1,
+    "line": 28294
+   },
+   {
+    "s": 2,
+    "line": 28450
+   },
+   {
+    "s": 3,
+    "line": 28451
+   },
+   {
+    "s": 4,
+    "line": 28456
+   },
+   {
+    "s": 5,
+    "line": null
+   },
+   {
+    "s": 6,
+    "line": null
+   },
+   {
+    "s": 7,
+    "line": null
+   },
+   {
+    "s": 8,
+    "line": 28482
+   },
+   {
+    "s": 9,
+    "line": 28484
+   },
+   {
+    "s": 10,
+    "line": 28492
+   },
+   {
+    "s": 11,
+    "line": 28494
+   },
+   {
+    "s": 12,
+    "line": 28511
+   },
+   {
+    "s": 13,
+    "line": 28525
+   },
+   {
+    "s": 14,
+    "line": null
+   },
+   {
+    "s": 15,
+    "line": null
+   },
+   {
+    "s": 16,
+    "line": 28601
+   },
+   {
+    "s": 17,
+    "line": 28616
+   },
+   {
+    "s": 18,
+    "line": null
+   },
+   {
+    "s": 19,
+    "line": null
+   },
+   {
+    "s": 20,
+    "line": null
+   },
+   {
+    "s": 21,
+    "line": 28624
+   },
+   {
+    "s": 22,
+    "line": 28625
+   },
+   {
+    "s": 23,
+    "line": null
+   },
+   {
+    "s": 24,
+    "line": null
+   },
+   {
+    "s": 25,
+    "line": null
+   },
+   {
+    "s": 26,
+    "line": 28644
+   },
+   {
+    "s": 27,
+    "line": null
+   },
+   {
+    "s": 28,
+    "line": 28645
+   }
+  ],
+  "next": 28662
+ },
+ "error": "",
+ "agree": 0.851063829787234,
+ "cost": 0.1691532,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "prompt": "You align a Burmese nissaya with its Pāli source text.\n\nThe nissaya is a word-by-word gloss: each entry line is `pāli word(s) = Burmese gloss` (the Pāli is shown here romanized, the gloss truncated).\nIt follows the Pāli source in order, but inside a sentence it reorders words, it may add commentary lines `(text)`, headings and paragraph numbers `[...]`, page markers `[page]`, and it may skip or merge sentences.\n\nPāli sentences, in order:\nS1: 375. Katākataṃ jānitabban ti methunadhammo jānitabbo , methunadhammassa anulomaṃ jānitabbaṃ , methunadhammassa pubbabhāgo jānitabbo .\nS2: Methunadhammo jānitabboti dvayaṃdvayasamāpatti jānitabbā .\nS3: Methunadhammassa anulomaṃ jānitabban ti bhikkhu attano mukhena parassa aṅgajātaṃ gaṇhāti .\nS4: Methunadhammassa pubbabhāgo jānitabboti vaṇṇāvaṇṇo [ vaṇṇo avaṇṇo ( syā .)], kāyasaṃsaggo , duṭṭhullavācā , attakāmapāricariyā , vacanamanuppadānaṃ [ dhanamanuppadānaṃ ( ka .)].\nS5: 376. Kammaṃ jānitabban ti soḷasakammāni jānitabbāni – cattāri apalokanakammāni jānitabbāni , cattāri ñattikammāni jānitabbāni , cattāri ñattidutiyakammāni jānitabbāni , cattāri ñatticatutthakammāni jānitabbāni .\nS6: 377. Adhikaraṇaṃ jānitabban ti cattāri adhikaraṇāni jānitabbāni – vivādādhikaraṇaṃ jānitabbaṃ , anuvādādhikaraṇaṃ jānitabbaṃ , āpattādhikaraṇaṃ jānitabbaṃ , kiccādhikaraṇaṃ jānitabbaṃ .\nS7: 378. Samatho jānitabboti satta samathā jānitabbā – sammukhāvinayo jānitabbo , sativinayo jānitabbo , amūḷhavinayo jānitabbo , paṭiññātakaraṇaṃ jānitabbaṃ , yebhuyyasikā jānitabbā , tassapāpiyasikā jānitabbā , tiṇavatthārako jānitabbo .\nS8: 2. Agatiagantabbo\nS9: 379. Na chandāgati gantabbāti chandāgatiṃ gacchanto kathaṃ chandāgatiṃ gacchati ?\nS10: Idhekacco –\nS11: ‘‘ ayaṃ me upajjhāyo vā ācariyo vā saddhivihāriko vā antevāsiko vā samānupajjhāyako vā samānācariyako vā sandiṭṭho vā sambhatto vā ñātisālohito vā ’’ ti , tassānukampāya tassānurakkhāya adhammaṃ dhammoti dīpeti , dhammaṃ adhammoti dīpeti , avinayaṃ vinayoti dīpeti , vinayaṃ avinayoti dīpeti , abhāsitaṃ alapitaṃ tathāgatena bhāsitaṃ lapitaṃ tathāgatenāti dīpeti , bhāsitaṃ lapitaṃ tathāgatena abhāsitaṃ alapitaṃ tathāgatenāti dīpeti , anāciṇṇaṃ tathāgatena āciṇṇaṃ tathāgatenāti dīpeti , āciṇṇaṃ tathāgatena anāciṇṇaṃ tathāgatenāti dīpeti , apaññattaṃ tathāgatena paññattaṃ tathāgatenāti dīpeti , paññattaṃ tathāgatena apaññattaṃ tathāgatenāti dīpeti , anāpattiṃ āpattīti dīpeti , āpattiṃ anāpattīti dīpeti , lahukaṃ āpattiṃ garukā āpattīti dīpeti , garukaṃ āpattiṃ lahukā āpattīti dīpeti , sāvasesaṃ āpattiṃ anavasesā āpattīti dīpeti , anavasesaṃ āpattiṃ sāvasesā āpattīti dīpeti , duṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpeti , aduṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpeti .\nS12: Imehi aṭṭhārasahi vatthūhi chandāgatiṃ gacchanto bahujanāhitāya paṭipanno hoti bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṃ .\nS13: Imehi aṭṭhārasahi vatthūhi chandāgatiṃ gacchanto khataṃ upahataṃ attānaṃ pariharati , sāvajjo ca hoti sānuvajjo ca viññūnaṃ , bahuñca apuññaṃ pasavati .\nS14: Chandāgatiṃ gacchanto evaṃ chandāgatiṃ gacchati .\nS15: 380. Na dosāgati gantabbāti dosāgatiṃ gacchanto kathaṃ dosāgatiṃ gacchati ?\nS16: Idhekacco anatthaṃ me acarīti āghātaṃ bandhati , anatthaṃ me caratīti āghātaṃ bandhati , anatthaṃ me carissatīti āghātaṃ bandhati , piyassa me manāpassa anatthaṃ acari … anatthaṃ carati … anatthaṃ carissatīti āghātaṃ bandhati , appiyassa me amanāpassa atthaṃ acari … atthaṃ carati … atthaṃ carissatīti āghātaṃ bandhati .\nS17: Imehi navahi āghātavatthūhi āghāto paṭighāto kuddho kodhābhibhūto adhammaṃ dhammoti dīpeti , dhammaṃ adhammoti dīpeti … pe … duṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpeti , aduṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpeti .\nS18: Imehi aṭṭhārasahi vatthūhi dosāgatiṃ gacchanto bahujanāhitāya paṭipanno hoti bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṃ .\nS19: Imehi aṭṭhārasahi vatthūhi dosāgatiṃ gacchanto khataṃ upahataṃ attānaṃ pariharati , sāvajjo ca hoti sānuvajjo ca viññūnaṃ bahuñca apuññaṃ pasavati .\nS20: Dosāgatiṃ gacchanto evaṃ dosāgatiṃ gacchati .\nS21: 381. Na mohāgati gantabbāti mohāgatiṃ gacchanto kathaṃ mohāgatiṃ gacchati ?\nS22: Ratto rāgavasena gacchati , duṭṭho dosavasena gacchati , mūḷho mohavasena gacchati , parāmaṭṭho diṭṭhivasena gacchati , mūḷho saṃmūḷho mohābhibhūto adhammaṃ dhammoti dīpeti , dhammaṃ adhammoti dīpeti … pe … duṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpeti , aduṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpeti .\nS23: Imehi aṭṭhārasahi vatthūhi mohāgatiṃ gacchanto bahujanāhitāya paṭipanno hoti bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṃ .\nS24: Imehi aṭṭhārasahi vatthūhi mohāgatiṃ gacchanto khataṃ upahataṃ attānaṃ pariharati , sāvajjo ca hoti sānuvajjo ca viññūnaṃ , bahuñca apuññaṃ pasavati .\nS25: Mohāgatiṃ gacchanto evaṃ mohāgatiṃ gacchati .\nS26: 382. Na bhayāgati gantabbāti bhayāgatiṃ gacchanto kathaṃ bhayāgatiṃ gacchati ?\nS27: Idhekacco –\nS28: ‘‘ ayaṃ visamanissito vā gahananissito vā balavanissito vā kakkhaḷo pharuso jīvitantarāyaṃ vā brahmacariyantarāyaṃ vā karissatī ’’ ti , tassa bhayā bhīto adhammaṃ dhammoti dīpeti , dhammaṃ adhammoti dīpeti , avinayaṃ vinayoti dīpeti , vinayaṃ avinayoti dīpeti , abhāsitaṃ alapitaṃ tathāgatena bhāsitaṃ lapitaṃ tathāgatenāti dīpeti , bhāsitaṃ lapitaṃ tathāgatena abhāsitaṃ alapitaṃ tathāgatenāti dīpeti , anāciṇṇaṃ tathāgatena āciṇṇaṃ tathāgatenāti dīpeti , āciṇṇaṃ tathāgatena anāciṇṇaṃ tathāgatenāti dīpeti , apaññattaṃ tathāgatena paññattaṃ tathāgatenāti dīpeti , paññattaṃ tathāgatena apaññattaṃ tathāgatenāti dīpeti , anāpattiṃ āpattīti dīpeti , āpattiṃ anāpattīti dīpeti , lahukaṃ āpattiṃ garukā āpattīti dīpeti , garukaṃ āpattiṃ lahukā āpattīti dīpeti , sāvasesaṃ āpattiṃ anavasesā āpattīti dīpeti , anavasesaṃ āpattiṃ sāvasesā āpattīti dīpeti , duṭṭhullaṃ āpattiṃ aduṭṭhullā āpattīti dīpeti , aduṭṭhullaṃ āpattiṃ duṭṭhullā āpattīti dīpeti .\n\nLookahead (the sentence after the last one above; do not assign lines to it, only locate its start):\nL1: Imehi aṭṭhārasahi vatthūhi bhayāgatiṃ gacchanto bahujanāhitāya paṭipanno hoti bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṃ .\nL2: Imehi aṭṭhārasahi vatthūhi bhayāgatiṃ gacchanto khataṃ upahataṃ attānaṃ pariharati , sāvajjo ca hoti sānuvajjo ca viññūnaṃ , bahuñca apuññaṃ pasavati .\n\nNissaya lines (line numbers are file line numbers; blank lines omitted):\n28294: [၃၇၅။]\n28295: methunadhammassa = အား။\n28296: anulomaṃ = အလျော်ကို။\n28297: jānitabbaṃ = ၏။\n28298: methunadhammassa = ၏။\n28299: pubbabhāgo = ရှေ့အဖို့ကို\n28300: dvayaṃdvayasamāpatti = နှစ်ယောက်နှစ\n28301: aṅgajātaṃ = ကို။\n28302: gaṇhāti = ဆုပ်ကိုင်၏။ \n28304: [page]\n28306: [page]\n28308: (text) မရောက်သေးသော အဓိကရုဏ်းကို။\n28309: byāharitabbaṃ = မဆိုအပ်။\n28310: sampattaṃ = ရောက်သော အဓိ\n28311: dhammato = မှ။\n28312: vinayato = မှ။\n28313: parihāpetabbaṃ = မယုတ်စေအပ်။ \n28315: [၃၆၉။]\n28316: vatthu jānitabbanti = ဝတ္ထု ဇာနိတဗ\n28317: aṭṭhannaṃ = ကုန်သော။\n28318: pārājikānaṃ = တို့၏။\n28319: vatthuṃ = ကို။\n28320: jānitabbaṃ = ၏။ ပ။\n28322: [၃၇၃။]\n28323: ayaṃ saṃgho = သည်။\n28324: imaṃ adhikaraṇaṃ = ကို။\n28325: dhammena = ဖြင့်။\n28326: vinayena = ဖြင့်။\n28327: satthusāsanena = ဖြင့်။\n28328: vūpasametuṃ = ငြိမ်းစေခြင်\n28329: paṭibalo nu kho = စွမ်းနိုင်အံ\n28330: udāhu = သို့မဟုတ်။\n28331: no nu kho = မစွမ်းနိုင်အ\n28332: iti vā = ဤသို့။\n28333: saṃghaṃ = ကို။\n28334: ākārato = အားဖြင့်။\n28335: jānitabbo = ၏။ ပ။\n28336: kanti = အညှိနည်း။\n28337: ayaṃ āyasmā = ဤအရှင်သည်။\n28338: pañcasu = ကုန်သော။\n28339: dhammesu = တို့၌။\n28340: patiṭṭhāya = တည်၍။\n28341: paraṃ = သူတစ်ပါးကို။\n28342: codeti nu kho = စောဒနာသလော။\n28343: udāhu = သို့မဟုတ်။\n28344: no codeti nu kho = စောဒနာသည် မဟ\n28345: ayaṃ āyasmā = သည်။\n28346: sacce = ၌လည်းကောင်း။\n28347: akuppe ca = ၌လည်းကောင်း။\n28348: iti = သို့။\n28349: dvīsu = ကုန်သော။\n28350: dhammesu = တို့၌။\n28351: patiṭṭhito nu kho = တည်သလော။ ပ။\n28353: [၃၇၄။]\n28354: ayaṃ āyasmā = သည်။\n28355: vatthuto vatthuntaraṃ = တစ်ပါးသော ဝတ\n28356: saṅkamati nu kho = ကူးသန်းပြောင\n28357: udāhu = သို့မဟုတ်။\n28358: no saṅkamati nu kho = မကူးမသန်း မပ\n28359: avajānitvā = ငြင်းပယ်ပြီး\n28360: paṭijānāti nu kho = ဝန်ခံအံ့လော။\n28361: udāhu = သို့မဟုတ်။\n28362: no paṭijānāti nu kho = ဝန်မခံအံ့လော\n28363: paṭijānitvā = ဝန်ခံပြီး၍လည\n28364: añena vā añaṃ = အဖျင်းဖျင်းလ\n28365: paṭicarati nu kho = ဆိုအံ့လော။\n28366: udāhu = သို့မဟုတ်။\n28367: no paṭicarati nu kho = မဆိုအံ့လော။ \n28369: [၃၇၅။]\n28370: methunadhammassa = အား။\n28371: anulomaṃ = အလျော်ကို။\n28372: jānitabbaṃ = ၏။\n28373: methunadhammassa = ၏။\n28374: pubbabhāgo = ရှေ့အဖို့ကို\n28375: dvayaṃdvayasamāpatti = နှစ်ယောက်နှစ\n28376: aṅgajātaṃ = ကို။\n28377: gaṇhāti = ဆုပ်ကိုင်၏။ \n28379: [page]\n28381: [page]\n28383: (text) မရောက်သေးသော အဓိကရုဏ်းကို။\n28384: byāharitabbaṃ = မဆိုအပ်။\n28385: sampattaṃ = ရောက်သော အဓိ\n28386: dhammato = မှ။\n28387: vinayato = မှ။\n28388: parihāpetabbaṃ = မယုတ်စေအပ်။ \n28390: [၃၆၉။]\n28391: vatthu jānitabbanti = ဝတ္ထု ဇာနိတဗ\n28392: aṭṭhannaṃ = ကုန်သော။\n28393: pārājikānaṃ = တို့၏။\n28394: vatthuṃ = ကို။\n28395: jānitabbaṃ = ၏။ ပ။\n28397: [၃၇၃။]\n28398: ayaṃ saṃgho = သည်။\n28399: imaṃ adhikaraṇaṃ = ကို။\n28400: dhammena = ဖြင့်။\n28401: vinayena = ဖြင့်။\n28402: satthusāsanena = ဖြင့်။\n28403: vūpasametuṃ = ငြိမ်းစေခြင်\n28404: paṭibalo nu kho = စွမ်းနိုင်အံ\n28405: udāhu = သို့မဟုတ်။\n28406: no nu kho = မစွမ်းနိုင်အ\n28407: iti vā = ဤသို့။\n28408: saṃghaṃ = ကို။\n28409: ākārato = အားဖြင့်။\n28410: jānitabbo = ၏။ ပ။\n28411: kanti = အညှိနည်း။\n28412: ayaṃ āyasmā = ဤအရှင်သည်။\n28413: pañcasu = ကုန်သော။\n28414: dhammesu = တို့၌။\n28415: patiṭṭhāya = တည်၍။\n28416: paraṃ = သူတစ်ပါးကို။\n28417: codeti nu kho = စောဒနာသလော။\n28418: udāhu = သို့မဟုတ်။\n28419: no codeti nu kho = စောဒနာသည် မဟ\n28420: ayaṃ āyasmā = သည်။\n28421: sacce = ၌လည်းကောင်း။\n28422: akuppe ca = ၌လည်းကောင်း။\n28423: iti = သို့။\n28424: dvīsu = ကုန်သော။\n28425: dhammesu = တို့၌။\n28426: patiṭṭhito nu kho = တည်သလော။ ပ။\n28428: [၃၇၄။]\n28429: ayaṃ āyasmā = သည်။\n28430: vatthuto vatthuntaraṃ = တစ်ပါးသော ဝတ\n28431: saṅkamati nu kho = ကူးသန်းပြောင\n28432: udāhu = သို့မဟုတ်။\n28433: no saṅkamati nu kho = မကူးမသန်း မပ\n28434: avajānitvā = ငြင်းပယ်ပြီး\n28435: paṭijānāti nu kho = ဝန်ခံအံ့လော။\n28436: udāhu = သို့မဟုတ်။\n28437: no paṭijānāti nu kho = ဝန်မခံအံ့လော\n28438: paṭijānitvā = ဝန်ခံပြီး၍လည\n28439: añena vā añaṃ = အဖျင်းဖျင်းလ\n28440: paṭicarati nu kho = ဆိုအံ့လော။\n28441: udāhu = သို့မဟုတ်။\n28442: no paṭicarati nu kho = မဆိုအံ့လော။ \n28444: [၃၇၅။]\n28445: methunadhammassa = အား။\n28446: anulomaṃ = အလျော်ကို။\n28447: jānitabbaṃ = ၏။\n28448: methunadhammassa = ၏။\n28449: pubbabhāgo = ရှေ့အဖို့ကို\n28450: dvayaṃdvayasamāpatti = နှစ်ယောက်နှစ\n28451: aṅgajātaṃ = ကို။\n28452: gaṇhāti = ဆုပ်ကိုင်၏။ \n28454: [page]\n28456: (text) ပရိဝါပါဠိတော် နိဿယသစ် အဝဏ္ဏ၊ သ\n28457: vā = သုက္ကဝိဿဇ္ဇိ\n28458: vaṇṇa = နီလစသော အဆင်\n28459: avaṇṇa = အာရောဂျတ္တစသ\n28460: vā = နီလစသော များ\n28461: jānitabbo = ၏။\n28462: (vaṇṇaavaṇṇāti nīlāvaṇṇavasena sukkavissajjisikkhāpadaṃ vuttaṃ = အဋ္ဌကထာ။ ဝဏ္\n28463: vajira = \n28464: nīlādivaṇṇāvaṇṇa vasenāti nīlāvaṇṇavasena ārogyattā avaṇṇavasenaca = သာရတ္ထ။။\n28465: sukkavissajjisikkhāpadanti nīlādidasannaṃ sukkānaṃ mocanavasena vuttaṃ sukkavissajji sikkhāpadaṃ = တံဟိ တေလာ ပစ\n28466: kāyasaṃsagga = ကိုယ်လက်နှီး\n28467: vā = ကာယသံသဂ္ဂ သိ\n28468: jānitabbo = ၏။\n28469: duṭṭhullavācā = ရုန့်ရင်းသော\n28470: vā = ဒုဋ္ဌုလ္လဝါစ\n28471: jānitabbā = ၏။\n28472: attakāmapāricariyā = မိမိအကျိုး က\n28474: [၃၇၈။]\n28475: vā = အတ္တကာမပါရိစ\n28476: jānitabbā = ၏။\n28477: (kāyasaṃsaggādittayaṃ sarūpeneva vuttaṃ = အဋ္ဌကထာ)။။\n28478: dhanamanuppadānaṃ = ဥစ္စာပေးခြင်\n28479: vā = အောင်တမန်သံတ\n28480: vā = သဉ္စရိတ္တသိက\n28481: jānitabbaṃ = ၏။ ပ။\n28482: (text) **အဂတိအဂန္တဗ္ဗ**\n28484: [၃၇၉။]\n28485: na chandāgati gantabbanti ettha = န ဆန္ဒာဂတိ ဂ\n28486: chandāgatiṃ = သို့။\n28487: gacchanto = လိုက်သည်ရှိသ\n28488: vā = လိုက်သော သူသ\n28489: kathaṃ = အဘယ်သို့။\n28490: chandāgatiṃ = သို့။\n28491: gacchati = နည်း။\n28492: idha = ဤသာသနာတော်၌။\n28493: ekacco = အချို့သော သူ\n28494: ayaṃ = အဂတိအဂန္တဗ္ဗ\n28495: upajjhāyo = တည်း။\n28496: iti = ဤသို့လည်းကော\n28497: sandiṭṭho = ခန့်သင့်ကြို\n28498: iti vā = ကောင်း။\n28499: sambhatto = အတူတကွ စားသေ\n28500: iti vā = ကောင်း။\n28501: ñātisālohito = မိဆွေအမျိုးတ\n28502: vā = ဆွေမျိုးသားခ\n28503: iti vā = ကောင်း။\n28504: tassa = ထိုသူအား။\n28505: anukampāya = အစဉ်သနားသဖြင\n28506: vā = သနားခြင်းကြေ\n28507: tassa = ထိုသူအား။\n28508: vā = ထိုသူကို။\n28509: tassānurakkhāya = စောင့်ရှောက်\n28510: adhammaṃ = ကို။ ပ။\n28511: aṭṭhārasahi = ကုန်သော။\n28512: imehi vatthūhi = တို့ဖြင့်။\n28513: chandāgatiṃ = သို့။\n28514: gacchanto = လိုက်သောသူသည\n28515: bahujanāhitāya = လူအများ၏ စီး\n28516: bahujanāsukhāya = လူများစွာ၏ မ\n28517: bahuno = များစွာသော။\n28518: janassa = ၏။\n28519: anatthāya = အကျိုးမဲ့ကို\n28520: devamanussānaṃ = လူနတ်တို့၏။\n28521: ahitāya = စီးပွားမဲ့ကိ\n28522: dukkhāya = ဆင်းရဲကို ပြ\n28523: paṭipanno = ကျင့်သည်။\n28524: hoti = ၏။ ပ။\n28525: khataṃ = မိမိသည်ပင် မ\n28526: upahataṃ = ဖျက်ဆီးအပ်သေ\n28527: vā = သဒ္ဓါစသော ဣန\n28528: attānaṃ = ကို။\n28529: pariharati = ဆောင်၏။\n28530: sāvajjo ca = အာပတ်တည်းဟူသ\n28531: hoti = ဖြစ်၏။\n28532: viñūnaṃ = ပညာရှိတို့၏။\n28533: sānuvajjo ca = ကဲ့ရဲ့ခြင်းန\n28534: hoti = ၏။\n28535: bahuṃ = များစွာသော။\n28536: apuñañca = မကောင်းမှုသည\n28537: pasavati = ပွား၏။ ပ။\n28539: [၃၈၀။]\n28540: me = ၏။\n28541: anatthaṃ = အကျိုးမဲ့ စီ\n28542: acari = ကျင့်ဘူးပြီ။\n28543: iti = ဤသို့။\n28544: āghātaṃ = ရန်ငြိုးကို။\n28545: bandhati = ဖွဲ့၏။ ပ။\n28546: carati = ကျင့်၏။ ပ။\n28547: carissati = ကျင့်လတ္တံ့။\n28548: me = ၏။\n28549: piyassa = ချစ်သောသူ၏။\n28550: manāpassa = နှစ်သက်သောသူ\n28551: me = ၏။\n28552: appiyassa = မချစ်သောသူ၏။\n28553: atthaṃ = အကျိုးစီးပွာ\n28554: navahi = ကုန်သော။\n28555: imehi āghātavatthūhi = အာဃာတဝတ္ထုတိ\n28556: āghāto = အဂတိအဂန္တဗ္ဗ\n28557: upajjhāyo = တည်း။\n28558: iti = ဤသို့လည်းကော\n28559: sandiṭṭho = ခန့်သင့်ကြို\n28560: iti vā = ကောင်း။\n28561: sambhatto = အတူတကွ စားသေ\n28562: iti vā = ကောင်း။\n28563: ñātisālohito = မိဆွေအမျိုးတ\n28564: vā = ဆွေမျိုးသားခ\n28565: iti vā = ကောင်း။\n28566: tassa = ထိုသူအား။\n28567: anukampāya = အစဉ်သနားသဖြင\n28568: vā = သနားခြင်းကြေ\n28569: tassa = ထိုသူအား။\n28570: vā = ထိုသူကို။\n28571: tassānurakkhāya = စောင့်ရှောက်\n28572: adhammaṃ = ကို။ ပ။\n28573: aṭṭhārasahi = ကုန်သော။\n28574: imehi vatthūhi = တို့ဖြင့်။\n28575: chandāgatiṃ = သို့။\n28576: gacchanto = လိုက်သောသူသည\n28577: bahujanāhitāya = လူအများ၏ စီး\n28578: bahujanāsukhāya = လူများစွာ၏ မ\n28579: bahuno = များစွာသော။\n28580: janassa = ၏။\n28581: anatthāya = အကျိုးမဲ့ကို\n28582: devamanussānaṃ = လူနတ်တို့၏။\n28583: ahitāya = စီးပွားမဲ့ကိ\n28584: dukkhāya = ဆင်းရဲကို ပြ\n28585: paṭipanno = ကျင့်သည်။\n28586: hoti = ၏။ ပ။\n28587: khataṃ = မိမိသည်ပင် မ\n28588: upahataṃ = ဖျက်ဆီးအပ်သေ\n28589: vā = သဒ္ဓါစသော ဣန\n28590: attānaṃ = ကို။\n28591: pariharati = ဆောင်၏။\n28592: sāvajjo ca = အာပတ်တည်းဟူသ\n28593: hoti = ဖြစ်၏။\n28594: viñūnaṃ = ပညာရှိတို့၏။\n28595: sānuvajjo ca = ကဲ့ရဲ့ခြင်းန\n28596: hoti = ၏။\n28597: bahuṃ = များစွာသော။\n28598: apuñañca = မကောင်းမှုသည\n28599: pasavati = ပွား၏။ ပ။\n28601: [၃၈၀။]\n28602: me = ၏။\n28603: anatthaṃ = အကျိုးမဲ့ စီ\n28604: acari = ကျင့်ဘူးပြီ။\n28605: iti = ဤသို့။\n28606: āghātaṃ = ရန်ငြိုးကို။\n28607: bandhati = ဖွဲ့၏။ ပ။\n28608: carati = ကျင့်၏။ ပ။\n28609: carissati = ကျင့်လတ္တံ့။\n28610: me = ၏။\n28611: piyassa = ချစ်သောသူ၏။\n28612: manāpassa = နှစ်သက်သောသူ\n28613: me = ၏။\n28614: appiyassa = မချစ်သောသူ၏။\n28615: atthaṃ = အကျိုးစီးပွာ\n28616: navahi = ကုန်သော။\n28617: imehi āghātavatthūhi = အာဃာတဝတ္ထုတိ\n28618: āghāto = ပရိဝါပါဠိတော\n28619: paṭighāto = ရန်ငြိုးဖွဲ့\n28620: kuddho = ပြင်းစွာအမျက\n28621: kodhābhibhūto = ပြင်းစွာအမျက\n28622: adhammaṃ = ကို။ ပ။\n28624: [၃၈၁။]\n28625: ratto = တပ်သည်ဖြစ်၍။\n28626: vā = တပ်သောသူသည်။\n28627: rāgavasena = ရာဂ၏အစွမ်းဖြ\n28628: gacchati = \n28629: akammaṃ karoti = မပြုအပ်သည်ကိ\n28630: duṭṭho = ပြစ်မှားဖျက်\n28631: vā = သည်။ ပ။\n28632: mūḷho = တွေဝေမိန်းမေ\n28633: vā = သည်။\n28634: parāmaṭṭho = မှားသောအားဖြ\n28635: vā = သည်။\n28636: mūḷho = တွေဝေမိန်းမေ\n28637: vā = သည်။\n28638: saṃmūḷho = ပြင်းစွာတွေဝ\n28639: vā = သည်။\n28640: mohābhibhūto = မောဟနှိပ်စက်\n28641: vā = သည်။\n28642: adhammaṃ = ကို။ ပ။\n28644: [၃၈၂။]\n28645: ayaṃ = ဤသူသည်။\n28646: visamanissito = ခနော်ခရွတ် မ\n28647: iti vā = ကောင်း။\n28648: gahaṇanissito = မိစ္ဆာဒိဋ္ဌိ\n28649: iti vā = ကောင်း။\n28650: balavanissito = အားရှိထင်ရှာ\n28651: iti vā = ကောင်း။\n28652: kakkhaḷo = ခက်ထန်၏။\n28653: pharuso = ဆတ်ဆတ်ကြမ်းက\n28654: jīvitantarāyaṃ vā = အသက်၏ အန္တရာ\n28655: brahmacariyantarāyaṃ vā = သာသနာတော်၏ အ\n28656: karissati = ပြုလတ္တံ့။\n28657: iti vā = ကောင်း။\n28658: tassa = ထိုသူမှ။\n28659: bhayā = ကြောက်သဖြင့်\n28660: bhīto = ကြောက်ရကား။\n28661: adhammaṃ = ကို။ ပ။\n28662: yo = အကြင်သူသည်။\n28663: chandā-chandena = ချစ်သဖြင့်လည\n28664: dosā-dosena = လည်းကောင်း။\n28665: bhayā-bhayena = လည်းကောင်း။\n28666: mohā-mohena = လည်းကောင်း။\n28667: dhammaṃ = ကို။\n28668: ativattati = လွန်၍ကျင့်၏။\n28670: [page]\n28672: [page]\n28674: (text) ပရိဝါပါဠိတော် နိဿယသစ် အာဃာတိတေ\n28675: paṭighāto = ရန်ငြိုးဖွဲ့\n28676: kuddho = ပြင်းစွာအမျက\n28677: kodhābhibhūto = ပြင်းစွာအမျက\n28678: adhammaṃ = ကို။ ပ။\n28680: [၃၈၁။]\n28681: ratto = တပ်သည်ဖြစ်၍။\n28682: vā = တပ်သောသူသည်။\n28683: rāgavasena = ရာဂ၏အစွမ်းဖြ\n28684: gacchati = \n28685: akammaṃ karoti = မပြုအပ်သည်ကိ\n28686: duṭṭho = ပြစ်မှားဖျက်\n28687: vā = သည်။ ပ။\n28688: mūḷho = တွေဝေမိန်းမေ\n28689: vā = သည်။\n28690: parāmaṭṭho = မှားသောအားဖြ\n28691: vā = သည်။\n28692: mūḷho = တွေဝေမိန်းမေ\n28693: vā = သည်။\n28694: saṃmūḷho = ပြင်းစွာတွေဝ\n28695: vā = သည်။\n28696: mohābhibhūto = မောဟနှိပ်စက်\n28697: vā = သည်။\n28698: adhammaṃ = ကို။ ပ။\n28700: [၃၈၂။]\n28701: ayaṃ = ဤသူသည်။\n28702: visamanissito = ခနော်ခရွတ် မ\n28703: iti vā = ကောင်း။\n28704: gahaṇanissito = မိစ္ဆာဒိဋ္ဌိ\n28705: iti vā = ကောင်း။\n28706: balavanissito = အားရှိထင်ရှာ\n28707: iti vā = ကောင်း။\n28708: kakkhaḷo = ခက်ထန်၏။\n28709: pharuso = ဆတ်ဆတ်ကြမ်းက\n28710: jīvitantarāyaṃ vā = အသက်၏ အန္တရာ\n28711: brahmacariyantarāyaṃ vā = သာသနာတော်၏ အ\n28712: karissati = ပြုလတ္တံ့။\n28713: iti vā = ကောင်း။\n28714: tassa = ထိုသူမှ။\n28715: bhayā = ကြောက်သဖြင့်\n28716: bhīto = ကြောက်ရကား။\n28717: adhammaṃ = ကို။ ပ။\n28718: yo = အကြင်သူသည်။\n28719: chandā-chandena = ချစ်သဖြင့်လည\n28720: dosā-dosena = လည်းကောင်း။\n28721: bhayā-bhayena = လည်းကောင်း။\n28722: mohā-mohena = လည်းကောင်း။\n28723: dhammaṃ = ကို။\n28724: ativattati = လွန်၍ကျင့်၏။\n28726: [page]\n28728: ) khraṅးsañ candimā = လသည်။\n28729: kāḷapakkheva = လဆုတ်ပက္ခ၌။\n28730: nihīyati viya = တနေ့တခြားတို\n28731: nihīyati = ဆုတ်ယုတ်၏။\n28732: iti = ကဏပက္ခ အပြီး\n28733: (text) **အဂတိအဂမနံ**\n28735: [၃၈၃။]\n28737: [၃၈၆။]\n28738: kathaṃ = ။\n28739: chandāgatiṃ = ။\n28740: nagacchati = နည်း။\n28741: adhammaṃ = ကို။\n28742: adhammoti = ဟူ၍။\n28743: dīpeti = ပြသည်ရှိသော်\n28744: chandāgatiṃ = ညှိ။\n28745: nagacchati = လိုက်။ ပ။\n28746: evaṃ = ဤသို့။\n28747: chandāgatiṃ = ညို။\n28748: nagacchati = လိုက်။ ပ။\n28749: yo = အကြင်သူသည်။\n28750: chandā-chandena = ကြော။ ပ။\n28751: dhammaṃ = ကို။\n28752: nātivattati = လွန်၍မကျင့်။\n28753: tassa = ထိုသူ၏။\n28754: yaso = သည်။\n28755: candimā = သည်။\n28756: sukkapakkha = လဆန်းပက္ခ၌။\n28757: āpūrativa = တနေ့ တခြား တ\n28758: āpūrati = ပြည့်၏။\n28759: iti = သုက္ကပက္ခ ဤအ\n28761: [၃၈၇။]\n28762: kathaṃ = ညှိ။ **သညာပန\n28763: ṭhāne = ၌။\n28764: sañāpeti = နည်း။\n28766: [၃၉၀။]\n28767: adhammaṃ = ကို။\n28768: dhammoti = ဟူ၍။\n28769: dīpeti = သည်။ ပ။\n28770: (text) **ပရပက္ခာဒိအဝဇာနနံ**\n28772: [၃၉၁။]\n28773: idha = ၌။ **ဧကော** \n28774: yo bhikkhu = သည်။\n28775: pakkhaṃ = ပရိသတ်ကိုလည်\n28776: laddhapakkho = ရအပ်သော ပရိသ\n28777: vā = ရအပ်သော အပင်\n28778: laddhaparivāro = ရအပ်သောအခြံအ\n28779: hoti = ဖြစ်၏။\n28780: so bhikkhu = ထိုရဟန်းသည် \n28781: aladdhapakkho = မရအပ်သော ပရိ\n28782: vā = မရအပ်သောအပင်\n28783: aladdhaparivāro = မရအပ်သော် အခ\n28784: na = မရ။\n28786: [page]\n28788: [page]\n28790: ) khraṅးsañ candimā = လသည်။\n28791: kāḷapakkheva = လဆုတ်ပက္ခ၌။\n28792: nihīyati viya = တနေ့တခြားတို\n28793: nihīyati = ဆုတ်ယုတ်၏။\n28794: iti = ကဏပက္ခ အပြီး\n28795: (text) **အဂတိအဂမနံ**\n28797: [၃၈၃။]\n28799: [၃၈၆။]\n28800: kathaṃ = ။\n28801: chandāgatiṃ = ။\n28802: nagacchati = နည်း။\n28803: adhammaṃ = ကို။\n28804: adhammoti = ဟူ၍။\n28805: dīpeti = ပြသည်ရှိသော်\n28806: chandāgatiṃ = ညှိ။\n28807: nagacchati = လိုက်။ ပ။\n28808: evaṃ = ဤသို့။\n28809: chandāgatiṃ = ညို။\n28810: nagacchati = လိုက်။ ပ။\n28811: yo = အကြင်သူသည်။\n28812: chandā-chandena = ကြော။ ပ။\n28813: dhammaṃ = ကို။\n28814: nātivattati = လွန်၍မကျင့်။\n28815: tassa = ထိုသူ၏။\n28816: yaso = သည်။\n28817: candimā = သည်။\n28818: sukkapakkha = လဆန်းပက္ခ၌။\n28819: āpūrativa = တနေ့ တခြား တ\n28820: āpūrati = ပြည့်၏။\n28821: iti = သုက္ကပက္ခ ဤအ\n28823: [၃၈၇။]\n28824: kathaṃ = ညှိ။ **သညာပန\n28825: ṭhāne = ၌။\n28826: sañāpeti = နည်း။\n28828: [၃၉၀။]\n28829: adhammaṃ = ကို။\n28830: dhammoti = ဟူ၍။\n28831: dīpeti = သည်။ ပ။\n28832: (text) **ပရပက္ခာဒိအဝဇာနနံ**\n28834: [၃၉၁။]\n28835: idha = ၌။ **ဧကော** \n28836: yo bhikkhu = သည်။\n28837: pakkhaṃ = ပရိသတ်ကိုလည်\n28838: laddhapakkho = ရအပ်သော ပရိသ\n28839: vā = ရအပ်သော အပင်\n28840: laddhaparivāro = ရအပ်သောအခြံအ\n28841: hoti = ဖြစ်၏။\n28842: so bhikkhu = ထိုရဟန်းသည် \n28843: aladdhapakkho = မရအပ်သော ပရိ\n28844: vā = မရအပ်သောအပင်\n28845: aladdhaparivāro = မရအပ်သော် အခ\n28846: na = မရ။\n28848: [page]\n28850: [page]\n28852: ) khraṅးsañ candimā = လသည်။\n28853: kāḷapakkheva = လဆုတ်ပက္ခ၌။\n28854: nihīyati viya = တနေ့တခြားတို\n28855: nihīyati = ဆုတ်ယုတ်၏။\n28856: iti = ကဏပက္ခ အပြီး\n28857: (text) **အဂတိအဂမနံ**\n28859: [၃၈၃။]\n28861: [၃၈၆။]\n28862: kathaṃ = ။\n28863: chandāgatiṃ = ။\n28864: nagacchati = နည်း။\n28865: adhammaṃ = ကို။\n28866: adhammoti = ဟူ၍။\n28867: dīpeti = ပြသည်ရှိသော်\n28868: chandāgatiṃ = ညှိ။\n28869: nagacchati = လိုက်။ ပ။\n28870: evaṃ = ဤသို့။\n28871: chandāgatiṃ = ညို။\n28872: nagacchati = လိုက်။ ပ။\n28873: yo = အကြင်သူသည်။\n28874: chandā-chandena = ကြော။ ပ။\n28875: dhammaṃ = ကို။\n28876: nātivattati = လွန်၍မကျင့်။\n28877: tassa = ထိုသူ၏။\n28878: yaso = သည်။\n28879: candimā = သည်။\n28880: sukkapakkha = လဆန်းပက္ခ၌။\n28881: āpūrativa = တနေ့ တခြား တ\n28882: āpūrati = ပြည့်၏။\n28883: iti = သုက္ကပက္ခ ဤအ\n28885: [၃၈၇။]\n28886: kathaṃ = ညှိ။ **သညာပန\n28887: ṭhāne = ၌။\n28888: sañāpeti = နည်း။\n28890: [၃၉၀။]\n28891: adhammaṃ = ကို။\n28892: dhammoti = ဟူ၍။\n28893: dīpeti = သည်။ ပ။\n28894: (text) **ပရပက္ခာဒိအဝဇာနနံ**\n28896: [၃၉၁။]\n28897: idha = ၌။ **ဧကော** \n28898: yo bhikkhu = သည်။\n28899: pakkhaṃ = ပရိသတ်ကိုလည်\n28900: laddhapakkho = ရအပ်သော ပရိသ\n28901: vā = ရအပ်သော အပင်\n28902: laddhaparivāro = ရအပ်သောအခြံအ\n28903: hoti = ဖြစ်၏။\n28904: so bhikkhu = ထိုရဟန်းသည် \n28905: aladdhapakkho = မရအပ်သော ပရိ\n28906: vā = မရအပ်သောအပင်\n\nHints — automatic exact matches of rare Pāli words (usually right, occasionally wrong):\nline 28296 ↔ S1\nline 28371 ↔ S1\nline 28446 ↔ S1\nline 28450 ↔ S2\nline 28469 ↔ S4\nline 28478 ↔ S4\nline 28497 ↔ S11\nline 28499 ↔ S11\nline 28501 ↔ S11\nline 28509 ↔ S11\nline 28541 ↔ S16\nline 28542 ↔ S16\nline 28544 ↔ S16\nline 28545 ↔ S16\nline 28549 ↔ S16\nline 28550 ↔ S16\nline 28552 ↔ S16\nline 28603 ↔ S16\nline 28604 ↔ S16\nline 28606 ↔ S16\nline 28607 ↔ S16\nline 28611 ↔ S16\nline 28612 ↔ S16\nline 28614 ↔ S16\nline 28617 ↔ S17\nline 28618 ↔ S17\nline 28619 ↔ S17\nline 28627 ↔ S22\nline 28634 ↔ S22\nline 28640 ↔ S22\nline 28646 ↔ S28\nline 28648 ↔ S28\nline 28650 ↔ S28\nline 28652 ↔ S28\nline 28653 ↔ S28\nline 28654 ↔ S28\nline 28655 ↔ S28\nline 28660 ↔ S28\nline 28702 ↔ S28\nline 28704 ↔ S28\nline 28706 ↔ S28\nline 28708 ↔ S28\nline 28709 ↔ S28\nline 28710 ↔ S28\nline 28711 ↔ S28\nline 28716 ↔ S28\nline 28724 ↔ a later sentence (after the lookahead)\n\nTask: for each sentence S1..S28 give the line number where its nissaya begins, as {\"s\": k, \"line\": L} for Sk (all n sentences, in order).\nRules:\n- A sentence owns the lines from its start up to the line before the next non-null start. Every line must belong to some sentence, so choose starts at the real boundaries.\n- A sentence starts at the heading or paragraph number `[...]` that introduces it, if there is one (e.g. `[၄။]` before \"4. Yaṃ tena ...\"); otherwise at the first line that glosses a word of it. Page markers `[page]` do not start a sentence.\n- Starts must strictly increase.\n- Line 28294 is where this block begins: it continues right after the previous block, so S1 normally starts there.\n- Use null for a sentence the nissaya does not gloss at all, or whose words are glossed inside a neighbouring sentence's lines so that no separate block exists.\n- \"next\": the first line after the end of S28's gloss, i.e. where the gloss of any later sentence begins (the lookahead sentences may themselves be skipped by the nissaya, e.g. abbreviated with `ပ`). If the lines run out before it, give null.\nReturn only the JSON; do not copy any text."
+}

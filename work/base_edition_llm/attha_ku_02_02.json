@@ -1,0 +1,22 @@
+{
+ "base": "attha_ku_02_02",
+ "cands": [
+  {
+   "label": "ပြာသာဒ်",
+   "sheet": "attha_ku_02_02_sheet135",
+   "same": 0.097,
+   "anchors": 4022
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ပြာသာဒ်",
+    "verdict": "different",
+    "reason": "Identical-gloss share is only 0.10, and the Burmese wording is independent throughout. X gives terse glosses such as ခင်း၍, ကို and သော, while the candidate gives full phrases such as မြေကို and ဥသဘနှစ်ဆယ်အတိုင်းအရှည်ရှိသောအရပ်၌. The two also differ in word grouping and in added explanations."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.0216454
+}

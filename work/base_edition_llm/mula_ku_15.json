@@ -1,0 +1,22 @@
+{
+ "base": "mula_ku_15",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_15_sheet053",
+   "same": 0.435,
+   "anchors": 1398
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The share of 0.43 is within the same-edition range. Many entries are identical or nearly so (ဖလာနိ, ဓာရယန္တီ, မဇ္ဈေ, ကာလေန, ယာစေယျ, တတ္ထတတ္ထ, ယထာရဟံ, စရိတဗ္ဗာ). The long gloss in passage 4 matches apart from ဖြစ်စေအပ်, and passage 6 follows the same wording and grouping. The other differences look like scattered editorial revisions: fuller forms (နစဂစ္ဆေ → မဆည်းကပ်ရာ, ဟောဟိ endings) and Pāli spelling variants (ကိမိယော and ကိမယော, သိဟဒေဝ and သဟဒေဝ)."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0252334
+}

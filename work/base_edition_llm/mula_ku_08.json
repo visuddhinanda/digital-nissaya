@@ -1,0 +1,22 @@
+{
+ "base": "mula_ku_08",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_08_sheet043",
+   "same": 0.366,
+   "anchors": 1806
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "different",
+    "reason": "The Burmese is worded independently throughout. Passage 1 has X 'ဆောင်အပ်သည်တာဝန်ကိုဆောင်လျက်တွန့်တိုသောစိတ်မရှိသည်' against 'စိတ်မတွန့်ဆုတ်သည်', and X has 'လာဘ်ပူဇော်သကာ' against 'ယဇ်ပူဇော်သက္ကာရ'. The explanations differ in length and wording, and the Pāli readings and word grouping also differ, for example 'မေမမ' against 'မေ' and 'ဝေဇ္ဇေန' appearing only in the candidate. The 0.37 share is borderline, but these passages show independent glossing rather than scattered revisions."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.0233594
+}

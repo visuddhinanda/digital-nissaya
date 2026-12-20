@@ -1,0 +1,22 @@
+{
+ "base": "mula_sa_01",
+ "cands": [
+  {
+   "label": "သာသနာရေး",
+   "sheet": "mula_sa_01_sheet026",
+   "same": 0.25,
+   "anchors": 656
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "သာသနာရေး",
+    "verdict": "different",
+    "reason": "Share is 0.25, and the wording is independent. X has လည်းကောင်း where the candidate has ၎င်း (ဓညံ, ဓနံ, ရဇတံ). X says ကပ်လေပြီး၍ and မြင်သည်သာလျှင်တည်း where the candidate says ချဉ်းကပ်တော်မူ၏ and မြင်တော်မူပြီ. The word grouping and added explanations also differ, and the passages align loosely."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.0210234
+}

@@ -1,0 +1,22 @@
+{
+ "base": "mula_ku_21",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_21_sheet061",
+   "same": 0.718,
+   "anchors": 3314
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The Burmese glosses are nearly identical in almost every aligned entry, for example ဗျာပါဒေသုစ, ဆဘဝါ and အာရဘာမိ. The differences are small scattered revisions and typos: သစ်တုန်း/သစ်တုံး, မီစု/မီးစု, အလေစု/လေစု, ယတော/သတော, and ရောကုန်/ရောက်ကုန်. The share of 0.72 fits this."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0209194
+}

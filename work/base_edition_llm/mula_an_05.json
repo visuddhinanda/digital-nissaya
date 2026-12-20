@@ -1,0 +1,33 @@
+{
+ "base": "mula_an_05",
+ "cands": [
+  {
+   "label": "ဦးပညိဿရ",
+   "sheet": "mula_an_05_sheet033",
+   "same": 0.115,
+   "anchors": 785
+  },
+  {
+   "label": "ဗားကရာ",
+   "sheet": "mula_an_05_sheet517",
+   "same": 0.443,
+   "anchors": 174
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဦးပညိဿရ",
+    "verdict": "different",
+    "reason": "Share is 0.12, and the wording is independent: X has 'ပြတော်မူ၏' and 'ထိုလိစ္ဆဝီမင်းသားတို့သည်', while this edition has 'သုတ်သင်၏', 'အဘိဇ္ဇာရှိသော' and long added explanations. Word grouping also differs."
+   },
+   {
+    "label": "ဗားကရာ",
+    "verdict": "same",
+    "reason": "Share is 0.44, within the same-edition range. Passage 6 is nearly identical (e.g. 'ဆည်းကပ်ကုန်၏', 'မြတ်စွာဘုရား၌', 'တည်ကုန်၏'). Passages 2 and 3 show the same long glosses with only small variants such as 'ယုတ်သည်' vs 'ယုတ်လျော့သည်' and spelling differences. The remaining differences look like scattered revisions."
+   }
+  ],
+  "edition": "ဗားကရာ"
+ },
+ "cost": 0.0383574
+}

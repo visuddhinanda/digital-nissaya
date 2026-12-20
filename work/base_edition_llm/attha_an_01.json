@@ -1,0 +1,22 @@
+{
+ "base": "attha_an_01",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_an_01_sheet127",
+   "same": 0.789,
+   "anchors": 4012
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The two texts have the same glossing, with a 0.79 identical share. The differences in the passages are scattered small revisions: တန်ဆာ/တန်စာ, တုပ်/ထုပ်, ကို/မှ, and spelling variants like ဇမ္ဗူဒိတ်/ဇမ္ဗူဒိပ်. Passage 4 differs in grouping, but the wording is the same."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0228174
+}

@@ -1,0 +1,22 @@
+{
+ "base": "attha_ku_20",
+ "cands": [
+  {
+   "label": "ချောင်းကောက်",
+   "sheet": "attha_ku_20_sheet167",
+   "same": 0.785,
+   "anchors": 4565
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ချောင်းကောက်",
+    "verdict": "same",
+    "reason": "The 0.79 identical share is in the same-edition range. Most glosses match exactly (ကမ္ပတိ, ကောဋိသတသဟဿစက္ကဝါဠံ, ဥဘောအန္တေ, passage 6 throughout). X differs mainly by completing abbreviated glosses (ဖြစ်ရာ၏, ၏→မြတ်စွာဘုရား၏), and by minor wording changes (အကြင် vs အယင်း). These are scattered editorial revisions, not independent glossing."
+   }
+  ],
+  "edition": "ချောင်းကောက်"
+ },
+ "cost": 0.023727400000000003
+}

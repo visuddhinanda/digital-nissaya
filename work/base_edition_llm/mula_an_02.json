@@ -1,0 +1,33 @@
+{
+ "base": "mula_an_02",
+ "cands": [
+  {
+   "label": "ဦးပညိဿရ",
+   "sheet": "mula_an_02_sheet031",
+   "same": 0.079,
+   "anchors": 229
+  },
+  {
+   "label": "ဗားကရာ",
+   "sheet": "mula_an_02_sheet516",
+   "same": 0.341,
+   "anchors": 123
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဦးပညိဿရ",
+    "verdict": "different",
+    "reason": "Share is only 0.08, and the passages show independent glossing. ဦးပညိဿရ has long explanatory notes (e.g. ဝါ= alternatives, the အဒ္ဓဂတေ commentary) where X has plain short glosses, and the wording differs (e.g. ပုရိမိကာစ, ဒုဿီလဿ)."
+   },
+   {
+    "label": "ဗားကရာ",
+    "verdict": "unsure",
+    "reason": "Share is 0.34, just below the 0.40 same-edition range. Many entries match nearly word for word (ဥပဋ္ဌဟေယျ, မုတ္တကရီသံ, ဝုဒ္ဓဘူမိစ, အဝိဝဋဉ္စေဝ, ဝိဝရန္တိ). The differences look like scattered revisions: ဗားကရာ truncates glosses to endings (ကို, သည်, ၏) and has small spelling variants (အဘ/အမိ, နှိုက်/၌), so the glossing looks related but not clearly the same."
+   }
+  ],
+  "edition": "ဗားကရာ"
+ },
+ "cost": 0.0413394
+}

@@ -1,0 +1,33 @@
+{
+ "base": "mula_bi_05",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "mula_bi_05_bhasatika",
+   "same": 0.072,
+   "anchors": 238
+  },
+  {
+   "label": "ရာဇဂုရု",
+   "sheet": "mula_bi_05_sheet068",
+   "same": 0.404,
+   "anchors": 199
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "different",
+    "reason": "The share is only 0.07. The Burmese wording differs (X 'ကထာလည်းကောင်း' vs 'ကထာ၎င်း', X 'ဟော၏' vs 'ဟောပြတော်မူ၏'). Ṭīkā-style long explanations are also absent from X."
+   },
+   {
+    "label": "ရာဇဂုရု",
+    "verdict": "same",
+    "reason": "The share is 0.40, and many entries are identical (ဘဝတဏှာကို, ကံကြောင့်, သူကြွယ်ရတနာ၏, ရဲရင့်ကုန်၏). The differences are scattered revisions such as ဖြစ်၏ vs ၏, ထိုင်နေကုန်၏ vs နေကုန်၏ and ကထာသည်ကောင်း vs ကထာလည်းကောင်း."
+   }
+  ],
+  "edition": "ရာဇဂုရု"
+ },
+ "cost": 0.041489399999999996
+}

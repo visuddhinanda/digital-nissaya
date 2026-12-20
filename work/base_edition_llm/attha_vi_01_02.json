@@ -1,0 +1,33 @@
+{
+ "base": "attha_vi_01_02",
+ "cands": [
+  {
+   "label": "မအူ",
+   "sheet": "attha_vi_01_02_sheet081",
+   "same": 0.151,
+   "anchors": 5171
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "attha_vi_01_02_sheet082",
+   "same": 0.723,
+   "anchors": 3606
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မအူ",
+    "verdict": "different",
+    "reason": "Glossing is independent (e.g. ဗီဇံ context, 'ဒါရကဿ= ကလေး၏' vs 'သူငယ်၏', 'ဝိဇ္ဈိတွာ' passage with different long explanations, 'ဝုစ္စတိ= ' vs '၏'), with only a 0.15 identical share."
+   },
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "same",
+    "reason": "Burmese wording is nearly identical across passages (e.g. 'ပရိယာယ်ကြောင့်အာပတ်မှလွတ်ခြင်းမည်သည်', 'ဗိုက်ကိုနှိပ်အပ်သော်', 'ကိလေသာကိုဖျက်ဆီးခြင်း၌စွမ်းနိုင်သော'), with only small spelling and punctuation revisions and a 0.72 identical share."
+   }
+  ],
+  "edition": "ဘာသာဋီကာ"
+ },
+ "cost": 0.0390514
+}

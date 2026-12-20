@@ -1,0 +1,22 @@
+{
+ "base": "mula_ku_10",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_10_sheet045",
+   "same": 0.414,
+   "anchors": 1441
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The two texts share many identical or near-identical glosses (တပည့်တို့သည်, ရသေ့တို့သည်, နံနက်အခါ၌သာလျှင်, လာဘ်ရသည်မရသည်ကို, ထိုအခါ၌ ငါသည်, ကောင်းစွာဆန်းကြယ်သော, နှလုံးမွေ့လျော်ဖွယ်ရှိသော, ပန်းနေရာကို), and the 0.41 share is at the low end of the same-edition range. The differences look like scattered revisions (ချဉ်းဝံ့/ချဉ်းကပ်, စည်းဝေး/စုဝေး, ကြားကုန်/ပြောကြားကုန်, အနီး/မနီးမဝေး, plus some Pāli reading changes) and not independent glossing."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0249274
+}

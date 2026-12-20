@@ -1,0 +1,478 @@
+{
+ "chunk": 44,
+ "sents": [
+  4505,
+  4618
+ ],
+ "lines": [
+  10948,
+  11469
+ ],
+ "final": false,
+ "try_": 1,
+ "model": "opus",
+ "answer": {
+  "starts": [
+   {
+    "s": 1,
+    "line": 10949
+   },
+   {
+    "s": 2,
+    "line": null
+   },
+   {
+    "s": 3,
+    "line": null
+   },
+   {
+    "s": 4,
+    "line": null
+   },
+   {
+    "s": 5,
+    "line": null
+   },
+   {
+    "s": 6,
+    "line": null
+   },
+   {
+    "s": 7,
+    "line": null
+   },
+   {
+    "s": 8,
+    "line": null
+   },
+   {
+    "s": 9,
+    "line": null
+   },
+   {
+    "s": 10,
+    "line": null
+   },
+   {
+    "s": 11,
+    "line": null
+   },
+   {
+    "s": 12,
+    "line": null
+   },
+   {
+    "s": 13,
+    "line": null
+   },
+   {
+    "s": 14,
+    "line": null
+   },
+   {
+    "s": 15,
+    "line": null
+   },
+   {
+    "s": 16,
+    "line": null
+   },
+   {
+    "s": 17,
+    "line": null
+   },
+   {
+    "s": 18,
+    "line": null
+   },
+   {
+    "s": 19,
+    "line": null
+   },
+   {
+    "s": 20,
+    "line": null
+   },
+   {
+    "s": 21,
+    "line": null
+   },
+   {
+    "s": 22,
+    "line": null
+   },
+   {
+    "s": 23,
+    "line": null
+   },
+   {
+    "s": 24,
+    "line": null
+   },
+   {
+    "s": 25,
+    "line": null
+   },
+   {
+    "s": 26,
+    "line": null
+   },
+   {
+    "s": 27,
+    "line": null
+   },
+   {
+    "s": 28,
+    "line": null
+   },
+   {
+    "s": 29,
+    "line": null
+   },
+   {
+    "s": 30,
+    "line": null
+   },
+   {
+    "s": 31,
+    "line": null
+   },
+   {
+    "s": 32,
+    "line": null
+   },
+   {
+    "s": 33,
+    "line": null
+   },
+   {
+    "s": 34,
+    "line": null
+   },
+   {
+    "s": 35,
+    "line": null
+   },
+   {
+    "s": 36,
+    "line": null
+   },
+   {
+    "s": 37,
+    "line": null
+   },
+   {
+    "s": 38,
+    "line": null
+   },
+   {
+    "s": 39,
+    "line": null
+   },
+   {
+    "s": 40,
+    "line": null
+   },
+   {
+    "s": 41,
+    "line": null
+   },
+   {
+    "s": 42,
+    "line": null
+   },
+   {
+    "s": 43,
+    "line": null
+   },
+   {
+    "s": 44,
+    "line": null
+   },
+   {
+    "s": 45,
+    "line": null
+   },
+   {
+    "s": 46,
+    "line": null
+   },
+   {
+    "s": 47,
+    "line": null
+   },
+   {
+    "s": 48,
+    "line": null
+   },
+   {
+    "s": 49,
+    "line": null
+   },
+   {
+    "s": 50,
+    "line": null
+   },
+   {
+    "s": 51,
+    "line": null
+   },
+   {
+    "s": 52,
+    "line": null
+   },
+   {
+    "s": 53,
+    "line": null
+   },
+   {
+    "s": 54,
+    "line": null
+   },
+   {
+    "s": 55,
+    "line": null
+   },
+   {
+    "s": 56,
+    "line": null
+   },
+   {
+    "s": 57,
+    "line": null
+   },
+   {
+    "s": 58,
+    "line": null
+   },
+   {
+    "s": 59,
+    "line": null
+   },
+   {
+    "s": 60,
+    "line": null
+   },
+   {
+    "s": 61,
+    "line": null
+   },
+   {
+    "s": 62,
+    "line": null
+   },
+   {
+    "s": 63,
+    "line": null
+   },
+   {
+    "s": 64,
+    "line": null
+   },
+   {
+    "s": 65,
+    "line": null
+   },
+   {
+    "s": 66,
+    "line": null
+   },
+   {
+    "s": 67,
+    "line": null
+   },
+   {
+    "s": 68,
+    "line": null
+   },
+   {
+    "s": 69,
+    "line": null
+   },
+   {
+    "s": 70,
+    "line": null
+   },
+   {
+    "s": 71,
+    "line": null
+   },
+   {
+    "s": 72,
+    "line": null
+   },
+   {
+    "s": 73,
+    "line": null
+   },
+   {
+    "s": 74,
+    "line": null
+   },
+   {
+    "s": 75,
+    "line": null
+   },
+   {
+    "s": 76,
+    "line": null
+   },
+   {
+    "s": 77,
+    "line": null
+   },
+   {
+    "s": 78,
+    "line": null
+   },
+   {
+    "s": 79,
+    "line": null
+   },
+   {
+    "s": 80,
+    "line": null
+   },
+   {
+    "s": 81,
+    "line": null
+   },
+   {
+    "s": 82,
+    "line": null
+   },
+   {
+    "s": 83,
+    "line": null
+   },
+   {
+    "s": 84,
+    "line": null
+   },
+   {
+    "s": 85,
+    "line": null
+   },
+   {
+    "s": 86,
+    "line": null
+   },
+   {
+    "s": 87,
+    "line": null
+   },
+   {
+    "s": 88,
+    "line": null
+   },
+   {
+    "s": 89,
+    "line": null
+   },
+   {
+    "s": 90,
+    "line": null
+   },
+   {
+    "s": 91,
+    "line": null
+   },
+   {
+    "s": 92,
+    "line": null
+   },
+   {
+    "s": 93,
+    "line": null
+   },
+   {
+    "s": 94,
+    "line": null
+   },
+   {
+    "s": 95,
+    "line": null
+   },
+   {
+    "s": 96,
+    "line": null
+   },
+   {
+    "s": 97,
+    "line": null
+   },
+   {
+    "s": 98,
+    "line": null
+   },
+   {
+    "s": 99,
+    "line": null
+   },
+   {
+    "s": 100,
+    "line": null
+   },
+   {
+    "s": 101,
+    "line": null
+   },
+   {
+    "s": 102,
+    "line": null
+   },
+   {
+    "s": 103,
+    "line": null
+   },
+   {
+    "s": 104,
+    "line": null
+   },
+   {
+    "s": 105,
+    "line": null
+   },
+   {
+    "s": 106,
+    "line": null
+   },
+   {
+    "s": 107,
+    "line": null
+   },
+   {
+    "s": 108,
+    "line": null
+   },
+   {
+    "s": 109,
+    "line": null
+   },
+   {
+    "s": 110,
+    "line": null
+   },
+   {
+    "s": 111,
+    "line": null
+   },
+   {
+    "s": 112,
+    "line": null
+   },
+   {
+    "s": 113,
+    "line": null
+   }
+  ],
+  "next": null
+ },
+ "error": "next is null: the window seems too short",
+ "agree": null,
+ "cost": 0.1636052,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "prompt": "You align a Burmese nissaya with its Pāli source text.\n\nThe nissaya is a word-by-word gloss: each entry line is `pāli word(s) = Burmese gloss` (the Pāli is shown here romanized, the gloss truncated).\nIt follows the Pāli source in order, but inside a sentence it reorders words, it may add commentary lines `(text)`, headings and paragraph numbers `[...]`, page markers `[page]`, and it may skip or merge sentences.\n\nPāli sentences, in order:\nS1: Vuṭṭhāpeti , payoge dukkaṭaṃ ;\nS2: vuṭṭhāpite , āpatti pācittiyassa .\nS3: Sahajīviniṃ vuṭṭhāpetvā dve vassāni neva anuggaṇhantī nānuggaṇhāpentī ekaṃ āpattiṃ āpajjati .\nS4: Pācittiyaṃ .\nS5: Vuṭṭhāpitaṃ pavattiniṃ dve vassāni nānubandhantī ekaṃ āpattiṃ āpajjati .\nS6: Pācittiyaṃ .\nS7: Sahajīviniṃ vuṭṭhāpetvā neva vūpakāsentī na vūpakāsāpentī ekaṃ āpattiṃ āpajjati .\nS8: Pācittiyaṃ .\nS9: Gabbhinīvaggo sattamo .\nS10: 8. Kumārībhūtavaggo\nS11: 238. Ūnavīsativassaṃ kumāribhūtaṃ vuṭṭhāpentī dve āpattiyo āpajjati .\nS12: Vuṭṭhāpeti , payoge dukkaṭaṃ ;\nS13: vuṭṭhāpite , āpatti pācittiyassa .\nS14: Paripuṇṇavīsativassaṃ kumāribhūtaṃ dve vassāni chasu dhammesu asikkhitasikkhaṃ vuṭṭhāpentī dve āpattiyo āpajjati .\nS15: Vuṭṭhāpeti , payoge dukkaṭaṃ ;\nS16: vuṭṭhāpite , āpatti pācittiyassa .\nS17: Paripuṇṇavīsativassaṃ kumāribhūtaṃ dve vassāni chasu dhammesu sikkhitasikkhaṃ saṅghena asammataṃ vuṭṭhāpentī dve āpattiyo āpajjati .\nS18: Vuṭṭhāpeti , payoge dukkaṭaṃ ;\nS19: vuṭṭhāpite , āpatti pācittiyassa .\nS20: Ūnadvādasavassā vuṭṭhāpentī dve āpattiyo āpajjati .\nS21: Vuṭṭhāpeti , payoge dukkaṭaṃ ;\nS22: vuṭṭhāpite , āpatti pācittiyassa .\nS23: Paripuṇṇadvādasavassā saṅghena asammatā vuṭṭhāpentī dve āpattiyo āpajjati .\nS24: Vuṭṭhāpeti , payoge dukkaṭaṃ ;\nS25: vuṭṭhāpite , āpatti pācittiyassa .\nS26: ‘‘ Alaṃ tāva te , ayye , vuṭṭhāpitenā ’’ ti vuccamānā ‘‘ sādhū ’’ ti paṭissuṇitvā pacchā khīyanadhammaṃ āpajjantī dve āpattiyo āpajjati .\nS27: Khiyyati , payoge dukkaṭaṃ ;\nS28: khiyyite , āpatti pācittiyassa .\nS29: Sikkhamānaṃ –\nS30: ‘‘ sace me tvaṃ , ayye , cīvaraṃ dassasi , evāhaṃ taṃ vuṭṭhāpessāmī ’’ ti vatvā neva vuṭṭhāpentī na vuṭṭhāpanāya ussukkaṃ karontī ekaṃ āpattiṃ āpajjati .\nS31: Pācittiyaṃ .\nS32: Sikkhamānaṃ –\nS33: ‘‘ sace maṃ tvaṃ , ayye , dve vassāni anubandhissasi , evāhaṃ taṃ vuṭṭhāpessāmī ’’ ti vatvā neva vuṭṭhāpentī na vuṭṭhāpanāya ussukkaṃ karontī ekaṃ āpattiṃ āpajjati .\nS34: Pācittiyaṃ .\nS35: Purisasaṃsaṭṭhaṃ kumārakasaṃsaṭṭhaṃ caṇḍiṃ sokāvāsaṃ sikkhamānaṃ vuṭṭhāpentī dve āpattiyo āpajjati .\nS36: Vuṭṭhāpeti , payoge dukkaṭaṃ ;\nS37: vuṭṭhāpite , āpatti pācittiyassa .\nS38: Mātāpitūhi vā sāmikena vā ananuññātaṃ sikkhamānaṃ vuṭṭhāpentī dve āpattiyo āpajjati .\nS39: Vuṭṭhāpeti , payoge dukkaṭaṃ ;\nS40: vuṭṭhāpite , āpatti pācittiyassa .\nS41: Pārivāsikachandadāne sikkhamānaṃ vuṭṭhāpentī dve āpattiyo āpajjati .\nS42: Vuṭṭhāpeti , payoge dukkaṭaṃ ;\nS43: vuṭṭhāpite , āpatti pācittiyassa .\nS44: Anuvassaṃ vuṭṭhāpentī dve āpattiyo āpajjati .\nS45: Vuṭṭhāpeti , payoge dukkaṭaṃ ;\nS46: vuṭṭhāpite , āpatti pācittiyassa .\nS47: Ekaṃ vassaṃ dve vuṭṭhāpentī dve āpattiyo āpajjati .\nS48: Vuṭṭhāpeti , payoge dukkaṭaṃ ;\nS49: vuṭṭhāpite , āpatti pācittiyassa .\nS50: Kumārībhūtavaggo aṭṭhamo .\nS51: 9. Chattupāhanavaggo\nS52: 239. Chattupāhanaṃ dhārentī dve āpattiyo āpajjati .\nS53: Dhāreti , payoge dukkaṭaṃ ;\nS54: dhārite , āpatti pācittiyassa .\nS55: Yānena yāyantī dve āpattiyo āpajjati .\nS56: Yāyati , payoge dukkaṭaṃ ;\nS57: yāyite , āpatti pācittiyassa .\nS58: Saṅghāṇiṃ dhārentī dve āpattiyo āpajjati .\nS59: Dhāreti , payoge dukkaṭaṃ ;\nS60: dhārite , āpatti pācittiyassa .\nS61: Itthālaṅkāraṃ dhārentī dve āpattiyo āpajjati .\nS62: Dhāreti , payoge dukkaṭaṃ ;\nS63: dhārite , āpatti pācittiyassa .\nS64: Gandhavaṇṇakena nahāyantī dve āpattiyo āpajjati .\nS65: Nahāyati , payoge dukkaṭaṃ ;\nS66: nahānapariyosāne , āpatti pācittiyassa .\nS67: Vāsitakena piññākena nahāyantī dve āpattiyo āpajjati .\nS68: Nahāyati , payoge dukkaṭaṃ ;\nS69: nahānapariyosāne , āpatti pācittiyassa .\nS70: Bhikkhuniyā ummaddāpentī parimaddāpentī dve āpattiyo āpajjati .\nS71: Ummaddāpeti , payoge dukkaṭaṃ ;\nS72: ummaddite , āpatti pācittiyassa .\nS73: Sikkhamānāya ummaddāpentī parimaddāpentī dve āpattiyo āpajjati .\nS74: Ummaddāpeti , payoge dukkaṭaṃ ;\nS75: ummaddite , āpatti pācittiyassa .\nS76: Sāmaṇeriyā ummaddāpentī parimaddāpentī dve āpattiyo āpajjati .\nS77: Ummaddāpeti , payoge dukkaṭaṃ ;\nS78: ummaddite , āpatti pācittiyassa .\nS79: Gihiniyā ummaddāpentī parimaddāpentī dve āpattiyo āpajjati .\nS80: Ummaddāpeti , payoge dukkaṭaṃ ;\nS81: ummaddite , āpatti pācittiyassa .\nS82: Bhikkhussa purato anāpucchā āsane nisīdantī dve āpattiyo āpajjati .\nS83: Nisīdati , payoge dukkaṭaṃ ;\nS84: nisinne , āpatti pācittiyassa .\nS85: Anokāsakataṃ bhikkhuṃ pañhaṃ pucchantī dve āpattiyo āpajjati .\nS86: Pucchati , payoge dukkaṭaṃ ;\nS87: pucchite , āpatti pācittiyassa .\nS88: Asaṅkaccikā gāmaṃ pavisantī dve āpattiyo āpajjati .\nS89: Paṭhamaṃ pādaṃ parikkhepaṃ atikkāmeti , āpatti dukkaṭassa ;\nS90: dutiyaṃ pādaṃ atikkāmeti , āpatti pācittiyassa .\nS91: Chattupāhanavaggo navamo .\nS92: Khuddakaṃ niṭṭhitaṃ .\nS93: 5. Pāṭidesanīyakaṇḍaṃ\nS94: 240. Sappiṃ viññāpetvā bhuñjantī dve āpattiyo āpajjati .\nS95: Bhuñjissāmīti paṭiggaṇhāti , āpatti dukkaṭassa ;\nS96: ajjhohāre ajjhohāre āpatti pāṭidesanīyassa .\nS97: Telaṃ viññāpetvā bhuñjantī dve āpattiyo āpajjati .\nS98: Bhuñjissāmīti paṭiggaṇhāti , āpatti dukkaṭassa ;\nS99: ajjhohāre ajjhohāre āpatti pāṭidesanīyassa .\nS100: Madhuṃ viññāpetvā bhuñjantī dve āpattiyo āpajjati .\nS101: Bhuñjissāmīti paṭiggaṇhāti , āpatti dukkaṭassa ;\nS102: ajjhohāre ajjhohāre āpatti pāṭidesanīyassa .\nS103: Phāṇitaṃ viññāpetvā bhuñjantī dve āpattiyo āpajjati .\nS104: Bhuñjissāmīti paṭiggaṇhāti , āpatti dukkaṭassa ;\nS105: ajjhohāre ajjhohāre āpatti pāṭidesanīyassa .\nS106: Macchaṃ viññāpetvā bhuñjantī dve āpattiyo āpajjati .\nS107: Bhuñjissāmīti paṭiggaṇhāti , āpatti dukkaṭassa ;\nS108: ajjhohāre ajjhohāre āpatti pāṭidesanīyassa .\nS109: Maṃsaṃ viññāpetvā bhuñjantī dve āpattiyo āpajjati .\nS110: Bhuñjissāmīti paṭiggaṇhāti , āpatti dukkaṭassa ;\nS111: ajjhohāre ajjhohāre āpatti pāṭidesanīyassa .\nS112: Khīraṃ viññāpetvā bhuñjantī dve āpattiyo āpajjati .\nS113: Bhuñjissāmīti paṭiggaṇhāti , āpatti dukkaṭassa ;\n\nLookahead (the sentence after the last one above; do not assign lines to it, only locate its start):\nL1: ajjhohāre ajjhohāre āpatti pāṭidesanīyassa .\nL2: Dadhiṃ viññāpetvā bhuñjantī dve āpattiyo āpajjati .\n\nNissaya lines (line numbers are file line numbers; blank lines omitted):\n10949: niṭṭhito = ပြီးပြီ။\n10950: vipattivāra = \n10951: āpattivāra = \n10952: saṅgahavāro = \n10953: samuṭṭhānavāro = \n10954: adhikaraṇavāro = \n10955: samathavāro = သမုစ္စယဝါရလည\n10956: jānatā = သိသော။\n10957: passatā = မြင်သော။ ပ။\n10958: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n10959: sādiyanapaccayā = သာယာခြင်းတည်\n10960: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n10961: paṭhamaṃ = ရှေးဦးစွာသော\n10962: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n10963: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n10964: niṭṭhito = ပြီးပြီ။\n10966: [page]\n10968: [page]\n10970: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n10971: pācittiyassa = ပါစိတ္တိယအာပ\n10972: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n10973: senāsanaṃ = ကျောင်းအိပ်ရ\n10974: pañapeti = ခင်းအံ့။\n10975: pānīyaṃ = သောက်ရေကို။\n10976: paribhojanīyaṃ = သုံးဆောင်ရေက\n10977: upaṭṭhapeti = တည်အံ့။\n10978: pariveṇaṃ = ပရိဝုဏ်ကို။\n10979: sammajjati = တံမြက်လှည်းအ\n10980: aruṇuggamanā = အရုဏ်တက်သည်န\n10981: samaṃ = တကွ။ ပ။ **ခု\n10982: niṭṭhito = ပြီးပြီ။\n10983: vipattivāra = \n10984: āpattivāra = \n10985: saṅgahavāro = \n10986: samuṭṭhānavāro = \n10987: adhikaraṇavāro = \n10988: samathavāro = သမုစ္စယဝါရလည\n10989: jānatā = သိသော။\n10990: passatā = မြင်သော။ ပ။\n10991: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n10992: sādiyanapaccayā = သာယာခြင်းတည်\n10993: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n10994: paṭhamaṃ = ရှေးဦးစွာသော\n10995: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n10996: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n10997: niṭṭhito = ပြီးပြီ။\n10999: [page]\n11001: [page]\n11003: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n11004: pācittiyassa = ပါစိတ္တိယအာပ\n11005: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n11006: senāsanaṃ = ကျောင်းအိပ်ရ\n11007: pañapeti = ခင်းအံ့။\n11008: pānīyaṃ = သောက်ရေကို။\n11009: paribhojanīyaṃ = သုံးဆောင်ရေက\n11010: upaṭṭhapeti = တည်အံ့။\n11011: pariveṇaṃ = ပရိဝုဏ်ကို။\n11012: sammajjati = တံမြက်လှည်းအ\n11013: aruṇuggamanā = အရုဏ်တက်သည်န\n11014: samaṃ = တကွ။ ပ။ **ခု\n11015: niṭṭhito = ပြီးပြီ။\n11016: vipattivāra = \n11017: āpattivāra = \n11018: saṅgahavāro = \n11019: samuṭṭhānavāro = \n11020: adhikaraṇavāro = \n11021: samathavāro = သမုစ္စယဝါရလည\n11022: jānatā = သိသော။\n11023: passatā = မြင်သော။ ပ။\n11024: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n11025: sādiyanapaccayā = သာယာခြင်းတည်\n11026: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n11027: paṭhamaṃ = ရှေးဦးစွာသော\n11028: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n11029: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n11030: niṭṭhito = ပြီးပြီ။\n11032: [page]\n11034: [page]\n11036: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n11037: pācittiyassa = ပါစိတ္တိယအာပ\n11038: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n11039: senāsanaṃ = ကျောင်းအိပ်ရ\n11040: pañapeti = ခင်းအံ့။\n11041: pānīyaṃ = သောက်ရေကို။\n11042: paribhojanīyaṃ = သုံးဆောင်ရေက\n11043: upaṭṭhapeti = တည်အံ့။\n11044: pariveṇaṃ = ပရိဝုဏ်ကို။\n11045: sammajjati = တံမြက်လှည်းအ\n11046: aruṇuggamanā = အရုဏ်တက်သည်န\n11047: samaṃ = တကွ။ ပ။ **ခု\n11048: niṭṭhito = ပြီးပြီ။\n11049: vipattivāra = \n11050: āpattivāra = \n11051: saṅgahavāro = \n11052: samuṭṭhānavāro = \n11053: adhikaraṇavāro = \n11054: samathavāro = သမုစ္စယဝါရလည\n11055: jānatā = သိသော။\n11056: passatā = မြင်သော။ ပ။\n11057: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n11058: sādiyanapaccayā = သာယာခြင်းတည်\n11059: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n11060: paṭhamaṃ = ရှေးဦးစွာသော\n11061: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n11062: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n11063: niṭṭhito = ပြီးပြီ။\n11065: [page]\n11067: [page]\n11069: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n11070: pācittiyassa = ပါစိတ္တိယအာပ\n11071: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n11072: senāsanaṃ = ကျောင်းအိပ်ရ\n11073: pañapeti = ခင်းအံ့။\n11074: pānīyaṃ = သောက်ရေကို။\n11075: paribhojanīyaṃ = သုံးဆောင်ရေက\n11076: upaṭṭhapeti = တည်အံ့။\n11077: pariveṇaṃ = ပရိဝုဏ်ကို။\n11078: sammajjati = တံမြက်လှည်းအ\n11079: aruṇuggamanā = အရုဏ်တက်သည်န\n11080: samaṃ = တကွ။ ပ။ **ခု\n11081: niṭṭhito = ပြီးပြီ။\n11082: vipattivāra = \n11083: āpattivāra = \n11084: saṅgahavāro = \n11085: samuṭṭhānavāro = \n11086: adhikaraṇavāro = \n11087: samathavāro = သမုစ္စယဝါရလည\n11088: jānatā = သိသော။\n11089: passatā = မြင်သော။ ပ။\n11090: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n11091: sādiyanapaccayā = သာယာခြင်းတည်\n11092: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n11093: paṭhamaṃ = ရှေးဦးစွာသော\n11094: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n11095: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n11096: niṭṭhito = ပြီးပြီ။\n11098: [page]\n11100: [page]\n11102: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n11103: pācittiyassa = ပါစိတ္တိယအာပ\n11104: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n11105: senāsanaṃ = ကျောင်းအိပ်ရ\n11106: pañapeti = ခင်းအံ့။\n11107: pānīyaṃ = သောက်ရေကို။\n11108: paribhojanīyaṃ = သုံးဆောင်ရေက\n11109: upaṭṭhapeti = တည်အံ့။\n11110: pariveṇaṃ = ပရိဝုဏ်ကို။\n11111: sammajjati = တံမြက်လှည်းအ\n11112: aruṇuggamanā = အရုဏ်တက်သည်န\n11113: samaṃ = တကွ။ ပ။ **ခု\n11114: niṭṭhito = ပြီးပြီ။\n11115: vipattivāra = \n11116: āpattivāra = \n11117: saṅgahavāro = \n11118: samuṭṭhānavāro = \n11119: adhikaraṇavāro = \n11120: samathavāro = သမုစ္စယဝါရလည\n11121: jānatā = သိသော။\n11122: passatā = မြင်သော။ ပ။\n11123: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n11124: sādiyanapaccayā = သာယာခြင်းတည်\n11125: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n11126: paṭhamaṃ = ရှေးဦးစွာသော\n11127: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n11128: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n11129: niṭṭhito = ပြီးပြီ။\n11131: [page]\n11133: [page]\n11135: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n11136: pācittiyassa = ပါစိတ္တိယအာပ\n11137: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n11138: senāsanaṃ = ကျောင်းအိပ်ရ\n11139: pañapeti = ခင်းအံ့။\n11140: pānīyaṃ = သောက်ရေကို။\n11141: paribhojanīyaṃ = သုံးဆောင်ရေက\n11142: upaṭṭhapeti = တည်အံ့။\n11143: pariveṇaṃ = ပရိဝုဏ်ကို။\n11144: sammajjati = တံမြက်လှည်းအ\n11145: aruṇuggamanā = အရုဏ်တက်သည်န\n11146: samaṃ = တကွ။ ပ။ **ခု\n11147: niṭṭhito = ပြီးပြီ။\n11148: vipattivāra = \n11149: āpattivāra = \n11150: saṅgahavāro = \n11151: samuṭṭhānavāro = \n11152: adhikaraṇavāro = \n11153: samathavāro = သမုစ္စယဝါရလည\n11154: jānatā = သိသော။\n11155: passatā = မြင်သော။ ပ။\n11156: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n11157: sādiyanapaccayā = သာယာခြင်းတည်\n11158: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n11159: paṭhamaṃ = ရှေးဦးစွာသော\n11160: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n11161: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n11162: niṭṭhito = ပြီးပြီ။\n11164: [page]\n11166: [page]\n11168: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n11169: pācittiyassa = ပါစိတ္တိယအာပ\n11170: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n11171: senāsanaṃ = ကျောင်းအိပ်ရ\n11172: pañapeti = ခင်းအံ့။\n11173: pānīyaṃ = သောက်ရေကို။\n11174: paribhojanīyaṃ = သုံးဆောင်ရေက\n11175: upaṭṭhapeti = တည်အံ့။\n11176: pariveṇaṃ = ပရိဝုဏ်ကို။\n11177: sammajjati = တံမြက်လှည်းအ\n11178: aruṇuggamanā = အရုဏ်တက်သည်န\n11179: samaṃ = တကွ။ ပ။ **ခု\n11180: niṭṭhito = ပြီးပြီ။\n11181: vipattivāra = \n11182: āpattivāra = \n11183: saṅgahavāro = \n11184: samuṭṭhānavāro = \n11185: adhikaraṇavāro = \n11186: samathavāro = သမုစ္စယဝါရလည\n11187: jānatā = သိသော။\n11188: passatā = မြင်သော။ ပ။\n11189: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n11190: sādiyanapaccayā = သာယာခြင်းတည်\n11191: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n11192: paṭhamaṃ = ရှေးဦးစွာသော\n11193: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n11194: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n11195: niṭṭhito = ပြီးပြီ။\n11197: [page]\n11199: [page]\n11201: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n11202: pācittiyassa = ပါစိတ္တိယအာပ\n11203: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n11204: senāsanaṃ = ကျောင်းအိပ်ရ\n11205: pañapeti = ခင်းအံ့။\n11206: pānīyaṃ = သောက်ရေကို။\n11207: paribhojanīyaṃ = သုံးဆောင်ရေက\n11208: upaṭṭhapeti = တည်အံ့။\n11209: pariveṇaṃ = ပရိဝုဏ်ကို။\n11210: sammajjati = တံမြက်လှည်းအ\n11211: aruṇuggamanā = အရုဏ်တက်သည်န\n11212: samaṃ = တကွ။ ပ။ **ခု\n11213: niṭṭhito = ပြီးပြီ။\n11214: vipattivāra = \n11215: āpattivāra = \n11216: saṅgahavāro = \n11217: samuṭṭhānavāro = \n11218: adhikaraṇavāro = \n11219: samathavāro = သမုစ္စယဝါရလည\n11220: jānatā = သိသော။\n11221: passatā = မြင်သော။ ပ။\n11222: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n11223: sādiyanapaccayā = သာယာခြင်းတည်\n11224: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n11225: paṭhamaṃ = ရှေးဦးစွာသော\n11226: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n11227: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n11228: niṭṭhito = ပြီးပြီ။\n11230: [page]\n11232: [page]\n11234: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n11235: pācittiyassa = ပါစိတ္တိယအာပ\n11236: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n11237: senāsanaṃ = ကျောင်းအိပ်ရ\n11238: pañapeti = ခင်းအံ့။\n11239: pānīyaṃ = သောက်ရေကို။\n11240: paribhojanīyaṃ = သုံးဆောင်ရေက\n11241: upaṭṭhapeti = တည်အံ့။\n11242: pariveṇaṃ = ပရိဝုဏ်ကို။\n11243: sammajjati = တံမြက်လှည်းအ\n11244: aruṇuggamanā = အရုဏ်တက်သည်န\n11245: samaṃ = တကွ။ ပ။ **ခု\n11246: niṭṭhito = ပြီးပြီ။\n11247: vipattivāra = \n11248: āpattivāra = \n11249: saṅgahavāro = \n11250: samuṭṭhānavāro = \n11251: adhikaraṇavāro = \n11252: samathavāro = သမုစ္စယဝါရလည\n11253: jānatā = သိသော။\n11254: passatā = မြင်သော။ ပ။\n11255: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n11256: sādiyanapaccayā = သာယာခြင်းတည်\n11257: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n11258: paṭhamaṃ = ရှေးဦးစွာသော\n11259: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n11260: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n11261: niṭṭhito = ပြီးပြီ။\n11263: [page]\n11265: [page]\n11267: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n11268: pācittiyassa = ပါစိတ္တိယအာပ\n11269: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n11270: senāsanaṃ = ကျောင်းအိပ်ရ\n11271: pañapeti = ခင်းအံ့။\n11272: pānīyaṃ = သောက်ရေကို။\n11273: paribhojanīyaṃ = သုံးဆောင်ရေက\n11274: upaṭṭhapeti = တည်အံ့။\n11275: pariveṇaṃ = ပရိဝုဏ်ကို။\n11276: sammajjati = တံမြက်လှည်းအ\n11277: aruṇuggamanā = အရုဏ်တက်သည်န\n11278: samaṃ = တကွ။ ပ။ **ခု\n11279: niṭṭhito = ပြီးပြီ။\n11280: vipattivāra = \n11281: āpattivāra = \n11282: saṅgahavāro = \n11283: samuṭṭhānavāro = \n11284: adhikaraṇavāro = \n11285: samathavāro = သမုစ္စယဝါရလည\n11286: jānatā = သိသော။\n11287: passatā = မြင်သော။ ပ။\n11288: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n11289: sādiyanapaccayā = သာယာခြင်းတည်\n11290: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n11291: paṭhamaṃ = ရှေးဦးစွာသော\n11292: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n11293: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n11294: niṭṭhito = ပြီးပြီ။\n11296: [page]\n11298: [page]\n11300: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n11301: pācittiyassa = ပါစိတ္တိယအာပ\n11302: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n11303: senāsanaṃ = ကျောင်းအိပ်ရ\n11304: pañapeti = ခင်းအံ့။\n11305: pānīyaṃ = သောက်ရေကို။\n11306: paribhojanīyaṃ = သုံးဆောင်ရေက\n11307: upaṭṭhapeti = တည်အံ့။\n11308: pariveṇaṃ = ပရိဝုဏ်ကို။\n11309: sammajjati = တံမြက်လှည်းအ\n11310: aruṇuggamanā = အရုဏ်တက်သည်န\n11311: samaṃ = တကွ။ ပ။ **ခု\n11312: niṭṭhito = ပြီးပြီ။\n11313: vipattivāra = \n11314: āpattivāra = \n11315: saṅgahavāro = \n11316: samuṭṭhānavāro = \n11317: adhikaraṇavāro = \n11318: samathavāro = သမုစ္စယဝါရလည\n11319: jānatā = သိသော။\n11320: passatā = မြင်သော။ ပ။\n11321: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n11322: sādiyanapaccayā = သာယာခြင်းတည်\n11323: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n11324: paṭhamaṃ = ရှေးဦးစွာသော\n11325: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n11326: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n11327: niṭṭhito = ပြီးပြီ။\n11329: [page]\n11331: [page]\n11333: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n11334: pācittiyassa = ပါစိတ္တိယအာပ\n11335: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n11336: senāsanaṃ = ကျောင်းအိပ်ရ\n11337: pañapeti = ခင်းအံ့။\n11338: pānīyaṃ = သောက်ရေကို။\n11339: paribhojanīyaṃ = သုံးဆောင်ရေက\n11340: upaṭṭhapeti = တည်အံ့။\n11341: pariveṇaṃ = ပရိဝုဏ်ကို။\n11342: sammajjati = တံမြက်လှည်းအ\n11343: aruṇuggamanā = အရုဏ်တက်သည်န\n11344: samaṃ = တကွ။ ပ။ **ခု\n11345: niṭṭhito = ပြီးပြီ။\n11346: vipattivāra = \n11347: āpattivāra = \n11348: saṅgahavāro = \n11349: samuṭṭhānavāro = \n11350: adhikaraṇavāro = \n11351: samathavāro = သမုစ္စယဝါရလည\n11352: jānatā = သိသော။\n11353: passatā = မြင်သော။ ပ။\n11354: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n11355: sādiyanapaccayā = သာယာခြင်းတည်\n11356: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n11357: paṭhamaṃ = ရှေးဦးစွာသော\n11358: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n11359: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n11360: niṭṭhito = ပြီးပြီ။\n11362: [page]\n11364: [page]\n11366: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n11367: pācittiyassa = ပါစိတ္တိယအာပ\n11368: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n11369: senāsanaṃ = ကျောင်းအိပ်ရ\n11370: pañapeti = ခင်းအံ့။\n11371: pānīyaṃ = သောက်ရေကို။\n11372: paribhojanīyaṃ = သုံးဆောင်ရေက\n11373: upaṭṭhapeti = တည်အံ့။\n11374: pariveṇaṃ = ပရိဝုဏ်ကို။\n11375: sammajjati = တံမြက်လှည်းအ\n11376: aruṇuggamanā = အရုဏ်တက်သည်န\n11377: samaṃ = တကွ။ ပ။ **ခု\n11378: niṭṭhito = ပြီးပြီ။\n11379: vipattivāra = \n11380: āpattivāra = \n11381: saṅgahavāro = \n11382: samuṭṭhānavāro = \n11383: adhikaraṇavāro = \n11384: samathavāro = သမုစ္စယဝါရလည\n11385: jānatā = သိသော။\n11386: passatā = မြင်သော။ ပ။\n11387: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n11388: sādiyanapaccayā = သာယာခြင်းတည်\n11389: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n11390: paṭhamaṃ = ရှေးဦးစွာသော\n11391: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n11392: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n11393: niṭṭhito = ပြီးပြီ။\n11395: [page]\n11397: [page]\n11399: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n11400: pācittiyassa = ပါစိတ္တိယအာပ\n11401: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n11402: senāsanaṃ = ကျောင်းအိပ်ရ\n11403: pañapeti = ခင်းအံ့။\n11404: pānīyaṃ = သောက်ရေကို။\n11405: paribhojanīyaṃ = သုံးဆောင်ရေက\n11406: upaṭṭhapeti = တည်အံ့။\n11407: pariveṇaṃ = ပရိဝုဏ်ကို။\n11408: sammajjati = တံမြက်လှည်းအ\n11409: aruṇuggamanā = အရုဏ်တက်သည်န\n11410: samaṃ = တကွ။ ပ။ **ခု\n11411: niṭṭhito = ပြီးပြီ။\n11412: vipattivāra = \n11413: āpattivāra = \n11414: saṅgahavāro = \n11415: samuṭṭhānavāro = \n11416: adhikaraṇavāro = \n11417: samathavāro = သမုစ္စယဝါရလည\n11418: jānatā = သိသော။\n11419: passatā = မြင်သော။ ပ။\n11420: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n11421: sādiyanapaccayā = သာယာခြင်းတည်\n11422: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n11423: paṭhamaṃ = ရှေးဦးစွာသော\n11424: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n11425: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n11426: niṭṭhito = ပြီးပြီ။\n11428: [page]\n11430: [page]\n11432: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n11433: pācittiyassa = ပါစိတ္တိယအာပ\n11434: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n11435: senāsanaṃ = ကျောင်းအိပ်ရ\n11436: pañapeti = ခင်းအံ့။\n11437: pānīyaṃ = သောက်ရေကို။\n11438: paribhojanīyaṃ = သုံးဆောင်ရေက\n11439: upaṭṭhapeti = တည်အံ့။\n11440: pariveṇaṃ = ပရိဝုဏ်ကို။\n11441: sammajjati = တံမြက်လှည်းအ\n11442: aruṇuggamanā = အရုဏ်တက်သည်န\n11443: samaṃ = တကွ။ ပ။ **ခု\n11444: niṭṭhito = ပြီးပြီ။\n11445: vipattivāra = \n11446: āpattivāra = \n11447: saṅgahavāro = \n11448: samuṭṭhānavāro = \n11449: adhikaraṇavāro = \n11450: samathavāro = သမုစ္စယဝါရလည\n11451: jānatā = သိသော။\n11452: passatā = မြင်သော။ ပ။\n11453: kāyasaṃsaggaṃ = ကိုယ်နှင့်ထိ\n11454: sādiyanapaccayā = သာယာခြင်းတည်\n11455: vajjappaṭicchādanapaccayā = အာပတ်ကို ဖုံ\n11456: paṭhamaṃ = ရှေးဦးစွာသော\n11457: niṭṭhitaṃ = ပြီးပြီ။ ကတာ\n11458: eso samuddānavāra = ဤသမုဒ္ဒါနဝါရ\n11459: niṭṭhito = ပြီးပြီ။\n11461: [page]\n11463: [page]\n11465: (text) ) ပရိဝါပါဠိတော် နိဿယသစ်။ **အဇ္\n11466: pācittiyassa = ပါစိတ္တိယအာပ\n11467: vassaṃ vasissāmīti = ဝါဆိုအံ့ဟူ၍။\n11468: senāsanaṃ = ကျောင်းအိပ်ရ\n11469: pañapeti = ခင်းအံ့။\n11470: pānīyaṃ = သောက်ရေကို။\n\nHints — automatic exact matches of rare Pāli words (usually right, occasionally wrong):\n(none)\n\nTask: for each sentence S1..S113 give the line number where its nissaya begins, as {\"s\": k, \"line\": L} for Sk (all n sentences, in order).\nRules:\n- A sentence owns the lines from its start up to the line before the next non-null start. Every line must belong to some sentence, so choose starts at the real boundaries.\n- A sentence starts at the heading or paragraph number `[...]` that introduces it, if there is one (e.g. `[၄။]` before \"4. Yaṃ tena ...\"); otherwise at the first line that glosses a word of it. Page markers `[page]` do not start a sentence.\n- Starts must strictly increase.\n- Line 10949 is where this block begins: it continues right after the previous block, so S1 normally starts there.\n- Use null for a sentence the nissaya does not gloss at all, or whose words are glossed inside a neighbouring sentence's lines so that no separate block exists.\n- \"next\": the first line after the end of S113's gloss, i.e. where the gloss of any later sentence begins (the lookahead sentences may themselves be skipped by the nissaya, e.g. abbreviated with `ပ`). If the lines run out before it, give null.\nReturn only the JSON; do not copy any text."
+}

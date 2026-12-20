@@ -1,0 +1,33 @@
+{
+ "base": "mula_bi_02",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "mula_bi_02_bhasatika",
+   "same": 0.026,
+   "anchors": 151
+  },
+  {
+   "label": "ရာဇဂုရု",
+   "sheet": "mula_bi_02_sheet064",
+   "same": 0.432,
+   "anchors": 783
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "different",
+    "reason": "Share 0.03; the wording and grouping are independent (e.g. ဘဒြော= ကောင်းသောသူသည် vs ဘဒ္ဒေါ= ...ကောင်းသောရဟန်းသည်, and ဥပါဒါနက္ခန္ဓာ passages are glossed differently)."
+   },
+   {
+    "label": "ရာဇဂုရု",
+    "verdict": "same",
+    "reason": "Share 0.43; entries are nearly identical, with only scattered typos and revisions (ဓားငယ/ထားငယ်, သငိတုံး/သင်တုံး, ပြည့်စုံ added or dropped, နှလုံးကို/နှလုံးခွံကို)."
+   }
+  ],
+  "edition": "ရာဇဂုရု"
+ },
+ "cost": 0.0417034
+}

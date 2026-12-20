@@ -1,0 +1,22 @@
+{
+ "base": "attha_vi_04",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "attha_vi_04_sheet089",
+   "same": 0.749,
+   "anchors": 3582
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "same",
+    "reason": "Most aligned entries are identical or nearly so (ကျော်လွန်၍, ဖုံးကွယ်အပ်သောအရပ်၌, ယှဉ်စေ၍, များသောအဖိုးရှိသည်မဟုတ်လော, သောက်ရေကိုလည်းကောင်း), and the differences are scattered revisions (ဓား/ဒါး, ခြုံနွယ်/ချုံစည်း, ၁၂တောင်/ခဲနှစ်ကျ, added notes). The 0.75 identical share is consistent with the same edition."
+   }
+  ],
+  "edition": "ဘာသာဋီကာ"
+ },
+ "cost": 0.024697399999999998
+}

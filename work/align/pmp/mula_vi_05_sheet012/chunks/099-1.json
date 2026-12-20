@@ -1,0 +1,230 @@
+{
+ "chunk": 99,
+ "sents": [
+  8467,
+  8518
+ ],
+ "lines": [
+  30914,
+  31549
+ ],
+ "final": false,
+ "try_": 1,
+ "model": "opus",
+ "answer": {
+  "starts": [
+   {
+    "s": 1,
+    "line": null
+   },
+   {
+    "s": 2,
+    "line": null
+   },
+   {
+    "s": 3,
+    "line": 30915
+   },
+   {
+    "s": 4,
+    "line": 30924
+   },
+   {
+    "s": 5,
+    "line": null
+   },
+   {
+    "s": 6,
+    "line": 30926
+   },
+   {
+    "s": 7,
+    "line": null
+   },
+   {
+    "s": 8,
+    "line": null
+   },
+   {
+    "s": 9,
+    "line": null
+   },
+   {
+    "s": 10,
+    "line": null
+   },
+   {
+    "s": 11,
+    "line": null
+   },
+   {
+    "s": 12,
+    "line": null
+   },
+   {
+    "s": 13,
+    "line": null
+   },
+   {
+    "s": 14,
+    "line": null
+   },
+   {
+    "s": 15,
+    "line": null
+   },
+   {
+    "s": 16,
+    "line": null
+   },
+   {
+    "s": 17,
+    "line": null
+   },
+   {
+    "s": 18,
+    "line": null
+   },
+   {
+    "s": 19,
+    "line": null
+   },
+   {
+    "s": 20,
+    "line": null
+   },
+   {
+    "s": 21,
+    "line": null
+   },
+   {
+    "s": 22,
+    "line": null
+   },
+   {
+    "s": 23,
+    "line": null
+   },
+   {
+    "s": 24,
+    "line": 30930
+   },
+   {
+    "s": 25,
+    "line": null
+   },
+   {
+    "s": 26,
+    "line": null
+   },
+   {
+    "s": 27,
+    "line": 30935
+   },
+   {
+    "s": 28,
+    "line": null
+   },
+   {
+    "s": 29,
+    "line": null
+   },
+   {
+    "s": 30,
+    "line": 30939
+   },
+   {
+    "s": 31,
+    "line": 30941
+   },
+   {
+    "s": 32,
+    "line": 30944
+   },
+   {
+    "s": 33,
+    "line": 30946
+   },
+   {
+    "s": 34,
+    "line": 30950
+   },
+   {
+    "s": 35,
+    "line": 30953
+   },
+   {
+    "s": 36,
+    "line": 31256
+   },
+   {
+    "s": 37,
+    "line": null
+   },
+   {
+    "s": 38,
+    "line": 31263
+   },
+   {
+    "s": 39,
+    "line": 31270
+   },
+   {
+    "s": 40,
+    "line": null
+   },
+   {
+    "s": 41,
+    "line": null
+   },
+   {
+    "s": 42,
+    "line": null
+   },
+   {
+    "s": 43,
+    "line": null
+   },
+   {
+    "s": 44,
+    "line": null
+   },
+   {
+    "s": 45,
+    "line": null
+   },
+   {
+    "s": 46,
+    "line": null
+   },
+   {
+    "s": 47,
+    "line": null
+   },
+   {
+    "s": 48,
+    "line": null
+   },
+   {
+    "s": 49,
+    "line": null
+   },
+   {
+    "s": 50,
+    "line": 31272
+   },
+   {
+    "s": 51,
+    "line": 31280
+   }
+  ],
+  "next": 31294
+ },
+ "error": "",
+ "agree": 0.9285714285714286,
+ "cost": 0.1742572,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "prompt": "You align a Burmese nissaya with its Pāli source text.\n\nThe nissaya is a word-by-word gloss: each entry line is `pāli word(s) = Burmese gloss` (the Pāli is shown here romanized, the gloss truncated).\nIt follows the Pāli source in order, but inside a sentence it reorders words, it may add commentary lines `(text)`, headings and paragraph numbers `[...]`, page markers `[page]`, and it may skip or merge sentences.\n\nPāli sentences, in order:\nS1: Katamehi pañcahi ?\nS2: Paṭibalo hoti antevāsiṃ vā saddhivihāriṃ vā abhisamācārikāya sikkhāya sikkhāpetuṃ , ādibrahmacāriyakāya sikkhāya vinetuṃ , adhisīle vinetuṃ , adhicitte vinetuṃ , adhipaññāya vinetuṃ – imehi kho , upāli , pañcahaṅgehi samannāgatena bhikkhunā upasampādetabbaṃ , nissayo dātabbo , sāmaṇero upaṭṭhāpetabbo ’’ ti .\nS3: 419.‘‘ Katihi nu kho , bhante , aṅgehi samannāgatassa bhikkhuno kammaṃ kātabban ’’ ti ?\nS4: Pañcahupāli , aṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS5: Katamehi pañcahi ?\nS6: Alajjī ca hoti , bālo ca , apakatatto ca , micchādiṭṭhiko ca hoti , ājīvavipanno ca – imehi kho , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS7: ‘‘ Aparehipi , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS8: Katamehi pañcahi ?\nS9: Adhisīle sīlavipanno hoti , ajjhācāre ācāravipanno hoti , atidiṭṭhiyā diṭṭhivipanno hoti , micchādiṭṭhiko ca hoti , ājīvavipanno ca – imehi kho , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS10: ‘‘ Aparehipi , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS11: Katamehi pañcahi ?\nS12: Kāyikena davena samannāgato hoti , vācasikena davena samannāgato hoti , kāyikavācasikena davena samannāgato hoti , micchādiṭṭhiko ca hoti , ājīvavipanno ca – imehi kho , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS13: ‘‘ Aparehipi , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS14: Katamehi pañcahi ?\nS15: Kāyikena anācārena samannāgato hoti , vācasikena anācārena samannāgato hoti , kāyikavācasikena anācārena samannāgato hoti , micchādiṭṭhiko ca hoti , ājīvavipanno ca – imehi kho , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS16: ‘‘ Aparehipi , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS17: Katamehi pañcahi ?\nS18: Kāyikena upaghātikena samannāgato hoti , vācasikena upaghātikena samannāgato hoti , kāyikavācasikena upaghātikena samannāgato hoti , micchādiṭṭhiko ca hoti , ājīvavipanno ca – imehi kho , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS19: ‘‘ Aparehipi , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS20: Katamehi pañcahi ?\nS21: Kāyikena micchājīvena samannāgato hoti , vācasikena micchājīvena samannāgato hoti , kāyikavācasikena micchājīvena samannāgato hoti , micchādiṭṭhiko ca hoti , ājīvavipanno ca – imehi kho , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS22: ‘‘ Aparehipi , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS23: Katamehi pañcahi ?\nS24: Āpattiṃ āpanno kammakato upasampādeti , nissayaṃ deti , sāmaṇeraṃ upaṭṭhāpeti , bhikkhunovādakasammutiṃ sādiyati , sammatopi bhikkhuniyo ovadati – imehi kho , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS25: ‘‘ Aparehipi , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS26: Katamehi pañcahi ?\nS27: Yāya āpattiyā saṅghena kammaṃ kataṃ hoti taṃ āpattiṃ āpajjati , aññaṃ vā tādisikaṃ , tato vā pāpiṭṭhataraṃ , kammaṃ garahati , kammike garahati – imehi kho , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS28: ‘‘ Aparehipi , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabbaṃ .\nS29: Katamehi pañcahi ?\nS30: Buddhassa avaṇṇaṃ bhāsati , dhammassa avaṇṇaṃ bhāsati , saṅghassa avaṇṇaṃ bhāsati , micchādiṭṭhiko ca hoti , ājīvavipanno ca – imehi kho , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ kātabban ’’ ti .\nS31: Anissitavaggo niṭṭhito paṭhamo .\nS32: Tassuddānaṃ –\nS33: Uposathaṃ pavāraṇaṃ , āpatti ca gilānakaṃ ;\nS34: Abhisamācāralajjī ca , adhisīle davena ca .\nS35: Anācāraṃ upaghāti , micchā āpattimeva ca ;\nS36: Yāyāpattiyā buddhassa , paṭhamo vaggasaṅgahoti .\nS37: 2. Nappaṭippassambhanavaggo\nS38: 420.‘‘ Katihi nu kho , bhante , aṅgehi samannāgatassa bhikkhuno kammaṃ nappaṭippassambhetabban ’’ ti ?\nS39: ‘‘ Pañcahupāli , aṅgehi samannāgatassa bhikkhuno kammaṃ nappaṭippassambhetabbaṃ .\nS40: Katamehi pañcahi ?\nS41: Āpattiṃ āpanno kammakato upasampādeti , nissayaṃ deti , sāmaṇeraṃ upaṭṭhāpeti , bhikkhunovādakasammutiṃ sādiyati , sammatopi bhikkhuniyo ovadati – imehi kho , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ nappaṭippassambhetabbaṃ .\nS42: [ cūḷava .8-9,18,30-31,43,53,62,72]‘‘ Aparehipi , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ nappaṭippassambhetabbaṃ .\nS43: Katamehi pañcahi ?\nS44: Yāya āpattiyā saṅghena kammaṃ kataṃ hoti taṃ āpattiṃ āpajjati , aññaṃ vā tādisikaṃ , tato vā pāpiṭṭhataraṃ , kammaṃ garahati , kammike garahati – imehi kho , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ nappaṭippassambhetabbaṃ .\nS45: ‘‘ Aparehipi , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ nappaṭippassambhetabbaṃ .\nS46: Katamehi pañcahi ?\nS47: Buddhassa avaṇṇaṃ bhāsati , dhammassa avaṇṇaṃ bhāsati , saṅghassa avaṇṇaṃ bhāsati , micchādiṭṭhiko ca hoti , ājīvavipanno ca – imehi kho , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ nappaṭippassambhetabbaṃ .\nS48: ‘‘ Aparehipi , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ nappaṭippassambhetabbaṃ .\nS49: Katamehi pañcahi ?\nS50: Alajjī ca hoti , bālo ca , apakatatto ca , omaddakārako ca hoti , vattesu sikkhāya ca na paripūrakārī – imehi kho , upāli , pañcahaṅgehi samannāgatassa bhikkhuno kammaṃ nappaṭippassambhetabban ’’ ti .\nS51: 421.‘‘ Saṅgāmāvacarena , bhante , bhikkhunā saṅghaṃ upasaṅkamantena kati dhamme ajjhattaṃ upaṭṭhāpetvā saṅgho upasaṅkamitabbo ’’ ti ?\n\nLookahead (the sentence after the last one above; do not assign lines to it, only locate its start):\nL1: [ pari .365]‘‘ Saṅgāmāvacarena , upāli , bhikkhunā saṅghaṃ upasaṅkamantena pañca dhamme ajjhattaṃ upaṭṭhāpetvā saṅgho upasaṅkamitabbo .\nL2: Katame pañca ?\n\nNissaya lines (line numbers are file line numbers; blank lines omitted):\n30915: bhante = ဘုရား။\n30916: katihi = ကုန်သော။\n30917: aṅgehi = နှင့်။\n30918: samannāgatassa = သော။\n30919: bhikkhuno = အား။\n30920: kammaṃ = ကံကို။\n30921: kātabbaṃ nu kho = မေးသနည်း။\n30922: iti = ဤသို့။\n30923: avoca = ၏။။\n30924: upāli = ဥပါလိ။\n30925: pañcahi = ကုန်သော။\n30926: micchādiṭṭhiko ca = မိစ္ဆာအယူရှိ\n30927: hoti = ၏။\n30928: ājīvavipanno = အာဇီဝပျက်သည်\n30929: hoti = ၏။\n30930: bhikkhunovādakasammutiṃ = ဘိက္ခုနောဝါဒ\n30931: sādiyati = သာယာ၏။\n30932: sammatopi = မသမုတ်ဘဲလည်း\n30933: bhikkhuniyo = တို့ကို။\n30934: ovadati = ဆုံးမ၏။ ပ။\n30935: kammaṃ = ကို။\n30936: garahati = ၏။\n30937: kammike = ကံပြုကုန်သော\n30938: garahati = ၏။ ပ။\n30939: iti = ဤသို့။\n30940: avoca = ၏။\n30941: paṭhamo = \n30942: anissitavaggo = သည်။\n30943: niṭṭhito = ပြီးပြီ။\n30944: tassa = ထိုအနိဿိတဝဂ်\n30945: uddānaṃ = ဥဒါန်းကား။။\n30946: uposathaṃ = ဥပေါသထပဉ္စက။\n30947: pavāraṇaṃ = ပဝါရဏာပဉ္စက။\n30948: āpatti ca = အာပတ္တိပဉ္စက\n30949: gilānakaṃ = ဂိလာနပဉ္စက။ \n30950: alajjī ca = အလဇ္ဇီပဉ္စက။\n30951: adhisīle = အဓိသီလပဉ္စက။\n30952: davena = ဒဝပဉ္စက။\n30953: anācāraṃ = အနာစာရပဉ္စက။\n30954: upaghāti = ဥပဃာတကပဉ္စက။\n30955: micchā = မိစ္ဆာဒိဋ္ဌိ\n30957: [page]\n30959: [page]\n30961: anissitena = ပဲ။\n30962: vatthabbaṃ = မနေအပ်။\n30963: pañcahi = ကုန်သော။\n30964: katamehi = အဘယ်အင်္ဂါတိ\n30965: katamehi = အဘယ်အင်္ဂါငါ\n30966: samannāgatena = သော။ ပ။\n30967: vatthabbaṃ = နေအပ်သနည်း။ \n30968: upāli = ဥပါလိ။\n30969: pañcahi = ကုန်သော။\n30970: imehi = \n30971: aṅgehi = တို့နှင့်။\n30972: samannāgatena = သော။ ပ။\n30973: iti = ဤသို့။\n30974: avoca = ၏။။\n30976: [၄၁၉။]\n30977: bhante = ဘုရား။\n30978: katihi = ကုန်သော။\n30979: aṅgehi = နှင့်။\n30980: samannāgatena = \n30981: bhikkhunā = သည်။\n30982: na upasampādetabbaṃ nu kho = ဥပဇ္ဈာယ်ဖြစ်\n30983: iti = ဤသို့။\n30984: avoca = လျှောက်၏။\n30985: upāli = ဥပါလိ။\n30986: pañcahi = ကုန်။ ပ။\n30987: iti = ဤသို့။\n30988: avoca = ၏။။\n30989: bhante = ဘုရား။\n30990: katihi = ကုန်သော။\n30991: aṅgehi = နှင့်။\n30992: samannāgatassa = သော။\n30993: bhikkhuno = အား။\n30994: kammaṃ = ကံကို။\n30995: kātabbaṃ nu kho = မေးသနည်း။\n30996: iti = ဤသို့။\n30997: avoca = ၏။။\n30998: upāli = ဥပါလိ။\n30999: pañcahi = ကုန်သော။\n31000: micchādiṭṭhiko ca = မိစ္ဆာအယူရှိ\n31001: hoti = ၏။\n31002: ājīvavipanno = အာဇီဝပျက်သည်\n31003: hoti = ၏။\n31004: bhikkhunovādakasammutiṃ = ဘိက္ခုနောဝါဒ\n31005: sādiyati = သာယာ၏။\n31006: sammatopi = မသမုတ်ဘဲလည်း\n31007: bhikkhuniyo = တို့ကို။\n31008: ovadati = ဆုံးမ၏။ ပ။\n31009: kammaṃ = ကို။\n31010: garahati = ၏။\n31011: kammike = ကံပြုကုန်သော\n31012: garahati = ၏။ ပ။\n31013: iti = ဤသို့။\n31014: avoca = ၏။\n31015: paṭhamo = \n31016: anissitavaggo = သည်။\n31017: niṭṭhito = ပြီးပြီ။\n31018: tassa = ထိုအနိဿိတဝဂ်\n31019: uddānaṃ = ဥဒါန်းကား။။\n31020: uposathaṃ = ဥပေါသထပဉ္စက။\n31021: pavāraṇaṃ = ပဝါရဏာပဉ္စက။\n31022: āpatti ca = အာပတ္တိပဉ္စက\n31023: gilānakaṃ = ဂိလာနပဉ္စက။ \n31024: alajjī ca = အလဇ္ဇီပဉ္စက။\n31025: adhisīle = အဓိသီလပဉ္စက။\n31026: davena = ဒဝပဉ္စက။\n31027: anācāraṃ = အနာစာရပဉ္စက။\n31028: upaghāti = ဥပဃာတကပဉ္စက။\n31029: micchā = မိစ္ဆာဒိဋ္ဌိ\n31031: [page]\n31033: [page]\n31035: anissitena = ပဲ။\n31036: vatthabbaṃ = မနေအပ်။\n31037: pañcahi = ကုန်သော။\n31038: katamehi = အဘယ်အင်္ဂါတိ\n31039: katamehi = အဘယ်အင်္ဂါငါ\n31040: samannāgatena = သော။ ပ။\n31041: vatthabbaṃ = နေအပ်သနည်း။ \n31042: upāli = ဥပါလိ။\n31043: pañcahi = ကုန်သော။\n31044: imehi = \n31045: aṅgehi = တို့နှင့်။\n31046: samannāgatena = သော။ ပ။\n31047: iti = ဤသို့။\n31048: avoca = ၏။။\n31050: [၄၁၉။]\n31051: bhante = ဘုရား။\n31052: katihi = ကုန်သော။\n31053: aṅgehi = နှင့်။\n31054: samannāgatena = \n31055: bhikkhunā = သည်။\n31056: na upasampādetabbaṃ nu kho = ဥပဇ္ဈာယ်ဖြစ်\n31057: iti = ဤသို့။\n31058: avoca = လျှောက်၏။\n31059: upāli = ဥပါလိ။\n31060: pañcahi = ကုန်။ ပ။\n31061: iti = ဤသို့။\n31062: avoca = ၏။။\n31063: bhante = ဘုရား။\n31064: katihi = ကုန်သော။\n31065: aṅgehi = နှင့်။\n31066: samannāgatassa = သော။\n31067: bhikkhuno = အား။\n31068: kammaṃ = ကံကို။\n31069: kātabbaṃ nu kho = မေးသနည်း။\n31070: iti = ဤသို့။\n31071: avoca = ၏။။\n31072: upāli = ဥပါလိ။\n31073: pañcahi = ကုန်သော။\n31074: micchādiṭṭhiko ca = မိစ္ဆာအယူရှိ\n31075: hoti = ၏။\n31076: ājīvavipanno = အာဇီဝပျက်သည်\n31077: hoti = ၏။\n31078: bhikkhunovādakasammutiṃ = ဘိက္ခုနောဝါဒ\n31079: sādiyati = သာယာ၏။\n31080: sammatopi = မသမုတ်ဘဲလည်း\n31081: bhikkhuniyo = တို့ကို။\n31082: ovadati = ဆုံးမ၏။ ပ။\n31083: kammaṃ = ကို။\n31084: garahati = ၏။\n31085: kammike = ကံပြုကုန်သော\n31086: garahati = ၏။ ပ။\n31087: iti = ဤသို့။\n31088: avoca = ၏။\n31089: paṭhamo = \n31090: anissitavaggo = သည်။\n31091: niṭṭhito = ပြီးပြီ။\n31092: tassa = ထိုအနိဿိတဝဂ်\n31093: uddānaṃ = ဥဒါန်းကား။။\n31094: uposathaṃ = ဥပေါသထပဉ္စက။\n31095: pavāraṇaṃ = ပဝါရဏာပဉ္စက။\n31096: āpatti ca = အာပတ္တိပဉ္စက\n31097: gilānakaṃ = ဂိလာနပဉ္စက။ \n31098: alajjī ca = အလဇ္ဇီပဉ္စက။\n31099: adhisīle = အဓိသီလပဉ္စက။\n31100: davena = ဒဝပဉ္စက။\n31101: anācāraṃ = အနာစာရပဉ္စက။\n31102: upaghāti = ဥပဃာတကပဉ္စက။\n31103: micchā = မိစ္ဆာဒိဋ္ဌိ\n31105: [page]\n31107: [page]\n31109: anissitena = ပဲ။\n31110: vatthabbaṃ = မနေအပ်။\n31111: pañcahi = ကုန်သော။\n31112: katamehi = အဘယ်အင်္ဂါတိ\n31113: katamehi = အဘယ်အင်္ဂါငါ\n31114: samannāgatena = သော။ ပ။\n31115: vatthabbaṃ = နေအပ်သနည်း။ \n31116: upāli = ဥပါလိ။\n31117: pañcahi = ကုန်သော။\n31118: imehi = \n31119: aṅgehi = တို့နှင့်။\n31120: samannāgatena = သော။ ပ။\n31121: iti = ဤသို့။\n31122: avoca = ၏။။\n31124: [၄၁၉။]\n31125: bhante = ဘုရား။\n31126: katihi = ကုန်သော။\n31127: aṅgehi = နှင့်။\n31128: samannāgatena = \n31129: bhikkhunā = သည်။\n31130: na upasampādetabbaṃ nu kho = ဥပဇ္ဈာယ်ဖြစ်\n31131: iti = ဤသို့။\n31132: avoca = လျှောက်၏။\n31133: upāli = ဥပါလိ။\n31134: pañcahi = ကုန်။ ပ။\n31135: iti = ဤသို့။\n31136: avoca = ၏။။\n31137: bhante = ဘုရား။\n31138: katihi = ကုန်သော။\n31139: aṅgehi = နှင့်။\n31140: samannāgatassa = သော။\n31141: bhikkhuno = အား။\n31142: kammaṃ = ကံကို။\n31143: kātabbaṃ nu kho = မေးသနည်း။\n31144: iti = ဤသို့။\n31145: avoca = ၏။။\n31146: upāli = ဥပါလိ။\n31147: pañcahi = ကုန်သော။\n31148: micchādiṭṭhiko ca = မိစ္ဆာအယူရှိ\n31149: hoti = ၏။\n31150: ājīvavipanno = အာဇီဝပျက်သည်\n31151: hoti = ၏။\n31152: bhikkhunovādakasammutiṃ = ဘိက္ခုနောဝါဒ\n31153: sādiyati = သာယာ၏။\n31154: sammatopi = မသမုတ်ဘဲလည်း\n31155: bhikkhuniyo = တို့ကို။\n31156: ovadati = ဆုံးမ၏။ ပ။\n31157: kammaṃ = ကို။\n31158: garahati = ၏။\n31159: kammike = ကံပြုကုန်သော\n31160: garahati = ၏။ ပ။\n31161: iti = ဤသို့။\n31162: avoca = ၏။\n31163: paṭhamo = \n31164: anissitavaggo = သည်။\n31165: niṭṭhito = ပြီးပြီ။\n31166: tassa = ထိုအနိဿိတဝဂ်\n31167: uddānaṃ = ဥဒါန်းကား။။\n31168: uposathaṃ = ဥပေါသထပဉ္စက။\n31169: pavāraṇaṃ = ပဝါရဏာပဉ္စက။\n31170: āpatti ca = အာပတ္တိပဉ္စက\n31171: gilānakaṃ = ဂိလာနပဉ္စက။ \n31172: alajjī ca = အလဇ္ဇီပဉ္စက။\n31173: adhisīle = အဓိသီလပဉ္စက။\n31174: davena = ဒဝပဉ္စက။\n31175: anācāraṃ = အနာစာရပဉ္စက။\n31176: upaghāti = ဥပဃာတကပဉ္စက။\n31177: micchā = မိစ္ဆာဒိဋ္ဌိ\n31179: [page]\n31181: [page]\n31183: anissitena = ပဲ။\n31184: vatthabbaṃ = မနေအပ်။\n31185: pañcahi = ကုန်သော။\n31186: katamehi = အဘယ်အင်္ဂါတိ\n31187: katamehi = အဘယ်အင်္ဂါငါ\n31188: samannāgatena = သော။ ပ။\n31189: vatthabbaṃ = နေအပ်သနည်း။ \n31190: upāli = ဥပါလိ။\n31191: pañcahi = ကုန်သော။\n31192: imehi = \n31193: aṅgehi = တို့နှင့်။\n31194: samannāgatena = သော။ ပ။\n31195: iti = ဤသို့။\n31196: avoca = ၏။။\n31198: [၄၁၉။]\n31199: bhante = ဘုရား။\n31200: katihi = ကုန်သော။\n31201: aṅgehi = နှင့်။\n31202: samannāgatena = \n31203: bhikkhunā = သည်။\n31204: na upasampādetabbaṃ nu kho = ဥပဇ္ဈာယ်ဖြစ်\n31205: iti = ဤသို့။\n31206: avoca = လျှောက်၏။\n31207: upāli = ဥပါလိ။\n31208: pañcahi = ကုန်။ ပ။\n31209: iti = ဤသို့။\n31210: avoca = ၏။။\n31211: bhante = ဘုရား။\n31212: katihi = ကုန်သော။\n31213: aṅgehi = နှင့်။\n31214: samannāgatassa = သော။\n31215: bhikkhuno = အား။\n31216: kammaṃ = ကံကို။\n31217: kātabbaṃ nu kho = မေးသနည်း။\n31218: iti = ဤသို့။\n31219: avoca = ၏။။\n31220: upāli = ဥပါလိ။\n31221: pañcahi = ကုန်သော။\n31222: micchādiṭṭhiko ca = မိစ္ဆာအယူရှိ\n31223: hoti = ၏။\n31224: ājīvavipanno = အာဇီဝပျက်သည်\n31225: hoti = ၏။\n31226: bhikkhunovādakasammutiṃ = ဘိက္ခုနောဝါဒ\n31227: sādiyati = သာယာ၏။\n31228: sammatopi = မသမုတ်ဘဲလည်း\n31229: bhikkhuniyo = တို့ကို။\n31230: ovadati = ဆုံးမ၏။ ပ။\n31231: kammaṃ = ကို။\n31232: garahati = ၏။\n31233: kammike = ကံပြုကုန်သော\n31234: garahati = ၏။ ပ။\n31235: iti = ဤသို့။\n31236: avoca = ၏။\n31237: paṭhamo = \n31238: anissitavaggo = သည်။\n31239: niṭṭhito = ပြီးပြီ။\n31240: tassa = ထိုအနိဿိတဝဂ်\n31241: uddānaṃ = ဥဒါန်းကား။။\n31242: uposathaṃ = ဥပေါသထပဉ္စက။\n31243: pavāraṇaṃ = ပဝါရဏာပဉ္စက။\n31244: āpatti ca = အာပတ္တိပဉ္စက\n31245: gilānakaṃ = ဂိလာနပဉ္စက။ \n31246: alajjī ca = အလဇ္ဇီပဉ္စက။\n31247: adhisīle = အဓိသီလပဉ္စက။\n31248: davena = ဒဝပဉ္စက။\n31249: anācāraṃ = အနာစာရပဉ္စက။\n31250: upaghāti = ဥပဃာတကပဉ္စက။\n31251: micchā = မိစ္ဆာဒိဋ္ဌိ\n31253: [page]\n31255: āpattimeva ca = အာပတ္တိပဉ္စက\n31256: yāya āpattiyā = ယာယအာပတ္တိပဉ\n31257: buddhassa = ဗုဒ္ဓဿအဝဏ္ဏပ\n31258: ayaṃ = ဤသည်ကား။\n31259: paṭhamo = ရှေးဦးစွာသော\n31260: vaggasaṅgaho = အနိဿိတဝဂ် အရ\n31261: iti = ဥဒါန်း ဤရွေ့\n31263: [၄၂၀။]\n31264: bhante = အရှင်ဘုရား။\n31265: katihi = အဘယ်မျှကုန်သ\n31266: kammaṃ = ကို။\n31267: nappaṭippassambhetabbaṃ = မငြိမ်းစေအပ်\n31268: iti = ဤသို့။\n31269: avoca = ၏။။\n31270: upāli = ဥပါလိ။\n31271: pañcahi = ကုန်သော။\n31272: omaddako ca = နှိပ်စက်၍ ပြ\n31273: hoti = ၏။\n31274: vattesu ca = အကျင့်ဝတ်တို\n31275: sikkhāya ca = သိက္ခာပုဒ်၌လ\n31276: paripūrakārī = ဖြည့်ခြင်းကိ\n31277: na hoti = မဖြစ်။ ပ။\n31278: iti = ဤသို့။\n31279: avoca = ၏။\n31280: bhante = ဘုရား။ သံဃံ \n31281: upasaṅkamantena = သော။\n31282: saṅgāmāvacarena = သော။\n31284: [၄၂၁။]\n31285: bhikkhunā = သည်။\n31286: kati = ကုန်သော။\n31287: dhamme = တို့ကို။\n31288: ajjhattaṃ = မိမိစိတ်၌။\n31289: upaṭṭhāpetvā = ဖြစ်စေ၍။\n31290: saṃgho = သို့။\n31291: upasaṅkamitabbo = နည်း။\n31292: iti = ဤသို့။\n31293: avoca = ၏။။\n31294: upāli = ဥပါလိ။ သံဃံ \n31295: upasaṅkamantena = သော။\n31296: saṅgāmāvacarena = သော။\n31297: bhikkhunā = သည်။\n31298: pañca = ကုန်သော။\n31299: dhamme = တို့ကို။ ပ။\n31300: upāli = ဥပါလိ။\n31301: saṃgho = သည်။\n31302: samaggakaraṇīyāni = ညီညွတ်ခြင်းသ\n31303: kammāni = ဥပုသ်စသော ကံ\n31304: (rvheumaṅnisyakāး-kammāni = တိဏဝတ္ထာရကကံ\n31305: sace upāli saṃgho samaggakaraṇīyāni kammāni karotīti = သစေ သမဂ္ဂကရဏ\n31306: karoti = ပြုအံ့။\n31307: upāli = ဥပါလိ။\n31308: tatra = ထိုသို့ သဘော\n31309: bhikkhuno = ရဟန်းအား။\n31310: saṅgāmāvacara = ရဟန်းသည်။\n31311: na ce pati = အကယ်၍ မနှစ်သ\n31313: [page]\n31315: [page]\n31317: āpattimeva ca = အာပတ္တိပဉ္စက\n31318: yāya āpattiyā = ယာယအာပတ္တိပဉ\n31319: buddhassa = ဗုဒ္ဓဿအဝဏ္ဏပ\n31320: ayaṃ = ဤသည်ကား။\n31321: paṭhamo = ရှေးဦးစွာသော\n31322: vaggasaṅgaho = အနိဿိတဝဂ် အရ\n31323: iti = ဥဒါန်း ဤရွေ့\n31325: [၄၂၀။]\n31326: bhante = အရှင်ဘုရား။\n31327: katihi = အဘယ်မျှကုန်သ\n31328: kammaṃ = ကို။\n31329: nappaṭippassambhetabbaṃ = မငြိမ်းစေအပ်\n31330: iti = ဤသို့။\n31331: avoca = ၏။။\n31332: upāli = ဥပါလိ။\n31333: pañcahi = ကုန်သော။\n31334: omaddako ca = နှိပ်စက်၍ ပြ\n31335: hoti = ၏။\n31336: vattesu ca = အကျင့်ဝတ်တို\n31337: sikkhāya ca = သိက္ခာပုဒ်၌လ\n31338: paripūrakārī = ဖြည့်ခြင်းကိ\n31339: na hoti = မဖြစ်။ ပ။\n31340: iti = ဤသို့။\n31341: avoca = ၏။\n31342: bhante = ဘုရား။ သံဃံ \n31343: upasaṅkamantena = သော။\n31344: saṅgāmāvacarena = သော။\n31346: [၄၂၁။]\n31347: bhikkhunā = သည်။\n31348: kati = ကုန်သော။\n31349: dhamme = တို့ကို။\n31350: ajjhattaṃ = မိမိစိတ်၌။\n31351: upaṭṭhāpetvā = ဖြစ်စေ၍။\n31352: saṃgho = သို့။\n31353: upasaṅkamitabbo = နည်း။\n31354: iti = ဤသို့။\n31355: avoca = ၏။။\n31356: upāli = ဥပါလိ။ သံဃံ \n31357: upasaṅkamantena = သော။\n31358: saṅgāmāvacarena = သော။\n31359: bhikkhunā = သည်။\n31360: pañca = ကုန်သော။\n31361: dhamme = တို့ကို။ ပ။\n31362: upāli = ဥပါလိ။\n31363: saṃgho = သည်။\n31364: samaggakaraṇīyāni = ညီညွတ်ခြင်းသ\n31365: kammāni = ဥပုသ်စသော ကံ\n31366: (rvheumaṅnisyakāး-kammāni = တိဏဝတ္ထာရကကံ\n31367: sace upāli saṃgho samaggakaraṇīyāni kammāni karotīti = သစေ သမဂ္ဂကရဏ\n31368: karoti = ပြုအံ့။\n31369: upāli = ဥပါလိ။\n31370: tatra = ထိုသို့ သဘော\n31371: bhikkhuno = ရဟန်းအား။\n31372: saṅgāmāvacara = ရဟန်းသည်။\n31373: na ce pati = အကယ်၍ မနှစ်သ\n31375: [page]\n31377: ) manhacsaksolañး diṭṭhāvikammaṃ = မိမိအယူကို ထ\n31378: katvā = ပြု၍လည်း။\n31379: sāmaggī = သံဃသာမဂ္ဂီသိ\n31380: ñāpetabbā = ကပ်အပ်၏။\n31381: taṃ = ထိုကပ်အပ်၏ဟူ\n31382: kissahetu = အဘယ်အကြောင်း\n31383: ahaṃ = သည်။\n31384: saṃghena = နှင့်။\n31385: nānatto = ထူးသည်။\n31386: mā assa = မဖြစ်စေလင့်။\n31387: iti = ဤသို့နှလုံးသ\n31388: upeto = ၏။ ပ။\n31389: iti = ဤသို့\n31390: avoca = ၏။ ၄၂ ၂။\n31391: bhante = အရှင်ဘုရား။\n31393: [၄၂၂။]\n31394: katihi = ကုန်သော။\n31395: aṅgehi = တို့နှင့်။\n31396: samannāgato = သော။\n31397: bhikkhu = သည်။\n31398: saṃghe = ၌။\n31399: voharanto = တရားဆုံးဖြတ်\n31400: bahujanaakanto ca = သူများအင်တက်\n31401: bahujanaamanāpo ca = သူအများကို မ\n31402: bahujanaarucito ca = သူတို့မျက်မှ\n31403: hoti nu kho = နည်း။\n31404: iti = ဤသို့။ **အဝေ\n31405: upāli = ဥပါလိ။\n31406: pañcahi = ငါးပါးကုန်သေ\n31407: aṅgehi = တို့နှင့်။\n31408: ussitamantī ca = အလိုစုံမက် အ\n31409: vā = အကျိုးမဲ့သော\n31410: hoti = ၏။\n31411: nissitajappī ca = မင်း မင်းကြီ\n31412: hoti = ၏။\n31413: bhāsānusandhikusalo ca = ကထာနုသန္ဓေစက\n31414: bhāsānusandhikusalo = ဆိုအပ်သောစကာ\n31415: na ca bhāsānusandhikusalo = ကထာနုသန္ဓိဝစ\n31416: na hoti = မဖြစ်။\n31417: yathādhamme = ဖောက်ပြန်မရှ\n31418: yathāvinaye = အတိုင်း။\n31419: yathāpattiyā = အာပတ်အတိုင်း\n31420: codetā = စောဒနာတတ်သည်\n31421: na hoti = )\n31422: [page]\n31423: [page]\n31424: manhacsaksolañး diṭṭhāvikammaṃ = မိမိအယူကို ထ\n31425: katvā = ပြု၍လည်း။\n31426: sāmaggī = သံဃသာမဂ္ဂီသိ\n31427: ñāpetabbā = ကပ်အပ်၏။\n31428: taṃ = ထိုကပ်အပ်၏ဟူ\n31429: kissahetu = အဘယ်အကြောင်း\n31430: ahaṃ = သည်။\n31431: saṃghena = နှင့်။\n31432: nānatto = ထူးသည်။\n31433: mā assa = မဖြစ်စေလင့်။\n31434: iti = ဤသို့နှလုံးသ\n31435: upeto = ၏။ ပ။\n31436: iti = ဤသို့\n31437: avoca = ၏။ ၄၂ ၂။\n31438: bhante = အရှင်ဘုရား။\n31440: [၄၂၂။]\n31441: katihi = ကုန်သော။\n31442: aṅgehi = တို့နှင့်။\n31443: samannāgato = သော။\n31444: bhikkhu = သည်။\n31445: saṃghe = ၌။\n31446: voharanto = တရားဆုံးဖြတ်\n31447: bahujanaakanto ca = သူများအင်တက်\n31448: bahujanaamanāpo ca = သူအများကို မ\n31449: bahujanaarucito ca = သူတို့မျက်မှ\n31450: hoti nu kho = နည်း။\n31451: iti = ဤသို့။ **အဝေ\n31452: upāli = ဥပါလိ။\n31453: pañcahi = ငါးပါးကုန်သေ\n31454: aṅgehi = တို့နှင့်။\n31455: ussitamantī ca = အလိုစုံမက် အ\n31456: vā = အကျိုးမဲ့သော\n31457: hoti = ၏။\n31458: nissitajappī ca = မင်း မင်းကြီ\n31459: hoti = ၏။\n31460: bhāsānusandhikusalo ca = ကထာနုသန္ဓေစက\n31461: bhāsānusandhikusalo = ဆိုအပ်သောစကာ\n31462: na ca bhāsānusandhikusalo = ကထာနုသန္ဓိဝစ\n31463: na hoti = မဖြစ်။\n31464: yathādhamme = ဖောက်ပြန်မရှ\n31465: yathāvinaye = အတိုင်း။\n31466: yathāpattiyā = အာပတ်အတိုင်း\n31467: codetā = စောဒနာတတ်သည်\n31468: na hoti = ) ပရိဝါပါဠိတ\n31469: kāretā = ဆုံးဖြတ်တတ်သ\n31470: hoti = မဖြစ်။\n31471: upāli = ဥပါလိ။ ပဉ္စဟ\n31472: imehi aṅgehi = ဤအင်္ဂါတို့န\n31473: ussādetā ca = သူကို ချီးမြ\n31474: hoti = ၏။\n31475: apasādetā ca = သူကို မောင်း\n31476: hoti = ၏။\n31477: adhammaṃ = အနိယျာနိကပက္\n31478: gaṇhāti = ယူတတ်၏။\n31479: dhammaṃ = နိယျာနိကပက္ခ\n31480: paṭibāhati = တားမြစ်တတ်၏။\n31481: bahuṃ = များစွာ။\n31482: samphañca = အကျိုးမရှိသေ\n31483: bhāsati = ဆိုတတ်၏။ ပ။\n31484: pasayhapavattā = နိုင်ထက်ကလူ \n31485: hoti = ၏။\n31486: anokāsakammaṃ kāretvā = ခွင့်ပေးမှုက\n31487: pavattā = ဆိုတတ်သည်။\n31488: hoti = ၏။\n31489: yathādiṭṭhiyā = မိမိယူတိုင်း\n31490: byākatā = မဆိုတတ်သည်။\n31491: hoti = ၏။ ပ။\n31492: iti = ဤသို့။ **အဝေ\n31493: bhante = အရှင်ဘုရား။\n31495: [၄၂၃။]\n31496: vinayapariyattiyā = ဝိနည်းကို သင\n31497: ānisaṃsā = တို့သည်။\n31498: kati nu kho = အဘယ်မျှနည်း။\n31499: iti = ဤသို့။ **အဝေ\n31500: upāli = ဥပါလိ။\n31501: vinayapariyattiyā = ၏။\n31502: ānisaṃsā = တို့သည်။\n31503: ime pañca = ဤငါးပါးတည်း။\n31504: katame pañca = အဘယ်ငါးပါးတိ\n31505: attano = ၏။ ပ။\n31506: upāli = ဥပါလိ။\n31507: vinayapariyattiyā = ၏။\n31508: ānisaṃsā = တို့သည်။\n31509: ime kho pañca = ဤငါးပါးတို့တ\n31510: iti = ဤသို့။ **အဝေ\n31511: nappaṭippassambhanavaggo = သည်။\n31512: niṭṭhito = ပြီ။\n31513: tassuddānaṃ = ထိုဝဂ်၏ ဥဒါန\n31514: āpanno = အာပတ္တိမာပန္\n31515: yāya = ယာယာပတ္တိကပဉ\n31516: alajjī = အလဇ္ဇီပဉ္စက။\n31517: saṅgāmena = ) ပရိဝါပါဠိတ\n31518: kāretā = ဆုံးဖြတ်တတ်သ\n31519: hoti = မဖြစ်။\n31520: upāli = ဥပါလိ။ ပဉ္စဟ\n31521: imehi aṅgehi = ဤအင်္ဂါတို့န\n31522: ussādetā ca = သူကို ချီးမြ\n31523: hoti = ၏။\n31524: apasādetā ca = သူကို မောင်း\n31525: hoti = ၏။\n31526: adhammaṃ = အနိယျာနိကပက္\n31527: gaṇhāti = ယူတတ်၏။\n31528: dhammaṃ = နိယျာနိကပက္ခ\n31529: paṭibāhati = တားမြစ်တတ်၏။\n31530: bahuṃ = များစွာ။\n31531: samphañca = အကျိုးမရှိသေ\n31532: bhāsati = ဆိုတတ်၏။ ပ။\n31533: pasayhapavattā = နိုင်ထက်ကလူ \n31534: hoti = ၏။\n31535: anokāsakammaṃ kāretvā = ခွင့်ပေးမှုက\n31536: pavattā = ဆိုတတ်သည်။\n31537: hoti = ၏။\n31538: yathādiṭṭhiyā = မိမိယူတိုင်း\n31539: byākatā = မဆိုတတ်သည်။\n31540: hoti = ၏။ ပ။\n31541: iti = ဤသို့။ **အဝေ\n31542: bhante = အရှင်ဘုရား။\n31544: [၄၂၃။]\n31545: vinayapariyattiyā = ဝိနည်းကို သင\n31546: ānisaṃsā = တို့သည်။\n31547: kati nu kho = အဘယ်မျှနည်း။\n31548: iti = ဤသို့။ **အဝေ\n31549: upāli = ဥပါလိ။\n31550: vinayapariyattiyā = ၏။\n\nHints — automatic exact matches of rare Pāli words (usually right, occasionally wrong):\nline 31274 ↔ S50\nline 31336 ↔ S50\nline 31377 ↔ a later sentence (after the lookahead)\nline 31380 ↔ a later sentence (after the lookahead)\nline 31424 ↔ a later sentence (after the lookahead)\nline 31427 ↔ a later sentence (after the lookahead)\nline 31432 ↔ a later sentence (after the lookahead)\nline 31455 ↔ a later sentence (after the lookahead)\nline 31458 ↔ a later sentence (after the lookahead)\nline 31475 ↔ a later sentence (after the lookahead)\nline 31482 ↔ a later sentence (after the lookahead)\nline 31524 ↔ a later sentence (after the lookahead)\nline 31531 ↔ a later sentence (after the lookahead)\nline 31535 ↔ a later sentence (after the lookahead)\n\nTask: for each sentence S1..S51 give the line number where its nissaya begins, as {\"s\": k, \"line\": L} for Sk (all n sentences, in order).\nRules:\n- A sentence owns the lines from its start up to the line before the next non-null start. Every line must belong to some sentence, so choose starts at the real boundaries.\n- A sentence starts at the heading or paragraph number `[...]` that introduces it, if there is one (e.g. `[၄။]` before \"4. Yaṃ tena ...\"); otherwise at the first line that glosses a word of it. Page markers `[page]` do not start a sentence.\n- Starts must strictly increase.\n- Line 30915 is where this block begins: it continues right after the previous block, so S1 normally starts there.\n- Use null for a sentence the nissaya does not gloss at all, or whose words are glossed inside a neighbouring sentence's lines so that no separate block exists.\n- \"next\": the first line after the end of S51's gloss, i.e. where the gloss of any later sentence begins (the lookahead sentences may themselves be skipped by the nissaya, e.g. abbreviated with `ပ`). If the lines run out before it, give null.\nReturn only the JSON; do not copy any text."
+}

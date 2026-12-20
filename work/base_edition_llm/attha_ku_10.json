@@ -1,0 +1,22 @@
+{
+ "base": "attha_ku_10",
+ "cands": [
+  {
+   "label": "နပသ(ရန်ကုန်)",
+   "sheet": "attha_ku_11_sheet514",
+   "same": 0.071,
+   "anchors": 42
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "နပသ(ရန်ကုန်)",
+    "verdict": "different",
+    "reason": "The identical-gloss share is only 0.07. The passages also show independent wording: X has နိသီဒိ=စံတော်မူ၏ where the candidate has ထိုင်တော်မူပြီ, and X has ဒဿေဟိ=ပြဘိလော့ where the candidate has ပြလော့. The entries also differ in grouping and in added explanations."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.0214494
+}

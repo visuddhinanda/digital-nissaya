@@ -1,0 +1,22 @@
+{
+ "base": "attha_ku_05_02",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_ku_05_02_sheet141",
+   "same": 0.564,
+   "anchors": 2056
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The identical-gloss share is 0.56, within the same-edition range. The passages share wording and grouping (e.g. ရွာလည်းကောင်း/နိဂုံးလည်းကောင်း/မြို့လည်းကောင်း, ကမ္ဘာတစ်သိန်းပတ်လုံး, ဥပဇ္ဈာယ်ဆရာသည်, ကြည့်ရှု၍ဆုံးမတတ်သောအားဖြင့်). The differences are scattered revisions, such as ခွါအပ်/ဖွင့်အပ်, မှဲ့စွန်း/အဖုအပိမ့်, and completed or expanded forms."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0248414
+}

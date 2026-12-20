@@ -1,0 +1,322 @@
+{
+ "chunk": 67,
+ "sents": [
+  6419,
+  6493
+ ],
+ "lines": [
+  17973,
+  18631
+ ],
+ "final": false,
+ "try_": 1,
+ "model": "opus",
+ "answer": {
+  "starts": [
+   {
+    "s": 1,
+    "line": 17974
+   },
+   {
+    "s": 2,
+    "line": 17984
+   },
+   {
+    "s": 3,
+    "line": 17986
+   },
+   {
+    "s": 4,
+    "line": 17997
+   },
+   {
+    "s": 5,
+    "line": 17998
+   },
+   {
+    "s": 6,
+    "line": 18004
+   },
+   {
+    "s": 7,
+    "line": 18027
+   },
+   {
+    "s": 8,
+    "line": 18043
+   },
+   {
+    "s": 9,
+    "line": 18052
+   },
+   {
+    "s": 10,
+    "line": 18058
+   },
+   {
+    "s": 11,
+    "line": 18064
+   },
+   {
+    "s": 12,
+    "line": 18068
+   },
+   {
+    "s": 13,
+    "line": 18069
+   },
+   {
+    "s": 14,
+    "line": 18072
+   },
+   {
+    "s": 15,
+    "line": 18073
+   },
+   {
+    "s": 16,
+    "line": 18075
+   },
+   {
+    "s": 17,
+    "line": 18080
+   },
+   {
+    "s": 18,
+    "line": 18085
+   },
+   {
+    "s": 19,
+    "line": null
+   },
+   {
+    "s": 20,
+    "line": 18091
+   },
+   {
+    "s": 21,
+    "line": 18092
+   },
+   {
+    "s": 22,
+    "line": 18099
+   },
+   {
+    "s": 23,
+    "line": 18168
+   },
+   {
+    "s": 24,
+    "line": null
+   },
+   {
+    "s": 25,
+    "line": 18176
+   },
+   {
+    "s": 26,
+    "line": 18179
+   },
+   {
+    "s": 27,
+    "line": null
+   },
+   {
+    "s": 28,
+    "line": 18184
+   },
+   {
+    "s": 29,
+    "line": null
+   },
+   {
+    "s": 30,
+    "line": 18185
+   },
+   {
+    "s": 31,
+    "line": 18192
+   },
+   {
+    "s": 32,
+    "line": 18197
+   },
+   {
+    "s": 33,
+    "line": 18202
+   },
+   {
+    "s": 34,
+    "line": 18204
+   },
+   {
+    "s": 35,
+    "line": 18206
+   },
+   {
+    "s": 36,
+    "line": 18208
+   },
+   {
+    "s": 37,
+    "line": 18215
+   },
+   {
+    "s": 38,
+    "line": 18219
+   },
+   {
+    "s": 39,
+    "line": 18225
+   },
+   {
+    "s": 40,
+    "line": 18231
+   },
+   {
+    "s": 41,
+    "line": 18236
+   },
+   {
+    "s": 42,
+    "line": null
+   },
+   {
+    "s": 43,
+    "line": 18239
+   },
+   {
+    "s": 44,
+    "line": null
+   },
+   {
+    "s": 45,
+    "line": null
+   },
+   {
+    "s": 46,
+    "line": null
+   },
+   {
+    "s": 47,
+    "line": null
+   },
+   {
+    "s": 48,
+    "line": null
+   },
+   {
+    "s": 49,
+    "line": null
+   },
+   {
+    "s": 50,
+    "line": null
+   },
+   {
+    "s": 51,
+    "line": null
+   },
+   {
+    "s": 52,
+    "line": null
+   },
+   {
+    "s": 53,
+    "line": 18251
+   },
+   {
+    "s": 54,
+    "line": null
+   },
+   {
+    "s": 55,
+    "line": null
+   },
+   {
+    "s": 56,
+    "line": null
+   },
+   {
+    "s": 57,
+    "line": null
+   },
+   {
+    "s": 58,
+    "line": null
+   },
+   {
+    "s": 59,
+    "line": null
+   },
+   {
+    "s": 60,
+    "line": null
+   },
+   {
+    "s": 61,
+    "line": null
+   },
+   {
+    "s": 62,
+    "line": null
+   },
+   {
+    "s": 63,
+    "line": 18262
+   },
+   {
+    "s": 64,
+    "line": 18324
+   },
+   {
+    "s": 65,
+    "line": 18326
+   },
+   {
+    "s": 66,
+    "line": 18331
+   },
+   {
+    "s": 67,
+    "line": 18336
+   },
+   {
+    "s": 68,
+    "line": 18342
+   },
+   {
+    "s": 69,
+    "line": 18347
+   },
+   {
+    "s": 70,
+    "line": 18354
+   },
+   {
+    "s": 71,
+    "line": 18359
+   },
+   {
+    "s": 72,
+    "line": 18363
+   },
+   {
+    "s": 73,
+    "line": 18365
+   },
+   {
+    "s": 74,
+    "line": 18369
+   }
+  ],
+  "next": 18431
+ },
+ "error": "",
+ "agree": 0.7904761904761904,
+ "cost": 0.2012852,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "prompt": "You align a Burmese nissaya with its Pāli source text.\n\nThe nissaya is a word-by-word gloss: each entry line is `pāli word(s) = Burmese gloss` (the Pāli is shown here romanized, the gloss truncated).\nIt follows the Pāli source in order, but inside a sentence it reorders words, it may add commentary lines `(text)`, headings and paragraph numbers `[...]`, page markers `[page]`, and it may skip or merge sentences.\n\nPāli sentences, in order:\nS1: Dve puggalā abhabbā sañcicca āpattiṃ āpajjituṃ – bhikkhū ca bhikkhuniyo ca ariyapuggalā .\nS2: Dve puggalā bhabbā sañcicca āpattiṃ āpajjituṃ – bhikkhū ca bhikkhuniyo ca puthujjanā .\nS3: Dve puggalā abhabbā sañcicca sātisāraṃ vatthuṃ ajjhācarituṃ – bhikkhū ca bhikkhuniyo ca ariyapuggalā .\nS4: Dve puggalā bhabbā sañcicca sātisāraṃ vatthuṃ ajjhācarituṃ – bhikkhū ca bhikkhuniyo ca puthujjanā .\nS5: Dve paṭikkosā – kāyena vā paṭikkosati vācāya vā paṭikkosati .\nS6: Dve nissāraṇā – atthi puggalo appatto nissāraṇaṃ taṃ ce saṅgho nissāreti ekacco sunissārito , ekacco dunnissārito .\nS7: Dve osāraṇā – atthi puggalo appatto osāraṇaṃ taṃ ce saṅgho osāreti ekacco sosārito , ekacco dosārito .\nS8: Dve paṭiññā – kāyena vā paṭijānāti vācāya vā paṭijānāti .\nS9: Dve paṭiggahā – kāyena vā paṭiggaṇhāti kāyapaṭibaddhena vā paṭiggaṇhāti .\nS10: Dve paṭikkhepā – kāyena vā paṭikkhipati vācāya vā paṭikkhipati .\nS11: Dve upaghātikā – sikkhūpaghātikā ca bhogūpaghātikā ca .\nS12: Dve codanā – kāyena vā codeti vācāya vā codeti .\nS13: Dve kathinassa palibodhā – āvāsapalibodho ca cīvarapalibodho ca .\nS14: Dve kathinassa apalibodhā – āvāsaapalibodho ca cīvaraapalibodho ca .\nS15: Dve cīvarāni – gahapatikañca paṃsukūlañca .\nS16: Dve pattā – ayopatto mattikāpatto .\nS17: Dve maṇḍalāni – tipumayaṃ , sīsamayaṃ .\nS18: Dve pattassa adhiṭṭhānā – kāyena vā adhiṭṭheti vācāya vā adhiṭṭheti .\nS19: Dve cīvarassa adhiṭṭhānā – kāyena vā adhiṭṭheti vācāya vā adhiṭṭheti .\nS20: Dve vikappanā – sammukhāvikappanā ca parammukhāvikappanā ca .\nS21: Dve vinayā – bhikkhūnañca bhikkhunīnañca .\nS22: Dve venayikā – paññattañca paññattānulomañca .\nS23: Dve vinayassa sallekhā – akappiye setughāto , kappiye mattakāritā .\nS24: Dvīhākārehi āpattiṃ āpajjati – kāyena vā āpajjati vācāya vā āpajjati .\nS25: Dvīhākārehi āpattiyā vuṭṭhāti – kāyena vā vuṭṭhāti vācāya vā vuṭṭhāti .\nS26: Dve parivāsā – paṭicchannaparivāso , appaṭicchannaparivāso .\nS27: Aparepi dve parivāsā – suddhantaparivāso samodhānaparivāso .\nS28: Dve mānattā – paṭicchannamānattaṃ , appaṭicchannamānattaṃ .\nS29: Aparepi dve mānattā – pakkhamānattaṃ , samodhānamānattaṃ .\nS30: Dvinnaṃ puggalānaṃ ratticchedo – pārivāsikassa ca mānattacārikassa ca .\nS31: Dve anādariyāni – puggalānādariyañca dhammānādariyañca .\nS32: Dve loṇāni – jātimañca kārimañca [ jātimayañca khārimayañca ( syā .)].\nS33: Aparānipi dve loṇāni – sāmuddaṃ kāḷaloṇaṃ .\nS34: Aparānipi dve loṇāni – sindhavaṃ , ubbhidaṃ [ ubbhiraṃ ( itipi )].\nS35: Aparānipi dve loṇāni – romakaṃ , pakkālakaṃ .\nS36: Dve paribhogā – abbhantaraparibhogo ca bāhiraparibhogo ca .\nS37: Dve akkosā – hīno ca akkoso ukkaṭṭho ca akkoso .\nS38: Dvīhākārehi pesuññaṃ hoti – piyakamyassa vā bhedādhippāyassa vā .\nS39: Dvīhākārehi gaṇabhojanaṃ pasavati – nimantanato vā viññattito vā .\nS40: Dve vassūpanāyikā – purimikā , pacchimikā .\nS41: Dve adhammikāni pātimokkhaṭṭhapanāni .\nS42: Dve dhammikāni pātimokkhaṭṭhapanāni .\nS43: [ a . ni .2.99 ādayo ] Dve puggalā bālā – yo ca anāgataṃ bhāraṃ vahati , yo ca āgataṃ bhāraṃ na vahati .\nS44: Dve puggalā paṇḍitā – yo ca anāgataṃ bhāraṃ na vahati , yo ca āgataṃ bhāraṃ vahati .\nS45: Aparepi dve puggalā bālā – yo ca akappiye kappiyasaññī , yo ca kappiye akappiyasaññī .\nS46: Dve puggalā paṇḍitā – yo ca akappiye akappiyasaññī , yo ca kappiye kappiyasaññī .\nS47: Aparepi dve puggalā bālā – yo ca anāpattiyā āpattisaññī , yo ca āpattiyā anāpattisaññī .\nS48: Dve puggalā paṇḍitā – yo ca āpattiyā āpattisaññī , yo ca anāpattiyā anāpattisaññī .\nS49: Aparepi dve puggalā bālā – yo ca adhamme dhammasaññī , yo ca dhamme adhammasaññī .\nS50: Dve puggalā paṇḍitā – yo ca adhamme adhammasaññī , yo ca dhamme dhammasaññī .\nS51: Aparepi dve puggalā bālā – yo ca avinaye vinayasaññī , yo ca vinaye avinayasaññī .\nS52: Dve puggalā paṇḍitā – yo ca avinaye avinayasaññī , yo ca vinaye vinayasaññī .\nS53: [ a . ni .2.109] Dvinnaṃ puggalānaṃ āsavā vaḍḍhanti – yo ca na kukkuccāyitabbaṃ kukkuccāyati , yo ca kukkuccāyitabbaṃ kukkuccāyati .\nS54: Dvinnaṃ puggalānaṃ āsavā na vaḍḍhanti – yo ca kukkuccāyitabbaṃ na kukkuccāyati , yo ca kukkuccāyitabbaṃ kukkuccāyati .\nS55: Aparesampi dvinnaṃ puggalānaṃ āsavā vaḍḍhanti – yo ca akappiye kappiyasaññī , yo ca kappiye akappiyasaññī .\nS56: Dvinnaṃ puggalānaṃ āsavā na vaḍḍhanti – yo ca akappiye akappiyasaññī , yo ca kappiye kappiyasaññī .\nS57: Aparesampi dvinnaṃ puggalānaṃ āsavā vaḍḍhanti – yo ca anāpattiyā āpattisaññī , yo ca āpattiyā anāpattisaññī .\nS58: Dvinnaṃ puggalānaṃ āsavā na vaḍḍhanti – yo ca anāpattiyā anāpattisaññī , yo ca āpattiyā āpattisaññī .\nS59: Aparesampi dvinnaṃ puggalānaṃ āsavā vaḍḍhanti – yo ca adhamme dhammasaññī , yo ca dhamme adhammasaññī .\nS60: Dvinnaṃ puggalānaṃ āsavā na vaḍḍhanti – yo ca adhamme adhammasaññī , yo ca dhamme dhammasaññī .\nS61: Aparesampi dvinnaṃ puggalānaṃ āsavā vaḍḍhanti – yo ca avinaye vinayasaññī , yo ca vinaye avinayasaññī .\nS62: Dvinnaṃ puggalānaṃ āsavā na vaḍḍhanti – yo ca avinaye avinayasaññī , yo ca vinaye vinayasaññī .\nS63: Dukā niṭṭhitā .\nS64: Tassuddānaṃ –\nS65: Saññā laddhā ca saddhammā , parikkhārā ca puggalā ;\nS66: Saccaṃ bhūmi nikkhamanto , ādiyanto samādiyaṃ .\nS67: Karonto dento gaṇhanto , paribhogena ratti ca ;\nS68: Aruṇāchindaṃ chādento , dhārento ca uposathā .\nS69: Pavāraṇā kammāparā , vatthu aparā dosā ca ;\nS70: Aparā dve ca sampatti , nānā samānameva ca .\nS71: Pārājisaṅghathullaccaya , pācitti pāṭidesanā ;\nS72: Dukkaṭā dubbhāsitā ceva , satta āpattikkhandhā ca .\nS73: Bhijjati upasampadā , tatheva apare duve ;\nS74: Na vatthabbaṃ na dātabbaṃ , abhabbābhabbameva ca .\n\nLookahead (the sentence after the last one above; do not assign lines to it, only locate its start):\nL1: Sañcicca sātisārā ca , paṭikkosā nissāraṇā ;\nL2: Osāraṇā paṭiññā ca , paṭiggahā paṭikkhipā .\n\nNissaya lines (line numbers are file line numbers; blank lines omitted):\n17974: ariyapuggalā = အရိယာပုဂ္ဂို\n17975: bhikkhū ca = တို့သည်လည်းက\n17976: bhikkhuniyo ca = တို့သည်လည်းက\n17977: iti = ဤသို့။\n17978: dve = ကုန်သော။\n17979: puggalā = တို့သည်။\n17980: sañcicca = စေတနာရှိသည်ဖ\n17981: āpattiṃ = သို့။\n17982: āpajjituṃ = ရောက်ခြင်းငှ\n17983: abhabbā = မထိုက်ကုန်။\n17984: puthujjanā = ပုထုဇဉ်ဖြစ်က\n17985: bhikkhū ca = တို့သည်လည်းက\n17986: ariyapuggalā = အရိယာပုဂ္ဂို\n17987: bhikkhū ca = တို့သည်လည်းက\n17988: bhikkhuniyo ca = တို့သည်လည်းက\n17989: iti = ဤသို့။\n17990: dve = ကုန်သော။\n17991: puggalā = တို့သည်။\n17992: sañcicca = စေတနာရှိသည်ဖ\n17993: sātisāraṃ = အပြစ်ရှိသော။\n17994: vatthu = ဝတ္ထုကို။\n17995: ajjhācarituṃ = လွန်ကျူး၍ ကျ\n17996: abhabbā = မထိုက်ကုန်။\n17997: puthujjanā = ပုထုဇဉ်ဖြစ်က\n17998: paṭikkosā = တားမြစ်ခြင်း\n17999: dve = နှစ်ပါးတို့တ\n18000: kāyena = ဝါ၊ ကိုယ်ဖြင\n18001: paṭikkosati = တားမြစ်၏။\n18002: vācāya vā = နှုတ်ဖြင့်လည\n18003: paṭikkosati = တားမြစ်၏။\n18004: nissāraṇā = ထုတ်ခြင်းတို\n18005: dve = နှစ်ပါးတို့တ\n18006: nissāraṇaṃ = ပဗ္ဗာဇနီယကံတ\n18007: appattā = အာဝေဏိကလက္ခဏ\n18008: puggalo = ကုလဒူသက အကရေ\n18009: atthi = ရှိ၏။\n18010: taṃ = ထိုပုဂ္ဂိုလ်\n18011: saṃgho = သံဃာသည်။\n18012: nissāreti = ထုတ်၏။\n18014: [page]\n18016: ce = အကယ်၍ ထုတ်အံ\n18017: evaṃ sati = ဤသို့ ထုတ်သည\n18018: ekacco = အချို့သော အာ\n18019: sunissārito = ကောင်းစွာ ထု\n18020: ekacco = သည်။\n18021: sunissārito = ကောင်းစွာ ထု\n18022: hoti = ဖြစ်၏။\n18023: ekacco = အချို့သော နိ\n18024: dunnissārito = မကောင်းသဖြင့\n18025: ekacco = သည်။\n18026: hoti = ဖြစ်၏။\n18027: osāraṇā = သွင်းခြင်းတိ\n18028: dve = နှစ်ပါးတို့တ\n18029: osāraṇaṃ = ဥပသမ္ပဒကံတည်\n18030: appattā = အပ္ပဋိက္ခိတ္\n18031: puggalo = ပရိသဒူသကပုဂ္\n18032: atthi = ရှိ၏။\n18033: taṃ = ထိုပုဂ္ဂိုလ်\n18034: saṃgho = သံဃာသည်။\n18035: ce osāreti = အကယ်၍ သွင်းအ\n18036: evaṃ sati = ဤသို့ သွင်းသ\n18037: ekacco = အချို့သော ဟတ\n18038: ekacco = အချို့သော ပဏ\n18039: tañca yā kuladūsakaṃ akaro puggalo āpattibahulo āveṇikalakkhaṇena appattā nāma hoti = \n18040: tasmā-appattā nissāraṇaṃ = ယဉ္စာပန အာပတ\n18041: tañhi sunissārito = သဗ္ဗလာ ပန သု\n18042: appattā osāraṇantiādīsu upasampadakammaṃ ettha osāraṇaṃ adhippetaṃ = ဟတ္ထစ္ဆိန္နာ\n18043: paṭiñā = ဝန်ခံခြင်းတိ\n18044: dve = နှစ်ပါးတို့တ\n18045: kāyena vā = ကိုယ်ဖြင့်လည\n18046: paṭijānāti = ဝန်ခံ၏။\n18047: vācāya vā = နှုတ်ဖြင့်လည\n18049: [page]\n18051: paṭijānāti = ဝန်ခံ၏။\n18052: paṭiggahā = အကပ်ခံခြင်းတ\n18053: dve = နှစ်ပါးတို့တ\n18054: kāyena vā = ကိုယ်ဖြင့်လည\n18055: paṭiggaṇhāti = အကပ်ခံ၏။\n18056: kāyapaṭibaddhena vā = ကိုယ်နှင့်စပ\n18057: paṭiggaṇhāti = အကပ်ခံ၏။\n18058: paṭikkhepā = ပယ်ခြင်းတို့\n18059: dve = နှစ်ပါးတို့တ\n18060: kāyena vā = ကိုယ်ဖြင့်လည\n18061: paṭikkhipati = ပယ်၏။\n18062: vācāya vā = နှုတ်ဖြင့်လည\n18063: paṭikkhipati = ပယ်၏။\n18064: upaghātikā = ဖျက်ဆီးခြင်း\n18065: sikkhūpaghātikā ca = သိက္ခာသုံးပါ\n18066: iti = ဤသို့။\n18067: dve = နှစ်ပါးတို့တ\n18068: codanā = စောဒနာတို့သည\n18069: kathinassa = ကထိန်၏။\n18070: palibodhā = ပလိဗောဓတို့သ\n18071: āvāsapalibodho ca = အာဝါသပလိဗောဓ\n18072: apalibodhā = အပလိဗောဓတို့\n18073: cīvarāni = သင်္ကန်းတို့\n18074: gahapatikañca = ဂဟပတိကသင်္ကန\n18075: pattā = သပိတ်တို့သည်\n18076: ayopatto = သံသပိတ်။\n18077: mattikāpatto = မြေသပိတ်။\n18078: iti = ဤသို့။\n18079: dve = နှစ်ပါးတို့တ\n18080: maṇḍalāni = သပိတ်နှီးဝန်\n18081: tipumayaṃ = သလွဲဖြူဖြင့်\n18082: sīsamayaṃ = သလွဲမည်းဖြင့\n18083: iti = ဤသို့။\n18084: dve = နှစ်ပါးတို့တ\n18085: pattassa = သပိတ်၏။\n18086: adhiṭṭhānā = အဓိဋ္ဌာန်တို\n18087: pattassa = သပိတ်ကို။\n18088: adhiṭṭhānā = အဓိဋ္ဌာန်တင်\n18089: kāyena vā = ကိုယ်ဖြင့်လည\n18090: adhiṭṭheti = အဓိဋ္ဌာန်တင်\n18091: vikappanā = ဝိကပ္ပနာတို့\n18092: vinayā = ဝိနည်းတို့သည\n18093: bhikkhūnaṃ = ရဟန်းတို့၏။\n18094: vinayo ca = ဝိနည်းလည်းကေ\n18095: bhikkhunīnañca = ရဟန်းမိန်းမတ\n18096: vinayo ca = ဝိနည်းလည်းကေ\n18097: iti = ဤသို့။\n18098: dve = နှစ်ပါးတို့တ\n18099: venayikā = ဝိနည်း၌ ပြီး\n18100: vā = ဝိနည်း၌ လာသေ\n18101: venayikā = ဝိနည်းဖြင့် \n18102: dve venayikāti = ဒွေ အတ္ထာ ဝိ\n18104: [page]\n18106: [page]\n18108: paṭijānāti = ဝန်ခံ၏။\n18109: paṭiggahā = အကပ်ခံခြင်းတ\n18110: dve = နှစ်ပါးတို့တ\n18111: kāyena vā = ကိုယ်ဖြင့်လည\n18112: paṭiggaṇhāti = အကပ်ခံ၏။\n18113: kāyapaṭibaddhena vā = ကိုယ်နှင့်စပ\n18114: paṭiggaṇhāti = အကပ်ခံ၏။\n18115: paṭikkhepā = ပယ်ခြင်းတို့\n18116: dve = နှစ်ပါးတို့တ\n18117: kāyena vā = ကိုယ်ဖြင့်လည\n18118: paṭikkhipati = ပယ်၏။\n18119: vācāya vā = နှုတ်ဖြင့်လည\n18120: paṭikkhipati = ပယ်၏။\n18121: upaghātikā = ဖျက်ဆီးခြင်း\n18122: sikkhūpaghātikā ca = သိက္ခာသုံးပါ\n18123: iti = ဤသို့။\n18124: dve = နှစ်ပါးတို့တ\n18125: codanā = စောဒနာတို့သည\n18126: kathinassa = ကထိန်၏။\n18127: palibodhā = ပလိဗောဓတို့သ\n18128: āvāsapalibodho ca = အာဝါသပလိဗောဓ\n18129: apalibodhā = အပလိဗောဓတို့\n18130: cīvarāni = သင်္ကန်းတို့\n18131: gahapatikañca = ဂဟပတိကသင်္ကန\n18132: pattā = သပိတ်တို့သည်\n18133: ayopatto = သံသပိတ်။\n18134: mattikāpatto = မြေသပိတ်။\n18135: iti = ဤသို့။\n18136: dve = နှစ်ပါးတို့တ\n18137: maṇḍalāni = သပိတ်နှီးဝန်\n18138: tipumayaṃ = သလွဲဖြူဖြင့်\n18139: sīsamayaṃ = သလွဲမည်းဖြင့\n18140: iti = ဤသို့။\n18141: dve = နှစ်ပါးတို့တ\n18142: pattassa = သပိတ်၏။\n18143: adhiṭṭhānā = အဓိဋ္ဌာန်တို\n18144: pattassa = သပိတ်ကို။\n18145: adhiṭṭhānā = အဓိဋ္ဌာန်တင်\n18146: kāyena vā = ကိုယ်ဖြင့်လည\n18147: adhiṭṭheti = အဓိဋ္ဌာန်တင်\n18148: vikappanā = ဝိကပ္ပနာတို့\n18149: vinayā = ဝိနည်းတို့သည\n18150: bhikkhūnaṃ = ရဟန်းတို့၏။\n18151: vinayo ca = ဝိနည်းလည်းကေ\n18152: bhikkhunīnañca = ရဟန်းမိန်းမတ\n18153: vinayo ca = ဝိနည်းလည်းကေ\n18154: iti = ဤသို့။\n18155: dve = နှစ်ပါးတို့တ\n18156: venayikā = ဝိနည်း၌ ပြီး\n18157: vā = ဝိနည်း၌ လာသေ\n18158: venayikā = ဝိနည်းဖြင့် \n18159: dve venayikāti = ဒွေ အတ္ထာ ဝိ\n18161: [page]\n18163: dukavāra venayikā = ဝိနယသိဒ္ဓ-ဟူ\n18164: pañattañca = ကပ္ပိယအကပ္ပိ\n18165: pañattānulomañca = ပညတ်အားလျော်\n18166: iti = ဤသို့။\n18167: dve = တည်း။\n18168: vinayassa = ၏။\n18169: sallekhā = ခေါင်းပါးခြင\n18170: akappiye = ၌။\n18171: setughāto = အကြောင်းကို \n18172: kappiye = ၌။\n18173: mattakāritā = အတိုင်းအရှည်\n18174: iti = ဤသို့။\n18175: dve = တည်း။ ဒွိဟိ၊\n18176: dvīhākārehi = အခြင်းအရာတို\n18177: āpattiyā = မှ။\n18178: vuṭṭhāti = ထ၏။ ပ။\n18179: parivāsā = ပရိဝါသ်တို့သ\n18180: paṭicchannaparivāso = ပဋိစ္ဆန္နပရိ\n18181: appaṭicchannaparivāso = အပ္ပဋိစ္ဆန္န\n18182: iti = ဤသို့။\n18183: dve = တည်း။ ပ။\n18184: mānattā = မာနတ်တို့သည်\n18185: pārivāsikassa ca = ပရိဝါသ်နေသော\n18186: mānattacārikassa ca = မာနတ်ကျင့်သေ\n18187: iti = ဤသို့။\n18188: dvinnaṃ = ကုန်သော။\n18189: puggalānaṃ = တို့အား။\n18190: ratticchedo = ညဉ့်ပြတ်ခြင်\n18191: hoti = ၏။\n18192: anādariyāni = မရိုသေခြင်းတ\n18193: puggalānādariyañca = ပုဂ္ဂိုလ်ကို\n18194: dhammānādariyañca = ဓမ္မကိုမရိုသ\n18195: iti = ဤသို့။\n18196: dve = တည်း။\n18197: loṇāni = တို့သည်။\n18198: jātimañca = ပေါက်ဆားလည်း\n18199: kārimañca = ချက်ဆားလည်းက\n18200: iti = ဤသို့။\n18201: dve = တည်း။ ပ။\n18202: sāmuddaṃ = သာမုဒ္ဒရာမှဖ\n18203: kāḷaloṇaṃ = ဖုတ်ဆား၊ ဆား\n18204: sindhavaṃ = သိန္ဓော။\n18205: ubbhidaṃ = သဝရီဇာမည်သော\n18206: romakaṃ = ရောမဇနပုဒ်၌ဖ\n18207: pakkālakaṃ = မယောပြာဖြင့်\n18208: paribhogā = သုံးဆောင်ခြင\n18209: abbhantaraparibhogo = အတွင်းသုံးဆေ\n18210: vā = မျို၍သုံးဆော\n18211: bāhiraparibhogo ca = အပသုံးဆောင်ခ\n18212: vā = ဦးခေါင်း  လိ\n18213: iti = \n18214: dve = တည်း။\n18215: akkosā = ဆဲရေးခြင်းတိ\n18216: hīno = ယုတ်သော။\n18217: akkoso ca = ဆဲရေးခြင်းလည\n18218: ukkaṭṭho = မြတ်သော။\n18219: piyakamyassa vā = မိမိကို ချစ်\n18220: bhedādhippāyassa vā = သူ့ကိုဖျက်ဆီ\n18221: iti = ဤသို့။ ဒွိဟိ\n18222: dvīhākārehi = တို့ဖြင့်။\n18223: pesuñaṃ = ချောပစ်ကုန်း\n18224: hoti = ၏။\n18225: nimantanato = ပင့်ဖိတ်သောအ\n18226: viñattito = တောင်းသောအား\n18227: iti = ဤသို့။ ဒွိဟိ\n18228: dvīhākārehi = တို့ဖြင့်။\n18229: gaṇabhojanaṃ = ဂဏဘောဇဉ်သည်။\n18230: pasavati = ပွား၏။\n18231: vassūpanāyikā = ဝါကပ်ခြင်းတိ\n18232: purimikā = ပုရိမဝါကပ်ခြ\n18233: pacchimikā = ပစ္ဆိမဝါကပ်ခ\n18234: iti = ဤသို့။\n18235: dve = တည်း။\n18236: adhammikāni = အဓမ္မိကဖြစ်က\n18237: pātimokkhaṭṭhapanāni = ပါတိမောက်တန့\n18238: dve = တည်း။ ပ။\n18239: yo = အကြင်ထေရပုဂ္\n18240: anāgataṃ = မိမိမရောက်သေ\n18241: bhāraṃ = ဝီဇနဂ္ဂဟဓမ္မ\n18242: vahati = ရွက်ဆောင်ကြိ\n18243: yo = အကြင်ထေရပုဂ္\n18244: āgataṃ = မိမိအားရောက်\n18245: bhāraṃ = ထေရကိစ္စတည်း\n18246: na vahati = ရွက်ဆောင်ကြိ\n18247: iti = ဤသို့။\n18248: dve = ကုန်သော။\n18249: puggalā = တို့သည်။\n18250: bālā = မလိမ္မာကုန်။\n18251: yo = အကြင်ပုဂ္ဂို\n18252: na kukkuccāyitabbaṃ = အလိုလိုမပြုအ\n18253: kukkuccāyati = အလိုလိုပြု၏။\n18254: yo ca = အကြင်ပုဂ္ဂို\n18255: kukkuccāyitabbaṃ = အလိုလိုပြုအပ\n18256: na kukkuccāyati = အလိုလိုမပြု။\n18257: iti = ဤသို့။\n18258: dve = ကုန်သော။\n18259: puggalānaṃ = တို့အား။\n18260: āsavā = အာသဝတို့သည်။\n18261: vaḍḍhanti = ပွားကုန်၏။ ပ\n18262: dukā = ဒုက်တို့သည်။\n18263: niṭṭhitā = ကုန်ပြီ။\n18265: [page]\n18267: [page]\n18269: (text) လိမ်းကျံခြင်း စသည်ဖြင့် သုံးဆေ\n18270: iti = \n18271: dve = တည်း။\n18272: akkosā = ဆဲရေးခြင်းတိ\n18273: hīno = ယုတ်သော။\n18274: akkoso ca = ဆဲရေးခြင်းလည\n18275: ukkaṭṭho = မြတ်သော။\n18276: piyakamyassa vā = မိမိကို ချစ်\n18277: bhedādhippāyassa vā = သူ့ကိုဖျက်ဆီ\n18278: iti = ဤသို့။ ဒွိဟိ\n18279: dvīhākārehi = တို့ဖြင့်။\n18280: pesuñaṃ = ချောပစ်ကုန်း\n18281: hoti = ၏။\n18282: nimantanato = ပင့်ဖိတ်သောအ\n18283: viñattito = တောင်းသောအား\n18284: iti = ဤသို့။ ဒွိဟိ\n18285: dvīhākārehi = တို့ဖြင့်။\n18286: gaṇabhojanaṃ = ဂဏဘောဇဉ်သည်။\n18287: pasavati = ပွား၏။\n18288: vassūpanāyikā = ဝါကပ်ခြင်းတိ\n18289: purimikā = ပုရိမဝါကပ်ခြ\n18290: pacchimikā = ပစ္ဆိမဝါကပ်ခ\n18291: iti = ဤသို့။\n18292: dve = တည်း။\n18293: adhammikāni = အဓမ္မိကဖြစ်က\n18294: pātimokkhaṭṭhapanāni = ပါတိမောက်တန့\n18295: dve = တည်း။ ပ။\n18296: yo = အကြင်ထေရပုဂ္\n18297: anāgataṃ = မိမိမရောက်သေ\n18298: bhāraṃ = ဝီဇနဂ္ဂဟဓမ္မ\n18299: vahati = ရွက်ဆောင်ကြိ\n18300: yo = အကြင်ထေရပုဂ္\n18301: āgataṃ = မိမိအားရောက်\n18302: bhāraṃ = ထေရကိစ္စတည်း\n18303: na vahati = ရွက်ဆောင်ကြိ\n18304: iti = ဤသို့။\n18305: dve = ကုန်သော။\n18306: puggalā = တို့သည်။\n18307: bālā = မလိမ္မာကုန်။\n18308: yo = အကြင်ပုဂ္ဂို\n18309: na kukkuccāyitabbaṃ = အလိုလိုမပြုအ\n18310: kukkuccāyati = အလိုလိုပြု၏။\n18311: yo ca = အကြင်ပုဂ္ဂို\n18312: kukkuccāyitabbaṃ = အလိုလိုပြုအပ\n18313: na kukkuccāyati = အလိုလိုမပြု။\n18314: iti = ဤသို့။\n18315: dve = ကုန်သော။\n18316: puggalānaṃ = တို့အား။\n18317: āsavā = အာသဝတို့သည်။\n18318: vaḍḍhanti = ပွားကုန်၏။ ပ\n18319: dukā = ဒုက်တို့သည်။\n18320: niṭṭhitā = ကုန်ပြီ။\n18322: [page]\n18324: dukavāra uddānaṃ = တဿ၊ ထိုဒုက၏။\n18325: uddānaṃ = ကား။။\n18326: sañā = သညာဝိမောက္ခဒ\n18327: la ca = လဒ္ဓါသမာပတ္တ\n18328: saddhammā = သဒ္ဓမ္မသမ္ပယ\n18329: parikkhārā ca = ပရိက္ခာရသမ္ပ\n18330: puggalā = ပုဂ္ဂလသမ္ပယု\n18331: saccaṃ = သစ္စဘဏနဒုက်။\n18332: bhūmi = ဘူမိဂတဒုက်။\n18333: nikkhamanto = နိက္ခမန္တဒုက\n18334: ādiyanto = အာဒိယန္တဒုက်\n18335: samādiyaṃ = သမာဒိယန္တဒုက\n18336: karonto = ကရောန္တဒုက်။\n18337: dento = ဒေန္တဒုက်။\n18338: [īdehūso pud၏ akhrāးmaဲ့၌ sārattha = ဝိမတိတို့အလိ\n18339: gaṇhanto = ပဋိဂ္ဂဏှန္တဒ\n18340: paribhogena = ပရိဘောဂဒုက်။\n18341: ratti ca = ရတ္တိဒုက်။\n18342: aruṇā = အရုဏဉ္စဒုက်။\n18343: chinnaṃ = ဆိန္ဒနဒုက်။\n18344: chādento = ဆာဒနဒုက်။\n18345: dhārento ca = ဓာရဏဒုက်။\n18346: uposathā = ဥပေါသထဒုက်။\n18347: pavāraṇā = ပဝါရဏာဒုက်။\n18348: kammā = ကမ္မဒုက်။\n18349: aparā = အပရကမ္မဒုက်။\n18350: vatthu = ကမ္မဝတ္ထုဒုက\n18351: aparā = အပရကမ္မဝတ္ထု\n18352: dosā ca = ကမ္မဒေါသဒုက်\n18353: aparā = အပရကမ္မဒေါသဒ\n18354: dve = ကုန်သော။\n18355: sampatti ca = ကမ္မသမ္ပတ္တိ\n18356: aparā = အပရကမ္မသမ္ပတ\n18357: nānā = နာနာသံဝါသကဘူ\n18358: samānameva ca = သမာနသံဝါသကဘူ\n18359: pārāji = ပါရာဇိကဒုက်။\n18360: thullaccaya = ထုလ္လစ္စယဒုက\n18361: pācitti = ပါစိတ္တိယဒုက\n18362: pāṭidesanā = ပါဋိဒေသနီယဒု\n18363: dubbhāsitā ceva = ဒုဗ္ဘာသိတဒုက\n18364: sattaāpattikkhandhā = သတ္တအာပတ္တိက\n18365: bhijjati = သံဃဘိဇ္ဇနဒုက\n18366: upasampadā = ဥပသမ္ပဒဒုက်။\n18367: tatheva = ထိုအတူပင်။\n18368: apare dve = အပရဥပသမ္ပဒဒု\n18369: na vattaṃ = နဝတ္တဗ္ဗဒုက်\n18370: dātabbaṃ = ဒါတဗ္ဗဒုက်။\n18371: na dātabbaṃ = နဒါတဗ္ဗဒုက်။\n18372: abbhā = အဗ္ဘာနဒုက်။\n18374: [page]\n18376: [page]\n18378: dukavāra uddānaṃ = တဿ၊ ထိုဒုက၏။\n18379: uddānaṃ = ကား။။\n18380: sañā = သညာဝိမောက္ခဒ\n18381: la ca = လဒ္ဓါသမာပတ္တ\n18382: saddhammā = သဒ္ဓမ္မသမ္ပယ\n18383: parikkhārā ca = ပရိက္ခာရသမ္ပ\n18384: puggalā = ပုဂ္ဂလသမ္ပယု\n18385: saccaṃ = သစ္စဘဏနဒုက်။\n18386: bhūmi = ဘူမိဂတဒုက်။\n18387: nikkhamanto = နိက္ခမန္တဒုက\n18388: ādiyanto = အာဒိယန္တဒုက်\n18389: samādiyaṃ = သမာဒိယန္တဒုက\n18390: karonto = ကရောန္တဒုက်။\n18391: dento = ဒေန္တဒုက်။\n18392: [īdehūso pud၏ akhrāးmaဲ့၌ sārattha = ဝိမတိတို့အလိ\n18393: gaṇhanto = ပဋိဂ္ဂဏှန္တဒ\n18394: paribhogena = ပရိဘောဂဒုက်။\n18395: ratti ca = ရတ္တိဒုက်။\n18396: aruṇā = အရုဏဉ္စဒုက်။\n18397: chinnaṃ = ဆိန္ဒနဒုက်။\n18398: chādento = ဆာဒနဒုက်။\n18399: dhārento ca = ဓာရဏဒုက်။\n18400: uposathā = ဥပေါသထဒုက်။\n18401: pavāraṇā = ပဝါရဏာဒုက်။\n18402: kammā = ကမ္မဒုက်။\n18403: aparā = အပရကမ္မဒုက်။\n18404: vatthu = ကမ္မဝတ္ထုဒုက\n18405: aparā = အပရကမ္မဝတ္ထု\n18406: dosā ca = ကမ္မဒေါသဒုက်\n18407: aparā = အပရကမ္မဒေါသဒ\n18408: dve = ကုန်သော။\n18409: sampatti ca = ကမ္မသမ္ပတ္တိ\n18410: aparā = အပရကမ္မသမ္ပတ\n18411: nānā = နာနာသံဝါသကဘူ\n18412: samānameva ca = သမာနသံဝါသကဘူ\n18413: pārāji = ပါရာဇိကဒုက်။\n18414: thullaccaya = ထုလ္လစ္စယဒုက\n18415: pācitti = ပါစိတ္တိယဒုက\n18416: pāṭidesanā = ပါဋိဒေသနီယဒု\n18417: dubbhāsitā ceva = ဒုဗ္ဘာသိတဒုက\n18418: sattaāpattikkhandhā = သတ္တအာပတ္တိက\n18419: bhijjati = သံဃဘိဇ္ဇနဒုက\n18420: upasampadā = ဥပသမ္ပဒဒုက်။\n18421: tatheva = ထိုအတူပင်။\n18422: apare dve = အပရဥပသမ္ပဒဒု\n18423: na vattaṃ = နဝတ္တဗ္ဗဒုက်\n18424: dātabbaṃ = ဒါတဗ္ဗဒုက်။\n18425: na dātabbaṃ = နဒါတဗ္ဗဒုက်။\n18426: abbhā = အဗ္ဘာနဒုက်။\n18428: [page]\n18430: bhabbameva ca = ဘဗ္ဗဒုက်။။\n18431: sañcicca = သဉ္စိစ္စအဘဗ္\n18432: sātisārā ca = သာတိသာရာအဘဗ္\n18433: paṭikkosā = ပဋိက္ကောသဒုက\n18434: nissāraṇā = နိဿာရဏဒုက်။\n18435: osāraṇā = ဩသာရဏဒုက်။\n18436: paṭiñā ca = ပဋိညာဒုက်။\n18437: paṭiggahā = ပဋိဂ္ဂဟဒုက်။\n18438: paṭikkhipā = ပဋိက္ခေပဒုက်\n18439: upaghāti = ဥပဃာတဒုက်။\n18440: codanā ca = စောဒနာဒုက်။\n18441: kathinā ca duve = ကထိနပလိဗောဓခ\n18442: tathā = ထိုမှတစ်ပါး။\n18443: cīvarā = စီဝရဒုက်။\n18444: pattamaṇḍalā = ပတ္တမဏ္ဍလဒုက\n18445: tatheva = ထိုမှတစ်ပါး။\n18446: adhiṭṭhānā dve = ပတ္တအဓိဋ္ဌာန\n18447: vikappanā ca = ဝိကပ္ပနာဒုက်\n18448: vinayā = ဝိနယဒုက်။\n18449: venayikā = ဝေနယိကဒုက်။\n18450: sallekhā = ဝိနယသလ္လေခဒု\n18451: āpajjati ca = အာပဇ္ဇတိ အာပ\n18452: vuṭṭhāti = ဝုဋ္ဌာနဒုက်။\n18453: parivāsā = ပရိဝါသဒုက်။\n18454: apare dve = အပရပရိဝါသဒုက\n18455: dve mānattā = မာနတ္တဒုက်။\n18456: apare ca = အပရမာနတ္တဒုက\n18457: ratticchedo = ရတ္တိစ္ဆေဒဒု\n18458: anādari = အနာဒရိယဒုက်။\n18459: dve loṇā = လောဏဒုက်။\n18460: tayo apare = အပရလောဏာဒုက်\n18461: paribhogakkosena ca = ပရိဘောဂဒုက် \n18462: pesuño = ပေသုညဒုက်။\n18463: gaṇāvassa = ဂဏဘောဇနဒုက်၊\n18464: ṭhapanā = ပါတိမောက္ခဌပ\n18465: bhārakappiyaṃ = အကပ္ပိယဒုက်။\n18466: anāpatti = အနာပတ္တိဒုက်\n18467: adhammadhammā = အဓမ္မဓမ္မဒုက\n18468: vinaye = ဝိနယဒုက်။\n18469: āsave = အာသဝဒုက်။\n18470: tathā = ထိုအတူ အကပ္ပ\n18471: adhammadhammaduk = ဝိနယဒုက်။\n18472: iti = ဤသို့ ဥဒါန်း\n18473: tikavāro = ၂၃။\n18474: atthāpatti = အကြင် မုခတုပ\n18475: bhagavā = သည်။\n18476: tiṭṭhante = မျက်မှောက်တည\n18477: āpajjati = ၏။ (ရှေးနိသျ\n18478: yaṃ āpatti = သည်။\n18480: [၃၂၃။]\n18481: bhagavati = သည်။\n18482: tiṭṭhante = ထင်ရှားကာ ရှ\n18483: āpajjati = သင့်၏။ ရောက်\n18484: parinibbute = ပရိနိဗ္ဗာန်စ\n18485: no āpajjati = မရောက်။\n18486: sā āpatti = သည်။\n18487: atthi = ၏။\n18488: yaṃ āpatti = အကြင် ထေရာနု\n18489: bhagavati = သည်။\n18490: parinibbute = သော်။\n18491: āpajjati = ၏။\n18492: tiṭṭhante = စဉ်။\n18493: no āpajjati = မရောက်။\n18494: atthāpatti = သည်။\n18495: atthi = ၏။\n18496: yaṃ āpatti = အကြင် ယင်းမှ\n18497: bhagavati = သည်။\n18498: tiṭṭhante = စဉ်လည်းကောင်\n18499: parinibbute = သော်လည်းကောင\n18500: āpajjati = ၏။\n18501: atthāpatti = သည်။\n18502: atthi = ၏။\n18503: yaṃ āpatti = အကြင် အတိရိတ\n18504: kāle = နံနက်အခါ၌။\n18505: āpajjati = ၏။\n18506: vikāle = နေလွဲအခါ၌။\n18507: no āpajjati = မရောက်။\n18508: sā āpatti = သည်။\n18509: atthi = ၏။\n18510: yaṃ āpatti = အကြင် ဝိကာလဘ\n18511: vikāle = ၌။\n18512: āpajjati = ၏။\n18513: kāle = ၌။\n18514: no āpajjati = မရောက်။\n18515: sā āpatti = သည်။\n18516: atthi = ၏။\n18517: yaṃ āpatti = အကြင် ယင်းမှ\n18518: kāle ceva = ၌လည်းကောင်း။\n18519: vikāle ca = ၌လည်းကောင်း။\n18520: āpajjati = ၏။\n18521: atthāpatti = သည်။\n18522: atthi = ၏။\n18523: yaṃ āpatti = အကြင် သဟသေယျ\n18524: rattiṃ = ညဉ့်၌။\n18525: āpajjati = ၏။\n18526: divā = နေ့၌။\n18527: no āpajjati = မရောက်။\n18528: yaṃ āpatti = အကြင် ရူပအသံ\n18529: divā = ၌။\n18530: āpajjati = ၏။\n18531: yaṃ āpatti = အကြင် ယင်းမှ\n18532: rattiñceva = ၌လည်းကောင်း။\n18533: divā ca = ၌လည်းကောင်း။\n18534: āpajjati = ၏။\n18535: yaṃ āpatti = အကြင် ဗာလဒသဝ\n18536: dasavasso = ဆယ်ဝါရှိသော \n18537: āpajjati = ၏။\n18538: ūnadasavasso = ဆယ်ဝါမပြည့်သ\n18539: no āpajjati = မရောက်။။\n18540: atthāpatti = အကြင် ပဏ္ဍိတ\n18541: ūnadasavasso = သည်။\n18542: āpajjati = ၏။\n18544: [page]\n18546: (text) (၁၉၆) ပါရာဇိကဏ် ပါဠိတော် နိဿယသ\n18547: yaṃ āpatti = အကြင် ယင်းမှ\n18548: dasavasso ceva = သည်လည်းကောင်\n18549: atthāpatti = အကြင် ဗာလပဉ္\n18550: pañcavasso = ငါးဝါရှိသော \n18551: āpajjati = ၏။\n18552: ūnapañcavasso = ငါးဝါမပြည့်သ\n18553: no āpajjati = မရောက်။။ပ။\n18554: atthāpatti = အကြင် ပဏ္ဍိတ\n18555: ūnapañcavasso = သည် အာပဇ္ဇတိ\n18556: atthāpatti = အကြင် ယင်းမှ\n18557: pañcavasso = သည်လည်းကောင်\n18558: atthāpatti = အကြင် ပသန္နဓ\n18559: kusalacitto = ကုသိုလ်စိတ်ရ\n18560: yaṃ atthāpatti = အကြင် ပါရာဇိ\n18561: akusalacitto = သည်။\n18562: yaṃ āpatti = အကြင် အသဉ္စိ\n18563: abyākatacitto = သည်။။ပ။\n18564: atthāpatti = အကြင် မေထုနဓ\n18565: sukhavedanāsamaṅgī = သုခဝေဒနာနှင့\n18566: yaṃ āpatti = အကြင် ဒုဋ္ဌဒ\n18567: dukkhavedanāsamaṅgī = သည်။။ပ။\n18568: yaṃ āpatti = အကြင် လျစ်လျ\n18569: adukkhamasukhavedanāsamaṅgī = သည် စောဒနာဝတ\n18570: tīṇi = တို့တည်း။\n18571: diṭṭhena = မြင်သဖြင့်။\n18572: codeti = ၏။\n18573: sutena = ကြားသဖြင့်။\n18574: codeti = ၏။\n18575: parisaṅkāya = တူရူရွံရှာသဖ\n18576: codeti = ၏။\n18577: salākaggāhā = စာရေးတံယူခြင\n18578: vivaṭako = ဟင်းလင်းအပြင\n18579: sakaṇṇajappako = နားယင်းကပ်လျ\n18580: iti = ဤသို့။\n18581: tayo = တို့တည်း။\n18582: paṭikkhepā = ပယ်ခြင်းတို့\n18583: mahicchatā = အလိုကြီးသည်၏\n18584: asantuṭṭhitā = မရောင့်ရဲသည်\n18585: asallekhatā = ကိလေသာမခေါင်\n18586: iti = ဤသို့။\n18587: tayo = တည်း။\n18588: anuñātā = ခွင့်ပြုခြင်\n18589: appicchatā = အလိုနည်းသည်၏\n18590: santuṭṭhitā = (၁၉၆) ပါရာဇိ\n18591: yaṃ āpatti = အကြင် ယင်းမှ\n18592: dasavasso ceva = သည်လည်းကောင်\n18593: atthāpatti = အကြင် ဗာလပဉ္\n18594: pañcavasso = ငါးဝါရှိသော \n18595: āpajjati = ၏။\n18596: ūnapañcavasso = ငါးဝါမပြည့်သ\n18597: no āpajjati = မရောက်။။ပ။\n18598: atthāpatti = အကြင် ပဏ္ဍိတ\n18599: ūnapañcavasso = သည် အာပဇ္ဇတိ\n18600: atthāpatti = အကြင် ယင်းမှ\n18601: pañcavasso = သည်လည်းကောင်\n18602: atthāpatti = အကြင် ပသန္နဓ\n18603: kusalacitto = ကုသိုလ်စိတ်ရ\n18604: yaṃ atthāpatti = အကြင် ပါရာဇိ\n18605: akusalacitto = သည်။\n18606: yaṃ āpatti = အကြင် အသဉ္စိ\n18607: abyākatacitto = သည်။။ပ။\n18608: atthāpatti = အကြင် မေထုနဓ\n18609: sukhavedanāsamaṅgī = သုခဝေဒနာနှင့\n18610: yaṃ āpatti = အကြင် ဒုဋ္ဌဒ\n18611: dukkhavedanāsamaṅgī = သည်။။ပ။\n18612: yaṃ āpatti = အကြင် လျစ်လျ\n18613: adukkhamasukhavedanāsamaṅgī = သည် စောဒနာဝတ\n18614: tīṇi = တို့တည်း။\n18615: diṭṭhena = မြင်သဖြင့်။\n18616: codeti = ၏။\n18617: sutena = ကြားသဖြင့်။\n18618: codeti = ၏။\n18619: parisaṅkāya = တူရူရွံရှာသဖ\n18620: codeti = ၏။\n18621: salākaggāhā = စာရေးတံယူခြင\n18622: vivaṭako = ဟင်းလင်းအပြင\n18623: sakaṇṇajappako = နားယင်းကပ်လျ\n18624: iti = ဤသို့။\n18625: tayo = တို့တည်း။\n18626: paṭikkhepā = ပယ်ခြင်းတို့\n18627: mahicchatā = အလိုကြီးသည်၏\n18628: asantuṭṭhitā = မရောင့်ရဲသည်\n18629: asallekhatā = ကိလေသာမခေါင်\n18630: iti = ဤသို့။\n18631: tayo = တည်း။\n18632: anuñātā = ခွင့်ပြုခြင်\n\nHints — automatic exact matches of rare Pāli words (usually right, occasionally wrong):\nline 17974 ↔ S1\nline 17993 ↔ S3\nline 17998 ↔ S5\nline 18004 ↔ S6\nline 18021 ↔ S6\nline 18064 ↔ S11\nline 18074 ↔ S15\nline 18080 ↔ S17\nline 18137 ↔ S17\nline 18147 ↔ S18\nline 18173 ↔ S23\nline 18185 ↔ S30\nline 18198 ↔ S32\nline 18203 ↔ S33\nline 18206 ↔ S35\nline 18211 ↔ S36\nline 18218 ↔ S37\nline 18275 ↔ S37\nline 18282 ↔ S39\nline 18290 ↔ S40\nline 18335 ↔ S66\nline 18393 ↔ S67\nline 18415 ↔ S71\nline 18432 ↔ L1\nline 18438 ↔ L2\nline 18444 ↔ a later sentence (after the lookahead)\nline 18461 ↔ a later sentence (after the lookahead)\nline 18465 ↔ a later sentence (after the lookahead)\nline 18473 ↔ a later sentence (after the lookahead)\nline 18489 ↔ a later sentence (after the lookahead)\nline 18499 ↔ a later sentence (after the lookahead)\nline 18541 ↔ a later sentence (after the lookahead)\nline 18569 ↔ a later sentence (after the lookahead)\nline 18583 ↔ a later sentence (after the lookahead)\nline 18627 ↔ a later sentence (after the lookahead)\n\nTask: for each sentence S1..S74 give the line number where its nissaya begins, as {\"s\": k, \"line\": L} for Sk (all n sentences, in order).\nRules:\n- A sentence owns the lines from its start up to the line before the next non-null start. Every line must belong to some sentence, so choose starts at the real boundaries.\n- A sentence starts at the heading or paragraph number `[...]` that introduces it, if there is one (e.g. `[၄။]` before \"4. Yaṃ tena ...\"); otherwise at the first line that glosses a word of it. Page markers `[page]` do not start a sentence.\n- Starts must strictly increase.\n- Line 17974 is where this block begins: it continues right after the previous block, so S1 normally starts there.\n- Use null for a sentence the nissaya does not gloss at all, or whose words are glossed inside a neighbouring sentence's lines so that no separate block exists.\n- \"next\": the first line after the end of S74's gloss, i.e. where the gloss of any later sentence begins (the lookahead sentences may themselves be skipped by the nissaya, e.g. abbreviated with `ပ`). If the lines run out before it, give null.\nReturn only the JSON; do not copy any text."
+}

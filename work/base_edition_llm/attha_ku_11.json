@@ -1,0 +1,22 @@
+{
+ "base": "attha_ku_11",
+ "cands": [
+  {
+   "label": "နပသ(ရန်ကုန်)",
+   "sheet": "attha_ku_11_sheet514",
+   "same": 0.12,
+   "anchors": 714
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "နပသ(ရန်ကုန်)",
+    "verdict": "different",
+    "reason": "The glosses are worded independently throughout. Examples are passage 1 'မယားနှင့်ယှဉ်စေပြီး၍' against 'ယှဉ်စေအပ်သည်ဝါပေါင်းဖော်စေအပ်သည်', passage 3 'မဆိုလင့်' against 'အမျက်ထွက်ကာမပြောပါနှင့်', and passage 6 'နေ၏' against 'ထိုင်ပြီ'. The word grouping and added explanations also differ, and the share is only 0.12."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.0218494
+}

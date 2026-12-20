@@ -1,0 +1,33 @@
+{
+ "base": "mula_an_07",
+ "cands": [
+  {
+   "label": "ဦးပညိဿရ",
+   "sheet": "mula_an_07_sheet034",
+   "same": 0.091,
+   "anchors": 526
+  },
+  {
+   "label": "ဗားကရာ",
+   "sheet": "mula_an_07_sheet517",
+   "same": 0.411,
+   "anchors": 246
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဦးပညိဿရ",
+    "verdict": "different",
+    "reason": "Share is only 0.09, and the Burmese wording is independent. For example, ဝဓေဝါ is 'သတ်အပ်ပြီးသော်လည်းကောင်း' in X but 'ညှဉ်းဆဲနှိပ်စက်အပ်ပြီးမှာ' in the candidate, and သတော, အယျသမာ and ဘဂိနီသမာ are also worded differently."
+   },
+   {
+    "label": "ဗားကရာ",
+    "verdict": "same",
+    "reason": "Share is 0.41, in the confirmed same-edition range. Many glosses are identical or nearly so, such as ဘဝိဿာမိ, ပဏိဓာယ, သုညဗြဟ္မူပဂေါ, and the long အဗျာကတော and ပုရိသဂတိ glosses. The differences are scattered revisions like ထင်ရှား/မထင်ရှား and ဆရာ/ဆတရာ, and the candidate drops some words."
+   }
+  ],
+  "edition": "ဗားကရာ"
+ },
+ "cost": 0.0423594
+}

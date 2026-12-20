@@ -1,0 +1,33 @@
+{
+ "base": "mula_ku_14",
+ "cands": [
+  {
+   "label": "ညောင်ကန်",
+   "sheet": "mula_ku_14_sheet051",
+   "same": 0.355,
+   "anchors": 1073
+  },
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_14_sheet052",
+   "same": 0.48,
+   "anchors": 2356
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ညောင်ကန်",
+    "verdict": "different",
+    "reason": "Glosses are independently worded and much fuller in ညောင်ကန် (e.g. ဇီနော= ရှုံးခြင်းညှိုးငယ်ခြင်းရှိသည်ဖြစ်၍, စန္ဒော= လမင်းသည် vs လသည်), with different groupings and explanations; the 0.35 share is not backed by the passages."
+   },
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Many glosses are identical or near-identical (ကုလောဒဠော/ကုတော= အဘယ်မှာခိုင်အံ့နည်း, ဖန္ဒနောနာမ= ကြို့ပင်..., ကာလေ/အကာလေ long explanations about ကာမဂုဏ်), and the differences are scattered spelling or wording revisions; the share of 0.48 is within the same-edition range."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0402294
+}

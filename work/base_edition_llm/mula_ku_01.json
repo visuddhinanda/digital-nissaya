@@ -1,0 +1,22 @@
+{
+ "base": "mula_ku_01",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_01_sheet036",
+   "same": 0.451,
+   "anchors": 153
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The glosses are largely identical or near-identical (ယေန, ဘဂဝါ, အတ္ထိ, တေန, ဘဂဝန္တံ, ဓမ္မေသု, ဒူရေ, အဝိဒူရေ, ဝိမုယှတိ). The differences look like scattered revisions: ချဉ်းကပ် vs ကပ်, ထိုင်နေ vs နေ, and small wording or spelling changes. The 0.45 share is within the same-edition range."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.021725400000000002
+}

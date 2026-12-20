@@ -1,0 +1,22 @@
+{
+ "base": "tika_di_01_02",
+ "cands": [
+  {
+   "label": "ညောင်ရမ်း",
+   "sheet": "tika_di_01_02_sheet195",
+   "same": 0.556,
+   "anchors": 8599
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ညောင်ရမ်း",
+    "verdict": "same",
+    "reason": "Many entries are identical or nearly so (e.g. ကမ္မဉ္စ, မယာဝ, အဘိသင်္ခတံ, ဆတ္တာဒိဂါဟကာ, သမာသဘာဝံ, ယကာရလောပေန), and the 0.56 share is within the same-edition range. The differences are scattered ones: X completes abbreviated glosses such as 'ကား' and '၏', and X adds a few words like ဝ၁နိ page markers, with minor wording changes."
+   }
+  ],
+  "edition": "ညောင်ရမ်း"
+ },
+ "cost": 0.0227674
+}

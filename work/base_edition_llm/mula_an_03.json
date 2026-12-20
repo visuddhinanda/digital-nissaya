@@ -1,0 +1,33 @@
+{
+ "base": "mula_an_03",
+ "cands": [
+  {
+   "label": "ဦးပညိဿရ",
+   "sheet": "mula_an_03_sheet031",
+   "same": 0.088,
+   "anchors": 695
+  },
+  {
+   "label": "ဗားကရာ",
+   "sheet": "mula_an_03_sheet516",
+   "same": 0.414,
+   "anchors": 444
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဦးပညိဿရ",
+    "verdict": "different",
+    "reason": "Glossing is independent throughout (e.g. 'အကြင်အလုံးစုံသောဥပဓိလေးပါးကိုစွန့်ရာ' vs 'အကြင်အားလုံးသောဥပဓိတို့ကိုစွန့်ပယ်ရာ'), with different wording, added ဝါ explanations and a 0.09 share."
+   },
+   {
+    "label": "ဗားကရာ",
+    "verdict": "same",
+    "reason": "Many entries are identical or near-identical (ဤလူ့ပြည်သို့ လှည့်လည်ကုန်၏, ဥဒယပဉှေ gloss, သဒ္ဓါအစရှိသောသုံးပါးသောတရားတို့ဖြင့်); the differences are scattered abbreviations and completions in the candidate, and the share is 0.41."
+   }
+  ],
+  "edition": "ဗားကရာ"
+ },
+ "cost": 0.040629399999999996
+}

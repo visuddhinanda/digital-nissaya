@@ -1,0 +1,22 @@
+{
+ "base": "attha_ku_18_02",
+ "cands": [
+  {
+   "label": "သာသနာရေး",
+   "sheet": "attha_ku_18_02_sheet165",
+   "same": 0.84,
+   "anchors": 7010
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "သာသနာရေး",
+    "verdict": "same",
+    "reason": "The glosses are identical or near-identical in almost every aligned entry (e.g. ရူပသမ္ပဒံ, သုညာဂါရဂတော, ဘာဝိတတာ). The differences are scattered small revisions (ဌပေတွာ ၍ vs ကြဉ်၍, သို့ spelling, အယံကာယော vs အယံမေကာယော, ဝတွာ vs ဝတ္တာ), and the share is 0.84."
+   }
+  ],
+  "edition": "သာသနာရေး"
+ },
+ "cost": 0.0203794
+}

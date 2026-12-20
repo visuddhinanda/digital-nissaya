@@ -1,0 +1,33 @@
+{
+ "base": "mula_an_04",
+ "cands": [
+  {
+   "label": "ဦးပညိဿရ",
+   "sheet": "mula_an_04_sheet032",
+   "same": 0.1,
+   "anchors": 942
+  },
+  {
+   "label": "ဗားကရာ",
+   "sheet": "mula_an_04_sheet516",
+   "same": 0.317,
+   "anchors": 333
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဦးပညိဿရ",
+    "verdict": "different",
+    "reason": "Share is only 0.10, and the wording is independent: X has \"ထိုင်နေကုန်ပြီးသော\" and \"သင့်တင့်လျှောက်ပတ်သောအရပ်၌\" where this edition has \"ထိုင်နေကြကုန်ပြီးသော\" and bare \"၌\". The ဗလိ glosses also differ, and this edition adds different ဝါ explanations."
+   },
+   {
+    "label": "ဗားကရာ",
+    "verdict": "same",
+    "reason": "Share is 0.32 over only 331 entries. The wording is nearly identical in many entries, e.g. ဒိဋ္ဌံဝါ, သုတံဝါ, မုတံဝါ, အဇ္ဈောသိတံ, ဗြဟ္မာသဖွယ်…အမျိုး and ထိုသဒ္ဓါ…ရခြင်းနှင့်. The differences are small revisions (ဝိညာဉ်/ဝိညာဏ်, မြီး/မြီ, abbreviated endings) plus added ဝါ notes. Both texts also carry the same ရူပေန and သရာဂ glosses."
+   }
+  ],
+  "edition": "ဗားကရာ"
+ },
+ "cost": 0.041427399999999996
+}

@@ -1,0 +1,22 @@
+{
+ "base": "attha_an_04",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_an_04_sheet131",
+   "same": 0.614,
+   "anchors": 4208
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The 0.61 identical share is within the same-edition range. Many entries match exactly or nearly (တိဏ္ဏဝိစိကိစ္ဆမည်၏, အဿ=ထိုသီဟအမည်ရှိသောစစ်သူကြီးအား, ဝသိံသု, ခိုးသူတို့၏အမှုကို). The differences are scattered revisions, such as ဝိဂတာ/ဝိဂတ, ယူအပ်, ဆောက်တည် wording and the missing ဌာနသော prefix. They don't show independent glossing."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0218734
+}

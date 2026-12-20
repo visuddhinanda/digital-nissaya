@@ -1,0 +1,22 @@
+{
+ "base": "tika_vi_06",
+ "cands": [
+  {
+   "label": "အရှင်ဣန္ဒာသဘ",
+   "sheet": "tika_vi_06_sheet189",
+   "same": 0.592,
+   "anchors": 6316
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "အရှင်ဣန္ဒာသဘ",
+    "verdict": "same",
+    "reason": "The Burmese wording is identical or nearly identical in most entries (same long explanations on ပတိတံ and ဝိဇ္ဈာတန္တိ, and the same glosses for အလာတံ, ကပါလဂ္ဂိမှိ, သီမာယသီမံ and နိရောဓသမာပန္နဿ). The differences are scattered revisions: ဝိဇ္ဈာတံ ပြီးသော/ပြီးသား, ကုသလာကုသလာဒီနံ completed, Pāli spellings adjusted, and a few glosses expanded or dropped. That fits the 0.59 share."
+   }
+  ],
+  "edition": "အရှင်ဣန္ဒာသဘ"
+ },
+ "cost": 0.0252414
+}

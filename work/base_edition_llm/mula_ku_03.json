@@ -1,0 +1,33 @@
+{
+ "base": "mula_ku_03",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_03_sheet038",
+   "same": 0.578,
+   "anchors": 703
+  },
+  {
+   "label": "သဇ္ဇနောဒယ",
+   "sheet": "mula_ku_03_sheet519",
+   "same": 0.116,
+   "anchors": 815
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Many entries match exactly or nearly (ဘဂဝါ= မြတ်စွာဘုရားသည်, ဝိဟရတိ= နေတော်မူ၏, ဒဒတော= ပေးလှူသောသူအား, ပုညံ= ကောင်းမှုသည်, ကောလိယမင်း၏သမီးဖြစ်သော), and the differences are scattered spelling or synonym changes (သ္မီး/သမီး, ပြန်/ဖဲ, တစ်ဆယ့်/တဆယ့်). The 0.58 identical share fits the same-edition range."
+   },
+   {
+    "label": "သဇ္ဇနောဒယ",
+    "verdict": "different",
+    "reason": "The glossing is independent. This edition gives bare endings (ဘဂဝါ= သည်, ဝိဟရတိ= ၏) and long grammatical commentary, while X gives full glosses. The identical share is only 0.12."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0364574
+}

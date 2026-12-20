@@ -1,0 +1,22 @@
+{
+ "base": "mula_ma_01",
+ "cands": [
+  {
+   "label": "သာသနာရေး",
+   "sheet": "mula_ma_01_sheet023",
+   "same": 0.143,
+   "anchors": 335
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "သာသနာရေး",
+    "verdict": "different",
+    "reason": "Identical share is only 0.14, and the Burmese wording is independent throughout. For example, X has အိုသဖြင့်ကျင်နာသော and လွန်ပြီးသောတတိယအရွယ်ရှိသော where the candidate has ကျင်နာသော and အရွယ်လွန်သော. The word grouping and added explanations also differ, and the candidate has long modern commentary insertions that X lacks."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.0279134
+}

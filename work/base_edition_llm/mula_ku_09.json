@@ -1,0 +1,22 @@
+{
+ "base": "mula_ku_09",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_09_sheet044",
+   "same": 0.441,
+   "anchors": 768
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Most entries match exactly or nearly (e.g. အပြစ်မရှိသောအမှု၌, ရှေးအခါ၌, ချမ်းသာသည်ဖြစ်၍, ငါ့အဘလွှတ်လိုက်သည်ရှိသော်, သံသာရော= သံသရာသည်), and the differences are scattered revisions (လှည့်လည်ပြီ vs ခဲ့ပြီ, word-grouping and spelling variants), consistent with the 0.44 identical share."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0217514
+}

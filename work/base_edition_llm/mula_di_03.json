@@ -1,0 +1,33 @@
+{
+ "base": "mula_di_03",
+ "cands": [
+  {
+   "label": "ပခုက္ကူ",
+   "sheet": "mula_di_03_pakhokku",
+   "same": 0.135,
+   "anchors": 1091
+  },
+  {
+   "label": "နေရင်း",
+   "sheet": "mula_di_03_sheet022",
+   "same": 0.413,
+   "anchors": 728
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ပခုက္ကူ",
+    "verdict": "different",
+    "reason": "The identical share is only 0.14. The wording is independent: X has 'ကုန်သည်ဖြစ်၍' and 'ထိုင်နေကုန်၏' where Pakhokku has 'ကုန်သည်' and 'ထိုင်နေကြကုန်ပြီ'. Pakhokku also adds long explanations that X lacks."
+   },
+   {
+    "label": "နေရင်း",
+    "verdict": "same",
+    "reason": "The identical share is 0.41, which is in the same-edition range. Many entries are identical or nearly so: 'အတိတ်အနာဂတ်ပစ္စုပ္ပန်ဖြစ်ကုန်သော', 'ဤသုံးပါးကုန်သောအနာတို့သည်', 'ဘုရားတို့၏စိတ်ကိုပိုင်းခြား၍သိသောဉာဏ်သည်', 'မချီးမွမ်းကုန်', 'ကုသိုလ်ကောင်းမှုကိုအဖန်တလဲလဲပွါးစေခြင်းသည်လည်း'. The remaining differences look like scattered revisions, such as completed endings and synonyms."
+   }
+  ],
+  "edition": "နေရင်း"
+ },
+ "cost": 0.0423234
+}

@@ -1,0 +1,446 @@
+{
+ "chunk": 21,
+ "sents": [
+  2154,
+  2259
+ ],
+ "lines": [
+  6507,
+  7291
+ ],
+ "final": false,
+ "try_": 3,
+ "model": "opus",
+ "answer": {
+  "starts": [
+   {
+    "s": 1,
+    "line": null
+   },
+   {
+    "s": 2,
+    "line": null
+   },
+   {
+    "s": 3,
+    "line": null
+   },
+   {
+    "s": 4,
+    "line": null
+   },
+   {
+    "s": 5,
+    "line": null
+   },
+   {
+    "s": 6,
+    "line": null
+   },
+   {
+    "s": 7,
+    "line": null
+   },
+   {
+    "s": 8,
+    "line": 6508
+   },
+   {
+    "s": 9,
+    "line": null
+   },
+   {
+    "s": 10,
+    "line": null
+   },
+   {
+    "s": 11,
+    "line": null
+   },
+   {
+    "s": 12,
+    "line": null
+   },
+   {
+    "s": 13,
+    "line": null
+   },
+   {
+    "s": 14,
+    "line": null
+   },
+   {
+    "s": 15,
+    "line": null
+   },
+   {
+    "s": 16,
+    "line": null
+   },
+   {
+    "s": 17,
+    "line": null
+   },
+   {
+    "s": 18,
+    "line": null
+   },
+   {
+    "s": 19,
+    "line": null
+   },
+   {
+    "s": 20,
+    "line": null
+   },
+   {
+    "s": 21,
+    "line": 6509
+   },
+   {
+    "s": 22,
+    "line": 6513
+   },
+   {
+    "s": 23,
+    "line": 6515
+   },
+   {
+    "s": 24,
+    "line": null
+   },
+   {
+    "s": 25,
+    "line": null
+   },
+   {
+    "s": 26,
+    "line": null
+   },
+   {
+    "s": 27,
+    "line": null
+   },
+   {
+    "s": 28,
+    "line": null
+   },
+   {
+    "s": 29,
+    "line": null
+   },
+   {
+    "s": 30,
+    "line": null
+   },
+   {
+    "s": 31,
+    "line": null
+   },
+   {
+    "s": 32,
+    "line": null
+   },
+   {
+    "s": 33,
+    "line": null
+   },
+   {
+    "s": 34,
+    "line": null
+   },
+   {
+    "s": 35,
+    "line": null
+   },
+   {
+    "s": 36,
+    "line": null
+   },
+   {
+    "s": 37,
+    "line": null
+   },
+   {
+    "s": 38,
+    "line": null
+   },
+   {
+    "s": 39,
+    "line": null
+   },
+   {
+    "s": 40,
+    "line": 6517
+   },
+   {
+    "s": 41,
+    "line": null
+   },
+   {
+    "s": 42,
+    "line": null
+   },
+   {
+    "s": 43,
+    "line": null
+   },
+   {
+    "s": 44,
+    "line": null
+   },
+   {
+    "s": 45,
+    "line": null
+   },
+   {
+    "s": 46,
+    "line": null
+   },
+   {
+    "s": 47,
+    "line": 6519
+   },
+   {
+    "s": 48,
+    "line": 6522
+   },
+   {
+    "s": 49,
+    "line": 6523
+   },
+   {
+    "s": 50,
+    "line": 6524
+   },
+   {
+    "s": 51,
+    "line": null
+   },
+   {
+    "s": 52,
+    "line": null
+   },
+   {
+    "s": 53,
+    "line": null
+   },
+   {
+    "s": 54,
+    "line": 6525
+   },
+   {
+    "s": 55,
+    "line": 6594
+   },
+   {
+    "s": 56,
+    "line": 6596
+   },
+   {
+    "s": 57,
+    "line": 6599
+   },
+   {
+    "s": 58,
+    "line": null
+   },
+   {
+    "s": 59,
+    "line": 6600
+   },
+   {
+    "s": 60,
+    "line": 6601
+   },
+   {
+    "s": 61,
+    "line": 6602
+   },
+   {
+    "s": 62,
+    "line": 6603
+   },
+   {
+    "s": 63,
+    "line": 6605
+   },
+   {
+    "s": 64,
+    "line": 6608
+   },
+   {
+    "s": 65,
+    "line": null
+   },
+   {
+    "s": 66,
+    "line": null
+   },
+   {
+    "s": 67,
+    "line": null
+   },
+   {
+    "s": 68,
+    "line": 6610
+   },
+   {
+    "s": 69,
+    "line": 6611
+   },
+   {
+    "s": 70,
+    "line": 6612
+   },
+   {
+    "s": 71,
+    "line": 6613
+   },
+   {
+    "s": 72,
+    "line": 6614
+   },
+   {
+    "s": 73,
+    "line": 6615
+   },
+   {
+    "s": 74,
+    "line": 6616
+   },
+   {
+    "s": 75,
+    "line": 6617
+   },
+   {
+    "s": 76,
+    "line": 6618
+   },
+   {
+    "s": 77,
+    "line": 6619
+   },
+   {
+    "s": 78,
+    "line": 6620
+   },
+   {
+    "s": 79,
+    "line": 6621
+   },
+   {
+    "s": 80,
+    "line": null
+   },
+   {
+    "s": 81,
+    "line": null
+   },
+   {
+    "s": 82,
+    "line": null
+   },
+   {
+    "s": 83,
+    "line": 6622
+   },
+   {
+    "s": 84,
+    "line": 6623
+   },
+   {
+    "s": 85,
+    "line": 6624
+   },
+   {
+    "s": 86,
+    "line": 6625
+   },
+   {
+    "s": 87,
+    "line": 6629
+   },
+   {
+    "s": 88,
+    "line": 6631
+   },
+   {
+    "s": 89,
+    "line": null
+   },
+   {
+    "s": 90,
+    "line": 6633
+   },
+   {
+    "s": 91,
+    "line": 6640
+   },
+   {
+    "s": 92,
+    "line": null
+   },
+   {
+    "s": 93,
+    "line": 6644
+   },
+   {
+    "s": 94,
+    "line": 6648
+   },
+   {
+    "s": 95,
+    "line": null
+   },
+   {
+    "s": 96,
+    "line": null
+   },
+   {
+    "s": 97,
+    "line": null
+   },
+   {
+    "s": 98,
+    "line": null
+   },
+   {
+    "s": 99,
+    "line": null
+   },
+   {
+    "s": 100,
+    "line": null
+   },
+   {
+    "s": 101,
+    "line": 6649
+   },
+   {
+    "s": 102,
+    "line": null
+   },
+   {
+    "s": 103,
+    "line": null
+   },
+   {
+    "s": 104,
+    "line": null
+   },
+   {
+    "s": 105,
+    "line": null
+   }
+  ],
+  "next": 6651
+ },
+ "error": "",
+ "agree": 0.9649122807017544,
+ "cost": 0.23282920000000001,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "prompt": "You align a Burmese nissaya with its Pāli source text.\n\nThe nissaya is a word-by-word gloss: each entry line is `pāli word(s) = Burmese gloss` (the Pāli is shown here romanized, the gloss truncated).\nIt follows the Pāli source in order, but inside a sentence it reorders words, it may add commentary lines `(text)`, headings and paragraph numbers `[...]`, page markers `[page]`, and it may skip or merge sentences.\n\nPāli sentences, in order:\nS1: Gaṇhāti , payoge dukkaṭaṃ ;\nS2: gahite āpatti pācittiyassa .\nS3: Bhuttāvī pavārito anatirittaṃ khādanīyaṃ vā bhojanīyaṃ vā bhuñjanto dve āpattiyo āpajjati .\nS4: Bhuñjissāmīti paṭiggaṇhāti , āpatti dukkaṭassa ;\nS5: ajjhohāre ajjhohāre āpatti pācittiyassa .\nS6: Bhikkhuṃ bhuttāviṃ pavāritaṃ anatirittena khādanīyena vā bhojanīyena vā abhihaṭṭhuṃ pavārento dve āpattiyo āpajjati .\nS7: Tassa vacanena khādissāmi bhuñjissāmīti paṭiggaṇhāti , āpatti dukkaṭassa ;\nS8: bhojanapariyosāne āpatti pācittiyassa .\nS9: Vikāle khādanīyaṃ vā bhojanīyaṃ vā bhuñjanto dve āpattiyo āpajjati .\nS10: Khādissāmi bhuñjissāmīti paṭiggaṇhāti , āpatti dukkaṭassa ;\nS11: ajjhohāre ajjhohāre āpatti pācittiyassa .\nS12: Sannidhikārakaṃ khādanīyaṃ vā bhojanīyaṃ vā bhuñjanto dve āpattiyo āpajjati .\nS13: Khādissāmi bhuñjissāmīti paṭiggaṇhāti , āpatti dukkaṭassa ;\nS14: ajjhohāre ajjhohāre āpatti pācittiyassa .\nS15: Paṇītabhojanāni attano atthāya viññāpetvā bhuñjanto dve āpattiyo āpajjati .\nS16: Bhuñjissāmīti paṭiggaṇhāti , āpatti dukkaṭassa ;\nS17: ajjhohāre ajjhohāre āpatti pācittiyassa .\nS18: Adinnaṃ mukhadvāraṃ āhāraṃ āharanto dve āpattiyo āpajjati .\nS19: Bhuñjissāmīti paṭiggaṇhāti , āpatti dukkaṭassa ;\nS20: ajjhohāre ajjhohāre āpatti pācittiyassa .\nS21: Bhojanavaggo catuttho .\nS22: 5. Acelakavaggo\nS23: 169. Acelakassa , vā paribbājakassa vā paribbājikāya vā sahatthā khādanīyaṃ vā bhojanīyaṃ vā dento dve āpattiyo āpajjati .\nS24: Deti , payoge dukkaṭaṃ ;\nS25: dinne āpatti pācittiyassa .\nS26: Bhikkhuṃ –\nS27: ‘‘ ehāvuso , gāmaṃ vā nigamaṃ vā piṇḍāya pavisissāmā ’’ ti tassa dāpetvā vā adāpetvā vā uyyojento dve āpattiyo āpajjati .\nS28: Uyyojeti , payoge dukkaṭaṃ ;\nS29: uyyojite āpatti pācittiyassa .\nS30: Sabhojane kule anupakhajja nisajjaṃ kappento dve āpattiyo āpajjati .\nS31: Nisīdati , payoge dukkaṭaṃ ;\nS32: nisinne āpatti pācittiyassa .\nS33: Mātugāmena saddhiṃ raho paṭicchanne āsane nisajjaṃ kappento dve āpattiyo āpajjati .\nS34: Nisīdati , payoge dukkaṭaṃ ;\nS35: nisinne āpatti pācittiyassa .\nS36: Mātugāmena saddhiṃ eko ekāya raho nisajjaṃ kappento dve āpattiyo āpajjati .\nS37: Nisīdati , payoge dukkaṭaṃ ;\nS38: nisinne āpatti pācittiyassa .\nS39: Nimantito sabhatto samāno purebhattaṃ pacchābhattaṃ kulesu cārittaṃ āpajjanto dve āpattiyo āpajjati .\nS40: Paṭhamaṃ pādaṃ ummāraṃ atikkāmeti , āpatti dukkaṭassa ;\nS41: dutiyaṃ pādaṃ atikkāmeti , āpatti pācittiyassa .\nS42: Tatuttari bhesajjaṃ viññāpento dve āpattiyo āpajjati .\nS43: Viññāpeti , payoge dukkaṭaṃ ;\nS44: viññāpite āpatti pācittiyassa .\nS45: Uyyuttaṃ senaṃ dassanāya gacchanto dve āpattiyo āpajjati .\nS46: Gacchati , āpatti dukkaṭassa ;\nS47: yattha ṭhito passati , āpatti pācittiyassa .\nS48: Atirekatirattaṃ senāya vasanto dve āpattiyo āpajjati .\nS49: Vasati , payoge dukkaṭaṃ ;\nS50: vasite āpatti pācittiyassa .\nS51: Uyyodhikaṃ gacchanto dve āpattiyo āpajjati .\nS52: Gacchati , āpatti dukkaṭassa ;\nS53: yattha ṭhito passati , āpatti pācittiyassa .\nS54: Acelakavaggo pañcamo .\nS55: 6. Surāmerayavaggo\nS56: 170. Majjaṃ pivanto dve āpattiyo āpajjati .\nS57: ‘‘ Pivissāmī ’’ ti paṭiggaṇhāti , āpatti dukkaṭassa ;\nS58: ajjhohāre ajjhohāre āpatti pācittiyassa .\nS59: Bhikkhuṃ aṅgulipatodakena hāsento dve āpattiyo āpajjati .\nS60: Hāseti , payoge dukkaṭaṃ ;\nS61: hasite āpatti pācittiyassa .\nS62: Udake kīḷanto dve āpattiyo āpajjati .\nS63: Heṭṭhāgopphake udake kīḷati , āpatti dukkaṭassa ;\nS64: uparigopphake kīḷati , āpatti pācittiyassa .\nS65: Anādariyaṃ karonto dve āpattiyo āpajjati .\nS66: Karoti , payoge dukkaṭaṃ ;\nS67: kate āpatti pācittiyassa .\nS68: Bhikkhuṃ bhiṃsāpento dve āpattiyo āpajjati .\nS69: Bhiṃsāpeti , payoge dukkaṭaṃ ;\nS70: bhiṃsāpite āpatti pācittiyassa .\nS71: Jotiṃ samādahitvā visibbento dve āpattiyo āpajjati .\nS72: Samādahati , payoge dukkaṭaṃ ;\nS73: samādahite āpatti pācittiyassa .\nS74: Orenaddhamāsaṃ nahāyanto dve āpattiyo āpajjati .\nS75: Nahāyati , payoge dukkaṭaṃ ;\nS76: nahānapariyosāne āpatti pācittiyassa .\nS77: Anādiyitvā tiṇṇaṃ dubbaṇṇakaraṇānaṃ aññataraṃ dubbaṇṇakaraṇaṃ navaṃ cīvaraṃ paribhuñjanto dve āpattiyo āpajjati .\nS78: Paribhuñjati , payoge dukkaṭaṃ ;\nS79: paribhutte āpatti pācittiyassa .\nS80: Bhikkhussa vā bhikkhuniyā vā sikkhamānāya vā sāmaṇerassa vā sāmaṇeriyā vā sāmaṃ cīvaraṃ vikappetvā appaccuddhāraṇaṃ paribhuñjanto dve āpattiyo āpajjati .\nS81: Paribhuñjati , payoge dukkaṭaṃ ;\nS82: paribhutte āpatti pācittiyassa .\nS83: Bhikkhussa pattaṃ vā cīvaraṃ vā nisīdanaṃ vā sūcigharaṃ vā kāyabandhanaṃ vā apanidhento dve āpattiyo āpajjati .\nS84: Apanidheti , payoge dukkaṭaṃ ;\nS85: apanidhite āpatti pācittiyassa .\nS86: Surāmerayavaggo chaṭṭho .\nS87: 7. Sappāṇakavaggo\nS88: 171. Sañcicca pāṇaṃ jīvitā voropento kati āpattiyo āpajjati ?\nS89: Sañcicca pāṇaṃ jīvitā voropento catasso āpattiyo āpajjati .\nS90: Anodissa opātaṃ khaṇati –\nS91: ‘‘ yo koci papatitvā marissatī ’’ ti , āpatti dukkaṭassa ;\nS92: manusso tasmiṃ papatitvā marati , āpatti pārājikassa ;\nS93: yakkho vā peto vā tiracchānagatamanussaviggaho vā tasmiṃ papatitvā marati , āpatti thullaccayassa ;\nS94: tiracchānagato tasmiṃ papatitvā marati , āpatti pācittiyassa – sañcicca pāṇaṃ jīvitā voropento imā catasso āpattiyo āpajjati .\nS95: Jānaṃ sappāṇakaṃ udakaṃ paribhuñjanto dve āpattiyo āpajjati .\nS96: Paribhuñjati , payoge dukkaṭaṃ ;\nS97: paribhutte āpatti pācittiyassa .\nS98: Jānaṃ yathādhammaṃ nihatādhikaraṇaṃ punakammāya ukkoṭento dve āpattiyo āpajjati .\nS99: Ukkoṭeti , payoge dukkaṭaṃ ;\nS100: ukkoṭite āpatti pācittiyassa .\nS101: Bhikkhussa jānaṃ duṭṭhullaṃ āpattiṃ paṭicchādento ekaṃ āpattiṃ āpajjati .\nS102: Pācittiyaṃ .\nS103: Jānaṃ ūnavīsativassaṃ puggalaṃ upasampādento dve āpattiyo āpajjati .\nS104: Upasampādeti , payoge dukkaṭaṃ ;\nS105: upasampādite āpatti pācittiyassa .\n\nLookahead (the sentence after the last one above; do not assign lines to it, only locate its start):\nL1: Jānaṃ theyyasatthena saddhiṃ saṃvidhāya ekaddhānamaggaṃ paṭipajjanto dve āpattiyo āpajjati .\nL2: Paṭipajjati , payoge dukkaṭaṃ ;\n\nNissaya lines (line numbers are file line numbers; blank lines omitted):\n6508: bhojanapariyosāne = စားသည်၏ အဆုံ\n6509: catuttho = သော။\n6510: bhojanavaggo = သည်။\n6511: niṭṭhito = ပြီ။\n6513: (text) **အစေလကဝဂ္ဂေါ**\n6515: [၁၆၉။]\n6516: acelakassa = အား။ ကြောင့်\n6517: paṭhamaṃ padaṃ = ကို။\n6518: ummāraṃ = တံခါးခုံကို။\n6519: yattha = အကြင်အရပ်၌။\n6520: ṭhito = လျက်။\n6521: passati = မြင်အံ့။\n6522: vasanto = နေသောရဟန်းသည\n6523: vasati = နေအံ့။။ပ။\n6524: vasite = နေပြီးသည်ရှိ\n6525: pañcamo = သော။\n6526: acelakavaggo = သည်။\n6527: niṭṭhito = ပြီ။\n6529: [page]\n6531: (text) **သုရာမေရယဝဂ္ဂေါ**\n6533: [၁၇၀။]\n6534: majjaṃ = ကို။\n6535: pivanto = သောက်သောရဟန်\n6536: pivissāmīti = သောက်အံ့ဟူ၍။\n6537: hāsento = ရယ်ရွှင်စေသေ\n6538: hāseti = ရယ်ရွှင်စေအံ\n6539: hasite = ရယ်ရွှင်ပြီး\n6540: udake = ၌။\n6541: kīḷanto = ကစားသောရဟန်း\n6542: heṭṭhāgopphake = ဖမျက်မထိသော၊\n6543: udake = ၌။\n6544: kīḷati = ကစားအံ့။။ပ။\n6545: uparigopphake = ဖမျက်နစ်သော။\n6546: pācittiyaṃ = ၏။။\n6547: bhiṃsāpento = ခြိမ်းသောရဟန\n6548: bhiṃsāpeti = ခြိမ်းအံ့။။ပ\n6549: bhiṃsāpite = ခြိမ်းပြီးသည\n6550: visibbento = လှုံသောရဟန်း\n6551: samādahati = ညှိအံ့။။ပ။\n6552: samādahite = ညှိပြီးသည်ရှ\n6553: nahāyanto = ရေချိုးသောရဟ\n6554: nahāyati = ရေချိုးအံ့။။\n6555: nahānapariyosāne = ရေချိုးပြီးသ\n6556: paribhuñjanto = သုံးဆောင်သော\n6557: paribhuñjati = သုံးဆောင်အံ့\n6558: paribhutte = သုံးဆောင်ပြီ\n6559: apanidhanto = ဝှက်သောရဟန်း\n6560: apanidheti = ဝှက်အံ့။။ပ။\n6561: apanidhite = ဝှက်ပြီးသည်ရ\n6562: chaṭṭho = သော။\n6563: surāmerayavaggo = သည်။\n6564: niṭṭhito = ပြီ။\n6566: (text) **သပ္ပါဏကဝဂ္ဂေါ**\n6568: [၁၇၁။]\n6569: sañcicca = သိလျက်။။ပ။\n6570: yo koci = တစ်စုံတစ်ယော\n6571: patitvā = ကျ၍။\n6572: marissati = သေလတ္တံ့။\n6573: iti = ဤသို့။\n6574: anuddissa = မရည်မူ၍။\n6575: opātaṃ = တွင်းကို။\n6576: khaṇati = တူးအံ့။\n6577: manusso = လူသည်။\n6578: tasmiṃ = ထိုတွင်း၌။\n6579: patitvā = ကျ၍။\n6580: marissati = သေအံ့။\n6581: yakkho vā = ဘီလူးသည်လည်း\n6582: peto vā = ပြိတ္တာသည်လည\n6583: tiracchānagatamanussaviggaho = လူနှင့်တူအော\n6584: tasmiṃ = ထိုတွင်း၌။။ပ\n6585: tiracchānagato = တိရစ္ဆာန်သည်\n6586: ekaṃ = တစ်ခုသော။\n6587: āpattiṃ = အာပတ်ကို။\n6588: niṭṭhito = ပြီ။\n6590: [page]\n6592: [page]\n6594: (text) **သုရာမေရယဝဂ္ဂေါ**\n6596: [၁၇၀။]\n6597: majjaṃ = ကို။\n6598: pivanto = သောက်သောရဟန်\n6599: pivissāmīti = သောက်အံ့ဟူ၍။\n6600: hāsento = ရယ်ရွှင်စေသေ\n6601: hāseti = ရယ်ရွှင်စေအံ\n6602: hasite = ရယ်ရွှင်ပြီး\n6603: udake = ၌။\n6604: kīḷanto = ကစားသောရဟန်း\n6605: heṭṭhāgopphake = ဖမျက်မထိသော၊\n6606: udake = ၌။\n6607: kīḷati = ကစားအံ့။။ပ။\n6608: uparigopphake = ဖမျက်နစ်သော။\n6609: pācittiyaṃ = ၏။။\n6610: bhiṃsāpento = ခြိမ်းသောရဟန\n6611: bhiṃsāpeti = ခြိမ်းအံ့။။ပ\n6612: bhiṃsāpite = ခြိမ်းပြီးသည\n6613: visibbento = လှုံသောရဟန်း\n6614: samādahati = ညှိအံ့။။ပ။\n6615: samādahite = ညှိပြီးသည်ရှ\n6616: nahāyanto = ရေချိုးသောရဟ\n6617: nahāyati = ရေချိုးအံ့။။\n6618: nahānapariyosāne = ရေချိုးပြီးသ\n6619: paribhuñjanto = သုံးဆောင်သော\n6620: paribhuñjati = သုံးဆောင်အံ့\n6621: paribhutte = သုံးဆောင်ပြီ\n6622: apanidhanto = ဝှက်သောရဟန်း\n6623: apanidheti = ဝှက်အံ့။။ပ။\n6624: apanidhite = ဝှက်ပြီးသည်ရ\n6625: chaṭṭho = သော။\n6626: surāmerayavaggo = သည်။\n6627: niṭṭhito = ပြီ။\n6629: (text) **သပ္ပါဏကဝဂ္ဂေါ**\n6631: [၁၇၁။]\n6632: sañcicca = သိလျက်။။ပ။\n6633: yo koci = တစ်စုံတစ်ယော\n6634: patitvā = ကျ၍။\n6635: marissati = သေလတ္တံ့။\n6636: iti = ဤသို့။\n6637: anuddissa = မရည်မူ၍။\n6638: opātaṃ = တွင်းကို။\n6639: khaṇati = တူးအံ့။\n6640: manusso = လူသည်။\n6641: tasmiṃ = ထိုတွင်း၌။\n6642: patitvā = ကျ၍။\n6643: marissati = သေအံ့။\n6644: yakkho vā = ဘီလူးသည်လည်း\n6645: peto vā = ပြိတ္တာသည်လည\n6646: tiracchānagatamanussaviggaho = လူနှင့်တူအော\n6647: tasmiṃ = ထိုတွင်း၌။။ပ\n6648: tiracchānagato = တိရစ္ဆာန်သည်\n6649: ekaṃ = တစ်ခုသော။\n6650: āpattiṃ = အာပတ်ကို။\n6651: niṭṭhito = ပြီ။\n6653: [page]\n6655: (text) ကတာပတ္တိဝါရ-ပါစိတ္တိယကဏ္ဍ (ဂ၅)\n6656: āpajjati = ၏။\n6657: pācittiyaṃ = ။\n6658: āpajjati = ၏။ ပ။\n6659: āpatti = ယာ။\n6660: [၃။]\n6661: dukkaṭaṃ = ၏။\n6662: kammavācā pariyesane = ကမ္မဝါစာ၏ အဆ\n6663: sattamo = သော။\n6664: sappāṇakavaggo = သည်။\n6665: niṭṭhito = ပြီ။ ၄ **သဟဓ\n6666: bhikkhu = တို့သည်။ ပ။ \n6667: mohe = မသိယောင် မူသ\n6668: vā = မိုက်ယောင်မူ\n6669: mohe = မိုက်ရာသို့၊\n6670: āropite = မတင်မီ၊\n6671: moheti = မသိယောင်မူအံ\n6672: āropite = တင်ပြီးသည် ရ\n6673: paharati = ပုတ်ခတ်အံ့၊ \n6674: pahate = ပုတ်ခတ်ပြီးသ\n6675: uggirati = မိုးအံ့။ ပ။\n6676: uggirite = မိုးပြီးသည်ရ\n6677: gacchati = အံ့။\n6678: yattha = အကြင် အရပ်၌။\n6679: ṭhito = လျက်။\n6680: suṇāti = နားထောင်အံ့။\n6681: khiyyati = ရှုတ်ချအံ့။ \n6682: khiyyite = ရှုတ်ချပြီးသ\n6683: parisāya = ပရိသတ်၏။\n6684: hatthapāsaṃ = ဟတ္ထပါသ်ကို၊\n6685: vijahantassa = စွန့်သောရဟန်\n6686: vijahite = စွန့်ပြီးသည်\n6687: pariṇāmeti = ညွှတ်စေအံ့၊ \n6688: pariṇāmite = ညွှတ်စေပြီး \n6689: aṭṭhamo = သော။\n6690: sahadhammikavaggo = သည်။\n6691: niṭṭhito = ပြီး၊ ဂူ -\n6693: [၁၇၃။]\n6694: pubbe = ၌။\n6695: appaṭisaṃvidito = မိမိလာသောအဖြ\n6696: rañā = ၏။\n6697: antepuraṃ = သို့။\n6698: pavisati = သည်။ ပ။ =\n6699: parikkhepaṃ = အရံကို။ ပ။။ \n6700: rājavaggo = သည်။\n6701: niṭṭhito = ပြီ။\n6702: | khuddakā = တို့သည်။\n6703: niṭṭhitā = ကုန်ပြီ။\n6705: [page]\n6707: [page]\n6709: (text) ကတာပတ္တိဝါရ-ပါစိတ္တိယကဏ္ဍ (ဂ၅)\n6710: āpajjati = ၏။\n6711: pācittiyaṃ = ။\n6712: āpajjati = ၏။ ပ။\n6713: āpatti = ယာ။\n6714: [၃။]\n6715: dukkaṭaṃ = ၏။\n6716: kammavācā pariyesane = ကမ္မဝါစာ၏ အဆ\n6717: sattamo = သော။\n6718: sappāṇakavaggo = သည်။\n6719: niṭṭhito = ပြီ။ ၄ **သဟဓ\n6720: bhikkhu = တို့သည်။ ပ။ \n6721: mohe = မသိယောင် မူသ\n6722: vā = မိုက်ယောင်မူ\n6723: mohe = မိုက်ရာသို့၊\n6724: āropite = မတင်မီ၊\n6725: moheti = မသိယောင်မူအံ\n6726: āropite = တင်ပြီးသည် ရ\n6727: paharati = ပုတ်ခတ်အံ့၊ \n6728: pahate = ပုတ်ခတ်ပြီးသ\n6729: uggirati = မိုးအံ့။ ပ။\n6730: uggirite = မိုးပြီးသည်ရ\n6731: gacchati = အံ့။\n6732: yattha = အကြင် အရပ်၌။\n6733: ṭhito = လျက်။\n6734: suṇāti = နားထောင်အံ့။\n6735: khiyyati = ရှုတ်ချအံ့။ \n6736: khiyyite = ရှုတ်ချပြီးသ\n6737: parisāya = ပရိသတ်၏။\n6738: hatthapāsaṃ = ဟတ္ထပါသ်ကို၊\n6739: vijahantassa = စွန့်သောရဟန်\n6740: vijahite = စွန့်ပြီးသည်\n6741: pariṇāmeti = ညွှတ်စေအံ့၊ \n6742: pariṇāmite = ညွှတ်စေပြီး \n6743: aṭṭhamo = သော။\n6744: sahadhammikavaggo = သည်။\n6745: niṭṭhito = ပြီး၊ ဂူ -\n6747: [၁၇၃။]\n6748: pubbe = ၌။\n6749: appaṭisaṃvidito = မိမိလာသောအဖြ\n6750: rañā = ၏။\n6751: antepuraṃ = သို့။\n6752: pavisati = သည်။ ပ။ =\n6753: parikkhepaṃ = အရံကို။ ပ။။ \n6754: rājavaggo = သည်။\n6755: niṭṭhito = ပြီ။\n6756: | khuddakā = တို့သည်။\n6757: niṭṭhitā = ကုန်ပြီ။\n6759: [page]\n6761: [page]\n6763: (text) ကတာပတ္တိဝါရ-ပါစိတ္တိယကဏ္ဍ (ဂ၅)\n6764: āpajjati = ၏။\n6765: pācittiyaṃ = ။\n6766: āpajjati = ၏။ ပ။\n6767: āpatti = ယာ။\n6768: [၃။]\n6769: dukkaṭaṃ = ၏။\n6770: kammavācā pariyesane = ကမ္မဝါစာ၏ အဆ\n6771: sattamo = သော။\n6772: sappāṇakavaggo = သည်။\n6773: niṭṭhito = ပြီ။ ၄ **သဟဓ\n6774: bhikkhu = တို့သည်။ ပ။ \n6775: mohe = မသိယောင် မူသ\n6776: vā = မိုက်ယောင်မူ\n6777: mohe = မိုက်ရာသို့၊\n6778: āropite = မတင်မီ၊\n6779: moheti = မသိယောင်မူအံ\n6780: āropite = တင်ပြီးသည် ရ\n6781: paharati = ပုတ်ခတ်အံ့၊ \n6782: pahate = ပုတ်ခတ်ပြီးသ\n6783: uggirati = မိုးအံ့။ ပ။\n6784: uggirite = မိုးပြီးသည်ရ\n6785: gacchati = အံ့။\n6786: yattha = အကြင် အရပ်၌။\n6787: ṭhito = လျက်။\n6788: suṇāti = နားထောင်အံ့။\n6789: khiyyati = ရှုတ်ချအံ့။ \n6790: khiyyite = ရှုတ်ချပြီးသ\n6791: parisāya = ပရိသတ်၏။\n6792: hatthapāsaṃ = ဟတ္ထပါသ်ကို၊\n6793: vijahantassa = စွန့်သောရဟန်\n6794: vijahite = စွန့်ပြီးသည်\n6795: pariṇāmeti = ညွှတ်စေအံ့၊ \n6796: pariṇāmite = ညွှတ်စေပြီး \n6797: aṭṭhamo = သော။\n6798: sahadhammikavaggo = သည်။\n6799: niṭṭhito = ပြီး၊ ဂူ -\n6801: [၁၇၃။]\n6802: pubbe = ၌။\n6803: appaṭisaṃvidito = မိမိလာသောအဖြ\n6804: rañā = ၏။\n6805: antepuraṃ = သို့။\n6806: pavisati = သည်။ ပ။ =\n6807: parikkhepaṃ = အရံကို။ ပ။။ \n6808: rājavaggo = သည်။\n6809: niṭṭhito = ပြီ။\n6810: | khuddakā = တို့သည်။\n6811: niṭṭhitā = ကုန်ပြီ။\n6813: [page]\n6815: [page]\n6817: (text) ကတာပတ္တိဝါရ-ပါစိတ္တိယကဏ္ဍ (ဂ၅)\n6818: āpajjati = ၏။\n6819: pācittiyaṃ = ။\n6820: āpajjati = ၏။ ပ။\n6821: āpatti = ယာ။\n6822: [၃။]\n6823: dukkaṭaṃ = ၏။\n6824: kammavācā pariyesane = ကမ္မဝါစာ၏ အဆ\n6825: sattamo = သော။\n6826: sappāṇakavaggo = သည်။\n6827: niṭṭhito = ပြီ။ ၄ **သဟဓ\n6828: bhikkhu = တို့သည်။ ပ။ \n6829: mohe = မသိယောင် မူသ\n6830: vā = မိုက်ယောင်မူ\n6831: mohe = မိုက်ရာသို့၊\n6832: āropite = မတင်မီ၊\n6833: moheti = မသိယောင်မူအံ\n6834: āropite = တင်ပြီးသည် ရ\n6835: paharati = ပုတ်ခတ်အံ့၊ \n6836: pahate = ပုတ်ခတ်ပြီးသ\n6837: uggirati = မိုးအံ့။ ပ။\n6838: uggirite = မိုးပြီးသည်ရ\n6839: gacchati = အံ့။\n6840: yattha = အကြင် အရပ်၌။\n6841: ṭhito = လျက်။\n6842: suṇāti = နားထောင်အံ့။\n6843: khiyyati = ရှုတ်ချအံ့။ \n6844: khiyyite = ရှုတ်ချပြီးသ\n6845: parisāya = ပရိသတ်၏။\n6846: hatthapāsaṃ = ဟတ္ထပါသ်ကို၊\n6847: vijahantassa = စွန့်သောရဟန်\n6848: vijahite = စွန့်ပြီးသည်\n6849: pariṇāmeti = ညွှတ်စေအံ့၊ \n6850: pariṇāmite = ညွှတ်စေပြီး \n6851: aṭṭhamo = သော။\n6852: sahadhammikavaggo = သည်။\n6853: niṭṭhito = ပြီး၊ ဂူ -\n6855: [၁၇၃။]\n6856: pubbe = ၌။\n6857: appaṭisaṃvidito = မိမိလာသောအဖြ\n6858: rañā = ၏။\n6859: antepuraṃ = သို့။\n6860: pavisati = သည်။ ပ။ =\n6861: parikkhepaṃ = အရံကို။ ပ။။ \n6862: rājavaggo = သည်။\n6863: niṭṭhito = ပြီ။\n6864: | khuddakā = တို့သည်။\n6865: niṭṭhitā = ကုန်ပြီ။\n6867: [page]\n6869: (text) (ဂ၆) ကတာပတ္တိဝါရ-ပါဋိဒေသနီယကဏ္\n6871: [၁၇၄။]\n6872: antaragharaṃ = သို့။\n6873: paviṭṭhāya = သော။\n6874: añātikāya = သော။\n6875: bhikkhuniyā = ၏။ ပ။\n6876: pāṭidesanīyassa = ပါဋိဒေသနီယဟု\n6877: āpatti = သည်။ ပဉ္စမဿ \n6878: cattāro = ကုန်သော။\n6879: pāṭidesanīyā = တို့သည်။\n6880: niṭṭhitā = ကုန်ပြီ။\n6881: (text) ကတာပတ္တိဝါရ-**သေခိယကဏ္ဍ**\n6883: [၁၇၅။]\n6884: anādariyaṃ = ကို။\n6885: paṭicca = ရှု။\n6886: purato = မှလည်းကောင်း\n6887: pacchatova = မှလည်းကောင်း\n6888: olokento = လျက်။\n6889: nivāseti = သည်။ ပ။\n6890: ekaṃ = သော။\n6891: āpattiṃ = သို့။\n6892: āpajjati = ၏။\n6893: dukkaṭaṃ = သို့။\n6894: āpajjati = ၏။ (တနည်းကား\n6895: dukkaṭaṃ = ဟု ဆိုအပ်သော\n6896: ekaṃ = ။\n6897: āpattiṃ = သို့။\n6898: āpajjati = ၏။ ပ။။ •\n6899: dukkaṭaṃ = သာ။\n6900: ekaṃ = သာ။\n6901: āpattiṃ = ဤအာပတ်သို့။\n6902: āpajjati = ၏။။ (အကြွင်း\n6903: sekhiyā = ရှိသည်။\n6904: niṭṭhitā = ကုန်ပြီ။\n6906: (text) **ဒုတိယော**။\n6907: katāpattivāro = သည်။\n6908: niṭṭhito = ပြီ။ **ဝိပတ္\n6909: methunaṃ dhammaṃ = ကို။\n6910: paṭisevantassa = ၏။\n6912: [၁၈၂။]\n6913: āpattiyo = တို့သည်။\n6914: catunnaṃ = လေးပါးကုန်သေ\n6915: vipattīnaṃ = ဝိပတ္တိတို့တ\n6916: kati = အဘယ်မျှကုန်သ\n6917: vipattiyo = ဝိပတ္တိတို့သ\n6918: bhajanti = ကပ်ကုန်သနည်း\n6919: vā = ဝင်ကုန်သနည်း\n6920: dve = နှစ်ပါးကုန်သ\n6921: vipattiyo = တို့သို့။\n6922: bhajanti = ကုန်၏။\n6923: siyā = ရံခါ။\n6924: vā = အချို့။\n6925: sīlavipattiṃ = သီလဝိပတ္တိသိ\n6926: bhajanti = ကုန်၏။\n6927: siyā = ရံခါ။\n6928: vā = အချို့ကား။\n6929: ācāravipattiṃ = အာစာရဝိပတ္တိ\n6930: bhajanti = ကုန်၏။။ပ။ ။\n6931: ekaṃ = သော။\n6932: vipattiṃ = သို့။\n6933: bhajati = ၏။\n6934: ācāravipattiṃ = (ဂ၆) ကတာပတ္တ\n6936: [၁၇၄။]\n6937: antaragharaṃ = သို့။\n6938: paviṭṭhāya = သော။\n6939: añātikāya = သော။\n6940: bhikkhuniyā = ၏။ ပ။\n6941: pāṭidesanīyassa = ပါဋိဒေသနီယဟု\n6942: āpatti = သည်။ ပဉ္စမဿ \n6943: cattāro = ကုန်သော။\n6944: pāṭidesanīyā = တို့သည်။\n6945: niṭṭhitā = ကုန်ပြီ။\n6946: (text) ကတာပတ္တိဝါရ-**သေခိယကဏ္ဍ**\n6948: [၁၇၅။]\n6949: anādariyaṃ = ကို။\n6950: paṭicca = ရှု။\n6951: purato = မှလည်းကောင်း\n6952: pacchatova = မှလည်းကောင်း\n6953: olokento = လျက်။\n6954: nivāseti = သည်။ ပ။\n6955: ekaṃ = သော။\n6956: āpattiṃ = သို့။\n6957: āpajjati = ၏။\n6958: dukkaṭaṃ = သို့။\n6959: āpajjati = ၏။ (တနည်းကား\n6960: dukkaṭaṃ = ဟု ဆိုအပ်သော\n6961: ekaṃ = ။\n6962: āpattiṃ = သို့။\n6963: āpajjati = ၏။ ပ။။ •\n6964: dukkaṭaṃ = သာ။\n6965: ekaṃ = သာ။\n6966: āpattiṃ = ဤအာပတ်သို့။\n6967: āpajjati = ၏။။ (အကြွင်း\n6968: sekhiyā = ရှိသည်။\n6969: niṭṭhitā = ကုန်ပြီ။\n6971: (text) **ဒုတိယော**။\n6972: katāpattivāro = သည်။\n6973: niṭṭhito = ပြီ။ **ဝိပတ္\n6974: methunaṃ dhammaṃ = ကို။\n6975: paṭisevantassa = ၏။\n6977: [၁၈၂။]\n6978: āpattiyo = တို့သည်။\n6979: catunnaṃ = လေးပါးကုန်သေ\n6980: vipattīnaṃ = ဝိပတ္တိတို့တ\n6981: kati = အဘယ်မျှကုန်သ\n6982: vipattiyo = ဝိပတ္တိတို့သ\n6983: bhajanti = ကပ်ကုန်သနည်း\n6984: vā = ဝင်ကုန်သနည်း\n6985: dve = နှစ်ပါးကုန်သ\n6986: vipattiyo = တို့သို့။\n6987: bhajanti = ကုန်၏။\n6988: siyā = ရံခါ။\n6989: vā = အချို့။\n6990: sīlavipattiṃ = သီလဝိပတ္တိသိ\n6991: bhajanti = ကုန်၏။\n6992: siyā = ရံခါ။\n6993: vā = အချို့ကား။\n6994: ācāravipattiṃ = အာစာရဝိပတ္တိ\n6995: bhajanti = ကုန်၏။။ပ။ ။\n6996: ekaṃ = သော။\n6997: vipattiṃ = သို့။\n6998: bhajati = ၏။\n6999: ācāravipattiṃ = (ဂ၆) ကတာပတ္တ\n7001: [၁၇၄။]\n7002: antaragharaṃ = သို့။\n7003: paviṭṭhāya = သော။\n7004: añātikāya = သော။\n7005: bhikkhuniyā = ၏။ ပ။\n7006: pāṭidesanīyassa = ပါဋိဒေသနီယဟု\n7007: āpatti = သည်။ ပဉ္စမဿ \n7008: cattāro = ကုန်သော။\n7009: pāṭidesanīyā = တို့သည်။\n7010: niṭṭhitā = ကုန်ပြီ။\n7011: (text) ကတာပတ္တိဝါရ-**သေခိယကဏ္ဍ**\n7013: [၁၇၅။]\n7014: anādariyaṃ = ကို။\n7015: paṭicca = ရှု။\n7016: purato = မှလည်းကောင်း\n7017: pacchatova = မှလည်းကောင်း\n7018: olokento = လျက်။\n7019: nivāseti = သည်။ ပ။\n7020: ekaṃ = သော။\n7021: āpattiṃ = သို့။\n7022: āpajjati = ၏။\n7023: dukkaṭaṃ = သို့။\n7024: āpajjati = ၏။ (တနည်းကား\n7025: dukkaṭaṃ = ဟု ဆိုအပ်သော\n7026: ekaṃ = ။\n7027: āpattiṃ = သို့။\n7028: āpajjati = ၏။ ပ။။ •\n7029: dukkaṭaṃ = သာ။\n7030: ekaṃ = သာ။\n7031: āpattiṃ = ဤအာပတ်သို့။\n7032: āpajjati = ၏။။ (အကြွင်း\n7033: sekhiyā = ရှိသည်။\n7034: niṭṭhitā = ကုန်ပြီ။\n7036: (text) **ဒုတိယော**။\n7037: katāpattivāro = သည်။\n7038: niṭṭhito = ပြီ။ **ဝိပတ္\n7039: methunaṃ dhammaṃ = ကို။\n7040: paṭisevantassa = ၏။\n7042: [၁၈၂။]\n7043: āpattiyo = တို့သည်။\n7044: catunnaṃ = လေးပါးကုန်သေ\n7045: vipattīnaṃ = ဝိပတ္တိတို့တ\n7046: kati = အဘယ်မျှကုန်သ\n7047: vipattiyo = ဝိပတ္တိတို့သ\n7048: bhajanti = ကပ်ကုန်သနည်း\n7049: vā = ဝင်ကုန်သနည်း\n7050: dve = နှစ်ပါးကုန်သ\n7051: vipattiyo = တို့သို့။\n7052: bhajanti = ကုန်၏။\n7053: siyā = ရံခါ။\n7054: vā = အချို့။\n7055: sīlavipattiṃ = သီလဝိပတ္တိသိ\n7056: bhajanti = ကုန်၏။\n7057: siyā = ရံခါ။\n7058: vā = အချို့ကား။\n7059: ācāravipattiṃ = အာစာရဝိပတ္တိ\n7060: bhajanti = ကုန်၏။။ပ။ ။\n7061: ekaṃ = သော။\n7062: vipattiṃ = သို့။\n7063: bhajati = ၏။\n7064: ācāravipattiṃ = (ဂ၆) ကတာပတ္တ\n7066: [၁၇၄။]\n7067: antaragharaṃ = သို့။\n7068: paviṭṭhāya = သော။\n7069: añātikāya = သော။\n7070: bhikkhuniyā = ၏။ ပ။\n7071: pāṭidesanīyassa = ပါဋိဒေသနီယဟု\n7072: āpatti = သည်။ ပဉ္စမဿ \n7073: cattāro = ကုန်သော။\n7074: pāṭidesanīyā = တို့သည်။\n7075: niṭṭhitā = ကုန်ပြီ။\n7076: (text) ကတာပတ္တိဝါရ-**သေခိယကဏ္ဍ**\n7078: [၁၇၅။]\n7079: anādariyaṃ = ကို။\n7080: paṭicca = ရှု။\n7081: purato = မှလည်းကောင်း\n7082: pacchatova = မှလည်းကောင်း\n7083: olokento = လျက်။\n7084: nivāseti = သည်။ ပ။\n7085: ekaṃ = သော။\n7086: āpattiṃ = သို့။\n7087: āpajjati = ၏။\n7088: dukkaṭaṃ = သို့။\n7089: āpajjati = ၏။ (တနည်းကား\n7090: dukkaṭaṃ = ဟု ဆိုအပ်သော\n7091: ekaṃ = ။\n7092: āpattiṃ = သို့။\n7093: āpajjati = ၏။ ပ။။ •\n7094: dukkaṭaṃ = သာ။\n7095: ekaṃ = သာ။\n7096: āpattiṃ = ဤအာပတ်သို့။\n7097: āpajjati = ၏။။ (အကြွင်း\n7098: sekhiyā = ရှိသည်။\n7099: niṭṭhitā = ကုန်ပြီ။\n7101: (text) **ဒုတိယော**။\n7102: katāpattivāro = သည်။\n7103: niṭṭhito = ပြီ။ **ဝိပတ္\n7104: methunaṃ dhammaṃ = ကို။\n7105: paṭisevantassa = ၏။\n7107: [၁၈၂။]\n7108: āpattiyo = တို့သည်။\n7109: catunnaṃ = လေးပါးကုန်သေ\n7110: vipattīnaṃ = ဝိပတ္တိတို့တ\n7111: kati = အဘယ်မျှကုန်သ\n7112: vipattiyo = ဝိပတ္တိတို့သ\n7113: bhajanti = ကပ်ကုန်သနည်း\n7114: vā = ဝင်ကုန်သနည်း\n7115: dve = နှစ်ပါးကုန်သ\n7116: vipattiyo = တို့သို့။\n7117: bhajanti = ကုန်၏။\n7118: siyā = ရံခါ။\n7119: vā = အချို့။\n7120: sīlavipattiṃ = သီလဝိပတ္တိသိ\n7121: bhajanti = ကုန်၏။\n7122: siyā = ရံခါ။\n7123: vā = အချို့ကား။\n7124: ācāravipattiṃ = အာစာရဝိပတ္တိ\n7125: bhajanti = ကုန်၏။။ပ။ ။\n7126: ekaṃ = သော။\n7127: vipattiṃ = သို့။\n7128: bhajati = ၏။\n7129: ācāravipattiṃ = (ဂ၆) ကတာပတ္တ\n7131: [၁၇၄။]\n7132: antaragharaṃ = သို့။\n7133: paviṭṭhāya = သော။\n7134: añātikāya = သော။\n7135: bhikkhuniyā = ၏။ ပ။\n7136: pāṭidesanīyassa = ပါဋိဒေသနီယဟု\n7137: āpatti = သည်။ ပဉ္စမဿ \n7138: cattāro = ကုန်သော။\n7139: pāṭidesanīyā = တို့သည်။\n7140: niṭṭhitā = ကုန်ပြီ။\n7141: (text) ကတာပတ္တိဝါရ-**သေခိယကဏ္ဍ**\n7143: [၁၇၅။]\n7144: anādariyaṃ = ကို။\n7145: paṭicca = ရှု။\n7146: purato = မှလည်းကောင်း\n7147: pacchatova = မှလည်းကောင်း\n7148: olokento = လျက်။\n7149: nivāseti = သည်။ ပ။\n7150: ekaṃ = သော။\n7151: āpattiṃ = သို့။\n7152: āpajjati = ၏။\n7153: dukkaṭaṃ = သို့။\n7154: āpajjati = ၏။ (တနည်းကား\n7155: dukkaṭaṃ = ဟု ဆိုအပ်သော\n7156: ekaṃ = ။\n7157: āpattiṃ = သို့။\n7158: āpajjati = ၏။ ပ။။ •\n7159: dukkaṭaṃ = သာ။\n7160: ekaṃ = သာ။\n7161: āpattiṃ = ဤအာပတ်သို့။\n7162: āpajjati = ၏။။ (အကြွင်း\n7163: sekhiyā = ရှိသည်။\n7164: niṭṭhitā = ကုန်ပြီ။\n7166: (text) **ဒုတိယော**။\n7167: katāpattivāro = သည်။\n7168: niṭṭhito = ပြီ။ **ဝိပတ္\n7169: methunaṃ dhammaṃ = ကို။\n7170: paṭisevantassa = ၏။\n7172: [၁၈၂။]\n7173: āpattiyo = တို့သည်။\n7174: catunnaṃ = လေးပါးကုန်သေ\n7175: vipattīnaṃ = ဝိပတ္တိတို့တ\n7176: kati = အဘယ်မျှကုန်သ\n7177: vipattiyo = ဝိပတ္တိတို့သ\n7178: bhajanti = ကပ်ကုန်သနည်း\n7179: vā = ဝင်ကုန်သနည်း\n7180: dve = နှစ်ပါးကုန်သ\n7181: vipattiyo = တို့သို့။\n7182: bhajanti = ကုန်၏။\n7183: siyā = ရံခါ။\n7184: vā = အချို့။\n7185: sīlavipattiṃ = သီလဝိပတ္တိသိ\n7186: bhajanti = ကုန်၏။\n7187: siyā = ရံခါ။\n7188: vā = အချို့ကား။\n7189: ācāravipattiṃ = အာစာရဝိပတ္တိ\n7190: bhajanti = ကုန်၏။။ပ။ ။\n7191: ekaṃ = သော။\n7192: vipattiṃ = သို့။\n7193: bhajati = ၏။\n7194: ācāravipattiṃ = (ဂ၆) ကတာပတ္တ\n7196: [၁၇၄။]\n7197: antaragharaṃ = သို့။\n7198: paviṭṭhāya = သော။\n7199: añātikāya = သော။\n7200: bhikkhuniyā = ၏။ ပ။\n7201: pāṭidesanīyassa = ပါဋိဒေသနီယဟု\n7202: āpatti = သည်။ ပဉ္စမဿ \n7203: cattāro = ကုန်သော။\n7204: pāṭidesanīyā = တို့သည်။\n7205: niṭṭhitā = ကုန်ပြီ။\n7206: (text) ကတာပတ္တိဝါရ-**သေခိယကဏ္ဍ**\n7208: [၁၇၅။]\n7209: anādariyaṃ = ကို။\n7210: paṭicca = ရှု။\n7211: purato = မှလည်းကောင်း\n7212: pacchatova = မှလည်းကောင်း\n7213: olokento = လျက်။\n7214: nivāseti = သည်။ ပ။\n7215: ekaṃ = သော။\n7216: āpattiṃ = သို့။\n7217: āpajjati = ၏။\n7218: dukkaṭaṃ = သို့။\n7219: āpajjati = ၏။ (တနည်းကား\n7220: dukkaṭaṃ = ဟု ဆိုအပ်သော\n7221: ekaṃ = ။\n7222: āpattiṃ = သို့။\n7223: āpajjati = ၏။ ပ။။ •\n7224: dukkaṭaṃ = သာ။\n7225: ekaṃ = သာ။\n7226: āpattiṃ = ဤအာပတ်သို့။\n7227: āpajjati = ၏။။ (အကြွင်း\n7228: sekhiyā = ရှိသည်။\n7229: niṭṭhitā = ကုန်ပြီ။\n7231: (text) **ဒုတိယော**။\n7232: katāpattivāro = သည်။\n7233: niṭṭhito = ပြီ။ **ဝိပတ္\n7234: methunaṃ dhammaṃ = ကို။\n7235: paṭisevantassa = ၏။\n7237: [၁၈၂။]\n7238: āpattiyo = တို့သည်။\n7239: catunnaṃ = လေးပါးကုန်သေ\n7240: vipattīnaṃ = ဝိပတ္တိတို့တ\n7241: kati = အဘယ်မျှကုန်သ\n7242: vipattiyo = ဝိပတ္တိတို့သ\n7243: bhajanti = ကပ်ကုန်သနည်း\n7244: vā = ဝင်ကုန်သနည်း\n7245: dve = နှစ်ပါးကုန်သ\n7246: vipattiyo = တို့သို့။\n7247: bhajanti = ကုန်၏။\n7248: siyā = ရံခါ။\n7249: vā = အချို့။\n7250: sīlavipattiṃ = သီလဝိပတ္တိသိ\n7251: bhajanti = ကုန်၏။\n7252: siyā = ရံခါ။\n7253: vā = အချို့ကား။\n7254: ācāravipattiṃ = အာစာရဝိပတ္တိ\n7255: bhajanti = ကုန်၏။။ပ။ ။\n7256: ekaṃ = သော။\n7257: vipattiṃ = သို့။\n7258: bhajati = ၏။\n7259: ācāravipattiṃ = (ဂ၆) ကတာပတ္တ\n7261: [၁၇၄။]\n7262: antaragharaṃ = သို့။\n7263: paviṭṭhāya = သော။\n7264: añātikāya = သော။\n7265: bhikkhuniyā = ၏။ ပ။\n7266: pāṭidesanīyassa = ပါဋိဒေသနီယဟု\n7267: āpatti = သည်။ ပဉ္စမဿ \n7268: cattāro = ကုန်သော။\n7269: pāṭidesanīyā = တို့သည်။\n7270: niṭṭhitā = ကုန်ပြီ။\n7271: (text) ကတာပတ္တိဝါရ-**သေခိယကဏ္ဍ**\n7273: [၁၇၅။]\n7274: anādariyaṃ = ကို။\n7275: paṭicca = ရှု။\n7276: purato = မှလည်းကောင်း\n7277: pacchatova = မှလည်းကောင်း\n7278: olokento = လျက်။\n7279: nivāseti = သည်။ ပ။\n7280: ekaṃ = သော။\n7281: āpattiṃ = သို့။\n7282: āpajjati = ၏။\n7283: dukkaṭaṃ = သို့။\n7284: āpajjati = ၏။ (တနည်းကား\n7285: dukkaṭaṃ = ဟု ဆိုအပ်သော\n7286: ekaṃ = ။\n7287: āpattiṃ = သို့။\n7288: āpajjati = ၏။ ပ။။ •\n7289: dukkaṭaṃ = သာ။\n7290: ekaṃ = သာ။\n7291: āpattiṃ = ဤအာပတ်သို့။\n7292: āpajjati = ၏။။ (အကြွင်း\n\nHints — automatic exact matches of rare Pāli words (usually right, occasionally wrong):\nline 6508 ↔ S8\nline 6516 ↔ S23\nline 6518 ↔ S40\nline 6522 ↔ S48\nline 6524 ↔ S50\nline 6534 ↔ S56\nline 6535 ↔ S56\nline 6597 ↔ S56\nline 6598 ↔ S56\nline 6600 ↔ S59\nline 6601 ↔ S60\nline 6602 ↔ S61\nline 6604 ↔ S62\nline 6605 ↔ S63\nline 6607 ↔ S63\nline 6608 ↔ S64\nline 6610 ↔ S68\nline 6611 ↔ S69\nline 6612 ↔ S70\nline 6613 ↔ S71\nline 6614 ↔ S72\nline 6615 ↔ S73\nline 6616 ↔ S74\nline 6619 ↔ S77\nline 6623 ↔ S84\nline 6624 ↔ S85\nline 6626 ↔ S86\nline 6638 ↔ S90\nline 6643 ↔ S91\nline 6644 ↔ S93\nline 6646 ↔ S93\nline 6648 ↔ S94\nline 6670 ↔ a later sentence (after the lookahead)\nline 6671 ↔ a later sentence (after the lookahead)\nline 6672 ↔ a later sentence (after the lookahead)\nline 6724 ↔ a later sentence (after the lookahead)\nline 6725 ↔ a later sentence (after the lookahead)\nline 6726 ↔ a later sentence (after the lookahead)\nline 6778 ↔ a later sentence (after the lookahead)\nline 6779 ↔ a later sentence (after the lookahead)\nline 6780 ↔ a later sentence (after the lookahead)\nline 6832 ↔ a later sentence (after the lookahead)\nline 6833 ↔ a later sentence (after the lookahead)\nline 6834 ↔ a later sentence (after the lookahead)\nline 6835 ↔ a later sentence (after the lookahead)\nline 6836 ↔ a later sentence (after the lookahead)\nline 6837 ↔ a later sentence (after the lookahead)\nline 6838 ↔ a later sentence (after the lookahead)\nline 6842 ↔ a later sentence (after the lookahead)\nline 6843 ↔ a later sentence (after the lookahead)\nline 6844 ↔ a later sentence (after the lookahead)\nline 6845 ↔ a later sentence (after the lookahead)\nline 6847 ↔ a later sentence (after the lookahead)\nline 6848 ↔ a later sentence (after the lookahead)\nline 6850 ↔ a later sentence (after the lookahead)\nline 6857 ↔ a later sentence (after the lookahead)\nline 6859 ↔ a later sentence (after the lookahead)\n\nTask: for each sentence S1..S105 give the line number where its nissaya begins, as {\"s\": k, \"line\": L} for Sk (all n sentences, in order).\nRules:\n- A sentence owns the lines from its start up to the line before the next non-null start. Every line must belong to some sentence, so choose starts at the real boundaries.\n- A sentence starts at the heading or paragraph number `[...]` that introduces it, if there is one (e.g. `[၄။]` before \"4. Yaṃ tena ...\"); otherwise at the first line that glosses a word of it. Page markers `[page]` do not start a sentence.\n- Starts must strictly increase.\n- Line 6508 is where this block begins: it continues right after the previous block, so S1 normally starts there.\n- Use null for a sentence the nissaya does not gloss at all, or whose words are glossed inside a neighbouring sentence's lines so that no separate block exists.\n- \"next\": the line where the lookahead sentence's nissaya begins (the end of S105). If the lines run out before it, give null.\nReturn only the JSON; do not copy any text.\n\nYour previous answer was rejected: your boundaries disagree with 25 of 57 exact word matches, e.g. line 6597 glosses a word of S56 but you gave it to S101; line 6598 glosses a word of S56 but you gave it to S101; line 6600 glosses a word of S59 but you gave it to S101; line 6601 glosses a word of S60 but you gave it to S101; line 6602 glosses a word of S61 but you gave it to S101; line 6604 glosses a word of S62 but you gave it to S101. Lines that gloss later sentences must be left for later (end this block before them).. Answer again."
+}

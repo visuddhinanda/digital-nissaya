@@ -1,0 +1,33 @@
+{
+ "base": "attha_vi_03",
+ "cands": [
+  {
+   "label": "မအူ",
+   "sheet": "attha_vi_03_sheet086",
+   "same": 0.226,
+   "anchors": 4064
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "attha_vi_03_sheet087",
+   "same": 0.76,
+   "anchors": 3326
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မအူ",
+    "verdict": "different",
+    "reason": "Burmese wording is independent throughout (e.g. 'ထိုနိဗ္ဗာန်ဟူသောအာရုံရှိသော' vs 'ထိုနိဗ္ဗာန်ကိုအာရုံပြုသော', 'ဘိက္ခူ= သည်' vs 'ကုန်သော ဘိက္ခူ'), and the word grouping differs; the share is 0.23."
+   },
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "same",
+    "reason": "Most entries are identical or nearly so (ဟောတိ= ၏, တတော= ထိုသို့ခေါက်ချိုးရာဖြစ်ခြင်းကြောင့်, ဧကော/မာတာပိတူဟိ/ဘဏ္ဍိတွာ, ကလန္ဒကဒန္တောဝိယ). The differences are scattered revisions or long explanation notes that were moved or trimmed. The share is 0.76."
+   }
+  ],
+  "edition": "ဘာသာဋီကာ"
+ },
+ "cost": 0.0391814
+}

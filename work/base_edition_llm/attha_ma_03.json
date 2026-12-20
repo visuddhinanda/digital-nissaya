@@ -1,0 +1,22 @@
+{
+ "base": "attha_ma_03",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_ma_03_sheet117",
+   "same": 0.555,
+   "anchors": 3067
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Many entries are identical or near-identical (e.g. ဉာဏံ/နေယျံ/ပရိယန္တိကံ lines, ကုသလာကုသလကမ္မဝဋ္ဋံ, တယော, အဟံ, ဝနမဟိံသံ), and the differences (ဝဏဃဋ္ဋိတဿ vs ဝိယ, ပါး vs စ်ပါး, ဟူသည်/ဟု endings, ဆိန္နဝဋုမ) look like scattered editorial revisions in the same glossing."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0234054
+}

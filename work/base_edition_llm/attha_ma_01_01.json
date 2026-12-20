@@ -1,0 +1,22 @@
+{
+ "base": "attha_ma_01_01",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_ma_01_01_sheet112",
+   "same": 0.534,
+   "anchors": 5034
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Glosses are identical or nearly so in most aligned entries (e.g. ရိတ္ထပတ္တောဝ, ဝိဟာရံ, အဃဿ, တာတာ, ဟိတဿစ, ကာလင်္ကတော, ပိတာဝါ), and differences are scattered spelling or word variants (ဖွယ်/ဘွယ်, စွန့်ပစ်/ပယ်စွန့်, ချီးမြှောက်/ခြီးမျှင်), which fits revisions of one edition, with the 0.53 share in the same-edition range."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0229354
+}

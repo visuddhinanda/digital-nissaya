@@ -1,0 +1,22 @@
+{
+ "base": "mula_ku_17",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_17_sheet056",
+   "same": 0.45,
+   "anchors": 2114
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Glossing is nearly identical across passages (e.g. ခွေး၏အမူအကျင့်ရှိကုန်သောသူတို့၏, ကြံကာမျှဖြင့်...မသက်ဝင်နိုင်ကုန်သော, ဖြစ်ခြင်းတည်း, ထိုမင်းအစရှိသောသူတို့သည်), with only scattered spelling, synonym and word-grouping differences, and the 0.45 share is in the same-edition range."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0218154
+}

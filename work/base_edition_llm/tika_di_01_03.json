@@ -1,0 +1,22 @@
+{
+ "base": "tika_di_01_03",
+ "cands": [
+  {
+   "label": "ညောင်ရမ်း",
+   "sheet": "tika_di_01_03_sheet196",
+   "same": 0.571,
+   "anchors": 7858
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ညောင်ရမ်း",
+    "verdict": "same",
+    "reason": "The wording matches in most aligned entries (e.g. ဣဒါနိ= ယခုအခါ၌, သံဝဏ္ဏနာနယံ= ဖွင့်သောနည်းကို, ဓာရာဝသေန= ရေအလျဉ်၏အစွမ်းဖြင့်, သမဏဘာဝေါ= ရဟန်း၏အဖြစ်တည်း, and the same ဝါကျ၌ glosses). The differences look like scattered revisions: X's ဆို၏ vs ၏, the fuller ဖြစ်၍ forms, and X's ဟူ၍ vs ဟူ၍. The shared 0.57 identical share is within the same-edition range."
+   }
+  ],
+  "edition": "ညောင်ရမ်း"
+ },
+ "cost": 0.0246954
+}

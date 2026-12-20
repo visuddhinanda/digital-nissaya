@@ -1,0 +1,22 @@
+{
+ "base": "mula_ku_07",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_07_sheet042",
+   "same": 0.456,
+   "anchors": 852
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The glosses match closely in many entries, e.g. ရမဏီယေ, ရာဇဂဟေ, သုပဟူတဿ, ဣစ္ဆိတံဌာနံ, အတီတာနံ, ပရိယန္တော and ဝဏ္ဏုပထဿ, and the same long explanations appear in the same places. The differences are small, such as ဆိတ်နွား vs ဆိတ်၂၈ဝ၂၈၁နွားကျွဲ and ရောင့်ရဲ vs ကောင်းစွာရောင့်ရဲ, which look like scattered revisions. The 0.46 identical-gloss share is in the same-edition range."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0233714
+}

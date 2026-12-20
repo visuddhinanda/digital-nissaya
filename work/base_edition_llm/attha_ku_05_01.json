@@ -1,0 +1,22 @@
+{
+ "base": "attha_ku_05_01",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_ku_05_01_sheet140",
+   "same": 0.566,
+   "anchors": 4322
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The share of 0.57 is within the same-edition range. Many entries are identical or nearly so (e.g. ဂဗ္ဘိနိယော, ဂေါဓရဏိယောတိ, သဒ္ဓါ, ဒုဗ္ဗလာ, ရဇ္ဇံ= မင်း၏အဖြစ်ကို). The remaining differences are scattered revisions of endings, synonyms and spelling (ဗဟုဿုတ/ဗဟုသုတ, တောင်းတ/တောင့်တ, ဖြစ်တတ်/ဖြစ်), and the glossing and word grouping run in parallel."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0222814
+}

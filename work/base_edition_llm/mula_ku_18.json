@@ -1,0 +1,22 @@
+{
+ "base": "mula_ku_18",
+ "cands": [
+  {
+   "label": "သာသနာရေး",
+   "sheet": "mula_ku_18_sheet057",
+   "same": 0.243,
+   "anchors": 346
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "သာသနာရေး",
+    "verdict": "different",
+    "reason": "Identical share is 0.24, and the Burmese wording differs in most aligned entries. Examples are သေက္ခပရိယန္တေ (သေခ၏အဆုံး၌ vs အရိယမဂ်ဟူသော...အကျင့်၌), စတ္တာရော, and ဒိဋ္ဌိသမ္ပန္နဿ. The candidate also has long added commentary that X lacks, and word grouping differs, so the glossing is independent."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.0240714
+}

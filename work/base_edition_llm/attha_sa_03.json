@@ -1,0 +1,22 @@
+{
+ "base": "attha_sa_03",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_sa_03_sheet123",
+   "same": 0.503,
+   "anchors": 2844
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The Burmese glosses are mostly identical or near-identical across passages (e.g. ရသံ…ကတောတိပိ in passage 3 match exactly). The differences are scattered revisions: ပုဏ္ဏားမ vs ပဏ္ဏေးမ, သန္တာန် vs သန္တန်, ကပ်၏ vs ကပ်၍. The wording and word grouping are the same, and the 0.50 share is within the same-edition range."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0230354
+}

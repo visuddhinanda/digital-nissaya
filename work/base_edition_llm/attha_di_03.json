@@ -1,0 +1,33 @@
+{
+ "base": "attha_di_03",
+ "cands": [
+  {
+   "label": "ပခုက္ကူ",
+   "sheet": "attha_di_03_sheet110",
+   "same": 0.244,
+   "anchors": 3785
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "attha_di_03_sheet111",
+   "same": 0.246,
+   "anchors": 2566
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ပခုက္ကူ",
+    "verdict": "different",
+    "reason": "Glossing is independent: X uses short entries (e.g. 'ကား', '၏', 'ကြောင့်'), while ပခုက္ကူ gives long expansions (e.g. ဝိညာယတိ, ဟောတိနာမ, ဝါ-alternatives), and the share is only 0.24."
+   },
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "different",
+    "reason": "The ဘာသာဋီကာ text is a subcommentary with long added explanations, and its wording differs from X's terse glosses (e.g. 'သည်', 'ကို', 'ကုန်၏'). Only a few entries match, and the share is 0.25."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.0479654
+}

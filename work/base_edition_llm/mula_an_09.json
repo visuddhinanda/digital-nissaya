@@ -1,0 +1,33 @@
+{
+ "base": "mula_an_09",
+ "cands": [
+  {
+   "label": "ဦးပညိဿရ",
+   "sheet": "mula_an_09_sheet035",
+   "same": 0.158,
+   "anchors": 356
+  },
+  {
+   "label": "ဗားကရာ",
+   "sheet": "mula_an_09_sheet518",
+   "same": 0.411,
+   "anchors": 124
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဦးပညိဿရ",
+    "verdict": "different",
+    "reason": "Share is only 0.16, and the wording is independent. For example, ဘယံ is glossed as အဘယ်မွေးခြင်းတည်းဟူသောဘေး in X but အသက်မွေးမှုဟူသောဘေး in this candidate. The two also group words differently, and this candidate uses terse endings such as ၏ or ၍."
+   },
+   {
+    "label": "ဗားကရာ",
+    "verdict": "same",
+    "reason": "Share is 0.41 over the aligned entries. Many glosses match exactly or nearly: ဘဇတိ ... သုသာန်သို့လည်းကောင်း, စိတ္တံ ... သုတ်သင်၏, and the long အနိစ္စုစ္ဆာဒန compound in nearly identical wording. The differences are scattered revisions such as ပယ်စွန့်၍ vs ပယ်၍ and ၎င်း vs လည်းကောင်း."
+   }
+  ],
+  "edition": "ဗားကရာ"
+ },
+ "cost": 0.0435854
+}

@@ -1,0 +1,22 @@
+{
+ "base": "attha_ma_01_02",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_ma_01_02_sheet114",
+   "same": 0.56,
+   "anchors": 4911
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The glosses match closely in many entries: ဩရတော= အတွင်းမှ, အတ္ထိ= ရှိ၏, စင်္ကမေ= စင်္ကြံ၌, ပံသုကူလိက..., and the explanations match in the same places. The differences are scattered revisions, such as fuller wording (မြောက်မျက်နှာအရပ်၌ vs မြောက်အရပ်၌) and ဓုတင် vs ဓူတင်. The 0.56 identical share fits the same-edition range."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0241374
+}

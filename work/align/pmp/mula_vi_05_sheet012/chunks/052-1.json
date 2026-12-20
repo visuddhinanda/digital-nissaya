@@ -1,0 +1,206 @@
+{
+ "chunk": 52,
+ "sents": [
+  5260,
+  5305
+ ],
+ "lines": [
+  13206,
+  13744
+ ],
+ "final": false,
+ "try_": 1,
+ "model": "opus",
+ "answer": {
+  "starts": [
+   {
+    "s": 1,
+    "line": 13207
+   },
+   {
+    "s": 2,
+    "line": 13218
+   },
+   {
+    "s": 3,
+    "line": 13240
+   },
+   {
+    "s": 4,
+    "line": 13246
+   },
+   {
+    "s": 5,
+    "line": 13257
+   },
+   {
+    "s": 6,
+    "line": 13276
+   },
+   {
+    "s": 7,
+    "line": 13350
+   },
+   {
+    "s": 8,
+    "line": 13356
+   },
+   {
+    "s": 9,
+    "line": 13365
+   },
+   {
+    "s": 10,
+    "line": 13386
+   },
+   {
+    "s": 11,
+    "line": null
+   },
+   {
+    "s": 12,
+    "line": null
+   },
+   {
+    "s": 13,
+    "line": null
+   },
+   {
+    "s": 14,
+    "line": null
+   },
+   {
+    "s": 15,
+    "line": null
+   },
+   {
+    "s": 16,
+    "line": null
+   },
+   {
+    "s": 17,
+    "line": null
+   },
+   {
+    "s": 18,
+    "line": null
+   },
+   {
+    "s": 19,
+    "line": null
+   },
+   {
+    "s": 20,
+    "line": null
+   },
+   {
+    "s": 21,
+    "line": null
+   },
+   {
+    "s": 22,
+    "line": null
+   },
+   {
+    "s": 23,
+    "line": null
+   },
+   {
+    "s": 24,
+    "line": null
+   },
+   {
+    "s": 25,
+    "line": null
+   },
+   {
+    "s": 26,
+    "line": null
+   },
+   {
+    "s": 27,
+    "line": null
+   },
+   {
+    "s": 28,
+    "line": null
+   },
+   {
+    "s": 29,
+    "line": null
+   },
+   {
+    "s": 30,
+    "line": null
+   },
+   {
+    "s": 31,
+    "line": null
+   },
+   {
+    "s": 32,
+    "line": null
+   },
+   {
+    "s": 33,
+    "line": null
+   },
+   {
+    "s": 34,
+    "line": null
+   },
+   {
+    "s": 35,
+    "line": null
+   },
+   {
+    "s": 36,
+    "line": 13388
+   },
+   {
+    "s": 37,
+    "line": 13389
+   },
+   {
+    "s": 38,
+    "line": 13465
+   },
+   {
+    "s": 39,
+    "line": 13495
+   },
+   {
+    "s": 40,
+    "line": null
+   },
+   {
+    "s": 41,
+    "line": 13497
+   },
+   {
+    "s": 42,
+    "line": null
+   },
+   {
+    "s": 43,
+    "line": 13498
+   },
+   {
+    "s": 44,
+    "line": null
+   },
+   {
+    "s": 45,
+    "line": 13552
+   }
+  ],
+  "next": 13580
+ },
+ "error": "",
+ "agree": 0.9347826086956522,
+ "cost": 0.1633892,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "prompt": "You align a Burmese nissaya with its Pāli source text.\n\nThe nissaya is a word-by-word gloss: each entry line is `pāli word(s) = Burmese gloss` (the Pāli is shown here romanized, the gloss truncated).\nIt follows the Pāli source in order, but inside a sentence it reorders words, it may add commentary lines `(text)`, headings and paragraph numbers `[...]`, page markers `[page]`, and it may skip or merge sentences.\n\nPāli sentences, in order:\nS1: Idha bhikkhu kodhano hoti upanāhī .\nS2: Yo so bhikkhu kodhano hoti upanāhī so sattharipi agāravo viharati appatisso , dhammepi agāravo viharati appatisso , saṅghepi agāravo viharati appatisso , sikkhāyapi na paripūrakārī hoti .\nS3: Yo so bhikkhu satthari agāravo viharati appatisso , dhamme … pe … saṅghe … pe … sikkhāya na paripūrakārī , so saṅghe vivādaṃ janeti .\nS4: Yo hoti vivādo bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṃ .\nS5: Evarūpaṃ ce tumhe vivādamūlaṃ ajjhattaṃ vā bahiddhā vā samanupasseyyātha tatra tumhe tasseva pāpakassa vivādamūlassa pahānāya vāyameyyātha .\nS6: Evarūpaṃ ce tumhe vivādamūlaṃ ajjhattaṃ vā bahiddhā vā na samanupasseyyātha tatra tumhe tasseva pāpakassa vivādamūlassa āyatiṃ anavassavāya paṭipajjeyyātha .\nS7: Evametassa pāpakassa vivādamūlassa pahānaṃ hoti .\nS8: Evametassa pāpakassa vivādamūlassa āyatiṃ anavassavo hoti .\nS9: [ cūḷava .216] Puna caparaṃ bhikkhu makkhī hoti paḷāsī … pe … issukī hoti maccharī , saṭho hoti māyāvī , pāpiccho hoti micchādiṭṭhi , sandiṭṭhiparāmāsī hoti ādhānaggāhī duppaṭinissaggī .\nS10: Yo so bhikkhu sandiṭṭhiparāmāsī hoti ādhānaggāhī duppaṭinissaggī so sattharipi agāravo viharati appatisso , dhammepi agāravo viharati appatisso , saṅghepi agāravo viharati appatisso , sikkhāyapi na paripūrakārī hoti .\nS11: Yo so bhikkhu satthari agāravo viharati appatisso dhamme … pe … saṅghe … pe … sikkhāya na paripūrakārī , so saṅghe vivādaṃ janeti .\nS12: Yo so hoti vivādo bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṃ .\nS13: Evarūpaṃ ce tumhe vivādamūlaṃ ajjhattaṃ vā bahiddhā vā samanupasseyyātha tatra tumhe tasseva pāpakassa vivādamūlassa pahānāya vāyameyyātha .\nS14: Evarūpaṃ ce tumhe vivādamūlaṃ ajjhattaṃ vā bahiddhā vā na samanupasseyyātha tatra tumhe tasseva pāpakassa vivādamūlassa āyatiṃ anavassavāya paṭipajjeyyātha .\nS15: Evametassa pāpakassa vivādamūlassa pahānaṃ hoti .\nS16: Evametassa pāpakassa vivādamūlassa āyatiṃ anavassavo hoti .\nS17: Imāni cha vivādamūlāni .\nS18: 273.[ cūḷava .217] Tattha katamāni cha anuvādamūlāni ?\nS19: Idha bhikkhu kodhano hoti upanāhī .\nS20: Yo so bhikkhu kodhano hoti upanāhī so sattharipi agāravo viharati appatisso , dhammepi agāravo viharati appatisso , saṅghepi agāravo viharati appatisso , sikkhāyapi na paripūrakārī hoti .\nS21: Yo so bhikkhu satthari agāravo viharati appatisso dhamme … pe … saṅghe … pe … sikkhāya na paripūrakārī so saṅghe anuvādaṃ janeti .\nS22: Yo hoti anuvādo bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṃ .\nS23: Evarūpaṃ ce tumhe anuvādamūlaṃ ajjhattaṃ vā bahiddhā vā samanupasseyyātha tatra tumhe tasseva pāpakassa anuvādamūlassa pahānāya vāyameyyātha .\nS24: Evarūpaṃ ce tumhe anuvādamūlaṃ ajjhattaṃ vā bahiddhā vā na samanupasseyyātha tatra tumhe tasseva pāpakassa anuvādamūlassa āyatiṃ anavassavāya paṭipajjeyyātha .\nS25: Evametassa pāpakassa anuvādamūlassa pahānaṃ hoti .\nS26: Evametassa pāpakassa anuvādamūlassa āyatiṃ anavassavo hoti .\nS27: Puna caparaṃ bhikkhu makkhī hoti palāsī … pe … issukī hoti maccharī , saṭho hoti māyāvī , pāpiccho hoti micchādiṭṭhi , sandiṭṭhiparāmāsī hoti ādhānaggāhī duppaṭinissaggī .\nS28: Yo so bhikkhu sandiṭṭhiparāmāsī hoti ādhānaggāhī duppaṭinissaggī so sattharipi agāravo viharati appatisso , dhammepi agāravo viharati appatisso , saṅghepi agāravo viharati appatisso , sikkhāyapi na paripūrakārī hoti .\nS29: Yo bhikkhu satthari agāravo viharati appatisso dhamme … pe … saṅghe … pe … sikkhāya na paripūrakārī so saṅghe anuvādaṃ janeti .\nS30: Yoe hoti anuvādo bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṃ .\nS31: Evarūpaṃ ce tumhe anuvādamūlaṃ ajjhattaṃ vā bahiddhā vā samanupasseyyātha tatra tumhe tasseva pāpakassa anuvādamūlassa pahānāya vāyameyyātha .\nS32: Evarūpaṃ ce tumhe anuvādamūlaṃ ajjhattaṃ vā bahiddhā vā na samanupasseyyātha tatra tumhe tasseva pāpakassa anuvādamūlassa āyatiṃ anavassavāya paṭipajjeyyātha .\nS33: Evametassa pāpakassa anuvādamūlassa pahānaṃ hoti .\nS34: Evametassa pāpakassa anuvādamūlassa āyatiṃ anavassavo hoti .\nS35: Imāni cha anuvādamūlāni .\nS36: 274.[ dī . ni .3.324; a . ni .6.11] Tattha katame cha sāraṇīyā dhammā ?\nS37: Idha bhikkhuno mettaṃ kāyakammaṃ paccupaṭṭhitaṃ hoti sabrahmacārīsu āvi ceva raho ca .\nS38: Ayampi dhammo sāraṇīyo piyakaraṇo garukaraṇo saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṃvattati .\nS39: Puna caparaṃ bhikkhuno mettaṃ vacīkammaṃ paccupaṭṭhitaṃ hoti sabrahmacārīsu āvi ceva raho ca .\nS40: Ayampi dhammo sāraṇīyo piyakaraṇo garukaraṇo saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṃvattati .\nS41: Puna caparaṃ bhikkhuno mettaṃ manokammaṃ paccupaṭṭhitaṃ hoti sabrahmacārīsu āvi ceva raho ca .\nS42: Ayampi dhammo sāraṇīyo piyakaraṇo garukaraṇo saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṃvattati .\nS43: Puna caparaṃ bhikkhu ye te lābhā dhammikā dhammaladdhā antamaso pattapariyāpannamattampi tathārūpehi lābhehi appaṭivibhattabhogī hoti sīlavantehi sabrahmacārīhi sādhāraṇabhogī .\nS44: Ayampi dhammo sāraṇīyo piyakaraṇo garukaraṇo saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṃvattati .\nS45: Puna caparaṃ bhikkhu yāni tāni sīlāni akhaṇḍāni acchiddāni asabalāni akammāsāni bhujissāni viññupasatthāni aparāmaṭṭhāni samādhisaṃvattanikāni , tathārūpesu sīlesu sīlasāmaññagato viharati sabrahmacārīhi āvi ceva raho ca .\n\nLookahead (the sentence after the last one above; do not assign lines to it, only locate its start):\nL1: Ayampi dhammo sāraṇīyo piyakaraṇo garukaraṇo saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṃvattati .\nL2: Puna caparaṃ bhikkhu yāyaṃ diṭṭhi ariyā niyyānikā niyyāti takkarassa sammā dukkhakkhayāya tathārūpāya diṭṭhiyā diṭṭhisāmaññagato viharati sabrahmacārīhi āvi ceva raho ca .\n\nNissaya lines (line numbers are file line numbers; blank lines omitted):\n13207: idha = ဤသာသနာတော်၌။\n13209: [၂၇၂။]\n13210: bhikkhu = ရဟန်းသည်။\n13211: kodhano = အမျက်ထွက်တတ်\n13212: vā = အမျက်ထွက်လေ့\n13213: vā = အမျက်ထွက်ခြင\n13214: upanāhī = ရန်ငြိုးဖွဲ့\n13215: vā = ရန်ငြိုးဖွဲ့\n13216: vā = ရန်ကို မစွန့\n13217: hoti = ဖြစ်၏။ **ယော\n13218: bhikkhu = အကြင်ရဟန်းသည\n13219: kodhano = အမျက်ထွက်တတ်\n13220: upanāhī = ရန်ငြိုးဖွဲ့\n13221: hoti = ဖြစ်၏။\n13222: so bhikkhu = ထိုရဟန်းသည်။\n13223: satthari = မြတ်စွာဘုရား\n13224: agāravo = မရိုသေသည်ဖြစ\n13225: vā = ရိုသေခြင်းမရ\n13226: appatisso = မကုပ်ဝပ်သည်ဖ\n13227: vā = မကျိုးနွံသည်\n13228: vā = မနှိမ်ချသော \n13229: vā = အကြီးမပြုသည်\n13230: viharati = နေ၏။ ပ။\n13231: sikkhāya = သိက္ခာ၌လည်း။\n13232: paripūrakārī = အပြည့်အစုံ ဖ\n13233: na hoti = မဖြစ်။ (တနည်\n13234: paripūrakārī = အပြည့်အစုံ ဖ\n13236: [page]\n13238: (text) အပြည့်အစုံ ဖြည့်ခြင်းကို ပြုလေ\n13239: hoti = မဖြစ်။\n13240: yo kho bhikkhu = အကြင်ရဟန်းသည\n13241: agāravo = မရိုသေသည်ဖြစ\n13242: so bhikkhu = ထိုရဟန်းသည်။\n13243: vivādaṃ = ငြင်းခုံခြင်\n13244: vā = ငြင်းခုံခြင်\n13245: janeti = ဖြစ်စေ၏။\n13246: yo vivādo = အကြင်ငြင်းခု\n13247: vā = အကြင်ငြင်းခု\n13248: bahujanāhitāya = လူများအပေါင်\n13249: bahujanāsukhāya = လူများအပေါင်\n13250: bahuno = များစွာသော။\n13251: janassa = လူအပေါင်း၏။\n13252: anatthāya = အကျိုးမရှိခြ\n13253: devamanussānaṃ = နတ်လူတို့၏။\n13254: ahitāya = အစီးအပွားမရှ\n13255: dukkhāya = ဆင်းရဲကို ပြ\n13256: hoti = ဖြစ်၏။\n13257: tumhe = သင်တို့သည်။\n13258: evarūpaṃ = ဤသို့သဘောရှိ\n13259: vivādamūlaṃ = ငြင်းခုံခြင်\n13260: vā = **အဇ္ဈတ္တံ**\n13261: vā = မိမိပရိသတ်၌ \n13262: bahiddhā = သူတစ်ပါးသန္တ\n13263: vā = သူတစ်ပါးပရိသ\n13264: samanupasseyyātha = အကယ်၍ မြင်ကြ\n13265: evaṃ sante su = ဤသို့ မြင်ကြ\n13266: tumhe = သင်တို့သည်။\n13267: tatra = ထိုမိမိသန္တာ\n13268: vā = ထိုမိမိပရိသတ\n13269: (rvheumaṅkāး-tatra = ထိုသို့ မြင်\n13270: tatra tumhe = \n13271: bhikkhave = ထိုသို့ အဇ္ဈ\n13272: pāpakassa = ယုတ်မာသော။\n13273: tasseva vivādamūlassa = ထိုငြင်းခုံခ\n13274: pahānāya = ပယ်ခြင်းငှါ။\n13275: vāyameyyātha = လုံ့လစိုက်ထု\n13276: tumhe = သင်တို့သည်။\n13277: evarūpaṃ = \n13278: vivādamūlaṃ = ဤသို့သဘောရှိ\n13279: ajjhattaṃ vā = မိမိသန္တာန်၌\n13280: bahiddhā vā = သူတစ်ပါးသန္တ\n13281: samanupasseyyātha = အကယ်၍ မမြင်က\n13282: evaṃ sante su = ဤသို့ မမြင်က\n13283: tumhe = သင်တို့သည်။\n13284: tatra = ထိုသို့ မမြင\n13285: pāpakassa = ယုတ်မာသော။\n13286: tasseva vivādamūlassa = ထိုငြင်းခုံခ\n13287: anavassavāya = မဖြစ်ခြင်းငှ\n13289: [page]\n13291: [page]\n13293: (text) အပြည့်အစုံ ဖြည့်ခြင်းကို ပြုလေ\n13294: hoti = မဖြစ်။\n13295: yo kho bhikkhu = အကြင်ရဟန်းသည\n13296: agāravo = မရိုသေသည်ဖြစ\n13297: so bhikkhu = ထိုရဟန်းသည်။\n13298: vivādaṃ = ငြင်းခုံခြင်\n13299: vā = ငြင်းခုံခြင်\n13300: janeti = ဖြစ်စေ၏။\n13301: yo vivādo = အကြင်ငြင်းခု\n13302: vā = အကြင်ငြင်းခု\n13303: bahujanāhitāya = လူများအပေါင်\n13304: bahujanāsukhāya = လူများအပေါင်\n13305: bahuno = များစွာသော။\n13306: janassa = လူအပေါင်း၏။\n13307: anatthāya = အကျိုးမရှိခြ\n13308: devamanussānaṃ = နတ်လူတို့၏။\n13309: ahitāya = အစီးအပွားမရှ\n13310: dukkhāya = ဆင်းရဲကို ပြ\n13311: hoti = ဖြစ်၏။\n13312: tumhe = သင်တို့သည်။\n13313: evarūpaṃ = ဤသို့သဘောရှိ\n13314: vivādamūlaṃ = ငြင်းခုံခြင်\n13315: vā = **အဇ္ဈတ္တံ**\n13316: vā = မိမိပရိသတ်၌ \n13317: bahiddhā = သူတစ်ပါးသန္တ\n13318: vā = သူတစ်ပါးပရိသ\n13319: samanupasseyyātha = အကယ်၍ မြင်ကြ\n13320: evaṃ sante su = ဤသို့ မြင်ကြ\n13321: tumhe = သင်တို့သည်။\n13322: tatra = ထိုမိမိသန္တာ\n13323: vā = ထိုမိမိပရိသတ\n13324: (rvheumaṅkāး-tatra = ထိုသို့ မြင်\n13325: tatratumhe = \n13326: bhikkhave = ထိုသို့ အဇ္ဈ\n13327: pāpakassa = ယုတ်မာသော။\n13328: tasseva vivādamūlassa = ထိုငြင်းခုံခ\n13329: pahānāya = ပယ်ခြင်းငှါ။\n13330: vāyameyyātha = လုံ့လစိုက်ထု\n13331: tumhe = သင်တို့သည်။\n13332: evarūpaṃ = \n13333: vivādamūlaṃ = ဤသို့သဘောရှိ\n13334: ajjhattaṃ vā = မိမိသန္တာန်၌\n13335: bahiddhā vā = သူတစ်ပါးသန္တ\n13336: samanupasseyyātha = အကယ်၍ မမြင်က\n13337: evaṃ sante su = ဤသို့ မမြင်က\n13338: tumhe = သင်တို့သည်။\n13339: tatra = ထိုသို့ မမြင\n13340: pāpakassa = ယုတ်မာသော။\n13341: tasseva vivādamūlassa = ထိုငြင်းခုံခ\n13342: anavassavāya = မဖြစ်ခြင်းငှ\n13344: [page]\n13346: vivādamūlassa = ၏ပင်။\n13347: āyatiṃ = ၌။\n13348: anavassavāya = မယိုစီးခြင်း\n13349: paṭipajjeyyātha = ကျင့်ကြကုန်လ\n13350: evaṃ = ဤသို့ ကျင့်သ\n13351: sati = ရှိသော်။\n13352: pāpakassa = ယုတ်မာသော။\n13353: etassa vivādamūlassa = ကို။\n13354: pahānaṃ = ပယ်ခြင်းသည်။\n13355: hoti = ဖြစ်၏။\n13356: evaṃ = ဤသို့ ပယ်သည်\n13357: sati = သော်။\n13358: pāpakassa = ယုတ်မာသော။\n13359: etassa vivādamūlassa = ၏။\n13360: āyatiṃ = ၌။\n13361: anavassavo = မယိုစီးခြင်း\n13363: [၂၇၃။]\n13364: hoti = ဖြစ်၏။\n13365: puna caparaṃ = လည်း တပါးသော\n13366: bhikkhu = ရဟန်းသည်။\n13367: makkhī = သူ့ကျေးဇူးကိ\n13368: vā = သူ့ကျေးဇူးကိ\n13369: paḷāsī = အဖျင်းပြိုင်\n13370: vā = အဖျင်းပြိုင်\n13371: vā = အစုံယူခြင်း \n13372: issukī = ငြူစူသည်။\n13373: vā = သူတပါး၏ သက္က\n13374: maccharī = ဝန်တိုသည်။\n13375: vā = အာဝါသစသော မစ\n13376: saṭho = စဉ်းလဲကောက်က\n13377: vā = မိမိ၏ အဝိဇ္ဇ\n13378: māyāvī = လှည့်ပတ်သည်။\n13379: vā = ပြုအပ်သော မက\n13380: pāpiccho = ယုတ်မာသော အလ\n13381: micchādiṭṭhi = မှားသော အယူရ\n13382: sandiṭṭhiparāmāsī = မိမိအယူကို မ\n13383: ādhānaggāhī = မြဲမြံစွာ ယူ\n13384: duppaṭinissaggī = အယူကို စွန့်\n13385: hoti = ဖြစ်၏။ **ယော\n13386: bhikkhu = အကြင်ထိုရဟန်\n13388: [၂၇၄။]\n13389: idha = ဤသာသနာတော်၌။\n13390: bhikkhuno = ရဟန်းအား။\n13391: vā = ရဟန်းသည်။\n13392: sabrahmacārīsu = သီတင်းသုံးဖေ\n13393: āvi ceva = မျက်မှောက်၌ \n13394: raho ca = မျက်ကွယ်၌ လည\n13395: mettaṃ kāyakammaṃ = မေတ္တာကာယကံက\n13396: vā = မေတ္တာစိတ်ဖြ\n13397: vā = မေတ္တာရှိသော\n13398: vā = ဥပေက္ခာသဟဂုတ\n13399: vā = မေတ္တာကြောင့\n13400: paccupaṭṭhitaṃ = ဆောက်တည်အပ်သ\n13402: [page]\n13404: [page]\n13406: vivādamūlassa = ၏ပင်။\n13407: āyatiṃ = ၌။\n13408: anavassavāya = မယိုစီးခြင်း\n13409: paṭipajjeyyātha = ကျင့်ကြကုန်လ\n13410: evaṃ = ဤသို့ ကျင့်သ\n13411: sati = ရှိသော်။\n13412: pāpakassa = ယုတ်မာသော။\n13413: etassa vivādamūlassa = ကို။\n13414: pahānaṃ = ပယ်ခြင်းသည်။\n13415: hoti = ဖြစ်၏။\n13416: evaṃ = ဤသို့ ပယ်သည်\n13417: sati = သော်။\n13418: pāpakassa = ယုတ်မာသော။\n13419: etassa vivādamūlassa = ၏။\n13420: āyatiṃ = ၌။\n13421: anavassavo = မယိုစီးခြင်း\n13423: [၂၇၃။]\n13424: hoti = ဖြစ်၏။\n13425: puna caparaṃ = လည်း တပါးသော\n13426: bhikkhu = ရဟန်းသည်။\n13427: makkhī = သူ့ကျေးဇူးကိ\n13428: vā = သူ့ကျေးဇူးကိ\n13429: paḷāsī = အဖျင်းပြိုင်\n13430: vā = အဖျင်းပြိုင်\n13431: vā = အစုံယူခြင်း \n13432: issukī = ငြူစူသည်။\n13433: vā = သူတပါး၏ သက္က\n13434: maccharī = ဝန်တိုသည်။\n13435: vā = အာဝါသစသော မစ\n13436: saṭho = စဉ်းလဲကောက်က\n13437: vā = မိမိ၏ အဝိဇ္ဇ\n13438: māyāvī = လှည့်ပတ်သည်။\n13439: vā = ပြုအပ်သော မက\n13440: pāpiccho = ယုတ်မာသော အလ\n13441: micchādiṭṭhi = မှားသော အယူရ\n13442: sandiṭṭhiparāmāsī = မိမိအယူကို မ\n13443: ādhānaggāhī = မြဲမြံစွာ ယူ\n13444: duppaṭinissaggī = အယူကို စွန့်\n13445: hoti = ဖြစ်၏။ **ယော\n13446: bhikkhu = အကြင်ထိုရဟန်\n13448: [၂၇၄။]\n13449: idha = ဤသာသနာတော်၌။\n13450: bhikkhuno = ရဟန်းအား။\n13451: vā = ရဟန်းသည်။\n13452: sabrahmacārīsu = သီတင်းသုံးဖေ\n13453: āvi ceva = မျက်မှောက်၌ \n13454: raho ca = မျက်ကွယ်၌ လည\n13455: mettaṃ kāyakammaṃ = မေတ္တာကာယကံက\n13456: vā = မေတ္တာစိတ်ဖြ\n13457: vā = မေတ္တာရှိသော\n13458: vā = ဥပေက္ခာသဟဂုတ\n13459: vā = မေတ္တာကြောင့\n13460: paccupaṭṭhitaṃ = ဆောက်တည်အပ်သ\n13462: [page]\n13464: hoti = ဖြစ်၏။\n13465: ayaṃpi dhammo = မေတ္တာကာယကံဟ\n13466: sāraṇīyo = မိမိသည် အသက်\n13467: vā = သူတပါး၏ မပြတ\n13468: vā = အောက်မေ့အပ်သ\n13469: vā = အဖန်ဖန် ထိုက\n13470: vā = စိုပြည်သော က\n13471: piyakaraṇo = သီတင်းသုံးဖေ\n13472: vā = သီတင်းသုံးဖေ\n13473: garukaraṇo = သီတင်းသုံးဖေ\n13474: garukaraṇaṃ = သီတင်းသုံးဖေ\n13475: saṅgahāya = သီတင်းသုံးဖေ\n13476: vā = သီတင်းသုံးဖေ\n13477: vā = သီတင်းသုံးဖေ\n13478: saṅgahāya = သီတင်းသုံးဖေ\n13480: [page]\n13482: (text) ဘာဝတော သဗြဟ္မစာရီနံ သင်္ဂဟဏတ္ထ\n13483: avivādāya = သီတင်းသုံးဖေ\n13484: vā = ငြင်းခုံခြင်\n13485: sāmaggiyā = သီတင်းသုံးဖေ\n13486: ekībhāvāya = သီတင်းသုံးဖေ\n13487: vā = မကွဲမပြား ပေ\n13488: saṃvattati = ဖြစ်၏။ **ရွှ\n13489: sāraṇīyo = အသက်ထက်ဆုံး \n13490: piyakaraṇo = ချစ်ခြင်းကို\n13491: garukaraṇo = အလေးအမြတ်ပြု\n13492: ayaṃpi dhammo = ဤတရားသည်လည်း\n13493: saṅgahāya = စသည်ဖြင့်\n13494: vattati = ဖြစ်၏ ဟူ၍ သမ\n13495: puna caparaṃ = လည်း။\n13496: vacīkammaṃ = ကို။ ပ။\n13497: mettaṃ manokammaṃ = ကို။ ပ။\n13498: bhikkhu = သည်။\n13499: ye te lābhā = အကြင်လာဘ်တို\n13500: vā = အကြင်သင်္ကန်\n13501: dhammikā = တရားသဖြင့် ဖ\n13502: dhammikā = တရားနှင့် လျ\n13503: dhammaladdhā = တရားသဖြင့် ရ\n13504: antamaso = အယုတ်ဆုံးအား\n13505: vā = ယုတ်သော အစွမ\n13506: pattapariyāpannamattampi = သပိတ်၌ အကျုံ\n13507: pattapariyāpannamattampi = သပိတ်၌ အကျုံ\n13508: tathārūpehi = ထိုသို့သဘောရ\n13510: [page]\n13512: [page]\n13514: (text) ဘာဝတော သဗြဟ္မစာရီနံ သင်္ဂဟဏတ္ထ\n13515: avivādāya = သီတင်းသုံးဖေ\n13516: vā = ငြင်းခုံခြင်\n13517: sāmaggiyā = သီတင်းသုံးဖေ\n13518: ekībhāvāya = သီတင်းသုံးဖေ\n13519: vā = မကွဲမပြား ပေ\n13520: saṃvattati = ဖြစ်၏။ **ရွှ\n13521: sāraṇīyo = အသက်ထက်ဆုံး \n13522: piyakaraṇo = ချစ်ခြင်းကို\n13523: garukaraṇo = အလေးအမြတ်ပြု\n13524: ayaṃpi dhammo = ဤတရားသည်လည်း\n13525: saṅgahāya = စသည်ဖြင့်\n13526: vattati = ဖြစ်၏ ဟူ၍ သမ\n13527: puna caparaṃ = လည်း။\n13528: vacīkammaṃ = ကို။ ပ။\n13529: mettaṃ manokammaṃ = ကို။ ပ။\n13530: bhikkhu = သည်။\n13531: ye te lābhā = အကြင်လာဘ်တို\n13532: vā = အကြင်သင်္ကန်\n13533: dhammikā = တရားသဖြင့် ဖ\n13534: dhammikā = တရားနှင့် လျ\n13535: dhammaladdhā = တရားသဖြင့် ရ\n13536: antamaso = အယုတ်ဆုံးအား\n13537: vā = ယုတ်သော အစွမ\n13538: pattapariyāpannamattampi = သပိတ်၌ အကျုံ\n13539: pattapariyāpannamattampi = သပိတ်၌ အကျုံ\n13540: tathārūpehi = ထိုသို့သဘောရ\n13542: [page]\n13544: (text) **ကတိပုစ္ဆာဝါရ**။ ရှိကုန်သော။ \n13545: vā = တို့ကို။\n13546: sīlavantehi = သီလရှိကုန်သေ\n13547: sabrahmacārīhi = နှင့်။\n13548: appaṭivibhattabhogī = မာန်မူ၍ သုံး\n13549: vā = အာမိသပုဂ္ဂို\n13550: sādhāraṇabhogī = ဆက်ဆံသဖြင့် \n13551: hoti = ၏။ ပ။\n13552: yāni tāni sīlāni = အကြင် သီလတို\n13553: akhaṇḍāni = အကျိုးအပြတ် \n13554: (rvheumaṅ nisya- akhaṇḍāni = မပြတ်ကုန်ဟူ၍\n13555: natthi tesaṃ khaṇḍanti akhaṇḍāni = ဟူသော သာရတ္ထ\n13556: acchiddāni = အပေါက်အထွင်း\n13557: asabalāni = အားမရှိကုန်။\n13558: akammāsāni = အပျောက်မရှိက\n13559: asabalāni = မပျောက်ကုန်။\n13560: akammāsāni = မကျားကုန် ဟူ\n13561: sabbapariyāyehi = တဿ ယံ ယံ ဥဋ္\n13562: visabhāgavaṇṇena uppannasabbabhāvasambhinnavaṇṇaṃ sabalaṃ = ဝိသဘာဂဝဏ္ဏေဟ\n13563: bhujissāni = တဏှာတည်းဟူသေ\n13564: vā = မိမိအလိုရှိတ\n13565: vā = အလိုရှိတိုင်\n13566: viñuppasatthāni = ပညာရှိတို့သည\n13567: aparāmaṭṭhāni = တဏှာဒိဋ္ဌိတိ\n13568: samādhisaṃvattanikāni = ဥပစာရသမာဓိ အ\n13569: vā = ဖြစ်စေခြင်း \n13570: tathārūpesu = ထိုသို့သဘော \n13571: sīlesu = သီလတို့၌။\n13572: sabrahmacārīhi = တို့နှင့်။\n13573: āvi ceva = လည်းကောင်း။\n13574: raho ca = လည်းကောင်း။\n13575: sīlasāmañagato = တူသည်၏အဖြစ်သ\n13576: vā = သီလအားဖြင့် \n13577: sīlasāmañagato = သီလ၏ တူသောအဖ\n13578: samānabhāgo sāmañaṃ = ပရိပုဏ္ဏစတုပ\n13579: viharati = နေ၏။ ပ။ ။\n13580: yāyaṃ diṭṭhi = အကြင် မဂ္ဂသမ\n13581: ariyā = ကင်းအပ်ပြီးသ\n13582: vā = ဖြတ်အပ်ပြီးသ\n13583: [rvheumaṅnisyakāး-ariyā = မြတ်သော ဟူ၍ \n13584: niyyānikā = ဝဋ်ဆင်းရဲမှ \n13585: takkarassa = ထိုမြတ်စွာဘု\n13586: vā = ကို။\n13587: sammā = ကောင်းစွာ။\n13588: dukkhakkhayāya = ဆင်းရဲခပ်သိမ\n13589: niyyāti = ဆင်းရဲမှ ထွက\n13590: niyyāti = ဖြစ်တတ်၏ဟူ၍ \n13591: tathārūpāya = ထိုသို့သဘောရ\n13592: diṭṭhiyā = မဂ္ဂသမ္ပယုတ်\n13593: sabrahmacārīhi = သဗြဟ္မစာရီတိ\n13594: āvi ceva = လည်းကောင်း၊ \n13595: sāmañagato = တူသည်၏အဖြစ်သ\n13596: vā = သမ္မာဒိဋ္ဌိအ\n13597: vā = သစ္စပ္ပဝေဓအာ\n13598: viharati = ၏။ ပ။ ၇၅။\n13600: [၂၇၅။]\n13601: idha = ဤသာသနာတော်၌။\n13602: bhikkhu = သည်။\n13603: adhammaṃ = ဓမ္မမဟုတ်သည်\n13604: dhammoti = ဓမ္မဟူ၍။\n13605: dīpeti = ပြ၏။\n13606: dhammaṃ = ဓမ္မကို။\n13607: adhammoti = ဓမ္မမဟုတ်ဟူ၍\n13608: dīpeti = ၏။\n13609: avinayaṃ = ဝိနည်းမဟုတ်သ\n13610: vinayoti = ဝိနည်းဟူ၍။\n13611: dīpeti = ၏။\n13612: vinayaṃ = ဝိနည်းကို။\n13613: avinayoti = ဝိနည်းမဟုတ်ဟ\n13614: dīpeti = ၏။\n13615: tathāgatena = မြတ်စွာဘုရား\n13616: abhāsitaṃ = မဟောအပ်သည်ကိ\n13617: alapitaṃ = မမိန့်အပ်သည်\n13618: tathāgatena = သည်။\n13619: bhāsitaṃ = ဟောအပ်၏။\n13620: lapitaṃ = မိန့်အပ်၏။\n13621: iti = ဤသို့။\n13622: dīpeti = ၏။\n13623: tathāgatena = သည်။\n13624: bhāsitaṃ = ဟောအပ်သည်ကို\n13625: lapitaṃ = မိန့်အပ်သည်က\n13626: tathāgatena = သည်။\n13627: abhāsitaṃ = မဟောအပ်။\n13628: alapitaṃ = မမိန့်အပ်။\n13629: iti = ဤသို့။\n13630: dīpeti = ၏။\n13631: tathāgatena = သည်။\n13632: anāciṇṇaṃ = မလေ့ကျက်အပ်သ\n13633: tathāgatena = သည်။\n13634: āciṇṇaṃ = လေ့ကျက်အပ်၏။\n13635: iti = ဤသို့။\n13636: dīpeti = ၏။\n13637: tathāgatena = သည်။\n13638: āciṇṇaṃ = လေ့ကျက်အပ်သည\n13639: tathāgatena = သည်။\n13640: anāciṇṇaṃ = မလေ့ကျက်အပ်။\n13641: iti = ဤသို့။\n13642: dīpeti = ၏။\n13643: tathāgatena = သည်။\n13644: apañattaṃ = မပညတ်အပ်သည်က\n13645: tathāgatena = သည်။\n13646: pañattaṃ = ပညတ်အပ်၏။\n13647: iti = ဤသို့။\n13648: dīpeti = ၏။\n13649: tathāgatena = သည်။\n13650: pañattaṃ = ပညတ်အပ်သည်ကိ\n13651: tathāgatena = သည်။\n13652: apañattaṃ = မပညတ်အပ်။\n13653: iti = ဤသို့။\n13654: dīpeti = ၏။\n13655: āpattiṃ = အာပတ်ကို။\n13656: anāpattīti = အနာပတ်ဟူ၍။\n13657: dīpeti = ၏။\n13658: anāpattiṃ = အနာပတ်ကို။\n13659: āpattīti = အာပတ်ဟူ၍။\n13660: dīpeti = ၏။\n13661: lahukaṃ āpattiṃ = လဟုကအာပတ်ကို\n13662: garukā āpattīti = ဂရုကအာပတ်ဟူ၍\n13663: dīpeti = ၏။\n13664: garukaṃ āpattiṃ = ဂရုကအာပတ်ကို\n13665: lahukā   āpattīti = လဟုကအာပတ်ဟူ၍\n13666: dīpeti = ၏။\n13667: sāvasesaṃ āpattiṃ = သာဝသေသအာပတ်က\n13668: anavasesā āpattīti = အနဝသေသအာပတ်ဟ\n13669: dīpeti = ၏။\n13670: anavasesaṃ āpattiṃ = အနဝသေသအာပတ်က\n13671: sāvasesā āpattīti = သာဝသေသအာပတ်ဟ\n13672: dīpeti = ၏။\n13673: duṭṭhullaṃ āpattiṃ = ဒုဋ္ဌုလ္လအာပ\n13674: aduṭṭhullā āpattīti = အဒုဋ္ဌုလ္လအာ\n13675: dīpeti = ၏။\n13676: aduṭṭhullaṃ āpattiṃ = အဒုဋ္ဌုလ္လအာ\n13677: duṭṭhullā āpattīti = ဒုဋ္ဌုလ္လအာပ\n13678: dīpeti = ၏။ (တနည်းကား\n13679: adhammaṃ = အကုသလကမ္မပထစ\n13680: dhammoti = ဓမ္မဟူ၍။\n13681: dīpeti = ၏။\n13682: dhammaṃ = ကုသလကမ္မပထစသ\n13683: adhammoti = အဓမ္မဟူ၍။\n13684: dīpeti = ၏။\n13685: avinayaṃ = ရာဂါဒိ အဝိနယ\n13686: vinayoti = ဝိနယဟူ၍။\n13687: dīpeti = ၏။\n13688: vinayaṃ = ရာဂဝိနယစသော \n13689: avinayoti = အဝိနယဟူ၍။\n13690: dīpeti = ၏။\n13691: tathāgatena = သည်။\n13692: abhāsitaṃ = မဟောအပ်သော သ\n13693: alapitaṃ = မမိန့်အပ်သော\n13694: tathāgatena = သည်။\n13695: bhāsitaṃ = ဟောအပ်၏။\n13696: lapitaṃ = မိန့်အပ်၏။\n13697: iti = ဤသို့။\n13698: dīpeti = ၏။\n13699: tathāgatena = သည်။\n13700: bhāsitaṃ = ဟောအပ်သော သတ\n13701: lapitaṃ = မိန့်အပ်သော \n13702: tathāgatena = သည်။\n13703: abhāsitaṃ = မဟောအပ်။\n13704: alapitaṃ = မမိန့်အပ်။\n13705: iti = ဤသို့။\n13706: dīpeti = ၏။\n13707: tathāgatena = သည်။\n13708: anāciṇṇaṃ = မလေ့ကျက်အပ်သ\n13709: tathāgatena = သည်။\n13710: āciṇṇaṃ = လေ့ကျက်အပ်၏။\n13711: iti = ဤသို့။\n13712: dīpeti = ၏။\n13713: tathāgatena = သည်။\n13714: āciṇṇaṃ = လေ့ကျက်အပ်သေ\n13715: tathāgatena = သည်။\n13716: anāciṇṇaṃ = မလေ့ကျက်အပ်။\n13717: iti = ဤသို့။\n13718: dīpeti = ၏။\n13719: tathāgatena = သည်။\n13720: apañattaṃ = မပညတ်အပ်သော \n13721: tathāgatena = သည်။\n13722: pañattaṃ = ပညတ်အပ်၏။\n13723: iti = \n13724: [page]\n13725: [page]\n13726: āpattīti = လဟုကအာပတ်ဟူ၍\n13727: dīpeti = ၏။\n13728: sāvasesaṃ āpattiṃ = သာဝသေသအာပတ်က\n13729: anavasesāāpattīti = အနဝသေသအာပတ်ဟ\n13730: dīpeti = ၏။\n13731: anavasesaṃ āpattiṃ = အနဝသေသအာပတ်က\n13732: sāvasesā āpattīti = သာဝသေသအာပတ်ဟ\n13733: dīpeti = ၏။\n13734: duṭṭhullaṃ āpattiṃ = ဒုဋ္ဌုလ္လအာပ\n13735: aduṭṭhullā āpattīti = အဒုဋ္ဌုလ္လအာ\n13736: dīpeti = ၏။\n13737: aduṭṭhullaṃ āpattiṃ = အဒုဋ္ဌုလ္လအာ\n13738: duṭṭhullā āpattīti = ဒုဋ္ဌုလ္လအာပ\n13739: dīpeti = ၏။ (တနည်းကား\n13740: adhammaṃ = အကုသလကမ္မပထစ\n13741: dhammoti = ဓမ္မဟူ၍။\n13742: dīpeti = ၏။\n13743: dhammaṃ = ကုသလကမ္မပထစသ\n13744: adhammoti = အဓမ္မဟူ၍။\n13745: dīpeti = ၏။\n\nHints — automatic exact matches of rare Pāli words (usually right, occasionally wrong):\nline 13243 ↔ S3\nline 13298 ↔ S3\nline 13376 ↔ S9\nline 13378 ↔ S9\nline 13436 ↔ S9\nline 13438 ↔ S9\nline 13455 ↔ S37\nline 13496 ↔ S39\nline 13497 ↔ S41\nline 13499 ↔ S43\nline 13503 ↔ S43\nline 13504 ↔ S43\nline 13508 ↔ S43\nline 13531 ↔ S43\nline 13535 ↔ S43\nline 13536 ↔ S43\nline 13540 ↔ S43\nline 13546 ↔ S43\nline 13547 ↔ S43\nline 13548 ↔ S43\nline 13550 ↔ S43\nline 13552 ↔ S45\nline 13553 ↔ S45\nline 13554 ↔ S45\nline 13555 ↔ S45\nline 13556 ↔ S45\nline 13557 ↔ S45\nline 13558 ↔ S45\nline 13559 ↔ S45\nline 13560 ↔ S45\nline 13563 ↔ S45\nline 13567 ↔ S45\nline 13568 ↔ S45\nline 13570 ↔ S45\nline 13571 ↔ S45\nline 13572 ↔ S45\nline 13580 ↔ L2\nline 13581 ↔ L2\nline 13583 ↔ L2\nline 13584 ↔ L2\nline 13585 ↔ L2\nline 13588 ↔ L2\nline 13589 ↔ L2\nline 13590 ↔ L2\nline 13591 ↔ L2\nline 13593 ↔ L2\n\nTask: for each sentence S1..S45 give the line number where its nissaya begins, as {\"s\": k, \"line\": L} for Sk (all n sentences, in order).\nRules:\n- A sentence owns the lines from its start up to the line before the next non-null start. Every line must belong to some sentence, so choose starts at the real boundaries.\n- A sentence starts at the heading or paragraph number `[...]` that introduces it, if there is one (e.g. `[၄။]` before \"4. Yaṃ tena ...\"); otherwise at the first line that glosses a word of it. Page markers `[page]` do not start a sentence.\n- Starts must strictly increase.\n- Line 13207 is where this block begins: it continues right after the previous block, so S1 normally starts there.\n- Use null for a sentence the nissaya does not gloss at all, or whose words are glossed inside a neighbouring sentence's lines so that no separate block exists.\n- \"next\": the first line after the end of S45's gloss, i.e. where the gloss of any later sentence begins (the lookahead sentences may themselves be skipped by the nissaya, e.g. abbreviated with `ပ`). If the lines run out before it, give null.\nReturn only the JSON; do not copy any text."
+}

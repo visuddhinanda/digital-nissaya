@@ -1,0 +1,406 @@
+{
+ "chunk": 77,
+ "sents": [
+  6997,
+  7092
+ ],
+ "lines": [
+  22250,
+  23040
+ ],
+ "final": false,
+ "try_": 1,
+ "model": "opus",
+ "answer": {
+  "starts": [
+   {
+    "s": 1,
+    "line": 22251
+   },
+   {
+    "s": 2,
+    "line": null
+   },
+   {
+    "s": 3,
+    "line": null
+   },
+   {
+    "s": 4,
+    "line": 22375
+   },
+   {
+    "s": 5,
+    "line": null
+   },
+   {
+    "s": 6,
+    "line": null
+   },
+   {
+    "s": 7,
+    "line": null
+   },
+   {
+    "s": 8,
+    "line": null
+   },
+   {
+    "s": 9,
+    "line": null
+   },
+   {
+    "s": 10,
+    "line": 22378
+   },
+   {
+    "s": 11,
+    "line": 22395
+   },
+   {
+    "s": 12,
+    "line": 22416
+   },
+   {
+    "s": 13,
+    "line": 22419
+   },
+   {
+    "s": 14,
+    "line": 22421
+   },
+   {
+    "s": 15,
+    "line": 22425
+   },
+   {
+    "s": 16,
+    "line": 22429
+   },
+   {
+    "s": 17,
+    "line": 22432
+   },
+   {
+    "s": 18,
+    "line": 22436
+   },
+   {
+    "s": 19,
+    "line": 22440
+   },
+   {
+    "s": 20,
+    "line": 22445
+   },
+   {
+    "s": 21,
+    "line": 22448
+   },
+   {
+    "s": 22,
+    "line": 22527
+   },
+   {
+    "s": 23,
+    "line": 22528
+   },
+   {
+    "s": 24,
+    "line": 22538
+   },
+   {
+    "s": 25,
+    "line": 22545
+   },
+   {
+    "s": 26,
+    "line": 22547
+   },
+   {
+    "s": 27,
+    "line": 22551
+   },
+   {
+    "s": 28,
+    "line": 22555
+   },
+   {
+    "s": 29,
+    "line": 22561
+   },
+   {
+    "s": 30,
+    "line": 22567
+   },
+   {
+    "s": 31,
+    "line": 22569
+   },
+   {
+    "s": 32,
+    "line": 22571
+   },
+   {
+    "s": 33,
+    "line": 22573
+   },
+   {
+    "s": 34,
+    "line": 22575
+   },
+   {
+    "s": 35,
+    "line": 22577
+   },
+   {
+    "s": 36,
+    "line": 22579
+   },
+   {
+    "s": 37,
+    "line": 22581
+   },
+   {
+    "s": 38,
+    "line": 22585
+   },
+   {
+    "s": 39,
+    "line": 22586
+   },
+   {
+    "s": 40,
+    "line": 22588
+   },
+   {
+    "s": 41,
+    "line": 22590
+   },
+   {
+    "s": 42,
+    "line": null
+   },
+   {
+    "s": 43,
+    "line": 22596
+   },
+   {
+    "s": 44,
+    "line": 22600
+   },
+   {
+    "s": 45,
+    "line": 22606
+   },
+   {
+    "s": 46,
+    "line": 22607
+   },
+   {
+    "s": 47,
+    "line": 22610
+   },
+   {
+    "s": 48,
+    "line": 22613
+   },
+   {
+    "s": 49,
+    "line": 22617
+   },
+   {
+    "s": 50,
+    "line": null
+   },
+   {
+    "s": 51,
+    "line": null
+   },
+   {
+    "s": 52,
+    "line": 22622
+   },
+   {
+    "s": 53,
+    "line": null
+   },
+   {
+    "s": 54,
+    "line": 22627
+   },
+   {
+    "s": 55,
+    "line": 22629
+   },
+   {
+    "s": 56,
+    "line": 22631
+   },
+   {
+    "s": 57,
+    "line": 22634
+   },
+   {
+    "s": 58,
+    "line": 22638
+   },
+   {
+    "s": 59,
+    "line": 22642
+   },
+   {
+    "s": 60,
+    "line": 22646
+   },
+   {
+    "s": 61,
+    "line": 22712
+   },
+   {
+    "s": 62,
+    "line": 22714
+   },
+   {
+    "s": 63,
+    "line": 22717
+   },
+   {
+    "s": 64,
+    "line": 22720
+   },
+   {
+    "s": 65,
+    "line": null
+   },
+   {
+    "s": 66,
+    "line": 22726
+   },
+   {
+    "s": 67,
+    "line": 22728
+   },
+   {
+    "s": 68,
+    "line": 22732
+   },
+   {
+    "s": 69,
+    "line": 22734
+   },
+   {
+    "s": 70,
+    "line": 22736
+   },
+   {
+    "s": 71,
+    "line": 22739
+   },
+   {
+    "s": 72,
+    "line": 22741
+   },
+   {
+    "s": 73,
+    "line": null
+   },
+   {
+    "s": 74,
+    "line": null
+   },
+   {
+    "s": 75,
+    "line": 22743
+   },
+   {
+    "s": 76,
+    "line": 22746
+   },
+   {
+    "s": 77,
+    "line": 22748
+   },
+   {
+    "s": 78,
+    "line": 22751
+   },
+   {
+    "s": 79,
+    "line": 22754
+   },
+   {
+    "s": 80,
+    "line": 22757
+   },
+   {
+    "s": 81,
+    "line": 22760
+   },
+   {
+    "s": 82,
+    "line": 22766
+   },
+   {
+    "s": 83,
+    "line": 22772
+   },
+   {
+    "s": 84,
+    "line": null
+   },
+   {
+    "s": 85,
+    "line": 22775
+   },
+   {
+    "s": 86,
+    "line": 22779
+   },
+   {
+    "s": 87,
+    "line": null
+   },
+   {
+    "s": 88,
+    "line": null
+   },
+   {
+    "s": 89,
+    "line": 22781
+   },
+   {
+    "s": 90,
+    "line": 22783
+   },
+   {
+    "s": 91,
+    "line": 22785
+   },
+   {
+    "s": 92,
+    "line": 22789
+   },
+   {
+    "s": 93,
+    "line": 22792
+   },
+   {
+    "s": 94,
+    "line": 22797
+   },
+   {
+    "s": 95,
+    "line": 22803
+   }
+  ],
+  "next": 22806
+ },
+ "error": "",
+ "agree": 0.7125,
+ "cost": 0.25182119999999997,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "prompt": "You align a Burmese nissaya with its Pāli source text.\n\nThe nissaya is a word-by-word gloss: each entry line is `pāli word(s) = Burmese gloss` (the Pāli is shown here romanized, the gloss truncated).\nIt follows the Pāli source in order, but inside a sentence it reorders words, it may add commentary lines `(text)`, headings and paragraph numbers `[...]`, page markers `[page]`, and it may skip or merge sentences.\n\nPāli sentences, in order:\nS1: Aparehipi sattahaṅgehi samannāgato vinayadharo .\nS2: Sobhati – āpattiṃ jānāti , anāpattiṃ jānāti , lahukaṃ āpattiṃ jānāti , garukaṃ āpattiṃ jānāti , bahussuto hoti … pe … diṭṭhiyā suppaṭividdho catunnaṃ jhānānaṃ ābhicetasikānaṃ diṭṭhadhammasukhavihārānaṃ nikāmalābhī hoti akicchalābhī akasiralābhī , āsavānañca khayā anāsavaṃ cetovimuttiṃ paññāvimuttiṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharati .\nS3: Aparehipi sattahaṅgehi samannāgato vinayadharo sobhati – āpattiṃ jānāti , anāpattiṃ jānāti , lahukaṃ āpattiṃ jānāti , garukaṃ āpattiṃ jānāti , ubhayāni kho panassa pātimokkhāni vitthārena svāgatāni honti suvibhattāni suppavattīni suvinicchitāni suttaso anubyañjanaso , catunnaṃ jhānānaṃ ābhicetasikānaṃ diṭṭhadhammasukhavihārānaṃ nikāmalābhī hoti akicchalābhī akasiralābhī , āsavānañca khayā anāsavaṃ cetovimuttiṃ paññāvimuttiṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharati .\nS4: Aparehipi sattahaṅgehi samannāgato vinayadharo sobhati – āpattiṃ jānāti ;\nS5: anāpattiṃ jānāti ;\nS6: lahukaṃ āpattiṃ jānāti ;\nS7: garukaṃ āpattiṃ jānāti ;\nS8: anekavihitaṃ pubbenivāsaṃ anussarati , seyyathidaṃ – ekampi jātiṃ dvepi jātiyo … pe … iti sākāraṃ sauddesaṃ anekavihitaṃ pubbenivāsaṃ anussarati , dibbena cakkhunā visuddhena atikkantamānusakena satte passati cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe sugate duggate yathākammūpage satte pajānāti … pe … iti dibbena cakkhunā visuddhena atikkantamānusakena satte passati cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe sugate duggate yathākammūpage satte pajānāti ;\nS9: āsavānañca khayā anāsavaṃ cetovimuttiṃ paññāvimuttiṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharati .\nS10: [ dī . ni .3.330] Satta asaddhammā – assaddho hoti , ahiriko hoti , anottappī hoti , appassuto hoti , kusīto hoti , muṭṭhassati hoti , duppañño hoti .\nS11: [ dī . ni .3.330] Satta saddhammā – saddho hoti , hirimā hoti , ottappī hoti , bahussuto hoti , āraddhavīriyo hoti , upaṭṭhitassati hoti , paññavā hotīti .\nS12: Sattakaṃ niṭṭhitaṃ .\nS13: Tassuddānaṃ –\nS14: Āpatti āpattikkhandhā , vinītā sāmīcipi ca ;\nS15: Adhammikā dhammikā ca , anāpatti ca sattāhaṃ .\nS16: Ānisaṃsā paramāni , aruṇasamathena ca ;\nS17: Kammā āmakadhaññā ca , tiriyaṃ gaṇabhojane .\nS18: Sattāhaparamaṃ ādāya , samādāya tatheva ca ;\nS19: Na hoti hoti hoti ca , adhammā dhammikāni ca .\nS20: Caturo vinayadharā , catubhikkhū ca sobhane ;\nS21: Satta ceva asaddhammā , satta saddhammā desitāti .\nS22: 8. Aṭṭhakavāro\nS23: 328. Aṭṭhānisaṃse sampassamānena na so bhikkhu āpattiyā adassane ukkhipitabbo .\nS24: Aṭṭhānisaṃse sampassamānena paresampi saddhāya sā āpatti desetabbā .\nS25: Aṭṭha yāvatatiyakā .\nS26: Aṭṭhahākārehi kulāni dūseti .\nS27: Aṭṭha mātikā cīvarassa uppādāya .\nS28: Aṭṭha mātikā kathinassa ubbhārāya .\nS29: Aṭṭha pānāni .[ cūḷava .348; a . ni .8.7] Aṭṭhahi asaddhammehi abhibhūto pariyādinnacitto devadatto āpāyiko nerayiko kappaṭṭho atekiccho .\nS30: Aṭṭha lokadhammā .\nS31: Aṭṭha garudhammā .\nS32: Aṭṭha pāṭidesanīyā .\nS33: Aṭṭhaṅgiko musāvādo .\nS34: Aṭṭha uposathaṅgāni .\nS35: Aṭṭha dūteyyaṅgāni .\nS36: Aṭṭha titthiyavattāni .\nS37: Aṭṭha acchariyā abbhutadhammā mahāsamudde .\nS38: Aṭṭha acchariyā abbhutadhammā imasmiṃ dhammavinaye .\nS39: Aṭṭha anatirittā .\nS40: Aṭṭha atirittā .\nS41: Aṭṭhame aruṇuggamane nissaggiyaṃ hoti .\nS42: Aṭṭha pārājikā .\nS43: Aṭṭhamaṃ vatthuṃ paripūrentī nāsetabbā .\nS44: Aṭṭhamaṃ vatthuṃ paripūrentiyā desitāpi adesitā hoti .\nS45: Aṭṭhavācikā upasampadā .\nS46: Aṭṭhannaṃ paccuṭṭhātabbaṃ .\nS47: Aṭṭhannaṃ āsanaṃ dātabbaṃ .\nS48: Upāsikā aṭṭha varāni yācati .\nS49: Aṭṭhahaṅgehi samannāgato bhikkhu bhikkhunovādako sammannitabbo [ sammanitabbo ( ka .)].\nS50: Aṭṭhānisaṃsā vinayadhare .\nS51: Aṭṭha paramāni .\nS52: Tassapāpiyasikakammakatena bhikkhunā aṭṭhasu dhammesu sammā vattitabbaṃ .\nS53: Aṭṭha adhammikāni pātimokkhaṭṭhapanāni aṭṭha dhammikāni pātimokkhaṭṭhapanānīti .\nS54: Aṭṭhakaṃ niṭṭhitaṃ .\nS55: Tassuddānaṃ –\nS56: Na so bhikkhu paresampi , yāvatatiyadūsanā ;\nS57: Mātikā kathinubbhārā , pānā abhibhūtena ca .\nS58: Lokadhammā garudhammā , pāṭidesanīyā musā ;\nS59: Uposathā ca dūtaṅgā , titthiyā samuddepi ca .\nS60: Abbhutā anatirittaṃ , atirittaṃ nissaggiyaṃ ;\nS61: Pārājikaṭṭhamaṃ vatthu , adesitūpasampadā .\nS62: Paccuṭṭhānāsanañceva , varaṃ ovādakena ca ;\nS63: Ānisaṃsā paramāni , aṭṭhadhammesu vattanā ;\nS64: Adhammikā dhammikā ca , aṭṭhakā suppakāsitāti .\nS65: 9. Navakavāro\nS66: 329. Nava āghātavatthūni .\nS67: Nava āghātapaṭivinayā .\nS68: Nava vinītavatthūni .\nS69: Nava paṭhamāpattikā .\nS70: Navahi saṅgho bhijjati .\nS71: Nava paṇītabhojanāni .\nS72: Navamaṃsehi dukkaṭaṃ .\nS73: Nava pātimokkhuddesā .\nS74: Nava paramāni .\nS75: Nava taṇhāmūlakā dhammā .\nS76: Nava vidhamānā .\nS77: Nava cīvarāni adhiṭṭhātabbāni .\nS78: Nava cīvarāni na vikappetabbāni .\nS79: Dīghaso nava vidatthiyo sugatavidatthiyā .\nS80: Nava adhammikāni dānāni .\nS81: Nava adhammikā paṭiggahā .\nS82: Nava adhammikā paribhogā – tīṇi dhammikāni dānāni , tayo dhammikā paṭiggahā , tayo dhammikā paribhogā .\nS83: Nava adhammikā saññattiyo [ paññattiyo ( sabbattha ) aṭṭhakathā ca samathakkhandhake kaṇhapakkhanavakañca oloketabbaṃ ].\nS84: Nava dhammikā saññattiyo .\nS85: Adhammakamme dve navakāni .\nS86: Dhammakamme dve navakāni .\nS87: Nava adhammikāni pātimokkhaṭṭhapanāni .\nS88: Nava dhammikāni pātimokkhaṭṭhapanānīti .\nS89: Navakaṃ niṭṭhitaṃ .\nS90: Tassuddānaṃ –\nS91: Āghātavatthuvinayā , vinītā paṭhamena ca ;\nS92: Bhijjati ca paṇītañca , maṃsuddesaparamāni ca .\nS93: Taṇhā mānā adhiṭṭhānā , vikappe ca vidatthiyo ;\nS94: Dānā paṭiggahā bhogā , tividhā puna dhammikā .\nS95: Adhammadhammasaññatti , duve dve navakāni ca ;\n\nLookahead (the sentence after the last one above; do not assign lines to it, only locate its start):\nL1: Pātimokkhaṭṭhapanāni , adhammadhammikāni cāti .\nL2: 10. Dasakavāro\n\nNissaya lines (line numbers are file line numbers; blank lines omitted):\n22251: aparehi = ရှိသင့်မည်မထ\n22252: āpattiṃ = အာပတ်ကို။\n22253: jānāti = သိ၏။ ပ။\n22254: asaddhammo = မသူတော်တရား \n22255: vā = မတင့်တယ်ကုန်\n22256: asaddho = သဒ္ဓါမရှိသည်\n22257: hoti = ၏။\n22258: ahiriko = ဟိရိမရှိသည်။\n22259: hoti = ၏။\n22260: anottappī = ဩတ္တပ္ပမရှိသ\n22261: hoti = ၏။\n22262: appassuto = အကြားအမြင်မရ\n22263: hoti = ၏။\n22264: kusīto = ပျင်းရိသည်။\n22265: hoti = ၏။\n22266: muṭṭhassati = လွတ်သောသတိရှ\n22267: hoti = ၏။\n22268: duppaño = ပညာမရှိသည်။\n22269: hoti = ၏။\n22270: iti = ဤသို့။\n22271: satta = ခုနစ်ပါးတည်း\n22272: saddhammā = သူတော်ကောင်း\n22273: vā = ကောင်းကုန်မြ\n22274: saddho = သဒ္ဓါရှိသည်။\n22275: hoti = ၏။\n22276: hirimā = ဟိရိရှိသည်။\n22277: hoti = ၏။\n22278: ottappī = ဩတ္တပ္ပရှိသည\n22279: hoti = ၏။\n22280: bahussuto = များသောအကြား\n22281: hoti = ၏။\n22282: āraddhavīriyo = လုံ့လကြိုးကု\n22283: hoti = ၏။\n22284: upaṭṭhitassati = ထင်သောသတိရှိ\n22286: [page]\n22288: [page]\n22290: (text) ) သို့သော။ပ။\n22291: upapannā = ဖြစ်ကုန်၏။\n22292: bhonto = အရှင်တို့။\n22293: ime vā pana sattā = ဤသတ္တဝါတို့သ\n22294: anupavādakā = အနတ္ထကာမဖြစ်\n22295: sammādiṭṭhikā = သမ္မာအယူရှိက\n22296: vā = မဖောက်ပြန်သေ\n22297: sammādiṭṭhikammasamādānā = သမ္မာဒိဋ္ဌိအ\n22298: te sattā = ထိုသတ္တဝါတို\n22299: upapannā = ဖြစ်ကုန်၏။\n22300: iti = ဤသို့။\n22301: yathākammūpage = ကံအလျောက် ဖြ\n22302: vā = ဆည်းပူးအပ်သေ\n22303: satte = တို့ကို။\n22304: pajānāti = သိ၏။\n22305: iti = ဤသို့။\n22306: visuddhena = စင်ကြယ်သော။ \n22307: pajānāti = ၏။ ပ။ ။\n22308: sattahi = ခုနစ်ပါးကုန်\n22309: aṅgehi = အင်္ဂါတို့နှ\n22310: samannāgato = ပြည့်စုံသော။\n22311: vinayadharo = ဝိနည်းဓိုရ်သ\n22312: sobhati = ကိုးကားတင့်တ\n22313: aparehi = ရှိသင့်မည်မထ\n22314: āpattiṃ = အာပတ်ကို။\n22315: jānāti = သိ၏။ ပ။\n22316: asaddhammo = မသူတော်တရား \n22317: vā = မတင့်တယ်ကုန်\n22318: asaddho = သဒ္ဓါမရှိသည်\n22319: hoti = ၏။\n22320: ahiriko = ဟိရိမရှိသည်။\n22321: hoti = ၏။\n22322: anottappī = ဩတ္တပ္ပမရှိသ\n22323: hoti = ၏။\n22324: appassuto = အကြားအမြင်မရ\n22325: hoti = ၏။\n22326: kusīto = ပျင်းရိသည်။\n22327: hoti = ၏။\n22328: muṭṭhassati = လွတ်သောသတိရှ\n22329: hoti = ၏။\n22330: duppaño = ပညာမရှိသည်။\n22331: hoti = ၏။\n22332: iti = ဤသို့။\n22333: satta = ခုနစ်ပါးတည်း\n22334: saddhammā = သူတော်ကောင်း\n22335: vā = ကောင်းကုန်မြ\n22336: saddho = သဒ္ဓါရှိသည်။\n22337: hoti = ၏။\n22338: hirimā = ဟိရိရှိသည်။\n22339: hoti = ၏။\n22340: ottappī = ဩတ္တပ္ပရှိသည\n22341: hoti = ၏။\n22342: bahussuto = များသောအကြား\n22343: hoti = ၏။\n22344: āraddhavīriyo = လုံ့လကြိုးကု\n22345: hoti = ၏။\n22346: upaṭṭhitassati = ထင်သောသတိရှိ\n22348: [page]\n22350: [page]\n22352: (text) ) သို့သော။ပ။\n22353: upapannā = ဖြစ်ကုန်၏။\n22354: bhonto = အရှင်တို့။\n22355: ime vā pana sattā = ဤသတ္တဝါတို့သ\n22356: anupavādakā = အနတ္ထကာမဖြစ်\n22357: sammādiṭṭhikā = သမ္မာအယူရှိက\n22358: vā = မဖောက်ပြန်သေ\n22359: sammādiṭṭhikammasamādānā = သမ္မာဒိဋ္ဌိအ\n22360: te sattā = ထိုသတ္တဝါတို\n22361: upapannā = ဖြစ်ကုန်၏။\n22362: iti = ဤသို့။\n22363: yathākammūpage = ကံအလျောက် ဖြ\n22364: vā = ဆည်းပူးအပ်သေ\n22365: satte = တို့ကို။\n22366: pajānāti = သိ၏။\n22367: iti = ဤသို့။\n22368: visuddhena = စင်ကြယ်သော။ \n22369: pajānāti = ၏။ ပ။ ။\n22370: sattahi = ခုနစ်ပါးကုန်\n22371: aṅgehi = အင်္ဂါတို့နှ\n22372: samannāgato = ပြည့်စုံသော။\n22373: vinayadharo = ဝိနည်းဓိုရ်သ\n22374: sobhati = ကိုးကားတင့်တ\n22375: aparehi = ရှိသင့်မည်မထ\n22376: āpattiṃ = အာပတ်ကို။\n22377: jānāti = သိ၏။ ပ။\n22378: asaddhammo = မသူတော်တရား \n22379: vā = မတင့်တယ်ကုန်\n22380: asaddho = သဒ္ဓါမရှိသည်\n22381: hoti = ၏။\n22382: ahiriko = ဟိရိမရှိသည်။\n22383: hoti = ၏။\n22384: anottappī = ဩတ္တပ္ပမရှိသ\n22385: hoti = ၏။\n22386: appassuto = အကြားအမြင်မရ\n22387: hoti = ၏။\n22388: kusīto = ပျင်းရိသည်။\n22389: hoti = ၏။\n22390: muṭṭhassati = လွတ်သောသတိရှ\n22391: hoti = ၏။\n22392: duppaño = ပညာမရှိသည်။\n22393: hoti = ၏။\n22394: iti = ဤသို့။\n22395: satta = ခုနစ်ပါးတည်း\n22396: saddhammā = သူတော်ကောင်း\n22397: vā = ကောင်းကုန်မြ\n22398: saddho = သဒ္ဓါရှိသည်။\n22399: hoti = ၏။\n22400: hirimā = ဟိရိရှိသည်။\n22401: hoti = ၏။\n22402: ottappī = ဩတ္တပ္ပရှိသည\n22403: hoti = ၏။\n22404: bahussuto = များသောအကြား\n22405: hoti = ၏။\n22406: āraddhavīriyo = လုံ့လကြိုးကု\n22407: hoti = ၏။\n22408: upaṭṭhitassati = ထင်သောသတိရှိ\n22410: [page]\n22412: hoti = ၏။\n22413: pañavā = ပညာရှိသည်။\n22414: hoti = ၏။\n22415: iti = ဤသို့။\n22416: satta = ခုနစ်ပါးတို့\n22417: sattakaṃ = သည်။\n22418: niṭṭhitaṃ = ပြီးပြီ။ **ဥ\n22419: tassa = ထိုသတ္တက၏။\n22420: uddānaṃ = ကား။\n22421: āpatti = အာပတ္တိသတ္တက\n22422: āpattikkhandhā = အာပတ္တိက္ခန္\n22423: vinītā = ဝိနီတဝတ္ထုသတ\n22424: sāmīcipi ca = သာမီစိသတ္တက။\n22425: adhammikā = အဓမ္မိကပညာတက\n22426: dhammikā ca = ဓမ္မိကပညာတကရ\n22427: anāpatti ca = အနာပတ္တိသတ္တ\n22428: sattāhaṃ = သတ္တာဟသတ္တက။\n22429: ānisaṃsā = အာနိသံသာသတ္တ\n22430: paramāni = ပရမသတ္တက။\n22431: aruṇasamathena ca = အရုဏုဂ္ဂမနသတ\n22432: kammā = ကမ္မသတ္တက။\n22433: āmakadhañā ca = အာမကဓညသတ္တက။\n22434: tiriyaṃ = တိရိယသတ္တက။\n22435: gaṇabhojane = ဂဏဘောဇနသတ္တက\n22436: sattāhaparamaṃ = သတ္တာဟပရမသတ္\n22437: ādāya = အာဒါယသတ္တက။\n22438: samādāya = သမာဒါယသတ္တက။\n22439: tatheva ca = ထိုမှတစ်ပါးလ\n22440: na hoti = နဟောတိဒဋ္ဌဗ္\n22441: hoti ca = ဟောတိဒဋ္ဌဗ္ဗ\n22442: hoti = ဟောတိပညာတဗ္ဗ\n22443: adhammā = အဓမ္မိကပါတိမ\n22444: dhammikāni ca = ဓမ္မိကပါတိမေ\n22445: caturo = လေးယောက်ကုန်\n22446: vinayadharā = ဝိနည်းဓိုရ်ရ\n22447: catubhikkhū = လေးယောက်ကုန်\n22448: satta = ခုနစ်ပါးကုန်\n22449: asaddhammā ceva = အသဒ္ဓမ္မတို့\n22450: satta = ခုနစ်ပါးကုန်\n22451: saddhammā = သဒ္ဓမ္မတို့က\n22452: desitā = ဟောတော်မူအပ်\n22453: iti = ဤသို့ ဥဒ္ဒါန\n22455: [page]\n22457: (text) **အဋ္ဌကဝါရော**။ ၈။\n22458: aṭṭha = ရှစ်ပါးကုန်သ\n22459: aṭṭhānisaṃse = အာနိသင်တို့က\n22460: sampassamānena = ကောင်းစွာမြင\n22461: vā = ကောင်းစွာမြင\n22463: [၃၂၈။]\n22464: bhikkhu = ရဟန်းကို။\n22465: āpattiyā = အာပတ်ကို။\n22466: adassane = မရှုခြင်းကြေ\n22467: ukkhipitabbo = မနှင်ထုတ်အပ်\n22468: aṭṭha = ရှစ်ပါးကုန်သ\n22469: aṭṭhānisaṃse = အာနိသင်တို့က\n22470: sampassamānena = ကောင်းစွာမြင\n22471: paresaṃ = တစ်ပါးကုန်သေ\n22472: saddhāya = ယုံကြည်သဖြင့\n22473: sā āpatti = ထိုအာပတ်ကို။\n22474: desetabbā = ဒေသနာကြားအပ်\n22475: yāvatatiyakā = ယာဝတတိယကအာပတ\n22476: aṭṭha = ရှစ်ပါးတို့တ\n22477: aṭṭhahi = ရှစ်ပါးကုန်သ\n22478: ākārehi = အခြင်းအရာတို\n22479: kulāni = ဒါယကာတို့၏အိ\n22480: dūseti = ဖျက်ဆီး၏။\n22481: cīvarassa = သင်္ကန်း၏။\n22482: uppādāya = ဖြစ်ခြင်းငှာ\n22483: mātikā = မာတိကာရှိကုန\n22484: aṭṭha = ရှစ်ပါးတို့တ\n22485: kathinassa = ကထိန်၏။\n22486: ubbhārāya = အခင်းပျက်ခြင\n22487: (tacnañးkāး) kathinassa = ကထိန်ကို။\n22488: ubbhārāya = နုတ်ခြင်း၏။\n22489: mātikā = မာတိကာတို့သည\n22490: aṭṭha = ရှစ်ပါးတို့တ\n22491: pānāni = အဖျော်ရှစ်မျ\n22492: aṭṭha = ရှစ်ပါးတို့တ\n22493: aṭṭhahi = ရှစ်ပါးကုန်သ\n22494: asaddhammehi = လာဘ အလာဘစသော\n22495: abhibhūto = နှိပ်စက်အပ်သ\n22496: vā = နှိပ်စက်အပ်သ\n22497: lokadhammā = လောကဓံတရားရှ\n22498: aṭṭha = ရှစ်ပါးတို့တ\n22499: garudhammā = ဂရုဓံတရားရှိ\n22500: aṭṭha = ရှစ်ပါးတို့တ\n22501: pāṭidesanīyā = ပါဋိဒေသနီယအာ\n22502: aṭṭha = ရှစ်ပါးတို့တ\n22503: musāvādo = မုသာဝါဒသည်။\n22504: aṭṭhaṅgiko = အင်္ဂါရှစ်ပါ\n22505: uposathaṅgāni = ဥပုသ်အင်္ဂါတ\n22506: aṭṭha = ရှစ်ပါးတို့တ\n22507: dūteyyaṅgāni = စေတေတမန်အင်္\n22508: aṭṭha = ရှစ်ပါးတို့တ\n22509: titthiyavattāni = တိတ္ထိယဝတ်အက\n22510: aṭṭha = ရှစ်ပါးတို့တ\n22511: mahāsamudde = မဟာသမုဒ္ဒရာ၌\n22512: abbhutadhammā = မဖြစ်ဖူးမြဲသ\n22513: acchariyā = အံ့ဖွယ်တို့သ\n22514: aṭṭha = ရှစ်ပါးတို့တ\n22515: imasmiṃ dhammavinaye = ဤသုတ်အဘိဓမ္မ\n22516: anatirittā = အနတိရိတ္တရှိ\n22517: aṭṭha = ရှစ်ပါးတို့တ\n22518: atirittā = အတိရိတ္တရှိက\n22519: aṭṭha = ရှစ်ပါးတို့တ\n22520: aṭṭhame = ရှစ်ခုမြောက်\n22521: aruṇuggamane = အရုဏ်တက်သည်ရ\n22523: [page]\n22525: [page]\n22527: (text) **အဋ္ဌကဝါရော**။ ၈။\n22528: aṭṭha = ရှစ်ပါးကုန်သ\n22529: aṭṭhānisaṃse = အာနိသင်တို့က\n22530: sampassamānena = ကောင်းစွာမြင\n22531: vā = ကောင်းစွာမြင\n22533: [၃၂၈။]\n22534: bhikkhu = ရဟန်းကို။\n22535: āpattiyā = အာပတ်ကို။\n22536: adassane = မရှုခြင်းကြေ\n22537: ukkhipitabbo = မနှင်ထုတ်အပ်\n22538: aṭṭha = ရှစ်ပါးကုန်သ\n22539: aṭṭhānisaṃse = အာနိသင်တို့က\n22540: sampassamānena = ကောင်းစွာမြင\n22541: paresaṃ = တစ်ပါးကုန်သေ\n22542: saddhāya = ယုံကြည်သဖြင့\n22543: sā āpatti = ထိုအာပတ်ကို။\n22544: desetabbā = ဒေသနာကြားအပ်\n22545: yāvatatiyakā = ယာဝတတိယကအာပတ\n22546: aṭṭha = ရှစ်ပါးတို့တ\n22547: aṭṭhahi = ရှစ်ပါးကုန်သ\n22548: ākārehi = အခြင်းအရာတို\n22549: kulāni = ဒါယကာတို့၏အိ\n22550: dūseti = ဖျက်ဆီး၏။\n22551: cīvarassa = သင်္ကန်း၏။\n22552: uppādāya = ဖြစ်ခြင်းငှာ\n22553: mātikā = မာတိကာရှိကုန\n22554: aṭṭha = ရှစ်ပါးတို့တ\n22555: kathinassa = ကထိန်၏။\n22556: ubbhārāya = အခင်းပျက်ခြင\n22557: (tacnañးkāး) kathinassa = ကထိန်ကို။\n22558: ubbhārāya = နုတ်ခြင်း၏။\n22559: mātikā = မာတိကာတို့သည\n22560: aṭṭha = ရှစ်ပါးတို့တ\n22561: pānāni = အဖျော်ရှစ်မျ\n22562: aṭṭha = ရှစ်ပါးတို့တ\n22563: aṭṭhahi = ရှစ်ပါးကုန်သ\n22564: asaddhammehi = လာဘ အလာဘစသော\n22565: abhibhūto = နှိပ်စက်အပ်သ\n22566: vā = နှိပ်စက်အပ်သ\n22567: lokadhammā = လောကဓံတရားရှ\n22568: aṭṭha = ရှစ်ပါးတို့တ\n22569: garudhammā = ဂရုဓံတရားရှိ\n22570: aṭṭha = ရှစ်ပါးတို့တ\n22571: pāṭidesanīyā = ပါဋိဒေသနီယအာ\n22572: aṭṭha = ရှစ်ပါးတို့တ\n22573: musāvādo = မုသာဝါဒသည်။\n22574: aṭṭhaṅgiko = အင်္ဂါရှစ်ပါ\n22575: uposathaṅgāni = ဥပုသ်အင်္ဂါတ\n22576: aṭṭha = ရှစ်ပါးတို့တ\n22577: dūteyyaṅgāni = စေတေတမန်အင်္\n22578: aṭṭha = ရှစ်ပါးတို့တ\n22579: titthiyavattāni = တိတ္ထိယဝတ်အက\n22580: aṭṭha = ရှစ်ပါးတို့တ\n22581: mahāsamudde = မဟာသမုဒ္ဒရာ၌\n22582: abbhutadhammā = မဖြစ်ဖူးမြဲသ\n22583: acchariyā = အံ့ဖွယ်တို့သ\n22584: aṭṭha = ရှစ်ပါးတို့တ\n22585: imasmiṃ dhammavinaye = ဤသုတ်အဘိဓမ္မ\n22586: anatirittā = အနတိရိတ္တရှိ\n22587: aṭṭha = ရှစ်ပါးတို့တ\n22588: atirittā = အတိရိတ္တရှိက\n22589: aṭṭha = ရှစ်ပါးတို့တ\n22590: aṭṭhame = ရှစ်ခုမြောက်\n22591: aruṇuggamane = အရုဏ်တက်သည်ရ\n22593: [page]\n22595: aruṇuggamane = အရုဏ်တက်သည်ရ\n22596: aṭṭhamaṃ = ရှစ်ခုမြောက်\n22597: vatthu = ဝတ္ထုကို။\n22598: paripūrentī = ပြည့်စေသော ဘ\n22599: nāsetabbā = ဖျက်ဆီးအပ်၏။\n22600: aṭṭhamaṃ = ရှစ်ခုမြောက်\n22601: vatthu = ဝတ္ထုကို။\n22602: paripūrentiyā = ပြည့်စေသော ဘ\n22603: desitāpi = ဒေသနာကြားအပ်\n22604: adesitā = ဒေသနာမကြားအပ\n22605: hoti = ၏။\n22606: aṭṭhavācikā upasampadā = အဋ္ဌဝါစိကာပဉ\n22607: aṭṭhannaṃ = ရှစ်ယောက်ကုန\n22608: paccuṭṭhātabbaṃ = ခရီးဦးကြိုဆိ\n22609: vanditabbaṃ = ရှိခိုးအပ်၏။\n22610: aṭṭhannaṃ = ရှစ်ယောက်ကုန\n22611: āsanaṃ = နေရာကို။\n22612: dātabbaṃ = ပေးအပ်၏။\n22613: upāsikā = ဝိသာခါဒါယိကာ\n22614: aṭṭha = ရှစ်ပါးကုန်သ\n22615: varāni = ဆုတို့ကို။\n22616: yācati = ပန်ထွား၏။\n22617: aṭṭhahi = ရှစ်ပါးကုန်သ\n22618: aṅgehi = အင်္ဂါတို့နှ\n22619: samannāgato = ပြည့်စုံသော \n22620: bhikkhunovādako = ဘိက္ခုနောဝါဒ\n22621: sammannitabbo = သမုတ်အပ်၏။\n22622: tassapāpiyasikakammakatena = တဿပါပိယသိကကံ\n22623: bhikkhunā = ရဟန်းသည်။\n22624: aṭṭhasu = ရှစ်ပါးကုန်သ\n22625: dhammesu = တရားတို့၌။\n22626: sammāvattitabbaṃ = ကောင်းစွာကျင\n22627: aṭṭhakaṃ = အဋ္ဌကသည်။\n22628: niṭṭhitaṃ = ပြီးပြီ။ **ဥ\n22629: tassa = ထိုအဋ္ဌက၏။\n22630: uddānaṃ = ကား။ **န** သ\n22631: bhikkhu = နသောဘိက္ခုအဋ\n22632: paresampi = ပရေသမ္ပိအဋ္ဌ\n22633: yāvatatiyadūsanā = ယာဝတတိယကအဋ္ဌ\n22634: mātikā = စီဝရုပ္ပါဒမာ\n22635: kathinubbhārā = ကထိနုဗ္ဘာရမာ\n22636: pānā = ပါနအဋ္ဌက။\n22637: abhibhūtena ca = အသဒ္ဓမ္မအဘိဘ\n22638: lokadhammā = လောကဓမ္မအဋ္ဌ\n22639: garudhammā = ဂရုဓမ္မအဋ္ဌက\n22640: pāṭidesanīyā = ပါဋိဒေသနီယာအ\n22641: musā = မုသာဝါဒအဋ္ဌက\n22642: uposathā ca = ဥပေါသထင်္ဂအဋ\n22643: dūtaṅgā = ဒူတေယျင်္ဂအဋ\n22644: titthiyā = တိတ္ထိယဝတ္တအ\n22645: samuddepi ca = မဟာသမုဒ္ဒအဗ္\n22646: abbhutā = ဓမ္မဝိနယအဗ္ဘ\n22648: [page]\n22650: anatirittaṃ = အနတိရိတ္တအဋ္\n22651: atirittaṃ = အတိရိတ္တအဋ္ဌ\n22652: nissaggiyaṃ = နိဿဂ္ဂိယအဋ္ဌ\n22653: pārājikaṭṭhamaṃ vatthu = အဋ္ဌမဝတ္ထုအဋ\n22654: adesitūpasampadā = အဒေသိတအဋ္ဌက \n22655: paccuṭṭhānāsanañcava = ပစ္စုဋ္ဌာတဗ္\n22656: varaṃ = ဝရအဋ္ဌက။\n22657: ovādakena = ဘိက္ခုနောဝါဒ\n22658: ānisaṃsā = အာနိသံသာအဋ္ဌ\n22659: paramāni = ပရမအဋ္ဌက။\n22660: aṭṭhadhammesu vattanā = အဋ္ဌဓမ္မဝတ္တ\n22661: adhammikā = အဓမ္မိကပါတိမ\n22662: dhammikā = ဓမ္မိကပါတိမေ\n22663: iti = ဤသို့။\n22664: aṭṭhakā = အဋ္ဌကတို့ကို\n22665: suppakāsitā = ကောင်းစွာပြအ\n22666: iti = ဤသို့ ဥဒ္ဒါန\n22667: āghātavatthūni = ရန်ငြိုးဖွဲ့\n22668: nava = ကိုးပါးတို့တ\n22669: āghātapaṭivinayā = ရန်ငြိုးဖွဲ့\n22671: [၃၂၉။]\n22672: nava = ကိုးပါးတို့တ\n22673: vinītavatthūni = ဝိနီတဝတ္ထုတိ\n22674: nava = ကိုးပါးတို့တ\n22675: paṭhamāpattikā = ပဌမာပတ္တိကအာ\n22676: nava = ကိုးပါးတို့တ\n22677: navahi = ကိုးယောက်ကုန\n22678: saṃgho = သံဃာသည်။\n22679: bhijjati = ကွဲပြား၏။\n22680: paṇītabhojanāni = ပဏီတဘောဇဉ်တိ\n22681: nava = ကိုးပါးတို့တ\n22682: navamaṃsehi = လူသားမှတစ်ပါ\n22683: dukkaṭaṃ = ဒုက္ကဋ်အာပတ်\n22684: taṇhāmūlakā = တဏှာအရင်းရှိ\n22685: dhammā = တရားတို့သည်။\n22686: nava = ကိုးပါးတို့တ\n22687: vidhānā = ဝိဓာန်တို့သည\n22688: nava = ကိုးပါးတို့တ\n22689: nava = ကိုးထည်ကုန်သ\n22690: cīvarāni = သင်္ကန်းတို့\n22691: adhiṭṭhātabbāni = အဓိဋ္ဌာန်တင်\n22692: nava = ကိုးပါးကုန်သ\n22693: cīvarāni = အဓိဋ္ဌာန်တင်\n22694: vikappitabbāni = ဝိကပ္ပနာပြုအ\n22695: dīghaso = အလျားမှ။\n22696: sugatavidatthiyā = သုဂတဝိဒတ္ထိဖ\n22697: nava = ကိုးပါးတို့က\n22698: adhammikāni = အဓမ္မိကဖြစ်က\n22699: dānāni = ပေးလှူခြင်းတ\n22700: nava = ကိုးပါးတို့တ\n22701: adhammikā = အဓမ္မိကဖြစ်က\n22702: puggalapaṭiggahā = ပုဂ္ဂိုလ်တို\n22703: nava = ကိုးပါးတို့တ\n22705: [page]\n22707: [page]\n22709: anatirittaṃ = အနတိရိတ္တအဋ္\n22710: atirittaṃ = အတိရိတ္တအဋ္ဌ\n22711: nissaggiyaṃ = နိဿဂ္ဂိယအဋ္ဌ\n22712: pārājikaṭṭhamaṃ vatthu = အဋ္ဌမဝတ္ထုအဋ\n22713: adesitūpasampadā = အဒေသိတအဋ္ဌက \n22714: paccuṭṭhānāsanañcava = ပစ္စုဋ္ဌာတဗ္\n22715: varaṃ = ဝရအဋ္ဌက။\n22716: ovādakena = ဘိက္ခုနောဝါဒ\n22717: ānisaṃsā = အာနိသံသာအဋ္ဌ\n22718: paramāni = ပရမအဋ္ဌက။\n22719: aṭṭhadhammesu vattanā = အဋ္ဌဓမ္မဝတ္တ\n22720: adhammikā = အဓမ္မိကပါတိမ\n22721: dhammikā = ဓမ္မိကပါတိမေ\n22722: iti = ဤသို့။\n22723: aṭṭhakā = အဋ္ဌကတို့ကို\n22724: suppakāsitā = ကောင်းစွာပြအ\n22725: iti = ဤသို့ ဥဒ္ဒါန\n22726: āghātavatthūni = ရန်ငြိုးဖွဲ့\n22727: nava = ကိုးပါးတို့တ\n22728: āghātapaṭivinayā = ရန်ငြိုးဖွဲ့\n22730: [၃၂၉။]\n22731: nava = ကိုးပါးတို့တ\n22732: vinītavatthūni = ဝိနီတဝတ္ထုတိ\n22733: nava = ကိုးပါးတို့တ\n22734: paṭhamāpattikā = ပဌမာပတ္တိကအာ\n22735: nava = ကိုးပါးတို့တ\n22736: navahi = ကိုးယောက်ကုန\n22737: saṃgho = သံဃာသည်။\n22738: bhijjati = ကွဲပြား၏။\n22739: paṇītabhojanāni = ပဏီတဘောဇဉ်တိ\n22740: nava = ကိုးပါးတို့တ\n22741: navamaṃsehi = လူသားမှတစ်ပါ\n22742: dukkaṭaṃ = ဒုက္ကဋ်အာပတ်\n22743: taṇhāmūlakā = တဏှာအရင်းရှိ\n22744: dhammā = တရားတို့သည်။\n22745: nava = ကိုးပါးတို့တ\n22746: vidhānā = ဝိဓာန်တို့သည\n22747: nava = ကိုးပါးတို့တ\n22748: nava = ကိုးထည်ကုန်သ\n22749: cīvarāni = သင်္ကန်းတို့\n22750: adhiṭṭhātabbāni = အဓိဋ္ဌာန်တင်\n22751: nava = ကိုးပါးကုန်သ\n22752: cīvarāni = အဓိဋ္ဌာန်တင်\n22753: vikappitabbāni = ဝိကပ္ပနာပြုအ\n22754: dīghaso = အလျားမှ။\n22755: sugatavidatthiyā = သုဂတဝိဒတ္ထိဖ\n22756: nava = ကိုးပါးတို့က\n22757: adhammikāni = အဓမ္မိကဖြစ်က\n22758: dānāni = ပေးလှူခြင်းတ\n22759: nava = ကိုးပါးတို့တ\n22760: adhammikā = အဓမ္မိကဖြစ်က\n22761: puggalapaṭiggahā = ပုဂ္ဂိုလ်တို\n22762: nava = ကိုးပါးတို့တ\n22764: [page]\n22766: adhammikā = ကုန်သော။\n22767: paribhogā = သုံးဆောင်ခြင\n22768: nava = တို့တည်း။\n22769: dhammikāni = ကုန်သော။\n22770: dānāni = တို့သည်။\n22771: tīṇi = တို့တည်း။ ပ။\n22772: adhammikā = ကုန်သော။\n22773: sañattiyo = ပညတ်တို့သည်။\n22774: nava = တို့တည်း။\n22775: adhammakamme = အဓမ္မကံ၌။\n22776: dve = ကုန်သော။\n22777: navakāni = နဝကတို့သည်။\n22778: honti = ဖြစ်ကုန်၏။ (\n22779: navakāni = တို့သည်။\n22780: dve = တို့တည်း။ ပ။\n22781: navakaṃ = သည်။\n22782: niṭṭhitaṃ = ပြီ။ ဥဒါန်း။\n22783: tassa = ထိုနဝက၏။\n22784: udānaṃ = ဥဒါန်းကား။။\n22785: āghātavatthu = အာဃာတဝတ္ထုနဝ\n22786: vinayo = အာဃာတပ္ပဋိဝိ\n22787: vinītā = ဝိနီတာဝတ္ထုန\n22788: paṭhamenaca = ပဌမာပတ္တိကနဝ\n22789: bhijjatica = ဘိဇ္ဇနဝက။\n22790: paṇītañca = ပဏီတဘောဇနနဝက\n22791: maṃsuddesaparamāni = မံသနဝက ပါတိမ\n22792: taṇhā = တဏှာမူလကနဝက။\n22793: mānā = ဝိဓမာနနဝက။\n22794: adhiṭṭhānā = အဓိဋ္ဌာတဗ္ဗန\n22795: vikappeca = ဝိကပ္ပေတဗ္ဗန\n22796: vidatthiyo = ဝိဒတ္ထိနဝက။\n22797: dānā = အဓမ္မိကဒါနနဝ\n22798: paṭiggahā = အဓမ္မိကပဋိဂ္\n22799: bhogā = အဓမ္မိကပရိဘေ\n22800: puna = တစ်ဖန်။\n22801: dhammikā = ဓမ္မိကဖြစ်ကု\n22802: tividhā = ဒါနသုံးပါး ပ\n22803: adhamma = အဓမ္မပညတ္တိန\n22804: dhammapañatti = ဓမ္မပညတ္တိနဝ\n22805: duve navakānica = နဝကနှစ်ပါး။\n22806: pātimokkhaṭṭhapanāni adhammadhammikānīca = အဓမ္မိကပါတိမ\n22807: adhammadhammikāni = အဓမ္မိကဓမ္မိ\n22808: pātimokkhaṭṭhapanānica = ပါတိမောက္ခဋ္\n22809: iti = ဥဒါန်းဂါထာအပ\n22811: [page]\n22813: (text) **ဒသကဝါရော**။\n22815: [၃၃၀။]\n22816: āghātavatthūni = တို့သည်။\n22817: dasa = ဆယ်ပါးတည်း။ \n22818: micchādiṭṭhi = မိစ္ဆာဒိဋ္ဌိ\n22819: dasavatthu = ဆယ်ပါးသော ဝတ\n22820: antaggāhikā diṭṭhi = အန္တဂ္ဂါဟိကဒ\n22821: dasa = တို့တည်း။\n22822: micchattā = မိစ္ဆတ္တတို့\n22823: dasa = တို့တည်း။\n22824: sammattā = သမ္မတ္တတို့သ\n22825: dasa = ရှိသည်။ ပ။\n22826: adhammikā = ကုန်သော။\n22827: salākaggāhā = စာရေးတံယူခြင\n22828: dasa = တို့တည်း။ ပ။\n22829: sāmaṇerānaṃ = ရှိ၏။\n22830: sikkhāpadāni = တို့သည်။\n22831: dasa = တို့တည်း။ ပ။\n22832: attano = ၏။\n22833: bhāsapariyantaṃ = ကို။ ပ။\n22834: jānāti = သိ၏။ ဣတိသို့\n22835: dasahi = ကုန်သော။\n22836: aṅgehi = အင်္ဂါတို့နှ\n22837: vinayadharo = သည်။\n22838: bālotveva = ဗာလဟူ၍သာ။\n22839: saṅkhaṃ = သို့။\n22840: gacchati = ရောက်၏။ ပ။\n22841: ubbāhikāya = ကမ္မဝါစာဖြင့\n22842: sammannitā = ၏။ ပ။\n22843: rājantepurappavesanaṃ = နန်းတော်သို့\n22844: antepurā = ရှိသည်။\n22845: dasa = တည်း။\n22846: dānavatthūni = ဒါနဝတ္ထုတို့\n22847: dasa = တို့တည်း။\n22848: ratanāni = ရတနာတို့သည်။\n22849: dasa = တို့တည်း။\n22850: dasavaggo = ဒသဝဂ်ဖြစ်သော\n22851: bhikkhusaṃgho = ရဟန်းအပေါင်း\n22852: cīvaradhāraṇā = သင်္ကန်းကိုဆ\n22853: dasa = တို့တည်း။\n22854: sukkāni = သုက်တို့သည်။\n22855: dasa = တည်း။ ပ။\n22856: bhariyāyo = မယားတို့သည်။\n22857: dasa = တို့တည်း။\n22858: vesāliyā = ဝေသာလီပြည်၌။\n22859: dasa = ကုန်သော။\n22860: vatthūni = ဝတ္ထုတို့ကို\n22861: dīpenti = ပြကုန်၏။\n22862: avandiyā = ရှိမခိုးအပ် \n22863: puggalā = ပုဂ္ဂိုလ်တို\n22864: dasa = တို့တည်း။\n22865: akkosavatthūni = အက္ကောသဝတ္ထု\n22866: dasa = တည်း။\n22867: dasahi = ကုန်သော။\n22868: dasahākārehi = အခြင်းအရာတို\n22869: pesuñaṃ = ကုန်းတိုက်ခြ\n22870: upasaṃharati = ဆောင်၏။\n22871: senāsanāni = ကျောင်းအိပ်ရ\n22872: dasa = တည်း။\n22873: dasa = ကုန်သော။\n22874: varāni = ဆုတို့ကို။\n22875: yāciṃsu = ပန်ထွားကုန်၏\n22876: yāguyā = ယာဂု၏။\n22877: ānisaṃsā = အာနိသင်တို့သ\n22878: dasa = ဆယ်ပါးတို့တည\n22879: dasa = ကုန်သော။\n22880: maṃsā = အသားတို့သည်။\n22881: akappiyā = မအပ်ကုန်။\n22882: dasavassena = ဆယ်ဝါရသော။\n22883: byattena paṭibalena = လိမ်မာသော စွ\n22884: bhikkhunā = သည်။ (ဤတွင် \n22886: [၃၃၀။]\n22887: āghātavatthūni = တို့သည်။\n22888: dasa = ဆယ်ပါးတည်း။ \n22889: micchādiṭṭhi = မိစ္ဆာဒိဋ္ဌိ\n22890: dasavatthu = ဆယ်ပါးသော ဝတ\n22891: antaggāhikā diṭṭhi = အန္တဂ္ဂါဟိကဒ\n22892: dasa = တို့တည်း။\n22893: micchattā = မိစ္ဆတ္တတို့\n22894: dasa = တို့တည်း။\n22895: sammattā = သမ္မတ္တတို့သ\n22896: dasa = ရှိသည်။ ပ။\n22897: adhammikā = ကုန်သော။\n22898: salākaggāhā = စာရေးတံယူခြင\n22899: dasa = တို့တည်း။ ပ။\n22900: sāmaṇerānaṃ = ရှိ၏။\n22901: sikkhāpadāni = တို့သည်။\n22902: dasa = တို့တည်း။ ပ။\n22903: attano = ၏။\n22904: bhāsapariyantaṃ = ကို။ ပ။\n22905: jānāti = သိ၏။ ဣတိသို့\n22906: dasahi = ကုန်သော။\n22907: aṅgehi = အင်္ဂါတို့နှ\n22908: vinayadharo = သည်။\n22909: bālotveva = ဗာလဟူ၍သာ။\n22910: saṅkhaṃ = သို့။\n22911: gacchati = ရောက်၏။ ပ။\n22912: ubbāhikāya = ကမ္မဝါစာဖြင့\n22913: sammannitā = ၏။ ပ။\n22914: rājantepurappavesanaṃ = နန်းတော်သို့\n22915: antepurā = ရှိသည်။\n22916: dasa = တည်း။\n22917: dānavatthūni = ဒါနဝတ္ထုတို့\n22918: dasa = တို့တည်း။\n22919: ratanāni = ရတနာတို့သည်။\n22920: dasa = တို့တည်း။\n22921: dasavaggo = ဒသဝဂ်ဖြစ်သော\n22922: bhikkhusaṃgho = ရဟန်းအပေါင်း\n22923: cīvaradhāraṇā = သင်္ကန်းကိုဆ\n22924: dasa = တို့တည်း။\n22925: sukkāni = သုက်တို့သည်။\n22926: dasa = တည်း။ ပ။\n22927: bhariyāyo = မယားတို့သည်။\n22928: dasa = တို့တည်း။\n22929: vesāliyā = ဝေသာလီပြည်၌။\n22930: dasa = ကုန်သော။\n22931: vatthūni = ဝတ္ထုတို့ကို\n22932: dīpenti = ပြကုန်၏။\n22933: avandiyā = ရှိမခိုးအပ် \n22934: puggalā = ပုဂ္ဂိုလ်တို\n22935: dasa = တို့တည်း။\n22936: akkosavatthūni = အက္ကောသဝတ္ထု\n22937: dasa = တည်း။\n22938: dasahi = ကုန်သော။\n22939: dasahākārehi = အခြင်းအရာတို\n22940: pesuñaṃ = ကုန်းတိုက်ခြ\n22941: upasaṃharati = ဆောင်၏။\n22942: senāsanāni = ကျောင်းအိပ်ရ\n22943: dasa = တည်း။\n22944: dasa = ကုန်သော။\n22945: varāni = ဆုတို့ကို။\n22946: yāciṃsu = ပန်ထွားကုန်၏\n22947: yāguyā = ယာဂု၏။\n22948: ānisaṃsā = အာနိသင်တို့သ\n22949: dasa = ဆယ်ပါးတို့တည\n22950: dasa = ကုန်သော။\n22951: maṃsā = အသားတို့သည်။\n22952: akappiyā = မအပ်ကုန်။\n22953: dasavassena = ဆယ်ဝါရသော။\n22954: byattena paṭibalena = လိမ်မာသော စွ\n22955: bhikkhunā = သည်။ (ဤတွင် \n22957: [၃၃၀။]\n22958: āghātavatthūni = တို့သည်။\n22959: dasa = ဆယ်ပါးတည်း။ \n22960: micchādiṭṭhi = မိစ္ဆာဒိဋ္ဌိ\n22961: dasavatthu = ဆယ်ပါးသော ဝတ\n22962: antaggāhikā diṭṭhi = အန္တဂ္ဂါဟိကဒ\n22963: dasa = တို့တည်း။\n22964: micchattā = မိစ္ဆတ္တတို့\n22965: dasa = တို့တည်း။\n22966: sammattā = သမ္မတ္တတို့သ\n22967: dasa = ရှိသည်။ ပ။\n22968: adhammikā = ကုန်သော။\n22969: salākaggāhā = စာရေးတံယူခြင\n22970: dasa = တို့တည်း။ ပ။\n22971: sāmaṇerānaṃ = ရှိ၏။\n22972: sikkhāpadāni = တို့သည်။\n22973: dasa = တို့တည်း။ ပ။\n22974: attano = ၏။\n22975: bhāsapariyantaṃ = ကို။ ပ။\n22976: jānāti = သိ၏။ ဣတိသို့\n22977: dasahi = ကုန်သော။\n22978: aṅgehi = အင်္ဂါတို့နှ\n22979: vinayadharo = သည်။\n22980: bālotveva = ဗာလဟူ၍သာ။\n22981: saṅkhaṃ = သို့။\n22982: gacchati = ရောက်၏။ ပ။\n22983: ubbāhikāya = ကမ္မဝါစာဖြင့\n22984: sammannitā = ၏။ ပ။\n22985: rājantepurappavesanaṃ = နန်းတော်သို့\n22986: antepurā = ရှိသည်။\n22987: dasa = တည်း။\n22988: dānavatthūni = ဒါနဝတ္ထုတို့\n22989: dasa = တို့တည်း။\n22990: ratanāni = ရတနာတို့သည်။\n22991: dasa = တို့တည်း။\n22992: dasavaggo = ဒသဝဂ်ဖြစ်သော\n22993: bhikkhusaṃgho = ရဟန်းအပေါင်း\n22994: cīvaradhāraṇā = သင်္ကန်းကိုဆ\n22995: dasa = တို့တည်း။\n22996: sukkāni = သုက်တို့သည်။\n22997: dasa = တည်း။ ပ။\n22998: bhariyāyo = မယားတို့သည်။\n22999: dasa = တို့တည်း။\n23000: vesāliyā = ဝေသာလီပြည်၌။\n23001: dasa = ကုန်သော။\n23002: vatthūni = ဝတ္ထုတို့ကို\n23003: dīpenti = ပြကုန်၏။\n23004: avandiyā = ရှိမခိုးအပ် \n23005: puggalā = ပုဂ္ဂိုလ်တို\n23006: dasa = တို့တည်း။\n23007: akkosavatthūni = အက္ကောသဝတ္ထု\n23008: dasa = တည်း။\n23009: dasahi = ကုန်သော။\n23010: dasahākārehi = အခြင်းအရာတို\n23011: pesuñaṃ = ကုန်းတိုက်ခြ\n23012: upasaṃharati = ဆောင်၏။\n23013: senāsanāni = ကျောင်းအိပ်ရ\n23014: dasa = တည်း။\n23015: dasa = ကုန်သော။\n23016: varāni = ဆုတို့ကို။\n23017: yāciṃsu = ပန်ထွားကုန်၏\n23018: yāguyā = ယာဂု၏။\n23019: ānisaṃsā = အာနိသင်တို့သ\n23020: dasa = ဆယ်ပါးတို့တည\n23021: dasa = ကုန်သော။\n23022: maṃsā = အသားတို့သည်။\n23023: akappiyā = မအပ်ကုန်။\n23024: dasavassena = ဆယ်ဝါရသော။\n23025: byattena paṭibalena = လိမ်မာသော စွ\n23026: bhikkhunā = သည်။ (ဤတွင် \n23028: [၃၃၀။]\n23029: āghātavatthūni = တို့သည်။\n23030: dasa = ဆယ်ပါးတည်း။ \n23031: micchādiṭṭhi = မိစ္ဆာဒိဋ္ဌိ\n23032: dasavatthu = ဆယ်ပါးသော ဝတ\n23033: antaggāhikā diṭṭhi = အန္တဂ္ဂါဟိကဒ\n23034: dasa = တို့တည်း။\n23035: micchattā = မိစ္ဆတ္တတို့\n23036: dasa = တို့တည်း။\n23037: sammattā = သမ္မတ္တတို့သ\n23038: dasa = ရှိသည်။ ပ။\n23039: adhammikā = ကုန်သော။\n23040: salākaggāhā = စာရေးတံယူခြင\n23041: dasa = တို့တည်း။ ပ။\n\nHints — automatic exact matches of rare Pāli words (usually right, occasionally wrong):\nline 22294 ↔ an earlier sentence (before S1)\nline 22297 ↔ an earlier sentence (before S1)\nline 22356 ↔ an earlier sentence (before S1)\nline 22359 ↔ an earlier sentence (before S1)\nline 22384 ↔ S10\nline 22417 ↔ S12\nline 22431 ↔ S16\nline 22446 ↔ S20\nline 22449 ↔ S21\nline 22474 ↔ S24\nline 22481 ↔ S27\nline 22491 ↔ S29\nline 22497 ↔ S30\nline 22504 ↔ S33\nline 22509 ↔ S36\nline 22512 ↔ S37\nline 22581 ↔ S37\nline 22583 ↔ S37\nline 22590 ↔ S41\nline 22603 ↔ S44\nline 22606 ↔ S45\nline 22613 ↔ S48\nline 22624 ↔ S52\nline 22632 ↔ S56\nline 22635 ↔ S57\nline 22638 ↔ S58\nline 22643 ↔ S59\nline 22645 ↔ S59\nline 22651 ↔ S60\nline 22654 ↔ S61\nline 22713 ↔ S61\nline 22716 ↔ S62\nline 22719 ↔ S63\nline 22741 ↔ S72\nline 22750 ↔ S77\nline 22777 ↔ S85\nline 22781 ↔ S89\nline 22791 ↔ S92\nline 22796 ↔ S93\nline 22802 ↔ S94\n\nTask: for each sentence S1..S95 give the line number where its nissaya begins, as {\"s\": k, \"line\": L} for Sk (all n sentences, in order).\nRules:\n- A sentence owns the lines from its start up to the line before the next non-null start. Every line must belong to some sentence, so choose starts at the real boundaries.\n- A sentence starts at the heading or paragraph number `[...]` that introduces it, if there is one (e.g. `[၄။]` before \"4. Yaṃ tena ...\"); otherwise at the first line that glosses a word of it. Page markers `[page]` do not start a sentence.\n- Starts must strictly increase.\n- Line 22251 is where this block begins: it continues right after the previous block, so S1 normally starts there.\n- Use null for a sentence the nissaya does not gloss at all, or whose words are glossed inside a neighbouring sentence's lines so that no separate block exists.\n- \"next\": the first line after the end of S95's gloss, i.e. where the gloss of any later sentence begins (the lookahead sentences may themselves be skipped by the nissaya, e.g. abbreviated with `ပ`). If the lines run out before it, give null.\nReturn only the JSON; do not copy any text."
+}

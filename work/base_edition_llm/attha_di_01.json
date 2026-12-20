@@ -1,0 +1,44 @@
+{
+ "base": "attha_di_01",
+ "cands": [
+  {
+   "label": "ပခုက္ကူ",
+   "sheet": "attha_di_01_sheet098",
+   "same": 0.176,
+   "anchors": 4024
+  },
+  {
+   "label": "နေရင်း",
+   "sheet": "attha_di_01_sheet100",
+   "same": 0.127,
+   "anchors": 4102
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "attha_di_01_sheet101",
+   "same": 0.61,
+   "anchors": 2575
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ပခုက္ကူ",
+    "verdict": "different",
+    "reason": "Share is 0.18, and the wording is independent. For example, X has သီလဖြင့်သော်လည်းကောင်း/ဝတေနာတိ=ဝတေနာဟူသည်ကား against ပခုက္ကူ's အလေ့ဖြင့်/ကား, and ပခုက္ကူ uses ဖြစ်၍ chains where X has plain glosses."
+   },
+   {
+    "label": "နေရင်း",
+    "verdict": "different",
+    "reason": "Share is 0.13. The Burmese is worded differently throughout, e.g. X's ဝိတ္တာရကထာ/ဂဟေတဗ္ဗာ=ယူထိုက်၏ against နေရင်း's terse ၏ entries and different explanations and word grouping."
+   },
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "same",
+    "reason": "Share is 0.61. Passages 1, 3, 5 and 6 are nearly identical, with the same added notes such as ၏။မူလပဏ္ဏာသဘယဘေရဝသုတ် and ဇူတခလိကေ၊ကြွေအန်ကစားရာစည်းဝိုင်း၌. The differences are scattered edits like ၍ vs ဖြစ်၍ and some alignment shifts."
+   }
+  ],
+  "edition": "ဘာသာဋီကာ"
+ },
+ "cost": 0.0625914
+}

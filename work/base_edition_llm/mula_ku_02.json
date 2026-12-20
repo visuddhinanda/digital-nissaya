@@ -1,0 +1,33 @@
+{
+ "base": "mula_ku_02",
+ "cands": [
+  {
+   "label": "သင်္ဂဇာ",
+   "sheet": "mula_ku_02_sheet037",
+   "same": 0.498,
+   "anchors": 960
+  },
+  {
+   "label": "ပန်းကုံး",
+   "sheet": "mula_ku_02_sheet523",
+   "same": 0.007,
+   "anchors": 434
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "သင်္ဂဇာ",
+    "verdict": "same",
+    "reason": "Most aligned glosses are identical or near-identical (e.g. ဂုတ္တံယထာ= စောင့်သကဲ့သို့, သံယတုတ္တမော, သမဏော= မဂ္ဂဋ္ဌာန်ဖလဋ္ဌာန်ရဟန်းသည်), with only scattered revisions (ဝိပါကံ vs ဝိပါက်, completed endings), and the 0.50 share is within the same-edition range."
+   },
+   {
+    "label": "ပန်းကုံး",
+    "verdict": "different",
+    "reason": "Glossing is independent and in a verse/ornate style (e.g. ဂမ္ဘီရော= မြေကိုခွဲကာ၊ဖြစ်ပေါ်လာ၍၊နက်လှစွာသော), with different wording and word grouping throughout, and a 0.01 identical share."
+   }
+  ],
+  "edition": "သင်္ဂဇာ"
+ },
+ "cost": 0.045387399999999994
+}

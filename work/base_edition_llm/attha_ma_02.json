@@ -1,0 +1,22 @@
+{
+ "base": "attha_ma_02",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_ma_02_sheet115",
+   "same": 0.573,
+   "anchors": 3755
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Identical-gloss share is 0.57, within the same-edition range. Many entries are identical or nearly so (ပဋိပဒံ= အကျင့်ကို; ဥဏှောဒကမေဝ= ရေပူကိုသာလျှင်; the passage 3 and 5 glosses). The differences look like scattered revisions, such as ရောဂံ vs ရောဂါကို, ပဒုမံ vs ပဒုမ္မာ, and the added ဤ and ပြင်းစွာနာသော. Passage 4 differs more, but it is probably a different Pāli reading or alignment."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0223314
+}

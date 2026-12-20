@@ -1,0 +1,22 @@
+{
+ "base": "attha_ku_03",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_ku_03_sheet137",
+   "same": 0.594,
+   "anchors": 4247
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Most entries are identical or near-identical (e.g. ရုန္ဓိတွာ, ဂဟိတကမ္မနိဿန္ဒေန, သတ္တဝဿာနိ, ပရမေန, သမင်္ဂိဘာဝတော), and the differences are scattered revisions (ထိုက်သည်/ထိုက်သော spelling, ငှာ/ငှါ, a Pāli reading change, added ။ explanations). This fits the 0.59 identical share."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0253054
+}

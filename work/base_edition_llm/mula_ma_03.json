@@ -1,0 +1,22 @@
+{
+ "base": "mula_ma_03",
+ "cands": [
+  {
+   "label": "သာသနာရေး",
+   "sheet": "mula_ma_03_sheet025",
+   "same": 0.135,
+   "anchors": 261
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "သာသနာရေး",
+    "verdict": "different",
+    "reason": "Identical-gloss share is only 0.14, and the wording is independent throughout. For example, X has စောရကထာ ... စကားလည်းကောင်း where the candidate has စကား၎င်း. For အန္နကထာ, X has ထမင်း and the candidate has အစားအစာ. For ဘိဇ္ဇမာနသ္မိံ, X has ကွဲပြားသည်ရှိသော် and the candidate has ကွဲပြားလတ်သော်. The two also group words differently, and the candidate often has abbreviated or blank glosses."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.022159400000000003
+}

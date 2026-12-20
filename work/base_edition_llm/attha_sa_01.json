@@ -1,0 +1,22 @@
+{
+ "base": "attha_sa_01",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "attha_sa_01_sheet119",
+   "same": 0.539,
+   "anchors": 4737
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The share of 0.54 is in the same-edition range. Many entries match exactly or nearly: အိပ်ရာတို့ကို, ပြုကုန်၏, အဆင်းသည်, ကြမ်းကြုတ်သော, ဆင်းရဲနွမ်းပါးသောသူဖြစ်ကုန်သော, များသည်လည်းဖြစ်ကုန်သော. The differences are scattered revisions, such as နေကုန်၏ vs ထိုင်နေကုန်၏, သည်းခံ vs သညးခံ, and added ဟူသည်ကား or ခန္တိ endings. They don't show independent glossing."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0234714
+}

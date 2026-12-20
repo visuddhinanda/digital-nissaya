@@ -1,0 +1,44 @@
+{
+ "base": "mula_di_01",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "mula_di_01_bhasatika",
+   "same": 0.09,
+   "anchors": 482
+  },
+  {
+   "label": "ပခုက္ကူ",
+   "sheet": "mula_di_01_pakhokku",
+   "same": 0.151,
+   "anchors": 602
+  },
+  {
+   "label": "နေရင်း",
+   "sheet": "mula_di_01_sheet014",
+   "same": 0.428,
+   "anchors": 728
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "different",
+    "reason": "Share 0.09; the glosses are independently worded (e.g. ဧတံ= ဤစကားကို vs X's different entries, သဒ္ဓိံ= နှင့် vs တကွ, ဟုတွာ= ဖြစ်၍), and the word grouping differs."
+   },
+   {
+    "label": "ပခုက္ကူ",
+    "verdict": "different",
+    "reason": "Share 0.15; the wording and explanations are independent (e.g. ကေနစိဒေဝ split differently, ဥပရိပါသာဒဝရဂတော= ...ဟူ၍ vs X's ...ဖြစ်၍), and the grouping and added notes differ."
+   },
+   {
+    "label": "နေရင်း",
+    "verdict": "same",
+    "reason": "Share 0.43, in the same-edition range; many entries match closely (ဝိလာပေါ= စကားသည်, တုစ္ဆံ= အချည်းနှီးတည်း, ယာသာမဟေသီ, ဘဝတိ= ဖြစ်၏), and the differences look like scattered abbreviations and revisions."
+   }
+  ],
+  "edition": "နေရင်း"
+ },
+ "cost": 0.0489594
+}

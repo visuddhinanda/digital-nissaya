@@ -1,0 +1,302 @@
+{
+ "chunk": 59,
+ "sents": [
+  5810,
+  5879
+ ],
+ "lines": [
+  15294,
+  15764
+ ],
+ "final": false,
+ "try_": 1,
+ "model": "opus",
+ "answer": {
+  "starts": [
+   {
+    "s": 1,
+    "line": 15295
+   },
+   {
+    "s": 2,
+    "line": null
+   },
+   {
+    "s": 3,
+    "line": null
+   },
+   {
+    "s": 4,
+    "line": 15298
+   },
+   {
+    "s": 5,
+    "line": 15300
+   },
+   {
+    "s": 6,
+    "line": 15314
+   },
+   {
+    "s": 7,
+    "line": 15317
+   },
+   {
+    "s": 8,
+    "line": null
+   },
+   {
+    "s": 9,
+    "line": 15323
+   },
+   {
+    "s": 10,
+    "line": 15326
+   },
+   {
+    "s": 11,
+    "line": null
+   },
+   {
+    "s": 12,
+    "line": null
+   },
+   {
+    "s": 13,
+    "line": null
+   },
+   {
+    "s": 14,
+    "line": null
+   },
+   {
+    "s": 15,
+    "line": null
+   },
+   {
+    "s": 16,
+    "line": null
+   },
+   {
+    "s": 17,
+    "line": 15330
+   },
+   {
+    "s": 18,
+    "line": 15333
+   },
+   {
+    "s": 19,
+    "line": 15335
+   },
+   {
+    "s": 20,
+    "line": null
+   },
+   {
+    "s": 21,
+    "line": null
+   },
+   {
+    "s": 22,
+    "line": null
+   },
+   {
+    "s": 23,
+    "line": null
+   },
+   {
+    "s": 24,
+    "line": null
+   },
+   {
+    "s": 25,
+    "line": null
+   },
+   {
+    "s": 26,
+    "line": null
+   },
+   {
+    "s": 27,
+    "line": null
+   },
+   {
+    "s": 28,
+    "line": null
+   },
+   {
+    "s": 29,
+    "line": null
+   },
+   {
+    "s": 30,
+    "line": 15342
+   },
+   {
+    "s": 31,
+    "line": 15460
+   },
+   {
+    "s": 32,
+    "line": 15462
+   },
+   {
+    "s": 33,
+    "line": null
+   },
+   {
+    "s": 34,
+    "line": null
+   },
+   {
+    "s": 35,
+    "line": null
+   },
+   {
+    "s": 36,
+    "line": null
+   },
+   {
+    "s": 37,
+    "line": null
+   },
+   {
+    "s": 38,
+    "line": null
+   },
+   {
+    "s": 39,
+    "line": 15467
+   },
+   {
+    "s": 40,
+    "line": 15471
+   },
+   {
+    "s": 41,
+    "line": null
+   },
+   {
+    "s": 42,
+    "line": null
+   },
+   {
+    "s": 43,
+    "line": null
+   },
+   {
+    "s": 44,
+    "line": null
+   },
+   {
+    "s": 45,
+    "line": null
+   },
+   {
+    "s": 46,
+    "line": null
+   },
+   {
+    "s": 47,
+    "line": null
+   },
+   {
+    "s": 48,
+    "line": null
+   },
+   {
+    "s": 49,
+    "line": null
+   },
+   {
+    "s": 50,
+    "line": null
+   },
+   {
+    "s": 51,
+    "line": null
+   },
+   {
+    "s": 52,
+    "line": null
+   },
+   {
+    "s": 53,
+    "line": 15474
+   },
+   {
+    "s": 54,
+    "line": 15477
+   },
+   {
+    "s": 55,
+    "line": 15479
+   },
+   {
+    "s": 56,
+    "line": null
+   },
+   {
+    "s": 57,
+    "line": null
+   },
+   {
+    "s": 58,
+    "line": null
+   },
+   {
+    "s": 59,
+    "line": null
+   },
+   {
+    "s": 60,
+    "line": null
+   },
+   {
+    "s": 61,
+    "line": null
+   },
+   {
+    "s": 62,
+    "line": 15482
+   },
+   {
+    "s": 63,
+    "line": 15488
+   },
+   {
+    "s": 64,
+    "line": null
+   },
+   {
+    "s": 65,
+    "line": null
+   },
+   {
+    "s": 66,
+    "line": null
+   },
+   {
+    "s": 67,
+    "line": null
+   },
+   {
+    "s": 68,
+    "line": null
+   },
+   {
+    "s": 69,
+    "line": null
+   }
+  ],
+  "next": 15491
+ },
+ "error": "",
+ "agree": 1.0,
+ "cost": 0.1534652,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "prompt": "You align a Burmese nissaya with its Pāli source text.\n\nThe nissaya is a word-by-word gloss: each entry line is `pāli word(s) = Burmese gloss` (the Pāli is shown here romanized, the gloss truncated).\nIt follows the Pāli source in order, but inside a sentence it reorders words, it may add commentary lines `(text)`, headings and paragraph numbers `[...]`, page markers `[page]`, and it may skip or merge sentences.\n\nPāli sentences, in order:\nS1: Eko samatho kiccādhikaraṇassa tabbhāgiyo – sammukhāvinayo .\nS2: Cha samathā kiccādhikaraṇassa aññabhāgiyā – yebhuyyasikā , sativinayo , amūḷhavinayo , paṭiññātakaraṇaṃ , tassapāpiyasikā , tiṇavatthārako .\nS3: Tabbhāgiyavāro niṭṭhito aṭṭhamo .\nS4: 9. Samathā samathassa sādhāraṇavāro\nS5: 299. Samathā samathassa sādhāraṇā , samathā samathassa asādhāraṇā .\nS6: Siyā samathā samathassa sādhāraṇā , siyā samathā samathassa asādhāraṇā .\nS7: Kathaṃ siyā samathā samathassa sādhāraṇā ?\nS8: Kathaṃ siyā samathā samathassa asādhāraṇā ?\nS9: Yebhuyyasikā sammukhāvinayassa sādhāraṇā , sativinayassa amūḷhavinayassa paṭiññātakaraṇassa tassapāpiyasikāya tiṇavatthārakassa asādhāraṇā .\nS10: Sativinayo sammukhāvinayassa sādhāraṇo , amūḷhavinayassa paṭiññātakaraṇassa tassapāpiyasikāya tiṇavatthārakassa yebhuyyasikāya asādhāraṇo .\nS11: Amūḷhavinayo sammukhāvinayassa sādhāraṇo , paṭiññātakaraṇassa tassapāpiyasikāya tiṇavatthārakassa yebhuyyasikāya sativinayassa asādhāraṇo .\nS12: Paṭiññātakaraṇaṃ sammukhāvinayassa sādhāraṇaṃ , tassapāpiyasikāya tiṇavatthārakassa yebhuyyasikāya sativinayassa amūḷhavinayassa asādhāraṇaṃ .\nS13: Tassapāpiyasikā sammukhāvinayassa sādhāraṇā , tiṇavatthārakassa yebhuyyasikāya sativinayassa amūḷhavinayassa paṭiññātakaraṇassa asādhāraṇā .\nS14: Tiṇavatthārako sammukhāvinayassa sādhāraṇo , yebhuyyasikāya sativinayassa amūḷhavinayassa paṭiññātakaraṇassa tassapāpiyasikāya asādhāraṇo .\nS15: Evaṃ siyā samathā samathassa sādhāraṇā ;\nS16: evaṃ siyā samathā samathassa asādhāraṇā .\nS17: Samathā samathassa sādhāraṇavāro niṭṭhito navamo .\nS18: 10. Samathā samathassa tabbhāgiyavāro\nS19: 300. Samathā samathassa tabbhāgiyā , samathā samathassa aññabhāgiyā .\nS20: Siyā samathā samathassa tabbhāgiyā , siyā samathā samathassa aññabhāgiyā .\nS21: Kathaṃ siyā samathā samathassa tabbhāgiyā ?\nS22: Kathaṃ siyā samathā samathassa aññabhāgiyā ?\nS23: Yebhuyyasikā sammukhāvinayassa tabbhāgiyā , sativinayassa amūḷhavinayassa paṭiññātakaraṇassa tassapāpiyasikāya tiṇavatthārakassa aññabhāgiyā .\nS24: Sativinayo sammukhāvinayassa tabbhāgiyo , amūḷhavinayassa paṭiññātakaraṇassa tassapāpiyasikāya tiṇavatthārakassa yebhuyyasikāya aññabhāgiyo .\nS25: Amūḷhavinayo sammukhāvinayassa tabbhāgiyo , paṭiññātakaraṇassa tassapāpiyasikāya tiṇavatthārakassa yebhuyyasikāya sativinayassa aññabhāgiyo .\nS26: Paṭiññātakaraṇaṃ sammukhāvinayassa tabbhāgiyaṃ , tassapāpiyasikāya tiṇavatthārakassa yebhuyyasikāya sativinayassa amūḷhavinayassa aññabhāgiyaṃ .\nS27: Tassapāpiyasikā sammukhāvinayassa tabbhāgiyā , tiṇavatthārakassa yebhuyyasikāya sativinayassa amūḷhavinayassa paṭiññātakaraṇassa aññabhāgiyā .\nS28: Tiṇavatthārako sammukhāvinayassa tabbhāgiyo , yebhuyyasikāya sativinayassa amūḷhavinayassa paṭiññātakaraṇassa tassapāpiyasikāya aññabhāgiyo .\nS29: Evaṃ siyā samathā samathassa tabbhāgiyā , evaṃ siyā samathā samathassa aññabhāgiyā .\nS30: Samathā samathassa tabbhāgiyavāro niṭṭhito dasamo .\nS31: 11. Samathasammukhāvinayavāro\nS32: 301. Samatho sammukhāvinayo , sammukhāvinayo samatho ?\nS33: Samatho yebhuyyasikā , yebhuyyasikā samatho ?\nS34: Samatho sativinayo , sativinayo samatho ?\nS35: Samatho amūḷhavinayo , amūḷhavinayo samatho ?\nS36: Samatho paṭiññātakaraṇaṃ , paṭiññātakaraṇaṃ samatho ?\nS37: Samatho tassapāpiyasikā , tassapāpiyasikā samatho ?\nS38: Samatho tiṇavatthārako , tiṇavatthārako samatho ?\nS39: Yebhuyyasikā sativinayo amūḷhavinayo paṭiññātakaraṇaṃ tassapāpiyasikā tiṇavatthārako – ime samathā samathā , no sammukhāvinayo .\nS40: Sammukhāvinayo samatho ceva sammukhāvinayo ca .\nS41: Sativinayo amūḷhavinayo paṭiññātakaraṇaṃ tassapāpiyasikā tiṇavatthārako sammukhāvinayo – ime samathā samathā , no yebhuyyasikā .\nS42: Yebhuyyasikā samatho ceva yebhuyyasikā ca .\nS43: Amūḷhavinayo paṭiññātakaraṇaṃ tassapāpiyasikā tiṇavatthārako sammukhāvinayo yebhuyyasikā – ime samathā samathā , no sativinayo .\nS44: Sativinayo samatho ceva sativinayo ca .\nS45: Paṭiññātakaraṇaṃ tassapāpiyasikā tiṇavatthārako sammukhāvinayo yebhuyyasikā sativinayo – ime samathā samathā , no amūḷhavinayo .\nS46: Amūḷhavinayo samatho ceva amūḷhavinayo ca .\nS47: Tassapāpiyasikā tiṇavatthārako sammukhāvinayo yebhuyyasikā sativinayo amūḷhavinayo – ime samathā samathā , no paṭiññātakaraṇaṃ .\nS48: Paṭiññātakaraṇaṃ samatho ceva paṭiññātakaraṇañca .\nS49: Tiṇavatthārako sammukhāvinayo yebhuyyasikā sativinayo amūḷhavinayo paṭiññātakaraṇaṃ – ime samathā samathā , no tassapāpiyasikā .\nS50: Tassapāpiyasikā samatho ceva tassapāpiyasikā ca .\nS51: Sammukhāvinayo yebhuyyasikā sativinayo amūḷhavinayo paṭiññātakaraṇaṃ tassapāpiyasikā – ime samathā samathā , no tiṇavatthārako .\nS52: Tiṇavatthārako samatho ceva tiṇavatthārako ca .\nS53: Samathasammukhāvinayavāro niṭṭhito ekādasamo .\nS54: 12. Vinayavāro\nS55: 302. Vinayo sammukhāvinayo , sammukhāvinayo vinayo ?\nS56: Vinayo yebhuyyasikā , yebhuyyasikā vinayo ?\nS57: Vinayo sativinayo , sativinayo vinayo ?\nS58: Vinayo amūḷhavinayo , amūḷhavinayo vinayo ?\nS59: Vinayo paṭiññātakaraṇaṃ , paṭiññātakaraṇaṃ vinayo ?\nS60: Vinayo tassapāpiyasikā , tassapāpiyasikā vinayo ?\nS61: Vinayo tiṇavatthārako , tiṇavatthārako vinayo ?\nS62: Vinayo siyā sammukhāvinayo siyā na sammukhāvinayo .\nS63: Sammukhāvinayo vinayo ceva sammukhāvinayo ca .\nS64: Vinayo siyā yebhuyyasikā , siyā na yebhuyyasikā .\nS65: Yebhuyyasikā vinayo ceva yebhuyyasikā ca .\nS66: Vinayo siyā sativinayo , siyā na sativinayo .\nS67: Sativinayo vinayo ceva sativinayo ca .\nS68: Vinayo siyā amūḷhavinayo , siyā na amūḷhavinayo .\nS69: Amūḷhavinayo vinayo ceva amūḷhavinayo ca .\n\nLookahead (the sentence after the last one above; do not assign lines to it, only locate its start):\nL1: Vinayo siyā paṭiññātakaraṇaṃ , siyā na paṭiññātakaraṇaṃ .\nL2: Paṭiññātakaraṇaṃ vinayo ceva paṭiññātakaraṇañca .\n\nNissaya lines (line numbers are file line numbers; blank lines omitted):\n15295: aṭṭhamo = ရှစ်ခုမြောက်\n15296: tabbhāgiyavāro = တဗ္ဘာဂိယဝါရသ\n15297: niṭṭhito = ပြီးပြီ။\n15298: samathā samathassa sādhāraṇavāro = \n15300: [၂၉၉။]\n15301: samathā = သမထတို့သည်။\n15302: samathassa = သမထအား။\n15303: vā = နှင့်။\n15304: sādhāraṇā = ဆက်ဆံကုန်သလေ\n15305: siyā = ဖြစ်ကုန်ရာ၏။\n15306: añe = တပါးကုန်သော။\n15307: samathā = တို့သည်။\n15308: samathassa = သမထအား။\n15309: vā = နှင့်။\n15310: sādhāraṇā = ဆက်ဆံကုန်၏။ \n15311: samathā = တို့သည်။\n15312: samathassa = အား။\n15313: asādhāraṇā = ကုန်သည်လည်း။\n15314: siyā bhaveyya = ဖြစ်ရာ၏ဟူ၍ သ\n15315: sabbasamathānaṃ sādhāraṇā = ဟူသော ဝဇိရနှ\n15316: kati = ကုန်သော။ ပ။\n15317: kathaṃ = အဘယ်သို့။\n15318: siyā = ဖြစ်ကုန်သနည်\n15319: añe = တပါးကုန်သော။\n15320: samathā = တို့သည်။\n15321: samathassa = အား။\n15322: sādhāraṇā = ဆက်ဆံကုန်သနည\n15323: yebhuyyasikā = ယေဘုယျသိကာသမ\n15324: sammukhāvinayassa = သမ္မုခါဝိနယသ\n15325: sādhāraṇā = ဆက်ဆံ၏။\n15326: sativinayo = သတိဝိနယသမထသည\n15327: anuvādādhikaraṇassa = အနုဝါဒါဓိကရု\n15328: vā = နှင့်။\n15329: asādhāraṇā = မဆက်ဆံ။\n15330: navamo = ကိုးခုမြောက်\n15331: samathā samathassa sādhāraṇavāro = သမထာ သမထဿ သာ\n15332: niṭṭhito = ပြီးပြီ။\n15333: samathā samathassa tabbhāgiyavāro = \n15335: [၃၀၀။]\n15336: samathā = တို့သည်။\n15337: samathassa = သမထ၏။\n15338: tabbhāgiyā = သမထ၏ အဘို့ဖြ\n15339: añabhāgiyā = အခြားသော သမထ\n15340: samathassa = သမထ၏။\n15341: tabbhāgiyā = သမထ၏ အဘို့ဖြ\n15342: niṭṭhito = ပြီးပြီ။\n15344: [page]\n15346: [page]\n15348: (text) သနည်း။\n15349: kati = အဘယ်မျှကုန်သ\n15350: samathā = တို့သည်။\n15351: añabhāgiyā = တပါးကုန်သော \n15352: aṭṭhamo = ရှစ်ခုမြောက်\n15353: tabbhāgiyavāro = တဗ္ဘာဂိယဝါရသ\n15354: niṭṭhito = ပြီးပြီ။\n15355: samathā samathassa sādhāraṇavāro = \n15357: [၂၉၉။]\n15358: samathā = သမထတို့သည်။\n15359: samathassa = သမထအား။\n15360: vā = နှင့်။\n15361: sādhāraṇā = ဆက်ဆံကုန်သလေ\n15362: siyā = ဖြစ်ကုန်ရာ၏။\n15363: añe = တပါးကုန်သော။\n15364: samathā = တို့သည်။\n15365: samathassa = သမထအား။\n15366: vā = နှင့်။\n15367: sādhāraṇā = ဆက်ဆံကုန်၏။ \n15368: samathā = တို့သည်။\n15369: samathassa = အား။\n15370: asādhāraṇā = ကုန်သည်လည်း။\n15371: siyā bhaveyya = ဖြစ်ရာ၏ဟူ၍ သ\n15372: sabbasamathānaṃ sādhāraṇā = ဟူသော ဝဇိရနှ\n15373: kati = ကုန်သော။ ပ။\n15374: kathaṃ = အဘယ်သို့။\n15375: siyā = ဖြစ်ကုန်သနည်\n15376: añe = တပါးကုန်သော။\n15377: samathā = တို့သည်။\n15378: samathassa = အား။\n15379: sādhāraṇā = ဆက်ဆံကုန်သနည\n15380: yebhuyyasikā = ယေဘုယျသိကာသမ\n15381: sammukhāvinayassa = သမ္မုခါဝိနယသ\n15382: sādhāraṇā = ဆက်ဆံ၏။\n15383: sativinayo = သတိဝိနယသမထသည\n15384: anuvādādhikaraṇassa = အနုဝါဒါဓိကရု\n15385: vā = နှင့်။\n15386: asādhāraṇā = မဆက်ဆံ။\n15387: navamo = ကိုးခုမြောက်\n15388: samathā samathassa sādhāraṇavāro = သမထာ သမထဿ သာ\n15389: niṭṭhito = ပြီးပြီ။\n15390: samathā samathassa tabbhāgiyavāro = \n15392: [၃၀၀။]\n15393: samathā = တို့သည်။\n15394: samathassa = သမထ၏။\n15395: tabbhāgiyā = သမထ၏ အဘို့ဖြ\n15396: añabhāgiyā = အခြားသော သမထ\n15397: samathassa = သမထ၏။\n15398: tabbhāgiyā = သမထ၏ အဘို့ဖြ\n15399: niṭṭhito = ပြီးပြီ။\n15401: [page]\n15403: [page]\n15405: (text) သနည်း။\n15406: kati = အဘယ်မျှကုန်သ\n15407: samathā = တို့သည်။\n15408: añabhāgiyā = တပါးကုန်သော \n15409: aṭṭhamo = ရှစ်ခုမြောက်\n15410: tabbhāgiyavāro = တဗ္ဘာဂိယဝါရသ\n15411: niṭṭhito = ပြီးပြီ။\n15412: samathā samathassa sādhāraṇavāro = \n15414: [၂၉၉။]\n15415: samathā = သမထတို့သည်။\n15416: samathassa = သမထအား။\n15417: vā = နှင့်။\n15418: sādhāraṇā = ဆက်ဆံကုန်သလေ\n15419: siyā = ဖြစ်ကုန်ရာ၏။\n15420: añe = တပါးကုန်သော။\n15421: samathā = တို့သည်။\n15422: samathassa = သမထအား။\n15423: vā = နှင့်။\n15424: sādhāraṇā = ဆက်ဆံကုန်၏။ \n15425: samathā = တို့သည်။\n15426: samathassa = အား။\n15427: asādhāraṇā = ကုန်သည်လည်း။\n15428: siyā bhaveyya = ဖြစ်ရာ၏ဟူ၍ သ\n15429: sabbasamathānaṃ sādhāraṇā = ဟူသော ဝဇိရနှ\n15430: kati = ကုန်သော။ ပ။\n15431: kathaṃ = အဘယ်သို့။\n15432: siyā = ဖြစ်ကုန်သနည်\n15433: añe = တပါးကုန်သော။\n15434: samathā = တို့သည်။\n15435: samathassa = အား။\n15436: sādhāraṇā = ဆက်ဆံကုန်သနည\n15437: yebhuyyasikā = ယေဘုယျသိကာသမ\n15438: sammukhāvinayassa = သမ္မုခါဝိနယသ\n15439: sādhāraṇā = ဆက်ဆံ၏။\n15440: sativinayo = သတိဝိနယသမထသည\n15441: anuvādādhikaraṇassa = အနုဝါဒါဓိကရု\n15442: vā = နှင့်။\n15443: asādhāraṇā = မဆက်ဆံ။\n15444: navamo = ကိုးခုမြောက်\n15445: samathā samathassa sādhāraṇavāro = သမထာ သမထဿ သာ\n15446: niṭṭhito = ပြီးပြီ။\n15447: samathā samathassa tabbhāgiyavāro = \n15449: [၃၀၀။]\n15450: samathā = တို့သည်။\n15451: samathassa = သမထ၏။\n15452: tabbhāgiyā = သမထ၏ အဘို့ဖြ\n15453: añabhāgiyā = အခြားသော သမထ\n15454: samathassa = သမထ၏။\n15455: tabbhāgiyā = သမထ၏ အဘို့ဖြ\n15456: niṭṭhito = ပြီးပြီ။\n15458: [page]\n15460: samathasammukhāvinayavāro = \n15462: [၃၀၁။]\n15463: samatho = သမထမည်၏။\n15464: sammukhāvinayo = သမ္မုခါဝိနယမ\n15465: sammukhāvinayo = သမ္မုခါဝိနယမ\n15466: samatho = သမထမည်သလော။ \n15467: yebhuyyasikā = ယေဘုယျသိကာလည\n15468: ime samathā = ဤသမထတို့သည်။\n15469: samathā = သမထမည်ကုန်၏။\n15470: no sammukhāvinayo = သမ္မုခါဝိနယမ\n15471: sammukhāvinayo = သမ္မုခါဝိနယသ\n15472: samatho ca = သမထလည်းမည်၏။\n15473: sammukhāvinayo = သမ္မုခါဝိနယလ\n15474: ekādasamo = တစ်ဆယ့်တစ်မြ\n15475: samathasammukhāvinayavāro = သမထသမ္မုခါဝိ\n15476: niṭṭhito = ပြီးပြီ။\n15477: vinayavāro = \n15479: [၃၀၂။]\n15480: vinayo = ဝိနယမည်၏။\n15481: sammukhāvinayo = သမ္မုခါဝိနယမ\n15482: siyā sammukhāvinayo = ၁။ ပ။\n15483: vinayo = ဝိနယသည်။\n15484: siyā = ကား။\n15485: sammukhāvinayo = သမ္မုခါဝိနယမ\n15486: siyā = ကား။\n15487: sammukhāvinayo = သမ္မုခါဝိနယမ\n15488: sammukhāvinayo = သမ္မုခါဝိနယသ\n15489: vinayo ca = ဝိနယလည်းမည်၏\n15490: sammukhāvinayo = သမ္မုခါဝိနယလ\n15491: dvādasamo = တစ်ဆယ့်နှစ်မ\n15492: vinayavāro = ဝိနယဝါရသည်။\n15493: niṭṭhito = ပြီးပြီ။\n15494: kusalavāro = \n15496: [၃၀၃။]\n15497: sammukhāvinayo = သမ္မုခါဝိနယသ\n15498: kusalo = ကုသိုလ်လား။\n15499: akusalo = အကုသိုလ်လော။\n15500: abyākato = အဗျာကတောလား။\n15501: sammukhāvinayo = သမ္မုခါဝိနယသ\n15502: siyā = ကား။\n15503: kusalo = ကုသိုလ်တည်း။\n15504: siyā = ကား။\n15505: abyākato = အဗျာကတတည်း။\n15506: sammukhāvinayo = သည်။\n15507: akusalo = အကုသိုလ်လား။\n15509: [page]\n15511: [page]\n15513: samathasammukhāvinayavāro = \n15515: [၃၀၁။]\n15516: samatho = သမထမည်၏။\n15517: sammukhāvinayo = သမ္မုခါဝိနယမ\n15518: sammukhāvinayo = သမ္မုခါဝိနယမ\n15519: samatho = သမထမည်သလော။ \n15520: yebhuyyasikā = ယေဘုယျသိကာလည\n15521: ime samathā = ဤသမထတို့သည်။\n15522: samathā = သမထမည်ကုန်၏။\n15523: no sammukhāvinayo = သမ္မုခါဝိနယမ\n15524: sammukhāvinayo = သမ္မုခါဝိနယသ\n15525: samatho ca = သမထလည်းမည်၏။\n15526: sammukhāvinayo = သမ္မုခါဝိနယလ\n15527: ekādasamo = တစ်ဆယ့်တစ်မြ\n15528: samathasammukhāvinayavāro = သမထသမ္မုခါဝိ\n15529: niṭṭhito = ပြီးပြီ။\n15530: vinayavāro = \n15532: [၃၀၂။]\n15533: vinayo = ဝိနယမည်၏။\n15534: sammukhāvinayo = သမ္မုခါဝိနယမ\n15535: siyā sammukhāvinayo = ၁။ ပ။\n15536: vinayo = ဝိနယသည်။\n15537: siyā = ကား။\n15538: sammukhāvinayo = သမ္မုခါဝိနယမ\n15539: siyā = ကား။\n15540: sammukhāvinayo = သမ္မုခါဝိနယမ\n15541: sammukhāvinayo = သမ္မုခါဝိနယသ\n15542: vinayo ca = ဝိနယလည်းမည်၏\n15543: sammukhāvinayo = သမ္မုခါဝိနယလ\n15544: dvādasamo = တစ်ဆယ့်နှစ်မ\n15545: vinayavāro = ဝိနယဝါရသည်။\n15546: niṭṭhito = ပြီးပြီ။\n15547: kusalavāro = \n15549: [၃၀၃။]\n15550: sammukhāvinayo = သမ္မုခါဝိနယသ\n15551: kusalo = ကုသိုလ်လား။\n15552: akusalo = အကုသိုလ်လော။\n15553: abyākato = အဗျာကတောလား။\n15554: sammukhāvinayo = သမ္မုခါဝိနယသ\n15555: siyā = ကား။\n15556: kusalo = ကုသိုလ်တည်း။\n15557: siyā = ကား။\n15558: abyākato = အဗျာကတတည်း။\n15559: sammukhāvinayo = သည်။\n15560: akusalo = အကုသိုလ်လား။\n15562: [page]\n15564: [page]\n15566: samathasammukhāvinayavāro = \n15568: [၃၀၁။]\n15569: samatho = သမထမည်၏။\n15570: sammukhāvinayo = သမ္မုခါဝိနယမ\n15571: sammukhāvinayo = သမ္မုခါဝိနယမ\n15572: samatho = သမထမည်သလော။ \n15573: yebhuyyasikā = ယေဘုယျသိကာလည\n15574: ime samathā = ဤသမထတို့သည်။\n15575: samathā = သမထမည်ကုန်၏။\n15576: no sammukhāvinayo = သမ္မုခါဝိနယမ\n15577: sammukhāvinayo = သမ္မုခါဝိနယသ\n15578: samatho ca = သမထလည်းမည်၏။\n15579: sammukhāvinayo = သမ္မုခါဝိနယလ\n15580: ekādasamo = တစ်ဆယ့်တစ်မြ\n15581: samathasammukhāvinayavāro = သမထသမ္မုခါဝိ\n15582: niṭṭhito = ပြီးပြီ။\n15583: vinayavāro = \n15585: [၃၀၂။]\n15586: vinayo = ဝိနယမည်၏။\n15587: sammukhāvinayo = သမ္မုခါဝိနယမ\n15588: siyā sammukhāvinayo = ၁။ ပ။\n15589: vinayo = ဝိနယသည်။\n15590: siyā = ကား။\n15591: sammukhāvinayo = သမ္မုခါဝိနယမ\n15592: siyā = ကား။\n15593: sammukhāvinayo = သမ္မုခါဝိနယမ\n15594: sammukhāvinayo = သမ္မုခါဝိနယသ\n15595: vinayo ca = ဝိနယလည်းမည်၏\n15596: sammukhāvinayo = သမ္မုခါဝိနယလ\n15597: dvādasamo = တစ်ဆယ့်နှစ်မ\n15598: vinayavāro = ဝိနယဝါရသည်။\n15599: niṭṭhito = ပြီးပြီ။\n15600: kusalavāro = \n15602: [၃၀၃။]\n15603: sammukhāvinayo = သမ္မုခါဝိနယသ\n15604: kusalo = ကုသိုလ်လား။\n15605: akusalo = အကုသိုလ်လော။\n15606: abyākato = အဗျာကတောလား။\n15607: sammukhāvinayo = သမ္မုခါဝိနယသ\n15608: siyā = ကား။\n15609: kusalo = ကုသိုလ်တည်း။\n15610: siyā = ကား။\n15611: abyākato = အဗျာကတတည်း။\n15612: sammukhāvinayo = သည်။\n15613: akusalo = အကုသိုလ်လား။\n15615: [page]\n15617: [page]\n15619: samathasammukhāvinayavāro = \n15621: [၃၀၁။]\n15622: samatho = သမထမည်၏။\n15623: sammukhāvinayo = သမ္မုခါဝိနယမ\n15624: sammukhāvinayo = သမ္မုခါဝိနယမ\n15625: samatho = သမထမည်သလော။ \n15626: yebhuyyasikā = ယေဘုယျသိကာလည\n15627: ime samathā = ဤသမထတို့သည်။\n15628: samathā = သမထမည်ကုန်၏။\n15629: no sammukhāvinayo = သမ္မုခါဝိနယမ\n15630: sammukhāvinayo = သမ္မုခါဝိနယသ\n15631: samatho ca = သမထလည်းမည်၏။\n15632: sammukhāvinayo = သမ္မုခါဝိနယလ\n15633: ekādasamo = တစ်ဆယ့်တစ်မြ\n15634: samathasammukhāvinayavāro = သမထသမ္မုခါဝိ\n15635: niṭṭhito = ပြီးပြီ။\n15636: vinayavāro = \n15638: [၃၀၂။]\n15639: vinayo = ဝိနယမည်၏။\n15640: sammukhāvinayo = သမ္မုခါဝိနယမ\n15641: siyā sammukhāvinayo = ၁။ ပ။\n15642: vinayo = ဝိနယသည်။\n15643: siyā = ကား။\n15644: sammukhāvinayo = သမ္မုခါဝိနယမ\n15645: siyā = ကား။\n15646: sammukhāvinayo = သမ္မုခါဝိနယမ\n15647: sammukhāvinayo = သမ္မုခါဝိနယသ\n15648: vinayo ca = ဝိနယလည်းမည်၏\n15649: sammukhāvinayo = သမ္မုခါဝိနယလ\n15650: dvādasamo = တစ်ဆယ့်နှစ်မ\n15651: vinayavāro = ဝိနယဝါရသည်။\n15652: niṭṭhito = ပြီးပြီ။\n15653: kusalavāro = \n15655: [၃၀၃။]\n15656: sammukhāvinayo = သမ္မုခါဝိနယသ\n15657: kusalo = ကုသိုလ်လား။\n15658: akusalo = အကုသိုလ်လော။\n15659: abyākato = အဗျာကတောလား။\n15660: sammukhāvinayo = သမ္မုခါဝိနယသ\n15661: siyā = ကား။\n15662: kusalo = ကုသိုလ်တည်း။\n15663: siyā = ကား။\n15664: abyākato = အဗျာကတတည်း။\n15665: sammukhāvinayo = သည်။\n15666: akusalo = အကုသိုလ်လား။\n15668: [page]\n15670: (text) အကုသိုလ်သည်။\n15671: natthi = မရှိ။ (တနည်း\n15672: akusalo = အကုသိုလ်ဖြစ်\n15673: sammukhāvinayo = သမ္မုခါဝိနယသ\n15674: natthi = မရှိ။ ပ။\n15675: vivādādhikaraṇaṃ = ဝိဝါဒါဓိကရုဏ\n15676: kusalaṃ = ကုသိုလ်လော။ \n15677: terasamo = တစ်ဆယ့်သုံးမ\n15678: kusalavāro = ကုသလဝါရသည်။\n15679: niṭṭhito = ပြီးပြီ။\n15680: yatthavāro-pucchāvāro = \n15682: [၃၀၄။]\n15683: yattha = အကြင်အဓိကရုဏ\n15684: yasmiṃ samaye = ၌။ ဟူ၍ **သမ္\n15685: yebhuyyasikā = ယေဘုယျသိကာသမ\n15686: labbhati = ရအပ်၏။\n15687: tattha = ထိုအဓိကရုဏ်း\n15688: sammukhāvinayo = သမ္မုခါဝိနယသ\n15689: labbhati = ရအပ်သလော။\n15690: yattha = အကြင်အဓိကရုဏ\n15691: sammukhāvinayo = ကို။\n15692: labbhati = ၏။\n15693: tattha = ထိုအဓိကရုဏ်း\n15694: yebhuyyasikā = ကို။\n15695: labbhati = လော။\n15696: tattha = ထိုအဓိကရုဏ်း\n15697: sativinayo = သတိဝိနယသမထကိ\n15698: na labbhati = မရအပ်သလော။ ပ\n15699: tattha = ထိုအဓိကရုဏ်း\n15700: tiṇavatthārako = တိဏဝတ္ထာရကသမ\n15701: labbhati = လား။ (**ရွှေ\n15702: labbhati = ရအပ်၏။\n15703: labbhati = အပ်ဟူ၍သမ္ဗန်\n15704: yattha yebhuyyasikā labbhati = တတ္ထ သမ္မုခါ\n15705: hūso vajira = သာရတ္ထတို့နှ\n15706: cakkapeyyālaṃ = စက္ကပေယျာလတည\n15707: cuddasamo = တစ်ဆယ့်လေးမြ\n15708: yatthavāro = ယတ္ထဝါရသည်။\n15709: niṭṭhito = ပြီးပြီ။\n15711: [page]\n15713: [page]\n15715: (text) အကုသိုလ်သည်။\n15716: natthi = မရှိ။ (တနည်း\n15717: akusalo = အကုသိုလ်ဖြစ်\n15718: sammukhāvinayo = သမ္မုခါဝိနယသ\n15719: natthi = မရှိ။ ပ။\n15720: vivādādhikaraṇaṃ = ဝိဝါဒါဓိကရုဏ\n15721: kusalaṃ = ကုသိုလ်လော။ \n15722: terasamo = တစ်ဆယ့်သုံးမ\n15723: kusalavāro = ကုသလဝါရသည်။\n15724: niṭṭhito = ပြီးပြီ။\n15725: yatthavāro-pucchāvāro = \n15727: [၃၀၄။]\n15728: yattha = အကြင်အဓိကရုဏ\n15729: yasmiṃ samaye = ၌။ ဟူ၍ **သမ္\n15730: yebhuyyasikā = ယေဘုယျသိကာသမ\n15731: labbhati = ရအပ်၏။\n15732: tattha = ထိုအဓိကရုဏ်း\n15733: sammukhāvinayo = သမ္မုခါဝိနယသ\n15734: labbhati = ရအပ်သလော။\n15735: yattha = အကြင်အဓိကရုဏ\n15736: sammukhāvinayo = ကို။\n15737: labbhati = ၏။\n15738: tattha = ထိုအဓိကရုဏ်း\n15739: yebhuyyasikā = ကို။\n15740: labbhati = လော။\n15741: tattha = ထိုအဓိကရုဏ်း\n15742: sativinayo = သတိဝိနယသမထကိ\n15743: na labbhati = မရအပ်သလော။ ပ\n15744: tattha = ထိုအဓိကရုဏ်း\n15745: tiṇavatthārako = တိဏဝတ္ထာရကသမ\n15746: labbhati = လား။ (**ရွှေ\n15747: labbhati = ရအပ်၏။\n15748: labbhati = အပ်ဟူ၍သမ္ဗန်\n15749: yattha yebhuyyasikā labbhati = တတ္ထ သမ္မုခါ\n15750: hūso vajira = သာရတ္ထတို့နှ\n15751: cakkapeyyālaṃ = စက္ကပေယျာလတည\n15752: cuddasamo = တစ်ဆယ့်လေးမြ\n15753: yatthavāro = ယတ္ထဝါရသည်။\n15754: niṭṭhito = ပြီးပြီ။\n15756: [page]\n15758: [page]\n15760: (text) အကုသိုလ်သည်။\n15761: natthi = မရှိ။ (တနည်း\n15762: akusalo = အကုသိုလ်ဖြစ်\n15763: sammukhāvinayo = သမ္မုခါဝိနယသ\n15764: natthi = မရှိ။ ပ။\n15765: vivādādhikaraṇaṃ = ဝိဝါဒါဓိကရုဏ\n\nHints — automatic exact matches of rare Pāli words (usually right, occasionally wrong):\nline 15680 ↔ a later sentence (after the lookahead)\nline 15725 ↔ a later sentence (after the lookahead)\n\nTask: for each sentence S1..S69 give the line number where its nissaya begins, as {\"s\": k, \"line\": L} for Sk (all n sentences, in order).\nRules:\n- A sentence owns the lines from its start up to the line before the next non-null start. Every line must belong to some sentence, so choose starts at the real boundaries.\n- A sentence starts at the heading or paragraph number `[...]` that introduces it, if there is one (e.g. `[၄။]` before \"4. Yaṃ tena ...\"); otherwise at the first line that glosses a word of it. Page markers `[page]` do not start a sentence.\n- Starts must strictly increase.\n- Line 15295 is where this block begins: it continues right after the previous block, so S1 normally starts there.\n- Use null for a sentence the nissaya does not gloss at all, or whose words are glossed inside a neighbouring sentence's lines so that no separate block exists.\n- \"next\": the first line after the end of S69's gloss, i.e. where the gloss of any later sentence begins (the lookahead sentences may themselves be skipped by the nissaya, e.g. abbreviated with `ပ`). If the lines run out before it, give null.\nReturn only the JSON; do not copy any text."
+}

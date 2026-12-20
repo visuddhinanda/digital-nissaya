@@ -1,0 +1,22 @@
+{
+ "base": "mula_ku_16",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_16_sheet054",
+   "same": 0.461,
+   "anchors": 1303
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "Most aligned glosses are identical or near-identical (e.g. ဒမေဿတိ, ဝိနေဿတိ, ပဿန္တိ passage, ဇာနာမိ series, ဘဝါယာတိ), and the differences are scattered revisions (သူတပါး vs သူတစ်ပါး, ဒေသ vs ကိလေသာ, ပုဏ္ဏဃဋံ ရေပြည့်သော vs ရေပြည့်, spelling variants), consistent with the 0.46 share."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0212754
+}

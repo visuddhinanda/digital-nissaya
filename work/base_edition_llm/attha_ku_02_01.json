@@ -1,0 +1,22 @@
+{
+ "base": "attha_ku_02_01",
+ "cands": [
+  {
+   "label": "ပြာသာဒ်",
+   "sheet": "attha_ku_02_01_sheet134",
+   "same": 0.125,
+   "anchors": 3411
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ပြာသာဒ်",
+    "verdict": "different",
+    "reason": "Identical share is 0.12, and the wording differs throughout: X has ထိုလက်နက်ကို/မေ့ခဲ့၍ and ဆဲရေးသောအသံကို, while the candidate has မေ့လျော့၍ and ဆဲရေးသံကို. X also uses short fragments like 'သော်', 'သည်' and 'ကို', and the candidate glosses those words in full. The grouping and explanations are also independent."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.0194954
+}

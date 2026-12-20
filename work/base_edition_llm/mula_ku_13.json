@@ -1,0 +1,22 @@
+{
+ "base": "mula_ku_13",
+ "cands": [
+  {
+   "label": "မိုးထိ",
+   "sheet": "mula_ku_13_sheet049",
+   "same": 0.4,
+   "anchors": 573
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "မိုးထိ",
+    "verdict": "same",
+    "reason": "The identical-gloss share of 0.40 is above the 0.00–0.25 range for different editions. Passages 2, 5 and 6 match closely, with only spelling or fuller-form changes (ပြည်သော/ပြည့်သော, ကုန်းကျည်း/ကုန်း, ဝိသုကြုံ/ဝိဿကြုံ). The larger differences in passages 1, 3 and 4 are mostly added explanations and synonym swaps, which fit editorial revision. They don't show independent glossing."
+   }
+  ],
+  "edition": "မိုးထိ"
+ },
+ "cost": 0.0265834
+}

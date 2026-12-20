@@ -1,0 +1,22 @@
+{
+ "base": "attha_vi_05",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "attha_vi_05_sheet090",
+   "same": 0.676,
+   "anchors": 3022
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "same",
+    "reason": "The 0.68 identical share is in the confirmed same-edition range. Passages 1, 2, 4 and 5 show identical or near-identical Burmese, such as ဒေသနာပြောပြီး၍လည်းကောင်း, ပေါ်လွင်ထင်ရှားသည်သာ and မကောင်းသဖြင့်ပြောဆိုအပ်သောစကားကို. The differences are scattered: X has fewer added explanations, some Pāli spellings differ, and the word grouping is slightly shifted."
+   }
+  ],
+  "edition": "ဘာသာဋီကာ"
+ },
+ "cost": 0.0293754
+}

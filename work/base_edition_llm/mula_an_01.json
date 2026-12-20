@@ -1,0 +1,33 @@
+{
+ "base": "mula_an_01",
+ "cands": [
+  {
+   "label": "ဦးပညိဿရ",
+   "sheet": "mula_an_01_sheet031",
+   "same": 0.086,
+   "anchors": 128
+  },
+  {
+   "label": "ဗားကရာ",
+   "sheet": "mula_an_01_sheet516",
+   "same": 0.353,
+   "anchors": 34
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဦးပညိဿရ",
+    "verdict": "different",
+    "reason": "Share is 0.09, and the passages show independent glossing: ဦးပညိဿရ has long commentarial explanations, for example on ဩဒါတနိဒဿနာနိ, where X has a short gloss, and its wording differs throughout."
+   },
+   {
+    "label": "ဗားကရာ",
+    "verdict": "same",
+    "reason": "Share is 0.35 and the glosses are nearly identical with scattered small variants, such as အာရာမေ ကျောင်းတော်၏ vs ၌, ဇေတဝနေ, ရဟန်းတို့သည် with a typo fixed, and တခု vs တစ်ခု. The same wording and the same shortened or dropped entries (ဣတ္ထိရူပံ, ပုရိသဿ) appear, so these look like scattered revisions of one edition."
+   }
+  ],
+  "edition": "ဗားကရာ"
+ },
+ "cost": 0.041177399999999996
+}

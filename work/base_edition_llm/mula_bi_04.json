@@ -1,0 +1,33 @@
+{
+ "base": "mula_bi_04",
+ "cands": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "sheet": "mula_bi_04_bhasatika",
+   "same": 0.152,
+   "anchors": 46
+  },
+  {
+   "label": "ဘုံကျော်",
+   "sheet": "mula_bi_04_sheet066",
+   "same": 0.37,
+   "anchors": 377
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "ဘာသာဋီကာ",
+    "verdict": "different",
+    "reason": "The candidate is a sub-commentary-style gloss with long run-on explanations and different wording and grouping (e.g. ကပ္ပေတိ= ပြုအံ့ vs X ပြု၏, ထနေ= နို့တံ၌ vs နို့တိုင်၌), and the share is only 0.15."
+   },
+   {
+    "label": "ဘုံကျော်",
+    "verdict": "same",
+    "reason": "The glosses match closely in wording and grouping (e.g. ဝုစ္စတိ= ဆိုအပ်၏, တီဏိ= သုံးထည်တို့တည်း, ပံသုကူလာနိ= ပံ့သကူပုဂ္ဂိုလ်... ပုဆိုးတို့ကိုလည်း, ရဇာပထော= ရာဂစသောမြူတို့၏လားရာဖြစ်၏). The differences are scattered revisions such as the ကျဉ်း/ကျည်း spelling, ၏ completed to ဆောင်၏, and သောအခါ၌ vs သော်. The share is 0.37 over 376 entries, near the same-edition range."
+   }
+  ],
+  "edition": "ဘုံကျော်"
+ },
+ "cost": 0.0434934
+}

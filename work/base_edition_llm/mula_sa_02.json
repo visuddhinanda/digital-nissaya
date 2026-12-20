@@ -1,0 +1,22 @@
+{
+ "base": "mula_sa_02",
+ "cands": [
+  {
+   "label": "သာသနာရေး",
+   "sheet": "mula_sa_02_sheet027",
+   "same": 0.206,
+   "anchors": 282
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "သာသနာရေး",
+    "verdict": "different",
+    "reason": "The share is 0.21, below the same-edition range, and the glossing is independent. For example, X has အာရဘထ= အားထုတ်ကုန်လော but the candidate has ပြုလုပ်အားထုတ်ကြကုန်လော့. X has သဥဒြယာ= ကြီးပွားခြင်းနှင့်တကွဖြစ်သည် but the candidate has တိုးပွားခြင်းရှိသည်. The candidate also glosses with bare particle endings (ပဋိစ္စ= ၍, ဘိက္ခဝေ= တို့) where X gives full wording, and it adds explanations that X lacks."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.0214794
+}

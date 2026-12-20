@@ -1,0 +1,22 @@
+{
+ "base": "mula_sa_05",
+ "cands": [
+  {
+   "label": "သာသနာရေး",
+   "sheet": "mula_sa_05_sheet030",
+   "same": 0.145,
+   "anchors": 451
+  }
+ ],
+ "answer": {
+  "candidates": [
+   {
+    "label": "သာသနာရေး",
+    "verdict": "different",
+    "reason": "The identical-gloss share is only 0.14, and the Burmese is worded independently throughout. Examples: X has 'ကောင်းကင်၌ရောက်သော' where the candidate has 'ကောင်းကင်၌ဖြစ်သော', and X has 'အမိုက်စုကို' where the candidate has 'အမိုက်မှောင်ကို'. X has 'ငါဘုရားကိုလျှင်' where the candidate has 'ငါဘုရားကိုသာလျှင်', and the candidate adds explanations that X lacks. The candidate's word grouping and added explanations also differ from X's."
+   }
+  ],
+  "edition": null
+ },
+ "cost": 0.0220954
+}
