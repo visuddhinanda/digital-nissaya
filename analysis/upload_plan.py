@@ -39,6 +39,9 @@ HALF = 0.5
 BHASA_MULA_FULL = 0.2   # Bhāsāṭīkā 根本只注约 20–30% 的巴利句子：完成度达到此值即视为全本
 NEAR_SAME = 0.90        # bio “几乎相同”的包含度
 SAME_TEXT = 0.75
+# 用户指定基础本优先的章节（2026-12-20）：章节 → 原因
+PREFER_BASE = {"78:3": "双论 sheet 本大量省略重复句式，难对齐", "79:3": "双论 sheet 本大量省略重复句式，难对齐",
+               "80:3": "双论 sheet 本大量省略重复句式，难对齐"}
 DUP = 0.35              # 同章节同版本：两文件包含度（任一方向）达到此值算重复录入
 DUP_SHEETS = 0.8        # 两个都是带版本后缀的本子（多为分册，共用套语）时的重复门槛
 TIERS = {1: "WikiPali 没有这本书", 2: "WikiPali 有这本书，但没有这个版本", 3: "WikiPali 有这个版本，但完成度低（< 50%）",
@@ -198,7 +201,11 @@ def main():
     # palimyanmarpitaka 基础本另外排（用户定，2026-12-20）：同一章节有带版本的本子（sheet）要上传时，sheet 优先，
     # 基础本移到最后一批；只有基础本的章节，基础本按原批次。
     last = max(TIERS)
-    has_sheet = {r["ent"] for r in rows if r["src"] == "palimyanmarpitaka" and not r["base"]}
+    has_sheet = {r["ent"] for r in rows if r["src"] == "palimyanmarpitaka" and not r["base"]} - set(PREFER_BASE)
+    for r in rows:                                    # 用户指定基础本优先的章节：sheet 本移到最后一批
+        if r["src"] == "palimyanmarpitaka" and not r["base"] and r["ent"] in PREFER_BASE and r["tier"] < last:
+            r["note"] = "；".join(x for x in [f"原属第 {r['tier']} 批；此章用户指定基础本优先（{PREFER_BASE[r['ent']]}），sheet 本移到最后一批", r["note"]] if x)
+            r["moved"], r["tier"] = r["tier"], last
     for r in rows:
         if r["src"] == "palimyanmarpitaka" and r["base"] and r["ent"] in has_sheet and r["tier"] < last:
             r["note"] = "；".join(x for x in [f"原属第 {r['tier']} 批；同章节有带版本的本子，基础本移到最后一批", r["note"]] if x)

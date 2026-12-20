@@ -11,9 +11,9 @@ palimyanmarpitaka	1	9	mula_bi_07_02_sheet074	69:3	Paṭṭhānapāḷi(Dutiyo bh
 palimyanmarpitaka	1	10	mula_bi_07_03_sheet075	70:3	Paṭṭhānapāḷi(Tatiyo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ပဋ္ဌာနပါဠိ (တ)	0.00	0.00	无	
 palimyanmarpitaka	1	11	mula_bi_07_04_sheet075	71:3	Paṭṭhānapāḷi(Catuttho bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ပဋ္ဌာနပါဠိ (စ)	0.00	0.00	无	
 palimyanmarpitaka	1	12	mula_bi_07_05_sheet075	72:3	Paṭṭhānapāḷi(Pañcamo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ပဋ္ဌာနပါဠိ (ပဉ္စ)	0.00	0.00	无	
-palimyanmarpitaka	1	13	mula_bi_06_01_sheet070	78:3	Yamakapāḷi (paṭhamo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ယမကပါဠိ (ပ)	0.00	0.00	无	
-palimyanmarpitaka	1	14	mula_bi_06_02_sheet071	79:3	Yamakapāḷi (dutiyo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ယမကပါဠိ (ဒု)	0.00	0.00	无	
-palimyanmarpitaka	1	15	mula_bi_06_03_sheet071	80:3	Yamakapāḷi (tatiyo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ယမကပါဠိ (တ)	0.00	0.00	无	
+palimyanmarpitaka-base	1	13	mula_bi_06_01	78:3	Yamakapāḷi (paṭhamo bhāgo)	未知	未知	释文对照 0.392（不同）	ယမကပါဠိ (ပ)	0.00	0.00	无	
+palimyanmarpitaka-base	1	14	mula_bi_06_02	79:3	Yamakapāḷi (dutiyo bhāgo)	未知	未知	释文对照 0.413（不同）	ယမကပါဠိ (ဒု)	0.00	0.00	无	
+palimyanmarpitaka-base	1	15	mula_bi_06_03	80:3	Yamakapāḷi (tatiyo bhāgo)	miuthimū	မိုးထိမူ	全文比对	ယမကပါဠိ (တ)	0.00	0.00	无	报告 5.6：bio 141 质量优于 mula_bi_06_03；mula_bi_06_03 / bio 141 大段漏文：bio 缺约 21934 字；pmp 缺约 670 字
 palimyanmarpitaka	1	16	mula_bi_07_01_sheet072	81:3	Paṭṭhānapāḷi(Paṭhamo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ပဋ္ဌာနပါဠိ (ပ)	0.00	0.00	无	
 palimyanmarpitaka	1	17	mula_bi_07_01_sheet073	81:3	Paṭṭhānapāḷi(Paṭhamo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ပဋ္ဌာနပါဠိ (ပ)	0.00	0.00	无	
 palimyanmarpitaka	1	18	mula_bi_07_01_sheet074	81:3	Paṭṭhānapāḷi(Paṭhamo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ပဋ္ဌာနပါဠိ (ပ)	0.00	0.00	无	
@@ -147,9 +147,9 @@ palimyanmarpitaka-base	4	145	mula_bi_04	76:3	Puggalapaññattipāḷi	bhuṃkyom
 palimyanmarpitaka	4	146	mula_bi_04_bhasatika	76:3	Puggalapaññattipāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ပုဂ္ဂလပညတ္တိပါဠိ	0.38	1.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.38（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.38
 palimyanmarpitaka-base	4	147	mula_bi_05	77:3	Kathāvatthupāḷi	rājagurumū	ရာဇဂုရုမူ	截图确认	ကထာဝတ္ထုပါဠိ	0.32	0.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.32（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	原属第 2 批；同章节有带版本的本子，基础本移到最后一批；报告 5.6：bio 138 质量优于 mula_bi_05；mula_bi_05 / bio 138 大段漏文：bio 缺 1 段；pmp 缺 1 段
 palimyanmarpitaka	4	148	mula_bi_05_bhasatika	77:3	Kathāvatthupāḷi	bhāsāṭīkā	ဘာသာဋီကာ	palimyanmarpitaka 标签	ကထာဝတ္ထုပါဠိ	0.32	1.00	Bhāsāṭīkā-ဘာသာဋီကာ 0.32（Bhāsāṭīkā 根本，视为全本）→ဘာသာဋီကာ	WikiPali 同版本 channel：Bhāsāṭīkā-ဘာသာဋီကာ 0.32
-palimyanmarpitaka-base	4	149	mula_bi_06_01	78:3	Yamakapāḷi (paṭhamo bhāgo)	未知	未知	释文对照 0.392（不同）	ယမကပါဠိ (ပ)	0.00	0.00	无	原属第 1 批；同章节有带版本的本子，基础本移到最后一批
-palimyanmarpitaka-base	4	150	mula_bi_06_02	79:3	Yamakapāḷi (dutiyo bhāgo)	未知	未知	释文对照 0.413（不同）	ယမကပါဠိ (ဒု)	0.00	0.00	无	原属第 1 批；同章节有带版本的本子，基础本移到最后一批
-palimyanmarpitaka-base	4	151	mula_bi_06_03	80:3	Yamakapāḷi (tatiyo bhāgo)	miuthimū	မိုးထိမူ	全文比对	ယမကပါဠိ (တ)	0.00	0.00	无	原属第 1 批；同章节有带版本的本子，基础本移到最后一批；报告 5.6：bio 141 质量优于 mula_bi_06_03；mula_bi_06_03 / bio 141 大段漏文：bio 缺约 21934 字；pmp 缺约 670 字
+palimyanmarpitaka	4	149	mula_bi_06_01_sheet070	78:3	Yamakapāḷi (paṭhamo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ယမကပါဠိ (ပ)	0.00	0.00	无	原属第 1 批；此章用户指定基础本优先（双论 sheet 本大量省略重复句式，难对齐），sheet 本移到最后一批
+palimyanmarpitaka	4	150	mula_bi_06_02_sheet071	79:3	Yamakapāḷi (dutiyo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ယမကပါဠိ (ဒု)	0.00	0.00	无	原属第 1 批；此章用户指定基础本优先（双论 sheet 本大量省略重复句式，难对齐），sheet 本移到最后一批
+palimyanmarpitaka	4	151	mula_bi_06_03_sheet071	80:3	Yamakapāḷi (tatiyo bhāgo)	arhaṅnandamedhāmū	အရှင်နန္ဒမေဓာမူ	palimyanmarpitaka 标签	ယမကပါဠိ (တ)	0.00	0.00	无	原属第 1 批；此章用户指定基础本优先（双论 sheet 本大量省略重复句式，难对齐），sheet 本移到最后一批
 palimyanmarpitaka-base	4	152	mula_an_10	82:3	Dasakanipātapāḷi	bākarāmū	ဗားကရာမူ	全文比对	ဒသကနိပါတပါဠိ	0.57	0.00	sāsanāre-သာသနာရေး 0.57→ဦးပညိဿရမူ (ပဉ္စ)	原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_an_10 / bio 073 大段漏文：bio 缺 1 段
 palimyanmarpitaka	4	153	mula_an_10_sheet035	82:3	Dasakanipātapāḷi	ūpaññissaramū	ဦးပညိဿရမူ	palimyanmarpitaka 标签	ဒသကနိပါတပါဠိ	0.57	0.57	sāsanāre-သာသနာရေး 0.57→ဦးပညိဿရမူ (ပဉ္စ)	WikiPali 同版本 channel：sāsanāre-သာသနာရေး 0.57
 palimyanmarpitaka-base	4	154	mula_an_11	83:3	Ekādasakanipātapāḷi	bākarāmū	ဗားကရာမူ	全文比对	ဧကာဒသကနိပါတပါဠိ	0.49	0.00	sāsanāre-သာသနာရေး 0.49→ဦးပညိဿရမူ (ပဉ္စ)	原属第 2 批；同章节有带版本的本子，基础本移到最后一批；mula_an_11 / bio 074 大段漏文：bio 缺 1 段
