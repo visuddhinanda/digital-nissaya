@@ -52,7 +52,7 @@ def norm_label(v):
 
 
 def show(es, i0, i1):
-    return "\n".join(f"{p}= {g}" for p, g in es[max(0, i0):i1])
+    return "\n".join(f"{p}= {g}" for p, g, *_ in es[max(0, i0):i1])
 
 
 def ask(prompt):
