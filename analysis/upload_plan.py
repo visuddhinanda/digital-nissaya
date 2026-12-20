@@ -42,6 +42,10 @@ SAME_TEXT = 0.75
 # 用户指定基础本优先的章节（2026-12-20）：章节 → 原因
 PREFER_BASE = {"78:3": "双论 sheet 本大量省略重复句式，难对齐", "79:3": "双论 sheet 本大量省略重复句式，难对齐",
                "80:3": "双论 sheet 本大量省略重复句式，难对齐"}
+# 用户直接指定批次的文件（2026-12-20，优先于上面的自动规则）：文件 → 批次
+FORCE_TIER = {f: 1 for f in ["mula_vi_01_pakhokku", "mula_vi_01_bhurakyi", "mula_vi_02_bhurakyi", "mula_vi_03_sheet006",
+                             "mula_vi_03_sheet007", "mula_vi_04_sheet009", "mula_vi_04_sheet010", "mula_vi_05_sheet012"]}
+FORCE_TIER.update({f"mula_vi_0{k}_bhasatika": 4 for k in range(1, 6)})   # 律藏根本：bhāsāṭīkā 第 4 批，其他 sheet 本第 1 批
 DUP = 0.35              # 同章节同版本：两文件包含度（任一方向）达到此值算重复录入
 DUP_SHEETS = 0.8        # 两个都是带版本后缀的本子（多为分册，共用套语）时的重复门槛
 TIERS = {1: "WikiPali 没有这本书", 2: "WikiPali 有这本书，但没有这个版本", 3: "WikiPali 有这个版本，但完成度低（< 50%）",
@@ -229,6 +233,12 @@ def main():
                 r["moved"] = t
                 r["note"] = "；".join(x for x in [f"原属第 {t} 批；同章节第 {t} 批已有较大的另一版本 {keep}（{tot[top] / 2 ** 20:.1f} MB，"
                                                   f"本版本 {tot[g] / 2 ** 20:.1f} MB），移到最后一批", r["note"]] if x)
+    for r in rows:                                    # 用户直接指定的批次，最后施加
+        t = FORCE_TIER.get(r["fid"])
+        if t and r["tier"] != t:
+            r["note"] = "；".join(x for x in [f"用户指定第 {t} 批（自动规则为第 {r['tier']} 批）",
+                                              re.sub(r"原属第 \d 批；[^；]*；?", "", r["note"])] if x)
+            r["tier"] = t
     pskip.sort(key=lambda r: (r["tier"], tuple(map(int, r["ent"].split(":"))), r["fid"]))
     rows.sort(key=lambda r: (r["src"] != "palimyanmarpitaka", r["tier"], tuple(map(int, r["ent"].split(":"))), r["fid"]))
     with open(ROOT / "reports/upload_plan.tsv", "w", encoding="utf-8") as f:
