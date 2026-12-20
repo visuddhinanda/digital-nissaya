@@ -141,6 +141,7 @@ def main():
                     note.insert(0, f"WikiPali 同版本 channel：{n or '（无名）'} {raw[c]:.2f}")
                 r = dict(ent=ent, g=g, pl=pl, my=my, fid=fid, ver=ver, why=why.split("：")[-1], tier=tier, same_p=same_p,
                          cov=max(raw.values(), default=0.0), chs=chs_show, src="bio" if f.startswith("bio/") else "palimyanmarpitaka")
+                r["base"] = r["src"] == "palimyanmarpitaka" and "edition_of" not in pmp.get(fid, {})   # 基础本：另传 pmp-base-* channel
                 wp = [(chscore[(c, ent)].get(f, 0), n, raw[c]) for c, n, p in chs]
                 r["wp"] = max(wp) if wp else None
                 if r["src"] == "bio":
@@ -177,7 +178,7 @@ def main():
     grp = collections.defaultdict(list)
     for r in rows:
         if r["src"] == "palimyanmarpitaka" and not r["g"].startswith("版本未知") and not r["g"].endswith("?"):
-            grp[(r["ent"], r["g"])].append(r)
+            grp[(r["ent"], r["g"], r["base"])].append(r)          # 基础本与带版本本子分别上传到不同 channel，互不算重复
     for rs in grp.values():
         kept = []
         for r in sorted(rs, key=lambda r: -size(r["fid"])):
@@ -199,7 +200,7 @@ def main():
     byb = collections.defaultdict(lambda: collections.defaultdict(list))
     for r in rows:
         if r["src"] == "palimyanmarpitaka" and r["tier"] < last:
-            byb[(r["ent"], r["tier"])][r["g"]].append(r)
+            byb[(r["ent"], r["tier"])][(r["g"], r["base"])].append(r)   # 基础本单独算一个“版本”
     for (ent, t), eds in byb.items():
         if len(eds) < 2:
             continue
@@ -220,11 +221,11 @@ def main():
         f.write("来源\t顺序\t序号\t文件\tbook:para\t书名\t版本罗马化\t版本\t版本依据\t缅文名\tWikiPali最高完成度\t同版本完成度\tWikiPali现有channel→版本\t备注\n")
         for src in ("palimyanmarpitaka", "bio"):
             for i, r in enumerate((r for r in rows if r["src"] == src), 1):
-                f.write("\t".join(map(str, [src, r["tier"], i, r["fid"], r["ent"], r["pl"], roman(r["ver"]), r["ver"], r["why"], r["my"],
+                f.write("\t".join(map(str, [src + ("-base" if r.get("base") else ""), r["tier"], i, r["fid"], r["ent"], r["pl"], roman(r["ver"]), r["ver"], r["why"], r["my"],
                                             f"{r['cov']:.2f}", f"{r['same_p']:.2f}", r["chs"], r["note"]])) + "\n")
             if src == "palimyanmarpitaka":
                 for r in pskip:
-                    f.write("\t".join(map(str, ["palimyanmarpitaka（暂不上传）", r["tier"], "", r["fid"], r["ent"], r["pl"], roman(r["ver"]), r["ver"],
+                    f.write("\t".join(map(str, ["palimyanmarpitaka" + ("-base" if r.get("base") else "") + "（暂不上传）", r["tier"], "", r["fid"], r["ent"], r["pl"], roman(r["ver"]), r["ver"],
                                                 r["why"], r["my"], f"{r['cov']:.2f}", f"{r['same_p']:.2f}", r["chs"], r["skip"]])) + "\n")
         for r in skipped:
             f.write("\t".join(map(str, ["bio（不上传）", r["tier"], "", r["fid"], r["ent"], r["pl"], roman(r["ver"]), r["ver"], r["why"], r["my"],
@@ -235,7 +236,7 @@ def main():
                (["WikiPali 现有 channel → 版本"] if extra else []) + ["版本", "备注"]
         out = ["| " + " | ".join(head) + " |", "|" + "|".join("-" for _ in head) + "|"]
         for i, r in enumerate(rs, 1):
-            cells = [i, r["fid"], r["ent"], r["pl"], roman(r["ver"]), r["my"], "无" if r["cov"] < MIN_PROGRESS else f"{r['cov']:.2f}"] + \
+            cells = [i, r["fid"] + ("（base）" if r.get("base") else ""), r["ent"], r["pl"], roman(r["ver"]), r["my"], "无" if r["cov"] < MIN_PROGRESS else f"{r['cov']:.2f}"] + \
                     (["<br>".join(r["chs"].split("; "))] if extra else []) + [f"**{r['ver']}**" if r["ver"] == "未知" else r["ver"], r.get("skip") or r["note"]]
             out.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
         return "\n".join(out)
@@ -255,6 +256,9 @@ def main():
           f"（8 字片段包含度任一方向 ≥ {DUP}；两个都是带版本后缀的本子时 ≥ {DUP_SHEETS}，`reports/pmp_pair_overlap.tsv`），"
           "分册之间不重复，都上传。版本未知或未确认的不合并。",
           f"- **palimyanmarpitaka 同一章节在同一批里有几个版本时**，只留文件较大的版本（同版本分册大小合计）在本批，其余移到最后一批（第 {max(TIERS)} 批），备注注明原属第几批。",
+          "- **palimyanmarpitaka 基础本（无版本后缀，网站标签 မူလနိဿယ）与带版本的本子分开上传**：来源记为 `palimyanmarpitaka-base`，"
+          "上传到 `pmp-base-` 前缀的 channel（2026-12-20 用户定）。基础本是改编过的通俗本，带版本的本子逐页照印本录入；两者不算同版本重复，"
+          "同一批里基础本单独算一个版本。",
           "- 单位：文件 × WikiPali 一级章节；一个文件对应几个章节就有几行。同一顺序内按 book:para 排。",
           f"- “WikiPali 没有这本书”：该章节没有完成度 ≥ {MIN_PROGRESS} 的缅文 nissaya channel。"
           f"“同版本”：channel 的推断版本与该文件同名（不含“X?”），或 channel 样本与同版本某文件 8 字片段包含度 ≥ {COVER}。",

@@ -37,6 +37,7 @@ import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 WORK = ROOT / "work/align"
+PMP_SRC = ["palimyanmarpitaka", "palimyanmarpitaka-base"]   # 上传计划的“来源”：带版本的本子 / 基础本（另传 pmp-base-* channel）
 CHUNKS = ROOT / "work/chunks"          # 切块结果（提交 git）：<来源>/<文件>.tsv
 PALI_CHANNEL = "00b577c0-13b9-11ee-a05a-b7307efd9ee6"
 CHUNK_CHARS = 5000
@@ -302,7 +303,7 @@ def plan_rows():
 def chapters_of(src, fid):
     want = "palimyanmarpitaka" if src == "pmp" else "bio"
     name = fid if src == "pmp" else f"bio {fid}"
-    ents = sorted({r["book:para"] for r in plan_rows() if r["来源"] == want and r["文件"] == name},
+    ents = sorted({r["book:para"] for r in plan_rows() if r["来源"] in (want, want + "-base") and r["文件"] == name},
                   key=lambda e: tuple(map(int, e.split(":"))))
     if not ents:
         raise SystemExit(f"上传计划里没有 {src}:{fid}")
@@ -622,13 +623,13 @@ def show(src, fid, chunk, try_, out):
 
 
 def queue_files(source):
-    rows = [r for r in plan_rows() if r["来源"] in ({"pmp": ["palimyanmarpitaka"], "bio": ["bio"]}[source] if source else
-                                                      ["palimyanmarpitaka", "bio"])]
-    rows.sort(key=lambda r: (r["来源"] != "palimyanmarpitaka", int(r["顺序"]), -int(r["book:para"].split(":")[0]),
+    rows = [r for r in plan_rows() if r["来源"] in ({"pmp": PMP_SRC, "bio": ["bio"]}[source] if source else
+                                                      PMP_SRC + ["bio"])]
+    rows.sort(key=lambda r: (r["来源"] not in PMP_SRC, int(r["顺序"]), -int(r["book:para"].split(":")[0]),
                              int(r["book:para"].split(":")[1])))
     out = []
     for r in rows:
-        key = ("pmp:" if r["来源"] == "palimyanmarpitaka" else "bio:") + r["文件"].replace("bio ", "")
+        key = ("pmp:" if r["来源"] in PMP_SRC else "bio:") + r["文件"].replace("bio ", "")
         if key not in [k for k, _ in out]:
             out.append((key, r))
     return out
@@ -654,13 +655,13 @@ def run(source, jobs, limit, model):
 
 
 def queue(source):
-    rows = [r for r in plan_rows() if r["来源"] in ({"pmp": ["palimyanmarpitaka"], "bio": ["bio"]}[source] if source else
-                                                      ["palimyanmarpitaka", "bio"])]
-    rows.sort(key=lambda r: (r["来源"] != "palimyanmarpitaka", int(r["顺序"]), -int(r["book:para"].split(":")[0]),
+    rows = [r for r in plan_rows() if r["来源"] in ({"pmp": PMP_SRC, "bio": ["bio"]}[source] if source else
+                                                      PMP_SRC + ["bio"])]
+    rows.sort(key=lambda r: (r["来源"] not in PMP_SRC, int(r["顺序"]), -int(r["book:para"].split(":")[0]),
                              int(r["book:para"].split(":")[1])))
     seen = set()
     for r in rows:
-        key = ("pmp:" if r["来源"] == "palimyanmarpitaka" else "bio:") + r["文件"].replace("bio ", "")
+        key = ("pmp:" if r["来源"] in PMP_SRC else "bio:") + r["文件"].replace("bio ", "")
         if key in seen:
             continue
         seen.add(key)
@@ -672,15 +673,42 @@ def queue(source):
         print(f"{r['顺序']}\t{key}\t{r['book:para']}\t{r['书名']}\t{state}")
 
 
-def upload(src, fid, channel, yes):
+def upload(src, fid, channel, yes, merge=False):
     d = fdir(src, fid)
     if not check(src, fid):
         raise SystemExit("核对未通过，不上传")
     res = json.loads((d / "result.json").read_text(encoding="utf-8"))
     if not res["done"]:
         raise SystemExit("对齐未完成，不上传")
-    cmd = ["wikipali", "write", str(d / "upload.json"), "--channel", channel] + ([] if yes else ["--dry-run"])
+    # 同一 channel 里别的文件已写过的句子：后写会覆盖先写。纸本分册按段落切开，不会两册注同一句，
+    # 出现同句多半是对齐错误，默认拒绝并列出；人工确认后用 --merge 合并两边内容再写
+    reg_f = WORK / "uploaded" / f"{re.sub(r'[^0-9A-Za-z_-]', '_', channel)}.json"
+    reg = json.loads(reg_f.read_text(encoding="utf-8")) if reg_f.exists() else {}
+    me = f"{src}:{fid}"
+    rows = json.loads((d / "upload.json").read_text(encoding="utf-8"))
+    out, merged = [], []
+    for r in rows:
+        k = f"{r['book_id']}-{r['paragraph']}-{r['word_start']}-{r['word_end']}"
+        parts = [x for x in reg.get(k, []) if x[0] != me] + [[me, r["content"]]]
+        if len(parts) > 1:
+            merged.append((k, [x[0] for x in parts]))
+        out.append(dict(r, content="\n\n".join(x[1] for x in parts)))
+    if merged:
+        print(f"⚠ 与本 channel 已上传的其他文件同句 {len(merged)} 处（多半是对齐错误），如：", file=sys.stderr)
+        for k, fs in merged[:10]:
+            print(f"   {k}：{' + '.join(fs)}", file=sys.stderr)
+        if not merge:
+            raise SystemExit("未上传：请检查这些句子的对齐；确认无误后加 --merge 合并两边内容再写")
+    tmp = d / "upload_merged.json"
+    tmp.write_text(json.dumps(out, ensure_ascii=False, indent=0), encoding="utf-8")
+    cmd = ["wikipali", "write", str(tmp), "--channel", channel] + (["-y"] if yes else ["--dry-run"])
     subprocess.run(cmd, check=True)
+    if yes:                                           # 真写成功后登记
+        for r in rows:
+            k = f"{r['book_id']}-{r['paragraph']}-{r['word_start']}-{r['word_end']}"
+            reg[k] = [x for x in reg.get(k, []) if x[0] != me] + [[me, r["content"]]]
+        reg_f.parent.mkdir(parents=True, exist_ok=True)
+        reg_f.write_text(json.dumps(reg, ensure_ascii=False), encoding="utf-8")
 
 
 def main():
@@ -698,6 +726,7 @@ def main():
     ap.add_argument("--model", default="sonnet")
     ap.add_argument("--channel")
     ap.add_argument("--yes", action="store_true", help="真写（默认只 --dry-run）")
+    ap.add_argument("--merge", action="store_true", help="upload：与本 channel 已上传文件同句时合并内容再写（默认拒绝）")
     a = ap.parse_args()
     if a.cmd == "queue":
         return queue(a.source)
@@ -721,7 +750,7 @@ def main():
     elif a.cmd == "upload":
         if not a.channel:
             raise SystemExit("要指定 --channel")
-        upload(src, fid, a.channel, a.yes)
+        upload(src, fid, a.channel, a.yes, a.merge)
 
 
 if __name__ == "__main__":
