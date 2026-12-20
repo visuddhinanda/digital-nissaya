@@ -26,6 +26,7 @@
 """
 import argparse
 import bisect
+import collections
 import csv
 import html
 import json
@@ -200,13 +201,18 @@ def anchors(lines, sents):
             if len(t) >= MIN_TOK:
                 count[t] = count.get(t, 0) + 1
                 where.setdefault(t, []).append(j)
-    pairs = []
+    pairs, mdtok = [], []
+    mdcount = collections.Counter()
     for i, ln in enumerate(lines):
         hw = headword(ln.strip())
         if not hw:
             continue
-        for t in set(toks(my2roman(hw))):
-            if len(t) >= MIN_TOK and count.get(t, 0) and count[t] <= RARE:
+        ts = set(toks(my2roman(hw)))
+        mdtok.append((i, ts))
+        mdcount.update(ts)
+    for i, ts in mdtok:                               # 两边都罕见：巴利原文 ≤ RARE 句、md ≤ RARE 行（重复套语里的词不作锚点）
+        for t in ts:
+            if len(t) >= MIN_TOK and count.get(t, 0) and count[t] <= RARE and mdcount[t] <= RARE:
                 pairs += [(i, j) for j in where[t]]
     pairs.sort(key=lambda p: (p[0], -p[1]))
     # 最长非降子序列（j），同一行的多个候选按 j 降序排，最多取一个
@@ -262,10 +268,11 @@ Hints — automatic exact matches of rare Pāli words (usually right, occasional
 
 Task: for each sentence S1..S{n} give the line number where its nissaya begins, as {{"s": k, "line": L}} for Sk (all n sentences, in order).
 Rules:
-- A sentence owns the lines from its start up to the line before the next non-null start. Every line must belong to some sentence, so choose starts at the real boundaries: the first line that glosses a word of that sentence (after any heading / paragraph number / page marker introducing it).
+- A sentence owns the lines from its start up to the line before the next non-null start. Every line must belong to some sentence, so choose starts at the real boundaries.
+- A sentence starts at the heading or paragraph number `[...]` that introduces it, if there is one (e.g. `[၄။]` before "4. Yaṃ tena ..."); otherwise at the first line that glosses a word of it. Page markers `[page]` do not start a sentence.
 - Starts must strictly increase.{first_rule}
 - Use null for a sentence the nissaya does not gloss at all, or whose words are glossed inside a neighbouring sentence's lines so that no separate block exists.
-- "next": the line where the lookahead sentence's nissaya begins (the end of S{n}).{next_rule}
+- "next": the first line after the end of S{n}'s gloss, i.e. where the gloss of any later sentence begins (the lookahead sentences may themselves be skipped by the nissaya, e.g. abbreviated with `ပ`).{next_rule}
 Return only the JSON; do not copy any text."""
 
 SCHEMA = {"type": "object", "properties": {
@@ -282,6 +289,7 @@ def ask(prompt, model):
     if r.returncode:
         raise RuntimeError(f"claude 失败：{r.stderr.strip()[-400:]}")
     env = json.loads(r.stdout)
+    env["models"] = sorted((env.get("modelUsage") or {}).keys())    # 实际使用的模型 ID（上传署名要与之一致）
     ans = env.get("structured_output")
     if ans is None:
         txt = env.get("result") or ""
@@ -362,11 +370,20 @@ def init_state(src, fid, ents, sents, lines):
     anc = anchors(lines, sents)
     if len(anc) < 3:
         raise SystemExit(f"{src}:{fid} 与 {ents} 的原文找不到足够锚点（{len(anc)}），对应关系可能不对")
-    first_j = max(0, anc[0][1] - 10)
     chars = sum(len(s["text"]) for s in sents[anc[0][1]:anc[-1][1] + 1])
+    ratio = (anc[-1][0] - anc[0][0]) / max(chars, 1)             # md 行 / 巴利字符
+    # 第一个锚点之前、最后一个锚点之后还有多少 md 行，就往前、往后包含相应的巴利句（按比例估，放宽一倍，至少 10 / 30 句）
+    def extend(j, step, nlines, floor):
+        need, acc, k = 2 * nlines / max(ratio, 1e-6) + 300, 0, 0
+        while 0 <= j + step < len(sents) and (acc < need or k < floor):
+            j += step
+            acc += len(sents[j]["text"])
+            k += 1
+        return j
+    first_j = extend(anc[0][1], -1, anc[0][0] - nonblank[0], 10)
+    last_j = extend(anc[-1][1], 1, nonblank[-1] - anc[-1][0], 30)
     return dict(ents=ents, anchors=anc, cur_sent=first_j, cur_line=nonblank[0], first_line=nonblank[0], first_sent=first_j,
-                ratio=(anc[-1][0] - anc[0][0]) / max(chars, 1), chars_done=0,
-                stop_sent=min(len(sents), anc[-1][1] + 30), starts={}, chunk=0, done=False)
+                ratio=ratio, chars_done=0, stop_sent=last_j + 1, starts={}, chunk=0, done=False)
 
 
 def cut(sents, j0, stop):
@@ -480,7 +497,7 @@ def align(src, fid, max_chunks, model):
                            + ". Lines that gloss later sentences must be left for later (end this block before them).")
                     best = max(best, (agree, tries, ans1), key=lambda b: b[0]) if best else (agree, tries, ans1)
             rec = dict(chunk=st["chunk"], sents=[j0, j1], lines=[a, hi], final=final, try_=tries, model=use, answer=ans, error=err, agree=agree,
-                       cost=env.get("total_cost_usd"), prompt=prompt)
+                       cost=env.get("total_cost_usd"), models=env.get("models"), prompt=prompt)
             (d / "chunks" / f"{st['chunk']:03d}-{tries}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
             if err.startswith("next is null") and hi < len(lines) - 1:
                 hi = min(len(lines) - 1, hi + max(80, span))       # 窗口不够：放宽再问
@@ -622,6 +639,102 @@ def show(src, fid, chunk, try_, out):
     print("→", out)
 
 
+REVIEW_PROMPT = """You check an automatic alignment between Pāli sentences and a Burmese nissaya (word-by-word gloss, lines `Pāli= Burmese`).
+Each item shows one Pāli sentence (with its neighbours) and the nissaya lines assigned to it, with a few lines of context before and after,
+marked `>` for assigned lines and ` ` for context (context lines belong to the neighbouring sentences).
+A heading or paragraph number belongs to the sentence it introduces; explanatory notes belong to the sentence they comment on.
+For items marked "NO NISSAYA", nothing was assigned: say whether that is right (the nissaya really skips this sentence or glosses it inside a neighbour's lines).
+
+{items}
+
+For each item give a verdict:
+ok — the assigned lines are exactly this sentence's gloss (small doubtful cases at the edges are still ok);
+start_early / start_late — the first assigned line belongs to the previous sentence / some of this sentence's gloss is in the context before;
+end_early / end_late — some of this sentence's gloss is in the context after / the last assigned lines belong to the next sentence;
+wrong — the lines gloss a different sentence;
+null_ok / null_wrong — for NO NISSAYA items.
+Add a short note for anything other than ok / null_ok."""
+
+REVIEW_SCHEMA = {"type": "object", "properties": {"items": {"type": "array", "items": {"type": "object", "properties": {
+    "id": {"type": "string"}, "verdict": {"type": "string", "enum": ["ok", "start_early", "start_late", "end_early", "end_late", "wrong",
+                                                                    "null_ok", "null_wrong"]},
+    "note": {"type": "string"}}, "required": ["id", "verdict", "note"], "additionalProperties": False}}},
+    "required": ["items"], "additionalProperties": False}
+
+
+def review(src, fid, n, model, seed=1):
+    """第 4 步前的质检：覆盖度统计 + 抽样请 LLM 复核切分 → review.json、review.md"""
+    import random
+    ents, sents, lines = load_all(src, fid)
+    d = fdir(src, fid)
+    res = json.loads((d / "result.json").read_text(encoding="utf-8"))
+    st = json.loads((d / "state.json").read_text(encoding="utf-8"))
+    order = {x["id"]: k for k, x in enumerate(sents)}
+    have = {order[r["id"]]: r for r in res["sentences"]}
+    lo, hi = st["first_sent"], st["stop_sent"] - 1
+    span = range(lo, hi + 1)
+    nulls = [j for j in span if j not in have]
+    runs, cur = [], []
+    for j in span:
+        if j in have:
+            if len(cur) >= 15:
+                runs.append((cur[0], cur[-1]))
+            cur = []
+        else:
+            cur.append(j)
+    if len(cur) >= 15:
+        runs.append((cur[0], cur[-1]))
+    covs = [r["cover"] for r in res["sentences"] if r.get("cover") is not None]
+    stat = dict(句子=len(span), 有释义=len(have), 无释义=len(nulls), 连续15句以上无释义=[(sents[a]["id"], sents[b]["id"], b - a + 1) for a, b in runs],
+                md非空行=sum(len([1 for x in r["content"].split("\n") if x.strip()]) for r in res["sentences"]),
+                巴利词覆盖率均值=round(sum(covs) / max(len(covs), 1), 3), 覆盖率低于03=sum(1 for c in covs if c < 0.3), 核对错误=res["errors"])
+    rnd = random.Random(seed)
+    withn = sorted(have)
+    low = sorted(withn, key=lambda j: have[j].get("cover") or 0)[:max(2, n // 5)]
+    pick = set(low) | set(rnd.sample(withn, min(len(withn), n - len(low) - n // 5))) | set(rnd.sample(nulls, min(len(nulls), n // 5)))
+    items = []
+    for j in sorted(pick):
+        r = have.get(j)
+        head = (f"[{sents[j]['id']}] PREV: {sents[j - 1]['text'][:150] if j else '-'}\nTHIS: {sents[j]['text']}\n"
+                f"NEXT: {sents[j + 1]['text'][:150] if j + 1 < len(sents) else '-'}")
+        if r:
+            a, b = r["lines"][0] - 1, r["lines"][1]
+            ctx = [("  " if i < a or i >= b else "> ") + f"{i + 1}: " + lines[i].strip()[:160]
+                   for i in range(max(0, a - 4), min(len(lines), b + 4)) if lines[i].strip()]
+        else:
+            prev = max((k for k in have if k < j), default=None)
+            nxt = min((k for k in have if k > j), default=None)
+            a = have[prev]["lines"][1] - 4 if prev is not None else 0
+            b = have[nxt]["lines"][0] + 3 if nxt is not None else len(lines)
+            ctx = ["NO NISSAYA assigned. Lines around (previous sentence's end / next sentence's start):"] + \
+                  [f"  {i + 1}: " + lines[i].strip()[:160] for i in range(max(0, a), min(len(lines), b)) if lines[i].strip()][:20]
+        items.append((sents[j]["id"], head + "\n" + "\n".join(ctx)))
+    verdicts, cost = [], 0.0
+    for k in range(0, len(items), 10):
+        batch = items[k:k + 10]
+        prompt = REVIEW_PROMPT.format(items="\n\n".join(f"=== item {i}\n{t}" for i, t in batch))
+        cmd = ["claude", "-p", "--model", model, "--tools", "", "--output-format", "json", "--no-session-persistence",
+               "--setting-sources", "", "--strict-mcp-config", "--json-schema", json.dumps(REVIEW_SCHEMA),
+               "--system-prompt", "You are a careful reviewer of Pāli–nissaya alignments. Answer with JSON only."]
+        r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=900)
+        env = json.loads(r.stdout)
+        cost += env.get("total_cost_usd") or 0
+        verdicts += (env.get("structured_output") or {}).get("items", [])
+    vmap = {v["id"]: v for v in verdicts}
+    out = dict(stat=stat, cost=round(cost, 3), items=[dict(id=i, verdict=vmap.get(i, {}).get("verdict"), note=vmap.get(i, {}).get("note"), text=t)
+                                                      for i, t in items])
+    (d / "review.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    cnt = collections.Counter(x["verdict"] for x in out["items"])
+    md = [f"# {src}:{fid} 对齐复核", "", "## 覆盖度", ""] + [f"- {k}：{v}" for k, v in stat.items()] + \
+         ["", f"## 抽样复核（{len(items)} 句，{model}，${cost:.2f}）", "", "、".join(f"{k} {v}" for k, v in cnt.most_common()), ""]
+    for x in out["items"]:
+        if x["verdict"] not in ("ok", "null_ok"):
+            md += [f"### {x['id']}：{x['verdict']}", "", x["note"] or "", "", "```", x["text"], "```", ""]
+    (d / "review.md").write_text("\n".join(md), encoding="utf-8")
+    print(json.dumps(stat, ensure_ascii=False), dict(cnt), f"${cost:.2f}")
+    return out
+
+
 def queue_files(source):
     rows = [r for r in plan_rows() if r["来源"] in ({"pmp": PMP_SRC, "bio": ["bio"]}[source] if source else
                                                       PMP_SRC + ["bio"])]
@@ -713,7 +826,8 @@ def upload(src, fid, channel, yes, merge=False):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["queue", "run", "align", "check", "upload", "show", "chunk"])
+    ap.add_argument("cmd", choices=["queue", "run", "align", "check", "upload", "show", "chunk", "review"])
+    ap.add_argument("-n", type=int, default=40, help="review：抽样句数")
     ap.add_argument("--tier", type=int, help="chunk：切某一批的全部文件（按上传计划）")
     ap.add_argument("--chunk", type=int, default=0, help="show：第几块")
     ap.add_argument("--try", dest="try_", type=int, help="show：第几次（默认最后一次）")
@@ -743,6 +857,8 @@ def main():
     elif a.cmd == "align":
         align(src, fid, a.max_chunks, a.model)
         check(src, fid)
+    elif a.cmd == "review":
+        review(src, fid, a.n, a.model)
     elif a.cmd == "show":
         show(src, fid, a.chunk, a.try_, a.out or f"{fdir(src, fid)}/show-{a.chunk:03d}.md")
     elif a.cmd == "check":
