@@ -37,6 +37,7 @@ import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 WORK = ROOT / "work/align"
+CHUNKS = ROOT / "work/chunks"          # 切块结果（提交 git）：<来源>/<文件>.tsv
 PALI_CHANNEL = "00b577c0-13b9-11ee-a05a-b7307efd9ee6"
 CHUNK_CHARS = 5000
 LOOKAHEAD = 2
@@ -355,6 +356,60 @@ def validate(ans, n, lo, hi, final):
     return ""
 
 
+def init_state(src, fid, ents, sents, lines):
+    nonblank = [i for i, ln in enumerate(lines) if ln.strip()]
+    anc = anchors(lines, sents)
+    if len(anc) < 3:
+        raise SystemExit(f"{src}:{fid} 与 {ents} 的原文找不到足够锚点（{len(anc)}），对应关系可能不对")
+    first_j = max(0, anc[0][1] - 10)
+    chars = sum(len(s["text"]) for s in sents[anc[0][1]:anc[-1][1] + 1])
+    return dict(ents=ents, anchors=anc, cur_sent=first_j, cur_line=nonblank[0], first_line=nonblank[0], first_sent=first_j,
+                ratio=(anc[-1][0] - anc[0][0]) / max(chars, 1), chars_done=0,
+                stop_sent=min(len(sents), anc[-1][1] + 30), starts={}, chunk=0, done=False)
+
+
+def cut(sents, j0, stop):
+    """从句 j0 起取约 CHUNK_CHARS 个巴利字符 → 块尾（不含）"""
+    j1, chars = j0, 0
+    while j1 < stop and (chars < CHUNK_CHARS or j1 == j0):
+        chars += len(sents[j1]["text"])
+        j1 += 1
+    return j1, chars
+
+
+def chunk(src, fid):
+    """第 1 步：切块。巴利句子按约 CHUNK_CHARS 字符分块，用锚点估出每块对应的 md 行区间 → work/chunks/<来源>/<文件>.tsv"""
+    ents, sents, lines = load_all(src, fid)
+    st = init_state(src, fid, ents, sents, lines)
+    anc = [tuple(a) for a in st["anchors"]]
+    out = CHUNKS / src / f"{fid}.tsv"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    j0, k, rows = st["first_sent"], 0, []
+    while j0 < st["stop_sent"]:
+        j1, chars = cut(sents, j0, st["stop_sent"])
+        l0 = st["first_line"] if k == 0 else line_of(anc, j0, len(lines))
+        l1 = len(lines) if j1 >= st["stop_sent"] else line_of(anc, j1, len(lines))
+        na = sum(1 for i, j in anc if j0 <= j < j1)
+        rows.append((k, sents[j0]["id"], sents[j1 - 1]["id"], j1 - j0, chars, l0 + 1, max(l0 + 1, l1), na))
+        j0, k = j1, k + 1
+    with open(out, "w", encoding="utf-8") as f:
+        f.write(f"# {src}:{fid}  章节 {' '.join(ents)}  巴利句 {len(sents)}（对齐区间 {st['first_sent']}–{st['stop_sent'] - 1}）"
+                f"  md 行 {len(lines)}  锚点 {len(anc)}\n")
+        f.write("块\t起句\t止句\t句数\t巴利字符\t估计md起行\t估计md止行\t锚点数\n")
+        for r in rows:
+            f.write("\t".join(map(str, r)) + "\n")
+    print(f"{src}:{fid} → {len(rows)} 块（{' '.join(ents)}）")
+    return rows
+
+
+def planned_cuts(src, fid):
+    """切块结果里每块的起句序号（用于 align 按切好的块对齐）；没有切块文件返回 None"""
+    p = CHUNKS / src / f"{fid}.tsv"
+    if not p.exists():
+        return None
+    return [r["起句"] for r in csv.DictReader((ln for ln in open(p, encoding="utf-8") if not ln.startswith("#")), delimiter="\t")]
+
+
 def align(src, fid, max_chunks, model):
     ents, sents, lines = load_all(src, fid)
     d = fdir(src, fid)
@@ -364,22 +419,20 @@ def align(src, fid, max_chunks, model):
     if stf.exists():
         st = json.loads(stf.read_text(encoding="utf-8"))
     else:
-        anc = anchors(lines, sents)
-        if len(anc) < 3:
-            raise SystemExit(f"{src}:{fid} 与 {ents} 的原文找不到足够锚点（{len(anc)}），对应关系可能不对")
-        first_j = max(0, anc[0][1] - 10)
-        chars = sum(len(s["text"]) for s in sents[anc[0][1]:anc[-1][1] + 1])
-        st = dict(ents=ents, anchors=anc, cur_sent=first_j, cur_line=nonblank[0], first_line=nonblank[0], first_sent=first_j,
-                  ratio=(anc[-1][0] - anc[0][0]) / max(chars, 1), chars_done=0,
-                  stop_sent=min(len(sents), anc[-1][1] + 30), starts={}, chunk=0, done=False)
+        st = init_state(src, fid, ents, sents, lines)
     anc = [tuple(a) for a in st["anchors"]]
+    pos = {s["id"]: j for j, s in enumerate(sents)}
+    cuts = planned_cuts(src, fid)                     # 有切块结果就按它的块边界
+    cuts = sorted(pos[c] for c in cuts if c in pos) if cuts else None
     done_now = 0
     while not st["done"] and done_now < max_chunks:
         j0, a = st["cur_sent"], st["cur_line"]
-        j1, chars = j0, 0
-        while j1 < st["stop_sent"] and (chars < CHUNK_CHARS or j1 == j0):
-            chars += len(sents[j1]["text"])
-            j1 += 1
+        nxt = [c for c in cuts if c > j0] if cuts else None
+        if nxt is not None:
+            j1 = min(nxt[0], st["stop_sent"]) if nxt else st["stop_sent"]
+            chars = sum(len(s["text"]) for s in sents[j0:j1])
+        else:
+            j1, chars = cut(sents, j0, st["stop_sent"])
         final = j1 >= st["stop_sent"]
         # 本块 md 行数的估计：锚点插值、全书平均（行/巴利字符）、已对齐部分的实际比例，取最大，再留 35% 余量
         local = (a - st["first_line"]) / st["chars_done"] if st["chars_done"] > 2 * CHUNK_CHARS else 0
@@ -632,7 +685,8 @@ def upload(src, fid, channel, yes):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["queue", "run", "align", "check", "upload", "show"])
+    ap.add_argument("cmd", choices=["queue", "run", "align", "check", "upload", "show", "chunk"])
+    ap.add_argument("--tier", type=int, help="chunk：切某一批的全部文件（按上传计划）")
     ap.add_argument("--chunk", type=int, default=0, help="show：第几块")
     ap.add_argument("--try", dest="try_", type=int, help="show：第几次（默认最后一次）")
     ap.add_argument("-o", "--out", help="show：输出的 md 文件")
@@ -649,8 +703,15 @@ def main():
         return queue(a.source)
     if a.cmd == "run":
         return run(a.source, a.jobs, a.limit, a.model)
+    if a.cmd == "chunk" and a.tier:
+        keys = [k for k, r in queue_files(a.source) if int(r["顺序"]) == a.tier]
+        for k in keys:
+            chunk(*k.split(":", 1))
+        return print(f"第 {a.tier} 批 {len(keys)} 个文件切块完成 → {CHUNKS.relative_to(ROOT)}/")
     src, fid = a.file.split(":", 1)
-    if a.cmd == "align":
+    if a.cmd == "chunk":
+        chunk(src, fid)
+    elif a.cmd == "align":
         align(src, fid, a.max_chunks, a.model)
         check(src, fid)
     elif a.cmd == "show":
